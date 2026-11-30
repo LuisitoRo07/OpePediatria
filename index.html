@@ -4889,7 +4889,6 @@ const EXTRA_SIMULACROS_JSON = [
 ];
 
 async function loadExternalSimulacros() {
-  // Calcula el último ID existente (ej. si hay 199 preguntas, nextId empieza en 200)
   let nextId = QUESTIONS.length > 0
     ? Math.max(...QUESTIONS.map(q => Number(q.id) || 0)) + 1
     : 1;
@@ -4907,13 +4906,19 @@ async function loadExternalSimulacros() {
       const defaultExamName = data?.metadata?.examTitle || filePath;
 
       for (const q of incomingQuestions) {
-        // Extrae 'exam' para no dejarlo duplicado y usa su valor si falta 'simulacro'
         const { exam, ...rest } = q;
+        const rawSimulacro = String(q.simulacro ?? exam ?? defaultExamName ?? '');
+        
+        // Extrae solo el número si viene precedido de "Simulacro" (ej. "Simulacro 4" -> "4")
+        const match = rawSimulacro.match(/simulacro[\s-_]*(\d+)/i);
+        const cleanSimulacro = match
+          ? match[1]
+          : rawSimulacro.replace(/^simulacro\s*/i, '').trim();
 
         QUESTIONS.push({
           ...rest,
-          id: nextId++, // Asigna 200, 201, 202... correlativamente
-          simulacro: q.simulacro || exam || defaultExamName
+          id: nextId++,
+          simulacro: cleanSimulacro
         });
       }
     } catch (error) {
