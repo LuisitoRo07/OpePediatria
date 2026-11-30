@@ -4878,7 +4878,45 @@
     "correctiveAction": "Memorizar los signos de alerta del desarrollo psicomotor por tramos de edad (18 meses = no apilar 2 cubos, no señalar)."
   }
 ];
+    //=======================================================================================
+    // Lista de archivos JSON alojados en tu GitHub Pages (añade aquí cada simulacro nuevo)
+    //=======================================================================================
+const EXTRA_SIMULACROS_JSON = [
+  'simulacros/simulacro-4-29-temas.json'
+  // 'simulacros/simulacro-5-29-temas.json',
+  // 'simulacros/simulacro-6-29-temas.json'
+];
 
+async function loadExternalSimulacros() {
+  // Calcula el último ID existente (ej. si hay 199 preguntas, nextId empieza en 200)
+  let nextId = QUESTIONS.length > 0
+    ? Math.max(...QUESTIONS.map(q => Number(q.id) || 0)) + 1
+    : 1;
+
+  for (const filePath of EXTRA_SIMULACROS_JSON) {
+    try {
+      const response = await fetch(filePath);
+      if (!response.ok) {
+        console.warn(`No se encontró el archivo ${filePath} (${response.status})`);
+        continue;
+      }
+
+      const data = await response.json();
+      const incomingQuestions = Array.isArray(data) ? data : (data.questions || []);
+      const defaultExamName = data?.metadata?.examTitle || filePath;
+
+      for (const q of incomingQuestions) {
+        QUESTIONS.push({
+          ...q,
+          id: nextId++, // Asigna 200, 201, 202... correlativamente
+          exam: q.exam || defaultExamName
+        });
+      }
+    } catch (error) {
+      console.error(`Error cargando ${filePath}:`, error);
+    }
+  }
+}
     // =========================================================================
     // PERSISTENCIA EN LOCALSTORAGE Y ESTADO DE LA APP
     // =========================================================================
@@ -5947,8 +5985,29 @@
         </main>
       `;
     }
+    
+    // =========================================================================
+    // INICIALIZACIÓN DE LA APP Y CARGA DE SIMULACROS EXTERNOS
+    // =========================================================================
 
-    render();
+    async function initApp() {
+      try {
+        // Primero carga las preguntas de los archivos JSON externos
+        await loadExternalSimulacros();
+      } catch (error) {
+        console.error("Error cargando simulacros externos:", error);
+      }
+
+      // Después de cargar todas las preguntas, inicia la interfaz
+      render();
+    }
+
+    // Arrancar aplicación
+    initApp();
+
+  </script>
+</body>
+</html>
   </script>
 </body>
 </html>
