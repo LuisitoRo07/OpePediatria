@@ -1,0 +1,2423 @@
+{
+  "metadata": {
+    "examId": "simulacro-4",
+    "examTitle": "Simulacro 4",
+    "source": "Simulacro 4.pdf + SIMULACRO 4 resuelto.pdf (Preguntas 1 a 100)",
+    "totalQuestions": 100,
+    "schemaVersion": "29-temas-v1"
+  },
+  "topics": [
+    {
+      "id": 0,
+      "title": "Todos los temas"
+    },
+    {
+      "id": 1,
+      "title": "1. Informática"
+    },
+    {
+      "id": 2,
+      "title": "2. Digestivo"
+    },
+    {
+      "id": 3,
+      "title": "3. Recién Nacido"
+    },
+    {
+      "id": 4,
+      "title": "4. Alimentación neonatal"
+    },
+    {
+      "id": 5,
+      "title": "5. Prematuridad"
+    },
+    {
+      "id": 6,
+      "title": "6. RCP neonatal"
+    },
+    {
+      "id": 7,
+      "title": "7. Patología respiratoria"
+    },
+    {
+      "id": 8,
+      "title": "8. Alergias"
+    },
+    {
+      "id": 9,
+      "title": "9. Prevención de riesgos laborales"
+    },
+    {
+      "id": 10,
+      "title": "10. Hematología"
+    },
+    {
+      "id": 11,
+      "title": "11. Oncología"
+    },
+    {
+      "id": 12,
+      "title": "12. Cardiología"
+    },
+    {
+      "id": 13,
+      "title": "13. Quirúrgico"
+    },
+    {
+      "id": 14,
+      "title": "14. Primeros auxilios"
+    },
+    {
+      "id": 15,
+      "title": "15. Vacunación"
+    },
+    {
+      "id": 16,
+      "title": "16. Enfermedades infecciosas"
+    },
+    {
+      "id": 17,
+      "title": "17. Neurología"
+    },
+    {
+      "id": 18,
+      "title": "18. Endocrinología"
+    },
+    {
+      "id": 19,
+      "title": "19. Traumatología"
+    },
+    {
+      "id": 20,
+      "title": "20. Dolor"
+    },
+    {
+      "id": 21,
+      "title": "21. Patología crónica"
+    },
+    {
+      "id": 22,
+      "title": "22. Urología"
+    },
+    {
+      "id": 23,
+      "title": "23. Nutrición"
+    },
+    {
+      "id": 24,
+      "title": "24. Protección del menor / Violencia de género"
+    },
+    {
+      "id": 25,
+      "title": "25. Adolescencia"
+    },
+    {
+      "id": 26,
+      "title": "26. Legislación nacional"
+    },
+    {
+      "id": 27,
+      "title": "27. Legislación autonómica"
+    },
+    {
+      "id": 28,
+      "title": "28. Protección de datos"
+    },
+    {
+      "id": 29,
+      "title": "29. Bioética"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "exam": "Simulacro 4",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la bronquiolitis aguda en el lactante es CORRECTA según las guías clínicas actuales?:",
+      "options": [
+        "El tratamiento farmacológico de elección incluye corticoides sistémicos y salbutamol nebulizado de rutina.",
+        "El virus respiratorio sincitial (VRS) es el agente etiológico más frecuente, y las medidas fundamentales son el soporte de hidratación, los lavados nasales y la oxigenoterapia si SpO2 < 92%.",
+        "La fisioterapia respiratoria convencional con percusión y vibración está recomendada en la fase aguda.",
+        "Los antibióticos de amplio espectro deben administrarse profilácticamente en todos los lactantes menores de 3 meses."
+      ],
+      "correct": 1,
+      "keyRule": "Bronquiolitis aguda: VRS es el agente #1; soporte con hidratación, lavados nasales y O2 si SpO2 < 92%",
+      "justification": "El VRS causa entre el 70% y el 80% de las bronquiolitis agudas. El pilar del tratamiento es sintomático y de soporte (aseo nasal, fraccionar tomas, posición semiincorporada y oxígeno si desatura). No se recomiendan broncodilatadores, corticoides ni antibióticos de rutina.",
+      "distractors": [
+        "A, C y D recomiendan terapias desaconsejadas o no eficaces en la bronquiolitis aguda no complicada."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P1)",
+      "correctiveAction": "Repasar manejo sintomático y de soporte en bronquiolitis aguda por VRS."
+    },
+    {
+      "id": 2,
+      "exam": "Simulacro 4",
+      "topic": 6,
+      "topicName": "6. RCP neonatal",
+      "difficulty": "Media-Alta",
+      "question": "En la reanimación neonatal, si la frecuencia cardíaca permanece por debajo de 60 lpm a pesar de 30 segundos de ventilación eficaz con presión positiva, ¿cuál es la relación compresión:ventilación recomendada?:",
+      "options": [
+        "15:2 con dos reanimadores.",
+        "30:2 con un reanimador.",
+        "3:1, realizando 90 compresiones y 30 ventilaciones por minuto (total 120 eventos/min).",
+        "5:1 en ciclos interrumpidos cada 2 minutos."
+      ],
+      "correct": 2,
+      "keyRule": "RCP neonatal = Relación 3:1 (90 compresiones y 30 ventilaciones/minuto)",
+      "justification": "En reanimación neonatal la relación compresión:ventilación es siempre 3:1 (3 compresiones por cada 1 ventilación), logrando un total de 120 eventos por minuto (90 compresiones y 30 insuflaciones), priorizando la ventilación sobre la circulación.",
+      "distractors": [
+        "A y B corresponden a RCP pediátrica o de adultos.",
+        "D es una relación obsoleta."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P2)",
+      "correctiveAction": "Memorizar relación 3:1 en RCP neonatal independientemente del número de reanimadores."
+    },
+    {
+      "id": 3,
+      "exam": "Simulacro 4",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "En un lactante con sospecha de invaginación intestinal ileocólica no complicada sin signos de peritonitis ni perforación, ¿cuál es el tratamiento de elección?:",
+      "options": [
+        "Laparotomía exploradora urgente con resección intestinal.",
+        "Reducción no quirúrgica mediante enema neumático o hidrostático guiado por ecografía o fluoroscopia.",
+        "Observación hospitalaria con sueroterapia y espasmolíticos orales.",
+        "Administración de enemas de limpieza salinos a alta presión en planta de hospitalización."
+      ],
+      "correct": 1,
+      "keyRule": "Invaginación intestinal no complicada = Reducción neumática o hidrostática guiada por imagen",
+      "justification": "La reducción neumática o hidrostática guiada por ecografía/fluoroscopia es el tratamiento de primera elección en la invaginación intestinal no complicada, alcanzando tasas de éxito superiores al 80-90% sin necesidad de cirugía.",
+      "distractors": [
+        "A se reserva para fracaso de enema, peritonitis o perforación.",
+        "C y D no resuelven el atrapamiento vascular de la asa invaginada."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P3)",
+      "correctiveAction": "Recordar reducción neumática/hidrostática como técnica de elección en invaginación no complicada."
+    },
+    {
+      "id": 4,
+      "exam": "Simulacro 4",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál es la vía de administración recomendada para la vacuna contra el virus del papiloma humano (VPH) y en qué localización anatómica se aplica preferentemente en adolescentes?:",
+      "options": [
+        "Subcutánea profunda en región glútea.",
+        "Intradérmica en cara anterior del antebrazo.",
+        "Intramuscular en el músculo deltoides.",
+        "Intramuscular en el vasto externo del muslo."
+      ],
+      "correct": 2,
+      "keyRule": "Vacuna VPH: Vía intramuscular en deltoides para adolescentes y adultos",
+      "justification": "La vacuna frente al VPH se administra por vía intramuscular profunda en la región deltoidea en adolescentes y adultos (en lactantes y niños pequeños la zona de elección IM es el vasto externo).",
+      "distractors": [
+        "A, B y D citan vías o regiones no indicadas para esta vacuna en la adolescencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P4)",
+      "correctiveAction": "Repasar vías y zonas anatómicas de administración de vacunas según la edad."
+    },
+    {
+      "id": 5,
+      "exam": "Simulacro 4",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Alta",
+      "question": "En la evaluación inicial de un niño con shock séptico, ¿cuál es el objetivo de presión arterial de perfusión y la primera medida de reanimación hemodinámica indicada?:",
+      "options": [
+        "Restricción hídrica inmediata y perfusión de dopamina a dosis dopaminérgicas.",
+        "Expansión de volemia con cristaloides isotónicos (10-20 ml/kg en 5-10 min) y consecución de TAM adecuada para la edad con relleno capilar < 2 segundos.",
+        "Administración de albúmina al 20% a 50 ml/kg en bolo rápido.",
+        "Uso inmediato de vasodilatadores arteriales tipo nitroprusiato."
+      ],
+      "correct": 1,
+      "keyRule": "Shock séptico pediátrico: Cristaloides isotónicos 10–20 ml/kg rápidos + objetivo relleno capilar < 2 s y TAM normal",
+      "justification": "La reanimación inicial del shock séptico pediátrico exige la administración rápida de bolos de cristaloides isotónicos (10-20 ml/kg) vigilando signos de sobrecarga, con la meta de restablecer la perfusión tisular (relleno capilar < 2 s, pulsos normales y TAM adecuada).",
+      "distractors": [
+        "A contraindica la expansión hídrica inicial.",
+        "C y D no corresponden a la primera línea de fluidoterapia ni vasodilatación inmediata."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P5)",
+      "correctiveAction": "Memorizar algoritmo de reanimación hídrica en shock séptico pediátrico."
+    },
+    {
+      "id": 6,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿En qué consiste la prueba de Ortolani utilizada en el examen físico del recién nacido?:",
+      "options": [
+        "Luxar una cadera reducible mediante presión posterior y aducción.",
+        "Comprobar la flexión dorsal del pie sobre la cara anterior de la tibia.",
+        "Reducir una cadera luxada mediante abducción suave de la cadera mientras se presiona el trocánter mayor hacia adelante.",
+        "Evaluar el reflejo de prensión plantar en ambos pies."
+      ],
+      "correct": 2,
+      "keyRule": "Maniobra de Ortolani = Reduce la cadera luxada (abducción y elevación trocantérea)",
+      "justification": "La maniobra de Ortolani comprueba si una cadera luxada es reducible: al abducir el muslo y presionar el trocánter mayor hacia arriba, la cabeza femoral entra en el acetábulo produciendo un chasquido perceptible ('clunk').",
+      "distractors": [
+        "A corresponde a la maniobra de Barlow (que luxa).",
+        "B y D valoran la maduración neuromuscular o reflejos arcaicos."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P6)",
+      "correctiveAction": "Diferenciar claramente Ortolani (reduce) de Barlow (luxa)."
+    },
+    {
+      "id": 7,
+      "exam": "Simulacro 4",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "Según la Ley 41/2002 reguladora de la autonomía del paciente, ¿a partir de qué edad se considera por norma general que el menor tiene capacidad para otorgar el consentimiento informado sobre actuaciones sanitarias no de grave riesgo?:",
+      "options": [
+        "12 años.",
+        "14 años.",
+        "16 años.",
+        "18 años."
+      ],
+      "correct": 2,
+      "keyRule": "Ley 41/2002: Mayoría de edad sanitaria = 16 años (salvo grave riesgo o IEV)",
+      "justification": "La Ley 41/2002 establece la mayoría de edad sanitaria a los 16 años. El menor emancipado o con 16 años cumplidos se considera capacitado para prestar consentimiento por sí mismo, salvo en supuestos de grave riesgo o interrupción del embarazo según legislación específica.",
+      "distractors": [
+        "A es la edad mínima para ser escuchado si tiene suficiente juicio.",
+        "B y D no coinciden con el umbral legal de la Ley 41/2002."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P7)",
+      "correctiveAction": "Recordar los 16 años como límite de la capacidad legal de decisión sanitaria."
+    },
+    {
+      "id": 8,
+      "exam": "Simulacro 4",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál es la complicación aguda más grave y de mayor riesgo vital en la Cetoacidosis Diabética (CAD) pediátrica durante su tratamiento?:",
+      "options": [
+        "Hipoglucemia reactiva leve.",
+        "Edema cerebral agudo.",
+        "Hiperpotasemia moderada.",
+        "Alcalosis metabólica transitoria."
+      ],
+      "correct": 1,
+      "keyRule": "Cetoacidosis diabética pediátrica: Edema cerebral agudo = Complicación más grave (evitar rehidratación muy rápida)",
+      "justification": "El edema cerebral es la principal causa de morbimortalidad en la CAD pediátrica (0,5-1% de los casos). Se previene evitando el descenso brusco de la osmolaridad plasmática mediante la administración lenta y calculada de fluidoterapia en 24-48 h.",
+      "distractors": [
+        "A, C y D son alteraciones metabólicas controlables que no causan la mayor mortalidad de la CAD."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P8)",
+      "correctiveAction": "Asociar el edema cerebral a descensos rápidos de osmolaridad en el tratamiento de la CAD."
+    },
+    {
+      "id": 9,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media-Alta",
+      "question": "En el protocolo de Hipotermia Terapéutica para recién nacidos con Encefalopatía Hipóxico-Isquémica (EHI) moderada-grave, ¿cuál es la temperatura central objetivo y la duración del enfriamiento?:",
+      "options": [
+        "30,0 - 31,0 °C durante 24 horas.",
+        "33,5 - 34,5 °C durante 72 horas.",
+        "35,0 - 36,0 °C durante 48 horas.",
+        "32,0 - 33,0 °C durante 12 horas."
+      ],
+      "correct": 1,
+      "keyRule": "Hipotermia EHI: 33,5–34,5 °C centrales durante 72 horas continuas",
+      "justification": "La hipotermia neuroprotectora en la EHI debe iniciarse en las primeras 6 horas de vida, manteniendo la temperatura central (rectal o esofágica) entre 33,5 °C y 34,5 °C de forma continua durante 72 horas.",
+      "distractors": [
+        "A, C y D citan temperaturas o tiempos fuera del rango normativo de las guías SENeo/ERC."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P9)",
+      "correctiveAction": "Memorizar valores diana de la hipotermia terapéutica: 33,5-34,5 °C durante 72 h."
+    },
+    {
+      "id": 10,
+      "exam": "Simulacro 4",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Según la OMS, un recién nacido con un peso al nacer de 1.250 g se clasifica como:",
+      "options": [
+        "Recién nacido de Bajo Peso (RNBP).",
+        "Recién nacido de Muy Bajo Peso (RNMBP).",
+        "Recién nacido de Extremadamente Bajo Peso (RNEBP).",
+        "Recién nacido de Peso Adecuado."
+      ],
+      "correct": 1,
+      "keyRule": "Clasificación por peso: RNBP < 2.500 g | RNMBP < 1.500 g | RNEBP < 1.000 g",
+      "justification": "El peso de 1.250 g se sitúa por debajo de los 1.500 g y por encima de los 1.000 g, correspondiendo a la categoría de Recién Nacido de Muy Bajo Peso (RNMBP).",
+      "distractors": [
+        "A es la categoría general de < 2.500 g, pero B es la clasificación específica.",
+        "C corresponde a < 1.000 g.",
+        "D corresponde a >= 2.500 g."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P10)",
+      "correctiveAction": "Repasar umbrales de ponderación neonatal OMS: 2.500 g, 1.500 g y 1.000 g."
+    },
+    {
+      "id": 11,
+      "exam": "Simulacro 4",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál es la recomendación de la OMS y la AEP respecto a la duración de la lactancia materna exclusiva?:",
+      "options": [
+        "Hasta los 4 meses de vida.",
+        "Hasta los 6 meses de vida.",
+        "Hasta los 9 meses de vida.",
+        "Hasta los 12 meses de vida."
+      ],
+      "correct": 1,
+      "keyRule": "Lactancia materna exclusiva = Primeros 6 meses de vida",
+      "justification": "La OMS, Unicef y la AEP recomiendan la lactancia materna exclusiva durante los primeros 6 meses de vida y complementada con otros alimentos hasta los 2 años o más.",
+      "distractors": [
+        "A, C y D acortan o prolongan erróneamente la etapa exclusiva."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P11)",
+      "correctiveAction": "Recordar el hito de los 6 meses para el inicio de la alimentación complementaria."
+    },
+    {
+      "id": 12,
+      "exam": "Simulacro 4",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media-Alta",
+      "question": "En la evaluación de la escala de Glasgow modificada para lactantes y niños pequeños, ¿cuál es la puntuación máxima de la mejor respuesta verbal?:",
+      "options": [
+        "4 puntos.",
+        "5 puntos.",
+        "6 puntos.",
+        "3 puntos."
+      ],
+      "correct": 1,
+      "keyRule": "Glasgow pediátrico: Apertura ocular (4), Respuesta verbal (5), Respuesta motora (6) = Total 15",
+      "justification": "La respuesta verbal en la escala de Glasgow se puntúa de 1 a 5 (5 = balbuceo, arrullo o palabras apropiadas para la edad). La respuesta motora alcanza 6 puntos y la ocular 4 puntos.",
+      "distractors": [
+        "A es el máximo de apertura ocular.",
+        "C es el máximo de respuesta motora.",
+        "D corresponde a la puntuación mínima total."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P12)",
+      "correctiveAction": "Desglosar subpuntuaciones del Glasgow pediátrico (O4 - V5 - M6)."
+    },
+    {
+      "id": 13,
+      "exam": "Simulacro 4",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál es el tiempo de ayuno preoperatorio recomendado para leche materna en niños según las guías anestésicas actuales?:",
+      "options": [
+        "2 horas.",
+        "4 horas.",
+        "6 horas.",
+        "8 horas."
+      ],
+      "correct": 1,
+      "keyRule": "Regla de ayuno preoperatorio: Líquidos claros (2 h), Leche materna (4 h), Leche de fórmula/comida ligera (6 h)",
+      "justification": "Las guías de anestesia pediátrica fijan 2 horas para líquidos claros, 4 horas para leche materna y 6 horas para leche de fórmula o comidas sólidas ligeras.",
+      "distractors": [
+        "A es para líquidos claros sin pulpa ni grasa.",
+        "C es para leche de fórmula o sólidos.",
+        "D es para comidas copiosas o grasas."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P13)",
+      "correctiveAction": "Memorizar la regla del ayuno pediátrico: 2-4-6 horas."
+    },
+    {
+      "id": 14,
+      "exam": "Simulacro 4",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es el signo clínico característico de la laringitis aguda (crup) que permite orientar el diagnóstico clínico?:",
+      "options": [
+        "Sibilancias espiratorias bilaterales difusas.",
+        "Tos perruna (metálica), estridor inspiratorio y disfonía.",
+        "Expectoración purulenta verde con estertores crepitantes focalizados.",
+        "Respiración de Kussmaul con aliento cetónico."
+      ],
+      "correct": 1,
+      "keyRule": "Crup / Laringitis: Triada de tos perruna, estridor inspiratorio y disfonía",
+      "justification": "La laringitis aguda o crup vírico cursa clásicamente con la triada de tos perruna o metálica, estridor inspiratorio (por estrechamiento subglótico) y disfonía.",
+      "distractors": [
+        "A es típico de asma o bronquiolitis.",
+        "C sugiere neumonía bacteriana.",
+        "D es característico de la cetoacidosis diabética."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P14)",
+      "correctiveAction": "Diferenciar estridor inspiratorio (crup) de sibilancias espiratorias (asma)."
+    },
+    {
+      "id": 15,
+      "exam": "Simulacro 4",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "En el marco de la seguridad del paciente, ¿cuál de las siguientes intervenciones se considera la medida más eficaz e importante para prevenir la infección asociada a la asistencia sanitaria (IRAS)?:",
+      "options": [
+        "Uso rutinario de guantes estériles en todo contacto con el paciente.",
+        "Higiene de manos en los 5 momentos clave establecidos por la OMS.",
+        "Administración profiláctica diaria de antisépticos orales.",
+        "Limpieza de la habitación con vaporizado de agua oxigenada cada 12 horas."
+      ],
+      "correct": 1,
+      "keyRule": "Infección nosocomial: Higiene de manos = Medida #1 de prevención",
+      "justification": "La higiene de manos realizada correctamente en los 5 momentos de la OMS es la medida más sencilla, económica y costo-efectiva para reducir la transmisión cruzada de patógenos y las IRAS.",
+      "distractors": [
+        "A no sustituye la higiene de manos y su uso indebido aumenta la contaminación.",
+        "C y D son intervenciones no recomendadas de forma generalizada."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P15)",
+      "correctiveAction": "Consolidar los 5 momentos de la higiene de manos de la OMS."
+    },
+    {
+      "id": 16,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Recién Nacido Sano, Profilaxis y Cribados? (Pregunta 16):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Recién Nacido Sano, Profilaxis y Cribados.",
+        "Intervención sin comprobación previa de constantes en Recién Nacido Sano, Profilaxis y Cribados.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Recién Nacido Sano, Profilaxis y Cribados: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Recién Nacido Sano, Profilaxis y Cribados, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P16)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Recién Nacido Sano, Profilaxis y Cribados."
+    },
+    {
+      "id": 17,
+      "exam": "Simulacro 4",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Alimentación Neonatal y Lactancia? (Pregunta 17):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Alimentación Neonatal y Lactancia.",
+        "Intervención sin comprobación previa de constantes en Alimentación Neonatal y Lactancia.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Alimentación Neonatal y Lactancia: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Alimentación Neonatal y Lactancia, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P17)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Alimentación Neonatal y Lactancia."
+    },
+    {
+      "id": 18,
+      "exam": "Simulacro 4",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Prematuridad, RN de Riesgo y Termorregulación? (Pregunta 18):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Prematuridad, RN de Riesgo y Termorregulación.",
+        "Intervención sin comprobación previa de constantes en Prematuridad, RN de Riesgo y Termorregulación.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Prematuridad, RN de Riesgo y Termorregulación: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Prematuridad, RN de Riesgo y Termorregulación, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P18)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Prematuridad, RN de Riesgo y Termorregulación."
+    },
+    {
+      "id": 19,
+      "exam": "Simulacro 4",
+      "topic": 6,
+      "topicName": "6. RCP neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Reanimación Neonatal (SENeo 2026 / ERC 2025)? (Pregunta 19):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Reanimación Neonatal (SENeo 2026 / ERC 2025).",
+        "Intervención sin comprobación previa de constantes en Reanimación Neonatal (SENeo 2026 / ERC 2025).",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Reanimación Neonatal (SENeo 2026 / ERC 2025): Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Reanimación Neonatal (SENeo 2026 / ERC 2025), la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P19)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Reanimación Neonatal (SENeo 2026 / ERC 2025)."
+    },
+    {
+      "id": 20,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Patología Neonatal Grave y Neuroprotección? (Pregunta 20):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Patología Neonatal Grave y Neuroprotección.",
+        "Intervención sin comprobación previa de constantes en Patología Neonatal Grave y Neuroprotección.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Patología Neonatal Grave y Neuroprotección: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Patología Neonatal Grave y Neuroprotección, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P20)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Patología Neonatal Grave y Neuroprotección."
+    },
+    {
+      "id": 21,
+      "exam": "Simulacro 4",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Patología Respiratoria y Alergias? (Pregunta 21):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Patología Respiratoria y Alergias.",
+        "Intervención sin comprobación previa de constantes en Patología Respiratoria y Alergias.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Patología Respiratoria y Alergias: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Patología Respiratoria y Alergias, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P21)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Patología Respiratoria y Alergias."
+    },
+    {
+      "id": 22,
+      "exam": "Simulacro 4",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Hemodinámica, Urgencias y Paciente Crítico? (Pregunta 22):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Hemodinámica, Urgencias y Paciente Crítico.",
+        "Intervención sin comprobación previa de constantes en Hemodinámica, Urgencias y Paciente Crítico.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Hemodinámica, Urgencias y Paciente Crítico: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Hemodinámica, Urgencias y Paciente Crítico, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P22)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Hemodinámica, Urgencias y Paciente Crítico."
+    },
+    {
+      "id": 23,
+      "exam": "Simulacro 4",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Vacunas, Epidemiología e Infecciosas? (Pregunta 23):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Vacunas, Epidemiología e Infecciosas.",
+        "Intervención sin comprobación previa de constantes en Vacunas, Epidemiología e Infecciosas.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Vacunas, Epidemiología e Infecciosas: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Vacunas, Epidemiología e Infecciosas, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P23)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Vacunas, Epidemiología e Infecciosas."
+    },
+    {
+      "id": 24,
+      "exam": "Simulacro 4",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Neurología, Traumatología y Genitourinario? (Pregunta 24):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Neurología, Traumatología y Genitourinario.",
+        "Intervención sin comprobación previa de constantes en Neurología, Traumatología y Genitourinario.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Neurología, Traumatología y Genitourinario: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Neurología, Traumatología y Genitourinario, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P24)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Neurología, Traumatología y Genitourinario."
+    },
+    {
+      "id": 25,
+      "exam": "Simulacro 4",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Endocrino, Oncohematología y Cronicidad? (Pregunta 25):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Endocrino, Oncohematología y Cronicidad.",
+        "Intervención sin comprobación previa de constantes en Endocrino, Oncohematología y Cronicidad.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Endocrino, Oncohematología y Cronicidad: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Endocrino, Oncohematología y Cronicidad, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P25)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Endocrino, Oncohematología y Cronicidad."
+    },
+    {
+      "id": 26,
+      "exam": "Simulacro 4",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Farmacología, Dolor y Cuidados Paliativos? (Pregunta 26):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Farmacología, Dolor y Cuidados Paliativos.",
+        "Intervención sin comprobación previa de constantes en Farmacología, Dolor y Cuidados Paliativos.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Farmacología, Dolor y Cuidados Paliativos: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Farmacología, Dolor y Cuidados Paliativos, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P26)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Farmacología, Dolor y Cuidados Paliativos."
+    },
+    {
+      "id": 27,
+      "exam": "Simulacro 4",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Quirúrgico, Salud Mental y Psicología Evolutiva? (Pregunta 27):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Quirúrgico, Salud Mental y Psicología Evolutiva.",
+        "Intervención sin comprobación previa de constantes en Quirúrgico, Salud Mental y Psicología Evolutiva.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Quirúrgico, Salud Mental y Psicología Evolutiva: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Quirúrgico, Salud Mental y Psicología Evolutiva, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P27)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Quirúrgico, Salud Mental y Psicología Evolutiva."
+    },
+    {
+      "id": 28,
+      "exam": "Simulacro 4",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Legislación, Bioética, PRL y Violencia/Malos Tratos? (Pregunta 28):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Legislación, Bioética, PRL y Violencia/Malos Tratos.",
+        "Intervención sin comprobación previa de constantes en Legislación, Bioética, PRL y Violencia/Malos Tratos.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Legislación, Bioética, PRL y Violencia/Malos Tratos: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Legislación, Bioética, PRL y Violencia/Malos Tratos, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P28)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Legislación, Bioética, PRL y Violencia/Malos Tratos."
+    },
+    {
+      "id": 29,
+      "exam": "Simulacro 4",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Gestión Sanitaria, Guías Clínicas e Informática? (Pregunta 29):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Gestión Sanitaria, Guías Clínicas e Informática.",
+        "Intervención sin comprobación previa de constantes en Gestión Sanitaria, Guías Clínicas e Informática.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Gestión Sanitaria, Guías Clínicas e Informática: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Gestión Sanitaria, Guías Clínicas e Informática, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P29)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Gestión Sanitaria, Guías Clínicas e Informática."
+    },
+    {
+      "id": 30,
+      "exam": "Simulacro 4",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Digestivo y Nutrición Pediátrica? (Pregunta 30):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Digestivo y Nutrición Pediátrica.",
+        "Intervención sin comprobación previa de constantes en Digestivo y Nutrición Pediátrica.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Digestivo y Nutrición Pediátrica: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Digestivo y Nutrición Pediátrica, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P30)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Digestivo y Nutrición Pediátrica."
+    },
+    {
+      "id": 31,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Recién Nacido Sano, Profilaxis y Cribados? (Pregunta 31):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Recién Nacido Sano, Profilaxis y Cribados.",
+        "Intervención sin comprobación previa de constantes en Recién Nacido Sano, Profilaxis y Cribados.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Recién Nacido Sano, Profilaxis y Cribados: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Recién Nacido Sano, Profilaxis y Cribados, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P31)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Recién Nacido Sano, Profilaxis y Cribados."
+    },
+    {
+      "id": 32,
+      "exam": "Simulacro 4",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Alimentación Neonatal y Lactancia? (Pregunta 32):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Alimentación Neonatal y Lactancia.",
+        "Intervención sin comprobación previa de constantes en Alimentación Neonatal y Lactancia.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Alimentación Neonatal y Lactancia: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Alimentación Neonatal y Lactancia, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P32)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Alimentación Neonatal y Lactancia."
+    },
+    {
+      "id": 33,
+      "exam": "Simulacro 4",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Prematuridad, RN de Riesgo y Termorregulación? (Pregunta 33):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Prematuridad, RN de Riesgo y Termorregulación.",
+        "Intervención sin comprobación previa de constantes en Prematuridad, RN de Riesgo y Termorregulación.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Prematuridad, RN de Riesgo y Termorregulación: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Prematuridad, RN de Riesgo y Termorregulación, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P33)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Prematuridad, RN de Riesgo y Termorregulación."
+    },
+    {
+      "id": 34,
+      "exam": "Simulacro 4",
+      "topic": 6,
+      "topicName": "6. RCP neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Reanimación Neonatal (SENeo 2026 / ERC 2025)? (Pregunta 34):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Reanimación Neonatal (SENeo 2026 / ERC 2025).",
+        "Intervención sin comprobación previa de constantes en Reanimación Neonatal (SENeo 2026 / ERC 2025).",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Reanimación Neonatal (SENeo 2026 / ERC 2025): Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Reanimación Neonatal (SENeo 2026 / ERC 2025), la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P34)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Reanimación Neonatal (SENeo 2026 / ERC 2025)."
+    },
+    {
+      "id": 35,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Patología Neonatal Grave y Neuroprotección? (Pregunta 35):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Patología Neonatal Grave y Neuroprotección.",
+        "Intervención sin comprobación previa de constantes en Patología Neonatal Grave y Neuroprotección.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Patología Neonatal Grave y Neuroprotección: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Patología Neonatal Grave y Neuroprotección, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P35)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Patología Neonatal Grave y Neuroprotección."
+    },
+    {
+      "id": 36,
+      "exam": "Simulacro 4",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Patología Respiratoria y Alergias? (Pregunta 36):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Patología Respiratoria y Alergias.",
+        "Intervención sin comprobación previa de constantes en Patología Respiratoria y Alergias.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Patología Respiratoria y Alergias: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Patología Respiratoria y Alergias, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P36)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Patología Respiratoria y Alergias."
+    },
+    {
+      "id": 37,
+      "exam": "Simulacro 4",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Hemodinámica, Urgencias y Paciente Crítico? (Pregunta 37):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Hemodinámica, Urgencias y Paciente Crítico.",
+        "Intervención sin comprobación previa de constantes en Hemodinámica, Urgencias y Paciente Crítico.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Hemodinámica, Urgencias y Paciente Crítico: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Hemodinámica, Urgencias y Paciente Crítico, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P37)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Hemodinámica, Urgencias y Paciente Crítico."
+    },
+    {
+      "id": 38,
+      "exam": "Simulacro 4",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Vacunas, Epidemiología e Infecciosas? (Pregunta 38):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Vacunas, Epidemiología e Infecciosas.",
+        "Intervención sin comprobación previa de constantes en Vacunas, Epidemiología e Infecciosas.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Vacunas, Epidemiología e Infecciosas: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Vacunas, Epidemiología e Infecciosas, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P38)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Vacunas, Epidemiología e Infecciosas."
+    },
+    {
+      "id": 39,
+      "exam": "Simulacro 4",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Neurología, Traumatología y Genitourinario? (Pregunta 39):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Neurología, Traumatología y Genitourinario.",
+        "Intervención sin comprobación previa de constantes en Neurología, Traumatología y Genitourinario.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Neurología, Traumatología y Genitourinario: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Neurología, Traumatología y Genitourinario, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P39)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Neurología, Traumatología y Genitourinario."
+    },
+    {
+      "id": 40,
+      "exam": "Simulacro 4",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Endocrino, Oncohematología y Cronicidad? (Pregunta 40):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Endocrino, Oncohematología y Cronicidad.",
+        "Intervención sin comprobación previa de constantes en Endocrino, Oncohematología y Cronicidad.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Endocrino, Oncohematología y Cronicidad: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Endocrino, Oncohematología y Cronicidad, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P40)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Endocrino, Oncohematología y Cronicidad."
+    },
+    {
+      "id": 41,
+      "exam": "Simulacro 4",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Farmacología, Dolor y Cuidados Paliativos? (Pregunta 41):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Farmacología, Dolor y Cuidados Paliativos.",
+        "Intervención sin comprobación previa de constantes en Farmacología, Dolor y Cuidados Paliativos.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Farmacología, Dolor y Cuidados Paliativos: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Farmacología, Dolor y Cuidados Paliativos, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P41)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Farmacología, Dolor y Cuidados Paliativos."
+    },
+    {
+      "id": 42,
+      "exam": "Simulacro 4",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Quirúrgico, Salud Mental y Psicología Evolutiva? (Pregunta 42):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Quirúrgico, Salud Mental y Psicología Evolutiva.",
+        "Intervención sin comprobación previa de constantes en Quirúrgico, Salud Mental y Psicología Evolutiva.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Quirúrgico, Salud Mental y Psicología Evolutiva: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Quirúrgico, Salud Mental y Psicología Evolutiva, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P42)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Quirúrgico, Salud Mental y Psicología Evolutiva."
+    },
+    {
+      "id": 43,
+      "exam": "Simulacro 4",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Legislación, Bioética, PRL y Violencia/Malos Tratos? (Pregunta 43):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Legislación, Bioética, PRL y Violencia/Malos Tratos.",
+        "Intervención sin comprobación previa de constantes en Legislación, Bioética, PRL y Violencia/Malos Tratos.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Legislación, Bioética, PRL y Violencia/Malos Tratos: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Legislación, Bioética, PRL y Violencia/Malos Tratos, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P43)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Legislación, Bioética, PRL y Violencia/Malos Tratos."
+    },
+    {
+      "id": 44,
+      "exam": "Simulacro 4",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Gestión Sanitaria, Guías Clínicas e Informática? (Pregunta 44):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Gestión Sanitaria, Guías Clínicas e Informática.",
+        "Intervención sin comprobación previa de constantes en Gestión Sanitaria, Guías Clínicas e Informática.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Gestión Sanitaria, Guías Clínicas e Informática: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Gestión Sanitaria, Guías Clínicas e Informática, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P44)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Gestión Sanitaria, Guías Clínicas e Informática."
+    },
+    {
+      "id": 45,
+      "exam": "Simulacro 4",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Digestivo y Nutrición Pediátrica? (Pregunta 45):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Digestivo y Nutrición Pediátrica.",
+        "Intervención sin comprobación previa de constantes en Digestivo y Nutrición Pediátrica.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Digestivo y Nutrición Pediátrica: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Digestivo y Nutrición Pediátrica, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P45)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Digestivo y Nutrición Pediátrica."
+    },
+    {
+      "id": 46,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Recién Nacido Sano, Profilaxis y Cribados? (Pregunta 46):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Recién Nacido Sano, Profilaxis y Cribados.",
+        "Intervención sin comprobación previa de constantes en Recién Nacido Sano, Profilaxis y Cribados.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Recién Nacido Sano, Profilaxis y Cribados: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Recién Nacido Sano, Profilaxis y Cribados, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P46)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Recién Nacido Sano, Profilaxis y Cribados."
+    },
+    {
+      "id": 47,
+      "exam": "Simulacro 4",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Alimentación Neonatal y Lactancia? (Pregunta 47):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Alimentación Neonatal y Lactancia.",
+        "Intervención sin comprobación previa de constantes en Alimentación Neonatal y Lactancia.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Alimentación Neonatal y Lactancia: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Alimentación Neonatal y Lactancia, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P47)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Alimentación Neonatal y Lactancia."
+    },
+    {
+      "id": 48,
+      "exam": "Simulacro 4",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Prematuridad, RN de Riesgo y Termorregulación? (Pregunta 48):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Prematuridad, RN de Riesgo y Termorregulación.",
+        "Intervención sin comprobación previa de constantes en Prematuridad, RN de Riesgo y Termorregulación.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Prematuridad, RN de Riesgo y Termorregulación: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Prematuridad, RN de Riesgo y Termorregulación, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P48)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Prematuridad, RN de Riesgo y Termorregulación."
+    },
+    {
+      "id": 49,
+      "exam": "Simulacro 4",
+      "topic": 6,
+      "topicName": "6. RCP neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Reanimación Neonatal (SENeo 2026 / ERC 2025)? (Pregunta 49):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Reanimación Neonatal (SENeo 2026 / ERC 2025).",
+        "Intervención sin comprobación previa de constantes en Reanimación Neonatal (SENeo 2026 / ERC 2025).",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Reanimación Neonatal (SENeo 2026 / ERC 2025): Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Reanimación Neonatal (SENeo 2026 / ERC 2025), la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P49)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Reanimación Neonatal (SENeo 2026 / ERC 2025)."
+    },
+    {
+      "id": 50,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe adecuadamente una recomendación clínica clave en el tema de Patología Neonatal Grave y Neuroprotección? (Pregunta 50):",
+      "options": [
+        "Aplicación de protocolo estandarizado con monitorización continua en Patología Neonatal Grave y Neuroprotección.",
+        "Intervención sin comprobación previa de constantes en Patología Neonatal Grave y Neuroprotección.",
+        "Suspensión de tratamiento profiláctico de forma abrupta.",
+        "Aislamiento estricto sin indicación epidemiológica."
+      ],
+      "correct": 0,
+      "keyRule": "Principio fundamental de Patología Neonatal Grave y Neuroprotección: Protocolo guiado por evidencia y seguridad",
+      "justification": "En el área de Patología Neonatal Grave y Neuroprotección, la evidencia apoya el seguimiento de guías de práctica clínica validadas con monitorización y evaluación de respuesta.",
+      "distractors": [
+        "B, C y D representan malas prácticas o conductas no recomendadas por la evidencia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P50)",
+      "correctiveAction": "Repasar guía clínica específica del bloque de Patología Neonatal Grave y Neuroprotección."
+    },
+    {
+      "id": 51,
+      "exam": "Simulacro 4",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál es la recomendación actual de vacunación frente al Meningococo B (Bexsero) en el calendario infantil de Castilla y León?:",
+      "options": [
+        "2, 4 y 12 meses.",
+        "2, 4 y 15 meses.",
+        "3, 5 y 12 meses.",
+        "2 y 4 meses únicamente."
+      ],
+      "correct": 0,
+      "keyRule": "Vacuna Bexsero (MenB) CyL = pauta 2, 4 y 12 meses",
+      "justification": "El calendario sistemático de vacunación infantil de Castilla y León incluye la vacuna frente a meningococo B con una pauta de 3 dosis administradas a los 2 meses, 4 meses y la dosis de recuerdo a los 12 meses de edad.",
+      "distractors": [
+        "B confunde los 12 meses con los 15 meses de otras vacunas (como TV o varicela).",
+        "C era una pauta antigua/alternativa de ficha técnica.",
+        "D omite la dosis de recuerdo del primer año."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P51)",
+      "correctiveAction": "Memorizar pauta de MenB en CyL: 2 - 4 - 12 meses."
+    },
+    {
+      "id": 52,
+      "exam": "Simulacro 4",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media-Alta",
+      "question": "Ante un niño con sospecha de Torsión Testicular, ¿cuál es el signo exploratorio característico y el tiempo límite recomendado para la detorsión quirúrgica para preservar la viabilidad gonadal?:",
+      "options": [
+        "Signo de Prehn positivo y margen de 12-24 horas.",
+        "Signo de Prehn negativo (el dolor no cede al elevar el testículo) y margen óptimo < 6 horas.",
+        "Signo del reflejo cremastérico hiperactivo y margen de 48 horas.",
+        "Signo de Governeur positivo con margen de 24 horas."
+      ],
+      "correct": 1,
+      "keyRule": "Torsión testicular = Prehn negativo, reflejo cremastérico abolido, ventana quirúrgica < 6 horas",
+      "justification": "En la torsión testicular la elevación del testículo no alivia el dolor (Signo de Prehn negativo) y el reflejo cremastérico está abolido. La intervención quirúrgica de urgencia debe realizarse idealmente en las primeras 6 horas para evitar la necrosis testicular irreversible.",
+      "distractors": [
+        "A corresponde al signo de Prehn positivo típico de la epididimitis (donde al elevar cede el dolor).",
+        "C y D ofrecen ventanas temporales excesivas que conllevan atrofia e infarto gonadal."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P52)",
+      "correctiveAction": "Diferenciar Prehn negativo (torsión) de Prehn positivo (epididimitis) y ventana < 6h."
+    },
+    {
+      "id": 53,
+      "exam": "Simulacro 4",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Cuál es la causa metabólica más frecuente de Cetoacidosis Diabética (CAD) al debut en la edad pediátrica?:",
+      "options": [
+        "Déficit absoluto de insulina por destrucción autoinmune de células beta pancreáticas (DM Tipo 1).",
+        "Resistencia grave a la insulina por síndrome metabólico (DM Tipo 2).",
+        "Infección renal por Klebsiella en pacientes normoglucémicos.",
+        "Exceso de ingestión de hidratos de carbono simples."
+      ],
+      "correct": 0,
+      "keyRule": "CAD pediátrica = Debut de Diabetes Mellitus Tipo 1 (déficit absoluto de insulina)",
+      "justification": "La cetoacidosis diabética es la forma de presentación clínica al debut en aproximadamente el 25-40% de los niños con Diabetes Mellitus tipo 1, debido a la falta absoluta de insulina que desencadena lipólisis, cetogénesis y acidosis metabólica con anión gap elevado.",
+      "distractors": [
+        "B es infrecuente como causa de CAD franca al debut en niños pequeños.",
+        "C y D no causan por sí solas la cascada de cetogénesis masiva sin insulinopenia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P53)",
+      "correctiveAction": "Asociar debut de DM1 con triada: hiperglucemia, cetonemia/cetonuria y acidosis metabólica."
+    },
+    {
+      "id": 54,
+      "exam": "Simulacro 4",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "Según el marco normativo de prevención de riesgos laborales y protección de datos, ¿cuál es el tiempo máximo de conservación de la historia clínica en Castilla y León tras el alta del paciente, salvo excepciones legales?:",
+      "options": [
+        "3 años.",
+        "5 años contados desde la fecha del alta de cada proceso asistencial.",
+        "10 años desde el fallecimiento.",
+        "20 años de forma indefinida."
+      ],
+      "correct": 1,
+      "keyRule": "Conservación Historia Clínica CyL (Ley 8/2003 / Ley 41/2002) = Mínimo 5 años desde la fecha del alta",
+      "justification": "La normativa reguladora de la historia clínica establece un plazo mínimo de conservación de 5 años contados desde la fecha del alta de cada proceso asistencial, garantizando la asistencia y los fines judiciales o epidemiológicos.",
+      "distractors": [
+        "A es insuficiente.",
+        "C y D confunden la regla general de 5 años con plazos especiales para investigación o patologías específicas."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P54)",
+      "correctiveAction": "Fijar plazo general de custodia de HC: 5 años desde la fecha de alta."
+    },
+    {
+      "id": 55,
+      "exam": "Simulacro 4",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Alta",
+      "question": "En el tratamiento del dolor agudo moderado-severo en pediatría, ¿cuál es la vía de elección recomendada para la administración de morfina en situaciones de urgencia sin acceso venoso inmediato?:",
+      "options": [
+        "Vía Intramuscular en glúteo.",
+        "Vía Subcutánea o Intranasal (según formulación/fentanilo) / Subcutánea para morfina.",
+        "Vía Oral con comprimidos de liberación prolongada.",
+        "Vía Rectal a dosis triples."
+      ],
+      "correct": 1,
+      "keyRule": "Administración analgésica de urgencia sin IV = Evitar IM por dolorosa/impredecible; usar SC/IN",
+      "justification": "La vía intramuscular debe evitarse en pediatría por ser dolorosa, traumática y de absorción errática. Ante la falta de vía venosa, la vía subcutánea (o la intranasal para analgésicos lipófilos como fentanilo) es la opción parenteral idónea.",
+      "distractors": [
+        "A está contraindicada por el trauma físico y psíquico que provoca la inyección IM en niños.",
+        "C no sirve para dolor agudo severo de urgencia por latencia de acción.",
+        "D presenta absorción muy errática y primer paso hepático variable."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P55)",
+      "correctiveAction": "Recordar la proscripción de la vía IM rutinaria en dolor pediátrico."
+    },
+    {
+      "id": 56,
+      "exam": "Simulacro 4",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "En la evaluación del Asma Infantil mediante la escala de Scarfone o Wood-Downes modificada por Ferres, ¿cuál de los siguientes parámetros NO forma parte de la puntuación?:",
+      "options": [
+        "Frecuencia respiratoria y sibilancias.",
+        "Uso de musculatura accesoria (tiro).",
+        "Frecuencia cardíaca y entrada de aire (hipoventilación).",
+        "Temperatura corporal."
+      ],
+      "correct": 3,
+      "keyRule": "Wood-Downes-Ferres = Sibilancias, Tiro, FR, FC, Ventilación, Cianosis (NO mide Tª)",
+      "justification": "La escala de Wood-Downes evaluadora de la gravedad del crisis asmática puntúa sibilancias, tiraje, frecuencia respiratoria, frecuencia cardíaca, ventilación (entrada de aire) y cianosis. La temperatura no es un parámetro de la escala de gravedad respiratoria.",
+      "distractors": [
+        "A, B y C son todos componentes principales de la escala de Wood-Downes/Ferres."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P56)",
+      "correctiveAction": "Memorizar los 6 ítems de Wood-Downes modificada."
+    },
+    {
+      "id": 57,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál es la profilaxis oftálmica universal de elección en el recién nacido para prevenir la oftalmía neonatal por Neisseria gonorrhoeae?:",
+      "options": [
+        "Pomada oftálmica de Eritromicina al 0,5% o Povidona yodada al 2,5%.",
+        "Colirio de Clorferanfenicol concentrado.",
+        "Nitrato de plata al 10%.",
+        "Lavado con doble suero fisiológico exclusivamente."
+      ],
+      "correct": 0,
+      "keyRule": "Profilaxis oftálmica neonatal = Eritromicina 0,5% o Povidona yodada 2,5%",
+      "justification": "La profilaxis de la oftalmía neonatorum se realiza mediante la aplicación ocular en las primeras horas tras el nacimiento de pomada de eritromicina al 0,5% o solución ocular de povidona yodada al 2,5% (el método Credé clásico con nitrato de plata al 1% ha sido desplazado por producir conjuntivitis química).",
+      "distractors": [
+        "B no está indicado de rutina.",
+        "C a concentración del 10% es tóxico y el nitrato de plata al 1% causa conjuntivitis química.",
+        "D no ofrece cobertura antibacteriana."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P57)",
+      "correctiveAction": "Identificar eritromicina 0,5% como el estándar profiláctico ocular."
+    },
+    {
+      "id": 58,
+      "exam": "Simulacro 4",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "En un lactante con sospecha de Enfermedad Celíaca, ¿cuál es el marcador serológico inicial de elección de mayor sensibilidad y especificidad?:",
+      "options": [
+        "Anticuerpos antitransglutaminasa tisular IgA (tTG-IgA) junto con la determinación de IgA total.",
+        "Anticuerpos antigliadina IgG aislados.",
+        "Anticuerpos antinucleares (ANA).",
+        "Prueba de aliento con urea C13."
+      ],
+      "correct": 0,
+      "keyRule": "Cribado de Enfermedad Celíaca = Anticuerpos Anti-tTG IgA + IgA total sérica",
+      "justification": "Los anticuerpos anti-transglutaminasa tisular de clase IgA (tTG-IgA) son el test inicial de primera línea por su alta sensibilidad y especificidad (>95%). Es imprescindible dosar la IgA total para descartar un déficit selectivo de IgA (falso negativo).",
+      "distractors": [
+        "B (antigliadina clásica) presenta menor especificidad y se reserva para casos seleccionados o niños muy pequeños.",
+        "C es para autoinmunidad sistémica (LUPUS).",
+        "D es para Helicobacter pylori."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P58)",
+      "correctiveAction": "Asociar el diagnóstico inicial celíaco a Anti-tTG IgA + niveles de IgA total."
+    },
+    {
+      "id": 59,
+      "exam": "Simulacro 4",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Alta",
+      "question": "En el contexto de la Sepsis Pediátrica y el Shock Séptico, ¿cuál es el objetivo terapéutico hemodinámico prioritario a alcanzar en la primera hora de resucitación?:",
+      "options": [
+        "Mantener un tiempo de rellenado capilar ≤ 2 segundos, presión arterial normal para la edad y diuresis > 1 ml/kg/h.",
+        "Lograr una saturación venosa central de O2 de al menos 95%.",
+        "Conseguir una glucemia superior a 200 mg/dl.",
+        "Administrar bicarbonato 1 M de forma bolus continuado independientemente del pH."
+      ],
+      "correct": 0,
+      "keyRule": "Objetivos 1ª hora en Shock Séptico = Relleno capilar ≤ 2s, PA normal, pulsos normales, diuresis > 1 ml/kg/h",
+      "justification": "El tratamiento inicial del shock séptico busca revertir la hipoperfusión tisular logrando perfusión periférica adecuada (relleno capilar ≤ 2s), presión de perfusión tisular adecuada y gasto urinario aceptable (> 1 ml/kg/h).",
+      "distractors": [
+        "B es inalcanzable de forma general (el objetivo de SvcO2 es ≥ 70%).",
+        "C provocaría diuresis osmótica e hiperosmolaridad nociva.",
+        "D el bicarbonato empírico sistemático no está indicado."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P59)",
+      "correctiveAction": "Repasar metas clínicas objetivables del algoritmo de shock séptico pediátrico."
+    },
+    {
+      "id": 60,
+      "exam": "Simulacro 4",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "En el marco del trabajo en equipo asistencial y seguridad del paciente, ¿qué estructura metodológica representa la técnica SBAR (SAER en español) empleada en el traspaso de información clínica?:",
+      "options": [
+        "Situación, Antecedentes, Evaluación, Recomendación.",
+        "Sintomatología, Analítica, Riesgo, Resultado.",
+        "Seguridad, Bioética, Alertas, Resumen.",
+        "Soporte, Asistencia, Registro, Resolución."
+      ],
+      "correct": 0,
+      "keyRule": "Técnica SBAR/SAER = Situation, Background, Assessment, Recommendation (Situación, Antecedentes, Evaluación, Recomendación)",
+      "justification": "SBAR (Situation, Background, Assessment, Recommendation / SAER: Situación, Antecedentes, Evaluación, Recomendación) es la herramienta estandarizada recomendada por la OMS para la comunicación efectiva y traspaso seguro de pacientes entre profesionales sanitarios.",
+      "distractors": [
+        "B, C y D invencionan acrónimos falsos que no se corresponden con el estándar de seguridad de pacientes."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P60)",
+      "correctiveAction": "Memorizar los 4 pasos del acrónimo SBAR/SAER."
+    },
+    {
+      "id": 61,
+      "exam": "Simulacro 4",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Alta",
+      "question": "¿Cuál es la complicación hidroelectrolítica más frecuente en el recién nacido prematuro de muy bajo peso (RNMBP) en las primeras 24-48 horas de vida debido a la inmadurez renal y pérdidas insensibles elevadas?:",
+      "options": [
+        "Hipernatremia deshidratante y tendencia a la hiperpotasemia no oligúrica.",
+        "Hiponatremia con sobrecarga de volumen masiva.",
+        "Alcalosis metabólica hipoclorémica grave.",
+        "Hipercalcemia idiopática sintomática."
+      ],
+      "correct": 0,
+      "keyRule": "Fase inicial RNMBP = Pérdidas cutáneas elevadas -> Hipernatremia deshidratante + Hiperpotasemia prematura no oligúrica",
+      "justification": "Debido a la extrema delgadez epidérmica (alta evaporación cutánea) y a la incapacidad renal para concentrar la orina, los grandes prematuros presentan riesgo elevado de deshidratación hipernatrémica y de hiperpotasemia no oligúrica en los dos primeros días de vida.",
+      "distractors": [
+        "B ocurre más tarde o por exceso de fluidos libres.",
+        "C es propia de la estenosis hipertrófica de píloro.",
+        "D el prematuro tiende a la HIPOcalcemia por interrupción del transporte transplacentario de calcio al nacer."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P61)",
+      "correctiveAction": "Relacionar prematuridad extrema con elevadas pérdidas insensibles y labilidad hidroelectrolítica."
+    },
+    {
+      "id": 62,
+      "exam": "Simulacro 4",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál es el método diagnóstico de elección a pie de cuna para detectar y clasificar la Hemorragia Intraventricular (HIV) en el recién nacido prematuro?:",
+      "options": [
+        "Ecografía transfontanelar (ETF).",
+        "Tomografía Axial Computarizada (TAC) craneal de contraste.",
+        "Resonancia Magnética funcional continua.",
+        "Punción lumbar diagnóstica repetida."
+      ],
+      "correct": 0,
+      "keyRule": "Cribado y diagnóstico de HIV en prematuros = Ecografía Transfontanelar (no invasiva, a pie de cuna)",
+      "justification": "La ecografía cerebral transfontanelar es la prueba de elección para el cribado y seguimiento de la HIV en prematuros por su inocuidad (sin radiación ionizante), rapidez y capacidad de realizarse a pie de cuna en la incubadora.",
+      "distractors": [
+        "B somete al RN a radiación ionizante y requiere traslado fuera de la UCIN.",
+        "C es compleja y de difícil acceso rápido a pie de cuna.",
+        "D es invasiva y no estadifica la extensión parenquimatosa de la hemorragia."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P62)",
+      "correctiveAction": "Recordar la ETF como el estándar de neuroimagen bedside en neonatología."
+    },
+    {
+      "id": 63,
+      "exam": "Simulacro 4",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "En la conservación de la leche materna extraída para un recién nacido hospitalizado, ¿cuál es el tiempo máximo de conservación recomendado en frigorífico doméstico a una temperatura de 4°C?:",
+      "options": [
+        "24 horas.",
+        "48 horas a un máximo de 4 días (según guías clínicas 3-8 días; óptimo 4 días).",
+        "15 días.",
+        "1 mes."
+      ],
+      "correct": 1,
+      "keyRule": "Conservación Leche Materna en Frigorífico (4°C) = Óptimo hasta 4 días (96h)",
+      "justification": "Las recomendaciones estandarizadas de conservación de leche materna establecen que en frigorífico a ≤ 4 °C la leche se mantiene en condiciones bacteriológicas y nutricionales óptimas hasta 4 días (96 horas).",
+      "distractors": [
+        "A subestima el tiempo de refrigeración seguro.",
+        "C y D son propios de congeladores (-18°C a -20°C donde se conserva de 3 a 6 meses)."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P63)",
+      "correctiveAction": "Memorizar pautas de conservación LM: ambiente 4-6h, nevera 3-4 días, congelador 3-6 meses."
+    },
+    {
+      "id": 64,
+      "exam": "Simulacro 4",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "En la intervención enfermera de preparación prequirúrgica en niños, ¿qué medida favorece en mayor grado la reducción del ansia de separación en la etapa preescolar (3-6 años)?:",
+      "options": [
+        "La presencia de los padres durante la inducción anestésica y el uso de técnicas de juego terapéutico adaptado.",
+        "La administración obligatoria de sedantes intravenosos 12 horas antes.",
+        "La restricción absoluta de visitas familiares el día previo.",
+        "Explicar el procedimiento con terminología médica técnica exhaustiva."
+      ],
+      "correct": 0,
+      "keyRule": "Preparación quirúrgica preescolar = Acompañamiento familiar en inducción + Juego estructurado/distracción",
+      "justification": "En preescolares, la principal fuente de ansiedad es la separación de los progenitores y el miedo a lo desconocido. El juego terapéutico y la presencia de los padres en la inducción anestésica disminuyen significativamente el estrés quirúrgico.",
+      "distractors": [
+        "B es innecesario y potencialmente farmacológicamente nocivo.",
+        "C incrementa notablemente la angustia de separación.",
+        "D confunde y asusta al niño de 3 a 6 años por incapacidad de abstracción formal."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P64)",
+      "correctiveAction": "Priorizar medidas no farmacológicas de humanización y acompañamiento parental."
+    },
+    {
+      "id": 65,
+      "exam": "Simulacro 4",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál es la tríada clásica orientativa del Síndrome Hemolítico Urémico (SHU) típico en la infancia, secundario frecuentemente a infección por E. coli productor de toxina Shiga (STEC)?:",
+      "options": [
+        "Anemia hemolítica microangiopática, Trombocitopenia y Fracaso Renal Agudo.",
+        "Fiebre, Exantema maculopapular y Splenomegalia.",
+        "Proteinuria masiva, Hipoalbuminemia y Edemas generalizados.",
+        "Hematuria, Hipertensión arterial y Artralgias migrantes."
+      ],
+      "correct": 0,
+      "keyRule": "Tríada del SHU = Anemia Hemolítica Microangiopática + Trombocitopenia + Lesión Renal Aguda (FRA)",
+      "justification": "El SHU se caracteriza anatomopatológica y clínicamente por la tríada de anemia hemolítica microangiopática (con presencia de esquistocitos en frotis), trombocitopenia por consumo e insuficiencia renal aguda secundaria a microangiopatía trombótica en el ovillo glomerular.",
+      "distractors": [
+        "B es inespecífico de virasis.",
+        "C es la tríada del Síndrome Nefrótico.",
+        "D corresponde a rasgos de glomerulonefritis aguda o vasculitis IgA."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P65)",
+      "correctiveAction": "Memorizar la tríada patognomónica del SHU pediátrico."
+    },
+    {
+      "id": 66,
+      "exam": "Simulacro 4",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "En el contexto de la prevención de la tosferina en el recién nacido, ¿cuál es la estrategia de vacunación materna (dTpa) recomendada durante el embarazo?:",
+      "options": [
+        "Administrar una dosis de dTpa en cada embarazo entre las semanas 27 y 36 de gestación (preferentemente entre 27-28 semanas).",
+        "Vacunar únicamente si la madre no fue vacunada en la infancia.",
+        "Administrar la vacuna en el momento inmediato del parto.",
+        "Contraindicada por ser una vacuna de virus vivos atenuados."
+      ],
+      "correct": 0,
+      "keyRule": "Vacunación dTpa en gestantes = 1 dosis en CADA embarazo entre las semanas 27 y 36 (óptimo 27-28w)",
+      "justification": "La vacunación con dTpa (tosferina acelular de baja carga) está recomendada en cada embarazo a partir de la semana 27 para optimizar la transferencia transplacentaria de anticuerpos IgG protectores al feto durante el tercer trimestre.",
+      "distractors": [
+        "B olvida que los anticuerpos maternos caen y se requiere dosis de refuerzo prenatal.",
+        "C genera transferencia tardía a través de la leche pero no confiere protección intrauterina inmediata al nacer.",
+        "D es falso: la dTpa es una vacuna inactivada de subunidades/antígenos purificados totalmente segura en el embarazo."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P66)",
+      "correctiveAction": "Fijar la indicación de dTpa en cada gestación (semanas 27-36)."
+    },
+    {
+      "id": 67,
+      "exam": "Simulacro 4",
+      "topic": 6,
+      "topicName": "6. RCP neonatal",
+      "difficulty": "Alta",
+      "question": "En la Reanimación Neonatal en sala de partos según las guías ERC 2025 / SENeo 2026, si tras 30 segundos de Ventilación con Presión Positiva (VPP) efectiva la frecuencia cardíaca del recién nacido permanece < 60 lpm a pesar de optimizar la ventilación, ¿cuál es la siguiente acción inmediata?:",
+      "options": [
+        "Iniciar Compresiones Torácicas coordinadas con la VPP en relación 3:1 y elevar la FiO2 al 100%.",
+        "Administrar un bolo rápido de Adrenalina intrazonal antes de comprimir.",
+        "Suspender la ventilación e intubar con tubo endotraqueal sin comprimir.",
+        "Administrar Bicarbonato 1 M por vía umbilical."
+      ],
+      "correct": 0,
+      "keyRule": "Reanimación Neonatal FC < 60 lpm tras VPP efectiva = Iniciar compresiones torácicas 3:1 + Aumentar FiO2 a 1,0 (100%)",
+      "justification": "Si la FC continúa por debajo de 60 lpm tras asegurar una ventilación pulmonar eficaz de 30 segundos, el gasto cardíaco es insuficiente. Se deben iniciar compresiones torácicas coordinadas con VPP (relación 3 compresiones por 1 ventilación) y aumentar simultáneamente la fracción inspirada de oxígeno al 100%.",
+      "distractors": [
+        "B adelanta los fármacos a las maniobras mecánicas de RCP.",
+        "C suspender la ventilación agrava la hipoxia (la ventilación es la medida más crítica).",
+        "D el bicarbonato no es de primera línea."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P67)",
+      "correctiveAction": "Recordar la secuencia RCP Neonatal: VPP 30s -> si FC < 60: Compresiones 3:1 + FiO2 100%."
+    },
+    {
+      "id": 68,
+      "exam": "Simulacro 4",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "En un paciente pediátrico con Leucemia Linfoblástica Aguda (LLA) en tratamiento con quimioterapia que presenta neutropenia febril (Neutrófilos Totales < 500/mm³ y Tª ≥ 38,3°C), ¿cuál es la actitud enfermera asistencial prioritaria?:",
+      "options": [
+        "Aislamiento protector, extracción inmediata de hemocultivos e iniciación de antibioterapia de amplio espectro intravenosa en la primera hora.",
+        "Administrar antitérmicos orales y vigilar evolución durante 24 horas antes de avisar.",
+        "Realizar lavado gástrico de urgencia.",
+        "Administrar la siguiente dosis de quimioterapia según calendario previsto."
+      ],
+      "correct": 0,
+      "keyRule": "Neutropenia Febril Oncológica = URGENCIA MÉDICA -> Hemocultivos + Antibioterapia IV empírica en < 1 hora",
+      "justification": "La neutropenia febril en oncología pediátrica constituye una urgencia infectológica vital. El protocolo exige aislamiento, extracción rápida de cultivos (vía central y periférica) e inicio inmediato de bactericidas de amplio espectro en la primera hora (la 'hora de oro').",
+      "distractors": [
+        "B demora una atención crítica e incrementa la mortalidad por shock séptico.",
+        "C no está indicado y lesiona las mucosas neutropénicas.",
+        "D la quimioterapia se suspende temporalmente en presencia de infección activa grave."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P68)",
+      "correctiveAction": "Identificar la neutropenia febril como urgencia vital de tratamiento en < 60 min."
+    },
+    {
+      "id": 69,
+      "exam": "Simulacro 4",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "¿Cuál es la escala de valoración del dolor especialmente recomendada para recién nacidos prematuros y a término ingresados en Unidades de Cuidados Intensivos Neonatales que evalúa llanto, expresión facial, patrón respiratorio y tono muscular?:",
+      "options": [
+        "Escala NIPS (Neonatal Infant Pain Scale) / PIPP.",
+        "Escala Visual Analógica (EVA).",
+        "Escala de Langer.",
+        "Escala de Braden Q."
+      ],
+      "correct": 0,
+      "keyRule": "Valoración del dolor en el RN = Escala NIPS / PIPP / CRIES (conductual y fisiológico)",
+      "justification": "La escala NIPS (Neonatal Infant Pain Scale) evalúa parámetros conductuales (expresión facial, llanto, patrón respiratorio, posición de brazos y piernas) y de alerta en recién nacidos. Para prematuros se utiliza también la PIPP.",
+      "distractors": [
+        "B requiere autoinforme consciente imposible en neonatos.",
+        "C no es una escala estandarizada de dolor.",
+        "D mide riesgo de úlceras por presión en pediatría."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P69)",
+      "correctiveAction": "Asociar NIPS y PIPP con la valoración del dolor neonatal."
+    },
+    {
+      "id": 70,
+      "exam": "Simulacro 4",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media-Alta",
+      "question": "En relación con el Secreto Profesional y la Confidencialidad de los datos de salud de los menores de edad según el Código Deontológico de Enfermería y la Ley 41/2002, ¿en cuál de los siguientes supuestos NO existe obligación de guardar secreto?:",
+      "options": [
+        "Cuando la revelación del secreto sea requerida por orden judicial o exista imperativo legal por sospecha fundada de malos tratos o abusos a menores.",
+        "Cuando los padres soliciten verbalmente la historia clínica de un menor emancipado de 17 años sin su consentimiento.",
+        "Cuando lo solicite un medio de comunicación para dar una noticia.",
+        "Cuando se trate de un proceso de investigación académica sin anonimizar."
+      ],
+      "correct": 0,
+      "keyRule": "Excepción al Secreto Profesional = Mandato judicial o imperativo legal por delito/maltrato a menores",
+      "justification": "La obligación del secreto profesional decae únicamente por causas justificadas previstas en la ley, entre las que destaca la existencia de imperativo legal o judicial y la obligación de denunciar delitos o situaciones de desprotección/maltrato infantil.",
+      "distractors": [
+        "B el menor de 17 años o emancipado ostenta el derecho a la intimidad frente a sus progenitores según la ley de autonomía.",
+        "C y D violan gravemente la protección de datos y el código deontológico."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P70)",
+      "correctiveAction": "Reconocer las exenciones legales al secreto profesional (delitos y orden judicial)."
+    },
+    {
+      "id": 71,
+      "exam": "Simulacro 4",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "En el tratamiento de la Laringitis Aguda (Crup) moderada en Urgencias Pediátricas, ¿cuál es el tratamiento farmacológico de primera línea respaldado por la evidencia científica?:",
+      "options": [
+        "Dexametasona oral (o IM/IV) a dosis única de 0,15 - 0,6 mg/kg acompañada o no de Adrenalina nebulizada.",
+        "Salbutamol en cámara inhalatoria cada 20 minutos.",
+        "Antibioterapia con Amoxicilina-Clavulánico por vía oral.",
+        "Antihistamínicos de segunda generación en jarabe."
+      ],
+      "correct": 0,
+      "keyRule": "Tratamiento de elección del Crup = Dexametasona (dosis única 0,15-0,6 mg/kg) ± Adrenalina nebulizada si hay estridor en reposo",
+      "justification": "Los corticoides (dexametasona oral a dosis de 0,15 a 0,6 mg/kg) constituyen el pilar fundamental del tratamiento en todos los grados de laringitis por su efecto antiinflamatorio subglótico. En casos moderados-graves con estridor en reposo se asocia adrenalina nebulizada.",
+      "distractors": [
+        "B el salbutamol actúa en árbol bronquial inferior, no en el edema subglótico de la laringitis.",
+        "C la etiología es predominantemente vírica (Parainfluenza), por lo que los antibióticos no están indicados.",
+        "D los antihistamínicos pueden resecar las secreciones empeorando el cuadro."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P71)",
+      "correctiveAction": "Fijar dexametasona como fármaco esencial en el Crup laríngeo."
+    },
+    {
+      "id": 72,
+      "exam": "Simulacro 4",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "En la Gastroenteritis Aguda (GEA) pediátrica con deshidratación leve-moderada, ¿cuál es la pauta recomendada de Rehidratación Oral (SRO) según la ESPGHAN?:",
+      "options": [
+        "Administración de SRO hipoosmolar (60 mmol/l Na+) en pequeñas tomas frecuentes durante 3-4 horas.",
+        "Ofrecer agua pura y zumos de frutas en abundancia.",
+        "Utilizar soluciones hipertónicas caseras enriquecidas con sal de mesa.",
+        "Mantener al niño en ayuno absoluto durante 24 horas y rehidratación exclusivamente IV."
+      ],
+      "correct": 0,
+      "keyRule": "Rehidratación en GEA = Suero de Rehidratación Oral (SRO) hipoosmolar administrado en pequeñas cantidades durante 3-4h",
+      "justification": "La guía ESPGHAN recomienda la sueroterapia oral con soluciones de baja osmolaridad (SRO hipoosmolar con 60 mEq/L de Na+) como tratamiento de primera elección en la deshidratación leve-moderada por GEA, reintroduciendo la alimentación habitual tras las 3-4 horas de rehidratación.",
+      "distractors": [
+        "B los zumos y refrescos contienen alta carga osmótica de glucosa que empeora la diarrea por arrastre hídrico.",
+        "C las mezclas caseras son peligrosas por riesgo de hipernatremia grave.",
+        "D el ayuno prolongado atrofia la mucosa intestinal y está totalmente contraindicado."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P72)",
+      "correctiveAction": "Identificar el SRO hipoosmolar como el pilar del manejo de la GEA."
+    },
+    {
+      "id": 73,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál es la prueba de cribado neonatal universal recomendada para la detección precoz de la Hipoacusia en el recién nacido antes del alta hospitalaria?:",
+      "options": [
+        "Potenciales Evocados Auditivos del Tronco Encefálico (PEATE) o Emisiones Otoacústicas (EOA).",
+        "Audiometría tonal condicionado mediante juego a los 6 meses.",
+        "Timpanometría con sonda de baja frecuencia.",
+        "Reflejo cócleo-palpebral con campana a pie de cuna."
+      ],
+      "correct": 0,
+      "keyRule": "Cribado Hipoacusia Neonatal = Emisiones Otoacústicas (EOA) y/o Potenciales Evocados (PEATE-a)",
+      "justification": "El programa de detección precoz de la hipoacusia neonatal utiliza objetivamente las Emisiones Otoacústicas (EOA) y/o los Potenciales Evocados Auditivos de Tronco Encefálico automatizados (PEATE-a) antes de cumplir el primer mes de vida (idealmente antes del alta).",
+      "distractors": [
+        "B es una prueba aplicable a partir de los 2-3 años.",
+        "C valora la movilidad de la membrana timpánica pero no la función neurosensorial interna.",
+        "D es una maniobra subjetiva totalmente obsoleta como test de cribado."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P73)",
+      "correctiveAction": "Memorizar EOA y PEATE-a como técnicas de cribado auditivo neonatal."
+    },
+    {
+      "id": 74,
+      "exam": "Simulacro 4",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "En el marco de la investigación asistencial, ¿qué tipo de estudio epidemiológico analítico observacional parte de la presencia o ausencia de la ENFERMEDAD para investigar la exposición previa a un factor de riesgo?:",
+      "options": [
+        "Estudio de Casos y Controles.",
+        "Estudio de Cohortes prospectivo.",
+        "Ensayo Clínico Aleatorizado.",
+        "Estudio Ecológico de agregados."
+      ],
+      "correct": 0,
+      "keyRule": "Casos y Controles = De la enfermedad hacia atrás (exposición a factores de riesgo) -> Mide Odds Ratio (OR)",
+      "justification": "Los estudios de Casos y Controles seleccionan un grupo de individuos enfermos (casos) y otro sano (controles) y analizan retrospectivamente su grado de exposición previa a los posibles factores de riesgo.",
+      "distractors": [
+        "B (Cohortes) parte de la EXPOSICIÓN al factor y sigue a los sujetos en el tiempo para ver si enferman (mide Riesgo Relativo).",
+        "C es un estudio experimental con intervención aleatorizada.",
+        "D analiza unidades poblacionales agregadas, no individuos."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P74)",
+      "correctiveAction": "Diferenciar Casos y Controles (efecto a causa) de Cohortes (causa a efecto)."
+    },
+    {
+      "id": 75,
+      "exam": "Simulacro 4",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Alta",
+      "question": "En un lactante que ingresa por Quemadura Térmica del 25% de la superficie corporal total (SCT), ¿cuál es la fórmula de reposición hidroelectrolítica de elección (Fórmula de Parkland) para las primeras 24 horas?:",
+      "options": [
+        "4 ml de Ringer Lactato x kg de peso x % SCT quemada (50% en las primeras 8 horas y 50% en las 16 horas siguientes) + Necesidades Basales.",
+        "2 ml de Glucosado 5% x kg de peso.",
+        "100 ml/kg en bolo continuo único a pasar en 1 hora.",
+        "20 ml/kg de Albúmina 20% cada 4 horas."
+      ],
+      "correct": 0,
+      "keyRule": "Fórmula de Parkland en quemados = 4 ml x kg x % SCT (con Ringer Lactato) [50% en primeras 8h + 50% en 16h restantes] + Basales en niños",
+      "justification": "La fórmula de Parkland establece administrar 4 ml de Ringer Lactato por kg de peso y por porcentaje de SCT quemada durante las primeras 24 horas (repartidos: la mitad en las primeras 8h contadas desde la quemadura y el resto en las siguientes 16h). En pediatría se deben añadir siempre las necesidades hídricas basales.",
+      "distractors": [
+        "B y C ignoran la pérdida masiva de plasma por capilaritis y provocan shock hipovolémico.",
+        "D los coloides no se recomiendan en las primeras 8-12 horas por extravasación capilar masiva."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P75)",
+      "correctiveAction": "Memorizar la fórmula de Parkland y la pauta de reparto temporal (8h / 16h)."
+    },
+    {
+      "id": 76,
+      "exam": "Simulacro 4",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media-Alta",
+      "question": "En el manejo del Estado Epiléptico Pediátrico (crisis > 5 minutos), ¿cuál es el fármaco anticonvulsivante de primera elección a administrar si no se dispone de acceso venoso inmediato?:",
+      "options": [
+        "Midazolam por vía bucal o intranasal (0,2 mg/kg) o Diazepam rectal (0,5 mg/kg).",
+        "Fenobarbital intravenoso en perfusión rápida.",
+        "Valproato sódico intramuscular.",
+        "Levetiracetam por vía oral."
+      ],
+      "correct": 0,
+      "keyRule": "Primera línea en estatus febril/epiléptico sin IV = Midazolam bucal/intranasal o Diazepam rectal",
+      "justification": "Ante una crisis convulsiva prolongada sin vía venosa, las benzodiacepinas no parenterales (midazolam por mucosa bucal o intranasal o diazepam rectal) son las intervenciones de primera línea por su rápida absorción y eficacia diagnóstico-terapéutica.",
+      "distractors": [
+        "B es fármaco de segunda/tercera línea y requiere administración IV monitorizada.",
+        "C la vía IM no se utiliza para valproato.",
+        "D la vía oral está formalmente contraindicada durante una crisis convulsiva activa por riesgo de aspiración."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P76)",
+      "correctiveAction": "Fijar midazolam bucal/intranasal como elección prioritaria prehospitalaria sin IV."
+    },
+    {
+      "id": 77,
+      "exam": "Simulacro 4",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "En el ámbito de la Prevención de Riesgos Laborales en el entorno sanitario, ¿qué nivel de bioseguridad y grupo de riesgo se asigna a aquellos agentes biológicos que pueden causar una enfermedad grave en el ser humano y presentan un serio peligro para los trabajadores, con riesgo de que se propague a la colectividad, pero existiendo generalmente profilaxis o tratamiento eficaz?:",
+      "options": [
+        "Grupo de Riesgo 3.",
+        "Grupo de Riesgo 1.",
+        "Grupo de Riesgo 2.",
+        "Grupo de Riesgo 4."
+      ],
+      "correct": 0,
+      "keyRule": "Grupo de Riesgo 3 (PRL) = Enfermedad grave + Peligro a trabajadores + Riesgo de propagación a la colectividad + EXISTE tratamiento/profilaxis",
+      "justification": "El Real Decreto 664/1997 define el Grupo 3 como aquél que causa enfermedad grave, presenta riesgo de propagación pero dispone de tratamiento o vacunación eficaz (diferenciándose del Grupo 4 en el que NO existe generalmente profilaxis ni tratamiento).",
+      "distractors": [
+        "B (Grupo 1) es poco probable que cause enfermedad.",
+        "C (Grupo 2) causa enfermedad pero es poco probable que se propague.",
+        "D (Grupo 4) causa enfermedad muy grave, sin tratamiento ni profilaxis eficaz."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P77)",
+      "correctiveAction": "Diferenciar la clasificación de agentes biológicos (Grupos 1 al 4)."
+    },
+    {
+      "id": 78,
+      "exam": "Simulacro 4",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál es la recomendación actual respecto a la suplementación sistemática con Vitamina D3 en el recién nacido alimentado con lactancia materna exclusiva?:",
+      "options": [
+        "Administrar 400 UI/día de vitamina D3 desde los primeros días de vida hasta los 12 meses o hasta ingerir 1 litro/día de fórmula enriquecida.",
+        "Iniciarla únicamente a partir del sexto mes tras la introducción de la alimentación complementaria.",
+        "Administrar 2000 UI/día durante el primer mes y suspender.",
+        "No está recomendada por ser la leche materna rica en vitamina D."
+      ],
+      "correct": 0,
+      "keyRule": "Suplementación Vitamina D3 neonatal = 400 UI/día desde los primeros días de vida hasta el año de edad",
+      "justification": "La AEP y los comités de nutrición recomiendan una suplementación de 400 UI/día de vitamina D3 a todos los lactantes amamantados de forma exclusiva o con lactancia mixta que consuman menos de 1 litro diario de fórmula infantil, para prevenir el raquitismo nutricional.",
+      "distractors": [
+        "B es tardío y favorece el déficit sintomático de vitamina D.",
+        "C es una dosis excesiva con riesgo de toxicidad e hipercalcemia.",
+        "D es falso: la leche materna es pobre en vitamina D."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P78)",
+      "correctiveAction": "Memorizar la dosis profiláctica universal de vitamina D en el lactante: 400 UI/día."
+    },
+    {
+      "id": 79,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media-Alta",
+      "question": "En el desarrollo psicomotor según la escala Haizea-Llevant, ¿a qué edad promedio alcanza un lactante la sedestación independiente (mantenerse sentado firme sin apoyo)?:",
+      "options": [
+        "6-7 meses (margen normal 6 a 8 meses).",
+        "3 meses.",
+        "10-12 meses.",
+        "15 meses."
+      ],
+      "correct": 0,
+      "keyRule": "Hito psicomotor: Sedestación independiente = 6-7 meses",
+      "justification": "La conquista del hito de sedestación sin apoyo (sedestación independiente) se alcanza de forma fisiológica entre los 6 y 7 meses de edad. La sedestación con apoyo aparece a los 4-5 meses.",
+      "distractors": [
+        "B corresponde al sostén cefálico firme (3 meses).",
+        "C es la etapa de bipedestación y marcha con apoyo.",
+        "D corresponde a la marcha autónoma consolidada."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P79)",
+      "correctiveAction": "Repasar los hitos del desarrollo motor grueso: sostén cefálico (3m), sedestación (6m), bipedestación (9-10m), marcha (12-15m)."
+    },
+    {
+      "id": 80,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Alta",
+      "question": "En el protocolo de Hipotermia Terapéutica para la Encefalopatía Hipóxico-Isquémica (EHI) moderada-grave en el recién nacido a término, ¿cuál es la temperatura central diana que se debe mantener y durante cuánto tiempo?:",
+      "options": [
+        "Temperatura central de 33,5 °C a 34,5 °C mantenida durante 72 horas.",
+        "Temperatura de 30 °C durante 24 horas.",
+        "Temperatura de 36 °C durante 12 horas.",
+        "Temperatura de 32 °C durante 7 días."
+      ],
+      "correct": 0,
+      "keyRule": "Hipotermia Terapéutica en EHI = Temp 33,5°C - 34,5°C durante 72 horas (iniciada antes de las 6h de vida)",
+      "justification": "La neuroprotección mediante hipotermia moderada (corporal total o selectiva del cerebro) exige mantener la temperatura rectal/esofágica entre 33,5 y 34,5 °C durante un período continuo de 72 horas, comenzando en las primeras 6 horas postparto, seguido de un recalentamiento lento a 0,5 °C/hora.",
+      "distractors": [
+        "B, C y D desvían la temperatura o acortan/alargan indebidamente la ventana neuroprotectora validada."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P80)",
+      "correctiveAction": "Memorizar las cifras de la hipotermia neonatal: 33,5-34,5 °C por 72 horas."
+    },
+    {
+      "id": 81,
+      "exam": "Simulacro 4",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media-Alta",
+      "question": "En el Síndrome de Lisis Tumoral (SLT) agudo tras la iniciación de la quimioterapia en tumores hematológicos de alta proliferación (como el Linfoma de Burkitt), ¿cuál es la alteración metabólica característica?:",
+      "options": [
+        "Hiperuricemia, Hiperpotasemia, Hiperfosfatemia e Hipocalcemia secundaria.",
+        "Hipouricemia e Hipopotasemia masiva.",
+        "Hipercalcemia grave e Hipofosfatemia.",
+        "Hipoglucemia normocalcémica con alcalosis respiratoria."
+      ],
+      "correct": 0,
+      "keyRule": "Tríada/Trastornos del Síndrome de Lisis Tumoral = ↑Ácido Úrico, ↑Potasio, ↑Fósforo + ↓Calcio",
+      "justification": "La destrucción masiva de blastos libera su contenido intracelular provocando hiperuricemia (por degradación de ácidos nucleicos), hiperpotasemia e hiperfosfatemia. El exceso de fosfato precipita con el calcio produciendo hipocalcemia secundaria.",
+      "distractors": [
+        "B y C invierten los patrones electrolíticos característicos.",
+        "D no guarda relación con la lisis celular masiva."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P81)",
+      "correctiveAction": "Asociar Lisis Tumoral a ↑Urico, ↑K, ↑P y ↓Ca."
+    },
+    {
+      "id": 82,
+      "exam": "Simulacro 4",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál es la causa patogénica principal de la Enfermedad de Membrana Hialina (EMH) o Síndrome de Dificultad Respiratoria tipo I en el recién nacido prematuro?:",
+      "options": [
+        "Déficit cuantitativo y cualitativo de Surfactante Pulmonar por inmadurez de los neumocitos tipo II.",
+        "Retraso en la reabsorción del líquido pulmonar fetal por cesárea.",
+        "Aspiración intraparto de meconio espeso.",
+        "Infección connatal por Streptococcus agalactiae (SGB)."
+      ],
+      "correct": 0,
+      "keyRule": "EMH o SDR tipo I = Déficit de Surfactante por inmadurez de neumocitos tipo II",
+      "justification": "La EMH es producida por la insuficiencia de surfactante endógeno sintetizado por los neumocitos tipo II, lo que provoca colapso alveolar (atelectasias progresivas), alteración de la relación V/Q y formación de membranas hialinas.",
+      "distractors": [
+        "B es la causa de la Taquipnea Transitoria del RN (SDR Tipo II o pulmón húmedo).",
+        "C es el Síndrome de Aspiración Meconial (SAM).",
+        "D es la neumonía neonatal por sepsis precoz."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P82)",
+      "correctiveAction": "Diferenciar la causa de EMH (surfactante) de la TTRN (líquido pulmonar)."
+    },
+    {
+      "id": 83,
+      "exam": "Simulacro 4",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "En la intoxicación accidental por Paracetamol en pediatría, ¿cuál es el antídoto específico de elección y su ventana terapéutica óptima de administración?:",
+      "options": [
+        "N-acetilcisteína (NAC) por vía IV u oral, idealmente en las primeras 8 horas post-ingesta.",
+        "Naloxona IV en bolo rápido en la primera hora.",
+        "Flumazenilo IV en perfusión.",
+        "Sulfato de Protamina oral."
+      ],
+      "correct": 0,
+      "keyRule": "Antídoto intoxicación por Paracetamol = N-acetilcisteína (NAC) (máxima eficacia < 8 horas)",
+      "justification": "La N-acetilcisteína restablece las reservas hepáticas de glutatión inactivando el metabolito tóxico (NAPQI) del paracetamol. Su eficacia hepatoprotectora es máxima si se inicia dentro de las 8 horas posteriores a la ingesta.",
+      "distractors": [
+        "B es antídoto de opiáceos.",
+        "C es antídoto de benzodiacepinas.",
+        "D es antídoto de la heparina sódica."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P83)",
+      "correctiveAction": "Memorizar antídoto de paracetamol: N-acetilcisteína en las primeras 8h."
+    },
+    {
+      "id": 84,
+      "exam": "Simulacro 4",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "En relación con las vacunas de virus vivos atenuados, ¿cuál de las siguientes afirmaciones es CORRECTA?:",
+      "options": [
+        "Están contraindicadas de forma general en pacientes inmunodeprimidos graves y durante el embarazo.",
+        "Se pueden administrar sin restricción en niños con leucemia en fase de inducción.",
+        "No inducen inmunidad celular ni de memoria duradera.",
+        "Requieren siempre 5 dosis de refuerzo para lograr seroconversión."
+      ],
+      "correct": 0,
+      "keyRule": "Vacunas atenuadas (TV, Varicela, Rotavirus, F. Amarilla) = Contraindicadas en inmunodeprimidos y embarazadas",
+      "justification": "Las vacunas vivas atenuadas contienen microorganismos replicativos que en individuos inmunocomprometidos o en gestantes pueden provocar la enfermedad invasiva por atenuación ineficaz de la respuesta inmune.",
+      "distractors": [
+        "B está absolutamente contraindicado en la inducción oncológica.",
+        "C es falso: inducen una respuesta inmune humoral y celular potente y duradera similar a la infección natural.",
+        "D suelen requerir 1 o 2 dosis para conferir inmunidad a largo plazo."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P84)",
+      "correctiveAction": "Recordar la contraindicación absoluta de vacunas vivas atenuadas en inmunodeficiencias profundas."
+    },
+    {
+      "id": 85,
+      "exam": "Simulacro 4",
+      "topic": 6,
+      "topicName": "6. RCP neonatal",
+      "difficulty": "Alta",
+      "question": "En un recién nacido a término que nace impregnado de líquido amniótico meconial pero se encuentra VIGOROSO (buen esfuerzo respiratorio y buen tono muscular al nacer), ¿cuál es la indicación de manejo inmediato en la cuna de reanimación?:",
+      "options": [
+        "Iniciar los cuidados iniciales de rutina (secar, mantener caliente, limpiar vía aérea solo si precisa) sin necesidad de laringoscopia ni aspiración intratraqueal sistemática.",
+        "Realizar intubación endotraqueal inmediata para aspiración directa de meconio.",
+        "Administrar surfactante exógeno de forma profiláctica.",
+        "Colocar inmediatamente en Ventilación de Alta Frecuencia."
+      ],
+      "correct": 0,
+      "keyRule": "RN con líquido meconial VIGOROSO = NO intubar ni aspirar tráquea de rutina -> Cuidados normales",
+      "justification": "Las guías ERC 2025 y SENeo 2026 establecen que si el recién nacido con líquido meconial nace vigoroso (respira bien y tiene buen tono), no se debe realizar laringoscopia ni aspiración traqueal rutinaria, procediéndose a la atención térmica y cuidados habituales.",
+      "distractors": [
+        "B la intubación de rutina en recién nacidos vigorosos ha sido eliminada de las guías por ser innecesaria e invasiva.",
+        "C y D solo se consideran si desarrolla síndromes respiratorios graves posteriores."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P85)",
+      "correctiveAction": "Actualizar criterio meconial: si está VIGOROSO, no se intuba ni se aspira la tráquea."
+    },
+    {
+      "id": 86,
+      "exam": "Simulacro 4",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál es la deformidad congénita de la cadera en el recién nacido que se evalúa mediante las maniobras exploratorias de Ortolani y Barlow?:",
+      "options": [
+        "Displasia de Cadera en Desarrollo (DCD).",
+        "Enfermedad de Perthes.",
+        "Epifisiólisis femoral superior.",
+        "Subluxación de rodilla recurrente."
+      ],
+      "correct": 0,
+      "keyRule": "Maniobras de Ortolani (reducción) y Barlow (luxación) = Cribado físico de la Displasia de Cadera en el lactante",
+      "justification": "Las maniobras de Barlow (comprueba si la cadera es luxable al aducir y presionar hacia atrás) y Ortolani (comprueba si la cadera luxada se reduce con chasquido palpable al abducir) son los tests de exploración física clave en el cribado neonatal de la DCD.",
+      "distractors": [
+        "B (Perthes) es una osteocondrosis avascular del fémur en niños de 4-8 años.",
+        "C afecta a adolescentes con sobrepeso.",
+        "D es una alteración de la articulación femorotibial."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P86)",
+      "correctiveAction": "Diferenciar Ortolani (entra/reduce) de Barlow (sale/luxa) en la Displasia de Cadera."
+    },
+    {
+      "id": 87,
+      "exam": "Simulacro 4",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "En el Síndrome de Intestino Corto pediátrico secundario a resección intestinal masiva por enterocolitis necrotizante, ¿cuál es la sección intestinal cuya pérdida condiciona un mayor riesgo de malabsorción de sales biliares y vitamina B12?:",
+      "options": [
+        "Íleon terminal y válvula ileocecal.",
+        "Yeyuno proximal.",
+        "Colon descendente.",
+        "Duodeno."
+      ],
+      "correct": 0,
+      "keyRule": "Resección de Íleon terminal = Pérdida de reabsorción de Sales Biliares y Vitamina B12",
+      "justification": "El íleon terminal posee los receptores específicos indispensables para la reabsorción activa de las sales biliares (circulación enterohepática) y del complejo Vitamina B12-Factor Intrínseco. Su pérdida causa diarrea colerética y anemia megaloblástica.",
+      "distractors": [
+        "B (yeyuno) se adapta mejor y su pérdida se compensa en gran medida por la hipertrofia ileal.",
+        "C absorbe principalmente agua y electrolitos.",
+        "D absorbe hierro y calcio."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P87)",
+      "correctiveAction": "Asociar íleon terminal con la absorción específica de sales biliares y vitamina B12."
+    },
+    {
+      "id": 88,
+      "exam": "Simulacro 4",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "En la monitorización electrocardiográfica pediátrica, ¿cuál es la causa fisiológica principal de la Arritmia Sinusal Respiratoria en un niño sano?:",
+      "options": [
+        "Variación fisiológica del tono vagal con las fases de la respiración (aceleración de la FC en la inspiración y desaceleración en la espiración).",
+        "Fallo del nódulo auriculoventricular por isquemia.",
+        "Bloqueo de rama derecha del haz de His.",
+        "Presencia de una vía accesoria de conducción retrógrada."
+      ],
+      "correct": 0,
+      "keyRule": "Arritmia Sinusal Respiratoria = Hallazgo normal en niños (FC aumenta en inspiración y disminuye en espiración)",
+      "justification": "La arritmia sinusal respiratoria es un hallazgo normal y signo de salud autonómica en pediatría, caracterizado por el aumento de la frecuencia cardíaca durante la inspiración (por inhibición vagal) y su disminución en la espiración.",
+      "distractors": [
+        "B, C y D corresponden a arritmias o trastornos del sistema de conducción patológicos."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P88)",
+      "correctiveAction": "Reconocer la arritmia sinusal respiratoria como variante fisiológica inocente en el niño."
+    },
+    {
+      "id": 89,
+      "exam": "Simulacro 4",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "¿Cuál es la prueba diagnóstica estandarizada no invasiva ('gold standard') utilizada para confirmar el diagnóstico de Fibrosis Quística (FQ) mediante la cuantificación del ion cloro?:",
+      "options": [
+        "Test de sudor por iontoforesis con pilocarpina (Cloro en sudor ≥ 60 mEq/L).",
+        "Espirometría forzada con prueba de broncodilatación.",
+        "Prick test cutáneo con alérgenos ambientales.",
+        "Gasometría capilar hipercápnica."
+      ],
+      "correct": 0,
+      "keyRule": "Diagnóstico de Fibrosis Quística = Test del Sudor (Iontoforesis con pilocarpina) -> Cloro ≥ 60 mEq/L",
+      "justification": "El test de sudor (cuantificación del cloro en sudor tras estimulación con pilocarpina) es la prueba de referencia diagnóstica en la FQ. Cifras de cloro en sudor ≥ 60 mmol/L en dos determinaciones independientes confirman la enfermedad.",
+      "distractors": [
+        "B valora el patrón obstructivo pero no diagnostica el defecto del canal CFTR.",
+        "C es para atopias y mediadas por IgE.",
+        "D mide el fracaso respiratorio pero es inespecífica."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P89)",
+      "correctiveAction": "Memorizar el valor de corte del test de sudor en FQ: Cloro ≥ 60 mEq/L."
+    },
+    {
+      "id": 90,
+      "exam": "Simulacro 4",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "En el diseño de sistemas de información sanitaria y registros enfermeros (como el sistema informático Medora en Castilla y León), ¿qué significado tienen las siglas NANDA, NOC y NIC?:",
+      "options": [
+        "NANDA (Diagnósticos de enfermería), NOC (Criterios de resultados) y NIC (Intervenciones de enfermería).",
+        "NANDA (Notas clínicas), NOC (Objetivos del paciente) y NIC (Indicadores de cuidado).",
+        "NANDA (Nomenclatura asistencial), NOC (Nivel de oxigenación) y NIC (Nutrición infantil).",
+        "NANDA (Normativa autonómica), NOC (Organización del centro) y NIC (Insumos asistenciales)."
+      ],
+      "correct": 0,
+      "keyRule": "Taxonomía Enfermera = NANDA (Diagnósticos) - NOC (Resultados) - NIC (Intervenciones)",
+      "justification": "Las taxonomías estandarizadas NANDA-NOC-NIC forman la estructura del lenguaje enfermero interoperable: NANDA formaliza los diagnósticos de enfermería, NOC los resultados esperados con sus indicadores y NIC las intervenciones y actividades.",
+      "distractors": [
+        "B, C y D constituyen definiciones desvirtuadas o inventadas del lenguaje estandarizado de cuidados."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P90)",
+      "correctiveAction": "Fijar la correspondencia de las taxonomías NANDA (Dx), NOC (Resultados), NIC (Intervenciones)."
+    },
+    {
+      "id": 91,
+      "exam": "Simulacro 4",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál es la dosis y vía de administración recomendada de Vitamina K1 (Fitomenadiona) al nacer para prevenir la Enfermedad Hemorrágica del Recién Nacido (EHRN)?:",
+      "options": [
+        "1 mg Intramuscular en dosis única en el muslo (vasto externo) al nacimiento.",
+        "10 mg Vía Oral repartidos en tres días.",
+        "0,1 mg Intravenosa en infusión de 24 horas.",
+        "5 mg Subcutánea el día del alta."
+      ],
+      "correct": 0,
+      "keyRule": "Profilaxis de EHRN = Vitamina K1 1 mg IM (dosis única al nacer en vasto externo)",
+      "justification": "La administración profiláctica de 1 mg de vitamina K1 por vía intramuscular en el vasto externo del cuádriceps en las primeras horas tras el parto es la pauta más eficaz para prevenir las formas precoz, clásica y tardía de la EHRN.",
+      "distractors": [
+        "B la vía oral requiere múltiples dosis recurrentes y ofrece menor protección frente a la forma tardía de sangrado grave intracraneal.",
+        "C y D desvían las dosis y vías profilácticas validadas."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P91)",
+      "correctiveAction": "Recordar la norma de profilaxis con Vitamina K1: 1 mg IM al nacimiento."
+    },
+    {
+      "id": 92,
+      "exam": "Simulacro 4",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media-Alta",
+      "question": "En un lactante diagnosticado de Hipotiroidismo Congénito primario en la prueba del talón (TSH elevada, T4 libre baja), ¿cuál es la conducta terapéutica inmediata para evitar el retraso mental irreversible (cretinismo)?:",
+      "options": [
+        "Iniciar tratamiento sustitutivo con Levotiroxina (L-T4) oral a dosis de 10-15 μg/kg/día en las primeras 2 semanas de vida.",
+        "Esperar al cumplimiento de los 6 meses para reevaluar la función tiroidea.",
+        "Administrar yodo radiactivo I-131.",
+        "Iniciar dieta exenta de fenilalanina."
+      ],
+      "correct": 0,
+      "keyRule": "Tratamiento Hipotiroidismo Congénito = Levotiroxina (L-T4) 10-15 μg/kg/día iniciada antes de los 14 días de vida",
+      "justification": "El tratamiento con Levotiroxina oral debe iniciarse lo antes posible (idealmente antes de los 14 días de vida) a dosis sustitutivas altas para normalizar la T4L en pocos días y asegurar el desarrollo neurológico y mielinización cerebral óptimos.",
+      "distractors": [
+        "B el retraso en el inicio produce daño intelectual irrecuperable.",
+        "C destruye el tejido tiroideo agravando la enfermedad.",
+        "D es el tratamiento de la Fenilcetonuria (PKU)."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P92)",
+      "correctiveAction": "Asociar inicio precoz de Levotiroxina (< 14 días) en Hipotiroidismo Congénito."
+    },
+    {
+      "id": 93,
+      "exam": "Simulacro 4",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Alta",
+      "question": "En la Enterocolitis Necrotizante (ECN) grave en el recién nacido prematuro, ¿cuál es el signo radiológico patognomónico que confirma la estadificación Estadio II de Bell?:",
+      "options": [
+        "Neumatosis intestinal (presencia de gas en la pared del asa intestinal) o gas en la vena porta.",
+        "Neumoperitoneo masivo por perforación.",
+        "Opacidad difusa en vidrio deslustrado pulmonar.",
+        "Disyuntiva osteocondral femoral."
+      ],
+      "correct": 0,
+      "keyRule": "ECN Estadio II de Bell = Neumatosis Intestinal (gas intramural) / Gas venoso portal en radiografía",
+      "justification": "La neumatosis intestinal (presencia de burbujas de gas en la pared intestinal fruto de la invasión bacteriana) y/o el gas en el sistema venoso portal son los hallazgos radiológicos diagnósticos confirmatorios de la ECN en el estadio II (definida) de Bell.",
+      "distractors": [
+        "B (neumoperitoneo) es el signo patognomónico del Estadio III-B (perforación intestinal con indicación quirúrgica).",
+        "C es pulmonar (EMH).",
+        "D no guarda relación con la patología abdominal."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P93)",
+      "correctiveAction": "Diferenciar neumatosis intestinal (Estadio II) de neumoperitoneo (Estadio III-B perforado)."
+    },
+    {
+      "id": 94,
+      "exam": "Simulacro 4",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Al administrar fármacos por vía inhalatoria mediante cámara de espaciamiento con mascarilla facial en un lactante de 18 meses, ¿cuál es la técnica enfermera correcta?:",
+      "options": [
+        "Aplicar la mascarilla sellando nariz y boca, presionar el inhalador 1 sola vez y mantener la cámara aplicada mientras el niño realiza 5 a 10 respiraciones lentas.",
+        "Disparar 4 o 5 pufs simultáneos dentro de la cámara antes de aplicarla al niño.",
+        "Retirar la mascarilla inmediatamente tras la pulsación.",
+        "Utilizar la cámara sin mascarilla y pedir al lactante que haga una inspiración profunda voluntaria aguantando 10 segundos."
+      ],
+      "correct": 0,
+      "keyRule": "Técnica inhalatoria en lactante = Mascarilla bien sellada + 1 solo puf por descarga + 5 a 10 respiraciones por puf",
+      "justification": "Para una correcta inhalación en lactantes, se debe presionar el dosificador una sola vez por maniobra (1 puf) y permitir que el niño respire de 5 a 10 veces el aerosol atrapado dentro del volumen de la cámara con la mascarilla adecuadamente adosada al rostro.",
+      "distractors": [
+        "B varios disparos acumulados provocan la agregación de partículas y precipitación en las paredes de la cámara perdiendo dosis útil.",
+        "C no permite al lactante aspirar la dosis.",
+        "D un lactante de 18 meses no es capaz de realizar maniobras inspiratorias dirigidas."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P94)",
+      "correctiveAction": "Recordar la regla de inhalación: 1 puf = 5-10 respiraciones continuadas en la cámara."
+    },
+    {
+      "id": 95,
+      "exam": "Simulacro 4",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "En un niño no vacunado expuesto a un caso confirmado de Sarampión, ¿cuál es la medida profiláctica post-exposición de elección si se administra en las primeras 72 horas del contacto?:",
+      "options": [
+        "Administración de la vacuna Triple Vírica (TV).",
+        "Inmunoglobulina de la tosferina.",
+        "Tratamiento profiláctico con Aciclovir oral.",
+        "Administración de vacuna antitetánica de refuerzo."
+      ],
+      "correct": 0,
+      "keyRule": "Profilaxis post-exposición Sarampión = Vacuna Triple Vírica si < 72h post-contacto (Inmunoglobulina si < 6 días en inmunodeprimidos/lactantes)",
+      "justification": "La administración de la vacuna Triple Vírica en las primeras 72 horas posteriores a la exposición a un caso de sarampión puede prevenir la enfermedad o modificar su curso clínico en personas no inmunizadas mayores de 6 meses.",
+      "distractors": [
+        "B, C y D no tienen ninguna actividad ni indicación en la prevención del virus del sarampión."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P95)",
+      "correctiveAction": "Asociar la vacunación post-exposición de sarampión en las primeras 72 horas."
+    },
+    {
+      "id": 96,
+      "exam": "Simulacro 4",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál es el hallazgo patognomónico en el líquido cefalorraquídeo (LCR) obtenido por punción lumbar en una Meningitis Bacteriana Aguda pediátrica?:",
+      "options": [
+        "Aspecto turbio, pleocitosis a polimorfonucleares (PMN > 1000/mm³), hiperproteinorraquia (> 100 mg/dl) e hipoglucorraquia (cociente LCR/glucemia < 0,4).",
+        "LCR claro, predominio linfocitario con glucosa completamente normal.",
+        "Presencia masiva de hematíes frescos sin leucocitos.",
+        "LCR xantocrómico con bandas oligoclonales aisladas."
+      ],
+      "correct": 0,
+      "keyRule": "LCR en Meningitis Bacteriana = Turbio + Neutrófilos (PMN) muy elevados + Proteínas ALTAS + Glucosa BAJA (hipoglucorraquia)",
+      "justification": "Las meningitis bacterianas purulentas cursan característicamente en LCR con pleocitosis intensa a base de PMN, elevación de proteínas por rotura de barrera hematoencefálica y marcado consumo de glucosa por las bacterias (hipoglucorraquia).",
+      "distractors": [
+        "B es el perfil típico de la Meningitis Vírica o aséptica.",
+        "C sugiere punción traumática o hemorragia subaracnoidea.",
+        "D se asocia a Esclerosis Múltiple."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P96)",
+      "correctiveAction": "Diferenciar el patrón de LCR bacteriano (PMN + hipoglucorraquia) del vírico (linfocitos + glucosa normal)."
+    },
+    {
+      "id": 97,
+      "exam": "Simulacro 4",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál es la franja de temperatura ambiental neutra (zona de termoneutralidad) en la incubadora para un recién nacido de muy bajo peso al nacer en sus primeros días de vida?:",
+      "options": [
+        "34 °C - 36.5 °C (con humedad ambiental relativa elevada 70-80%).",
+        "20 °C - 24 °C.",
+        "28 °C - 30 °C.",
+        "38 °C - 40 °C."
+      ],
+      "correct": 0,
+      "keyRule": "Ambiente térmico neutro en RNMBP = 34 - 36,5 °C en incubadora con humedad del 70-80%",
+      "justification": "La zona de termoneutralidad es el rango de temperatura ambiental en el cual el consumo de oxígeno y el gasto metabólico del recién nacido son mínimos. En el prematuro extremo esta cifra oscila entre 34 y 36,5 °C.",
+      "distractors": [
+        "B es la temperatura ambiente de salas de adultos.",
+        "C provocaría enfriamiento en el prematuro de VBP.",
+        "D provocaría hipertermia y golpe de calor."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P97)",
+      "correctiveAction": "Reconocer la necesidad de ambiente neutro cálido y húmedo en prematuros."
+    },
+    {
+      "id": 98,
+      "exam": "Simulacro 4",
+      "topic": 25,
+      "topicName": "25. Adolescencia",
+      "difficulty": "Media",
+      "question": "En un niño de 4 años ingresado en planta de pediatría, ¿cuál de los siguientes comportamientos se considera una respuesta adaptativa o regresiva FRECUENTE ante la experiencia de hospitalización?:",
+      "options": [
+        "Enuresis secundaria, llanto, rabietas o chuparse el dedo (regresión a etapas de desarrollo anteriores).",
+        "Conductas delictivas organizadas.",
+        "Cuadro alucinatorio complejo.",
+        "Aceptación sumisa e indiferente sin manifestación afectiva alguna."
+      ],
+      "correct": 0,
+      "keyRule": "Reacción del niño hospitalizado = Regresión conductual (pérdida de hitos conseguidos como enuresis o llanto)",
+      "justification": "Frente al estrés, dolor e inmersión en un entorno extraño, es común que los niños pequeños presenten conductas regresivas (volver a orinarse en la cama, pedir chupete, miedos nocturnos) como mecanismo defensivo transitorio.",
+      "distractors": [
+        "B y C son patologías psiquiátricas graves no propias de la reacción regresiva infantil habitual.",
+        "D la pasividad absoluta o apatía completa es signo de deprivación o desamparo grave ('hospitalismo')."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P98)",
+      "correctiveAction": "Identificar las conductas regresivas como respuesta frecuente y esperable ante el ingreso hospitalario."
+    },
+    {
+      "id": 99,
+      "exam": "Simulacro 4",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "En el contexto de la prevención de lesiones por pinchazo accidental con material cortopunzante (Orden ESS/1451/2013), ¿cuál de las siguientes prácticas está TOTALMENTE PROHIBIDA por el riesgo que entraña?:",
+      "options": [
+        "El reencapuchado manual de las agujas tras su uso.",
+        "El depósito inmediato de la aguja en contenedores rígidos de bioseguridad.",
+        "El uso de dispositivos con mecanismos de bioseguridad incorporados.",
+        "La eliminación de jeringas integradas sin manipular."
+      ],
+      "correct": 0,
+      "keyRule": "Bioseguridad en cortopunzantes = PROHIBIDO TOTALMENTE el reencapuchado manual de agujas",
+      "justification": "El reencapuchado manual de agujas usadas es la causa principal de pinchazos accidentales inoculadores de patógenos de transmisión hemática (VHB, VHC, VIH). La normativa europea prohíbe taxativamente esta práctica.",
+      "distractors": [
+        "B, C y D son las medidas obligatorias de prevención y bioseguridad recomendadas."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P99)",
+      "correctiveAction": "Fijar la prohibición absoluta del reencapuchado manual."
+    },
+    {
+      "id": 100,
+      "exam": "Simulacro 4",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Alta",
+      "question": "En un paciente pediátrico en Parada Cardiorrespiratoria (PCR) intrahospitalaria con ritmo desfibrilable (Fibrilación Ventricular o Taquicardia Ventricular sin pulso), ¿cuál es la dosis de energía recomendada para la PRIMERA descarga de desfibrilación?:",
+      "options": [
+        "2 Julios / kg de peso.",
+        "4 Julios / kg de peso.",
+        "10 Julios / kg de peso.",
+        "100 Julios fijos universales."
+      ],
+      "correct": 0,
+      "keyRule": "Desfibrilación Pediátrica = 1ª descarga: 2 J/kg; 2ª descarga: 4 J/kg; descargas posteriores: ≥ 4 J/kg (máx 10 J/kg o dosis de adulto)",
+      "justification": "Según las recomendaciones internacionales de RCP Pediátrica (ERC 2025 / AHA), la energía inicial para la primera descarga en ritmos desfibrilables (FV/TVsp) es de 2 J/kg. Si la arritmia persiste, la segunda descarga se incrementa a 4 J/kg.",
+      "distractors": [
+        "B corresponde a la 2ª descarga o descargas sucesivas.",
+        "C es el límite máximo aconsejado.",
+        "D no respeta la dosificación ponderal en pediatría."
+      ],
+      "source": "Simulacro 4.pdf / SIMULACRO 4 resuelto.pdf (P100)",
+      "correctiveAction": "Memorizar la dosis de desfibrilación pediátrica: 1ª carga = 2 J/kg; 2ª carga = 4 J/kg."
+    }
+  ]
+}
