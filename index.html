@@ -4914,11 +4914,15 @@ async function loadExternalSimulacros() {
         const cleanSimulacro = match
           ? match[1]
           : rawSimulacro.replace(/^simulacro\s*/i, '').trim();
+        const normalizedSimulacro = /^\d+$/.test(cleanSimulacro)
+          ? Number(cleanSimulacro)
+          : cleanSimulacro;
 
         QUESTIONS.push({
           ...rest,
           id: nextId++,
-          simulacro: cleanSimulacro
+          simulacro: normalizedSimulacro,
+          simulacroName: q.simulacroName || (typeof normalizedSimulacro === 'number' ? `Simulacro ${normalizedSimulacro}` : normalizedSimulacro)
         });
       }
     } catch (error) {
@@ -6014,9 +6018,6 @@ async function loadExternalSimulacros() {
     // Arrancar aplicación
     initApp();
 
-  </script>
-</body>
-</html>
   </script>
 </body>
 </html>
