@@ -4884,7 +4884,7 @@
     //=======================================================================================
 const EXTRA_SIMULACROS_JSON = [
   'simulacro-4-29-temas.json'
-  // simulacro-5-29-temas.json',
+  // 'simulacro-5-29-temas.json',
   // 'simulacro-6-29-temas.json'
 ];
 
@@ -4907,10 +4907,13 @@ async function loadExternalSimulacros() {
       const defaultExamName = data?.metadata?.examTitle || filePath;
 
       for (const q of incomingQuestions) {
+        // Extrae 'exam' para no dejarlo duplicado y usa su valor si falta 'simulacro'
+        const { exam, ...rest } = q;
+
         QUESTIONS.push({
-          ...q,
+          ...rest,
           id: nextId++, // Asigna 200, 201, 202... correlativamente
-          exam: q.exam || defaultExamName
+          simulacro: q.simulacro || exam || defaultExamName
         });
       }
     } catch (error) {
