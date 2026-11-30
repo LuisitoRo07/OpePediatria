@@ -1,0 +1,2541 @@
+{
+  "metadata": {
+    "source": "Simulacro 5.pdf (Completo: Preguntas 1 a 100)",
+    "simulacro": 5,
+    "simulacroName": "Simulacro 5",
+    "totalQuestionsInFile": 100,
+    "note": "Simulacro 5 unificado y reclasificado a los 29 bloques temáticos de Código App. Usa 'simulacro': 5 para carga directa. Índices 'correct' en base 0 (0=A, 1=B, 2=C, 3=D)."
+  },
+  "topics": [
+    {
+      "id": 0,
+      "title": "Todos los temas"
+    },
+    {
+      "id": 1,
+      "title": "1. Informática"
+    },
+    {
+      "id": 2,
+      "title": "2. Digestivo"
+    },
+    {
+      "id": 3,
+      "title": "3. Recién Nacido"
+    },
+    {
+      "id": 4,
+      "title": "4. Alimentación neonatal"
+    },
+    {
+      "id": 5,
+      "title": "5. Prematuridad"
+    },
+    {
+      "id": 6,
+      "title": "6. RCP neonatal"
+    },
+    {
+      "id": 7,
+      "title": "7. Patología respiratoria"
+    },
+    {
+      "id": 8,
+      "title": "8. Alergias"
+    },
+    {
+      "id": 9,
+      "title": "9. Prevención de riesgos laborales"
+    },
+    {
+      "id": 10,
+      "title": "10. Hematología"
+    },
+    {
+      "id": 11,
+      "title": "11. Oncología"
+    },
+    {
+      "id": 12,
+      "title": "12. Cardiología"
+    },
+    {
+      "id": 13,
+      "title": "13. Quirúrgico"
+    },
+    {
+      "id": 14,
+      "title": "14. Primeros auxilios"
+    },
+    {
+      "id": 15,
+      "title": "15. Vacunación"
+    },
+    {
+      "id": 16,
+      "title": "16. Enfermedades infecciosas"
+    },
+    {
+      "id": 17,
+      "title": "17. Neurología"
+    },
+    {
+      "id": 18,
+      "title": "18. Endocrinología"
+    },
+    {
+      "id": 19,
+      "title": "19. Traumatología"
+    },
+    {
+      "id": 20,
+      "title": "20. Dolor"
+    },
+    {
+      "id": 21,
+      "title": "21. Patología crónica"
+    },
+    {
+      "id": 22,
+      "title": "22. Urología"
+    },
+    {
+      "id": 23,
+      "title": "23. Nutrición"
+    },
+    {
+      "id": 24,
+      "title": "24. Protección del menor / Violencia de género"
+    },
+    {
+      "id": 25,
+      "title": "25. Adolescencia"
+    },
+    {
+      "id": 26,
+      "title": "26. Legislación nacional"
+    },
+    {
+      "id": 27,
+      "title": "27. Legislación autonómica"
+    },
+    {
+      "id": 28,
+      "title": "28. Protección de datos"
+    },
+    {
+      "id": 29,
+      "title": "29. Bioética"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Según el origen etimológico de la palabra «epidemiología», qué significa este término?:",
+      "options": [
+        "Estudio o tratado sobre enfermedades.",
+        "Estudio o tratado sobre la población.",
+        "Estudio de las condiciones de la salud en el tiempo.",
+        "Estudio de la distribución de enfermedades en la población."
+      ],
+      "correct": 1,
+      "keyRule": "Etimología: epi (sobre) + demos (población) + logos (estudio) = Estudio sobre la población",
+      "justification": "Etimológicamente, la palabra «epidemiología» proviene de tres vocablos griegos: «epi» (sobre/encima), «demos» (población/pueblo) y «logos» (estudio/tratado). Por tanto, su significado literal etimológico es «estudio o tratado sobre la población».",
+      "distractors": [
+        "A confunde el significado de patología.",
+        "C y D son definiciones operativas modernas, pero no el significado literal etimológico."
+      ],
+      "source": "Simulacro 5.pdf (P1) / Tema Epidemiología.pdf",
+      "correctiveAction": "Distinguir la definición etimológica literal (estudio sobre la población) de la definición funcional de la OMS."
+    },
+    {
+      "id": 2,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es el documento más antiguo relacionado con actividades epidemiológicas?:",
+      "options": [
+        "Los textos médicos de Hipócrates.",
+        "El papiro de Ebers.",
+        "El tratado de John Snow sobre el cólera.",
+        "La obra de Hirsch de 1883."
+      ],
+      "correct": 1,
+      "keyRule": "Documento epidemiológico más antiguo = Papiro de Ebers (1534 a.C.)",
+      "justification": "Históricamente, el documento más antiguo que refleja actividades epidemiológicas es el papiro de Ebers, datado en el año 1534 a.C. durante la XVIII dinastía del Antiguo Egipto, donde se recopilan descripciones sobre fiebres pestilentes y epidemias.",
+      "distractors": [
+        "A es posterior (Grecia clásica).",
+        "C corresponde al siglo XIX (1854).",
+        "D es del siglo XIX (1883)."
+      ],
+      "source": "Simulacro 5.pdf (P2) / Tema Epidemiología.pdf",
+      "correctiveAction": "Memorizar la cronología histórica: Papiro de Ebers (1534 a.C.) como hito primigenio escrito."
+    },
+    {
+      "id": 3,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Por qué es reconocido John Snow en el ámbito de la epidemiología moderna?:",
+      "options": [
+        "Por ser el autor del primer tratado médico de enfermedades infecciosas.",
+        "Por descubrir el mecanismo de transmisión del cólera a través del aire.",
+        "Por demostrar que el cólera se transmitía por aguas contaminadas.",
+        "Por describir enfermedades infecciosas en la población egipcia."
+      ],
+      "correct": 2,
+      "keyRule": "John Snow (1854) = Padre de la epidemiología moderna (transmisión hídrica del cólera)",
+      "justification": "John Snow (1854) es considerado el padre de la epidemiología moderna por sus investigaciones sobre el brote de cólera en Broad Street (Londres), demostrando que la transmisión se producía a través del agua de consumo contaminada con aguas fecales.",
+      "distractors": [
+        "A y D no corresponden a Snow.",
+        "B es erróneo porque refutó la teoría miasmática del aire."
+      ],
+      "source": "Simulacro 5.pdf (P3) / Tema Epidemiología.pdf",
+      "correctiveAction": "Asociar siempre a John Snow con la demostración de la transmisión del cólera por agua contaminada."
+    },
+    {
+      "id": 4,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Según McMahon y Pugh, en 1970, ¿cuál es un objetivo clave de la epidemiología?:",
+      "options": [
+        "Estudiar las causas de las enfermedades infecciosas.",
+        "Planificar correctamente los servicios de salud.",
+        "Identificar los remedios más efectivos para las enfermedades.",
+        "Describir las enfermedades de una población en el tiempo."
+      ],
+      "correct": 1,
+      "keyRule": "McMahon y Pugh (1970): Estudio de la salud y sus determinantes para la correcta planificación sanitaria",
+      "justification": "McMahon y Pugh (1970) formularon una de las definiciones más célebres de la disciplina, destacando que la epidemiología es el estudio de la distribución de la salud y sus determinantes en la población humana «para asegurar una planificación correcta de los servicios de salud».",
+      "distractors": [
+        "A, C y D corresponden a aspectos parciales de otros autores u objetivos secundarios."
+      ],
+      "source": "Simulacro 5.pdf (P4) / Tema Epidemiología.pdf",
+      "correctiveAction": "Relacionar a McMahon y Pugh (1970) con la orientación directa a la planificación de servicios sanitarios."
+    },
+    {
+      "id": 5,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué definió Hirsch en 1883 como parte de la epidemiología?:",
+      "options": [
+        "El estudio de las enfermedades infecciosas en la Antigüedad.",
+        "La identificación de los determinantes ecológicos de las enfermedades.",
+        "La intervención en el curso natural de la enfermedad para mejorar la salud de la población.",
+        "La descripción de la ocurrencia y distribución de enfermedades en distintas épocas del tiempo y lugares."
+      ],
+      "correct": 3,
+      "keyRule": "Hirsch (1883) = Descripción de la ocurrencia y distribución geográfica/temporal de enfermedades",
+      "justification": "Hirsch en 1883 definió la epidemiología como la descripción de la ocurrencia, distribución y tipos de enfermedades que afectan al ser humano en distintas épocas del tiempo y en diferentes puntos de la superficie terrestre.",
+      "distractors": [
+        "A restringe erróneamente la época.",
+        "B y C corresponden a definiciones de Rich o Taylor."
+      ],
+      "source": "Simulacro 5.pdf (P5) / Tema Epidemiología.pdf",
+      "correctiveAction": "Asociar a Hirsch (1883) con la variabilidad de la distribución en el tiempo y el espacio."
+    },
+    {
+      "id": 6,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál de las siguientes características define principalmente el paradigma de la «caja negra» en epidemiología, según la clasificación de Mervyn Susser?:",
+      "options": [
+        "Estudio de los determinantes sociales de la salud y diseño de intervenciones comunitarias.",
+        "Empleo de técnicas de biología molecular para explicar mecanismos fisiopatológicos de las enfermedades.",
+        "Análisis estadístico de factores de riesgo individuales asociados a enfermedades crónicas, sin explorar mecanismos causales subyacentes.",
+        "Investigación de enfermedades infecciosas mediante modelos monocausales basados en la teoría del germen."
+      ],
+      "correct": 2,
+      "keyRule": "Era de la Caja Negra (Mervyn Susser) = Relacionar factores de riesgo individuales con enfermedades crónicas sin abrir la patogenia",
+      "justification": "Según Mervyn Susser, la tercera era de la epidemiología («era de las enfermedades crónicas o de la caja negra», desde 1950) se caracteriza por asociar estadísticamente factores de riesgo individuales con desenlaces crónicos, sin necesidad de conocer en detalle la patogenia íntima intracelular.",
+      "distractors": [
+        "A corresponde a la epidemiología social o ecoepidemiología.",
+        "B corresponde a la era molecular/caja china.",
+        "D corresponde a la era de las enfermedades infecciosas o teoría microbiológica (1880-1950)."
+      ],
+      "source": "Simulacro 5.pdf (P6) / Tema Epidemiología.pdf",
+      "correctiveAction": "Repasar las 3 eras de Mervyn Susser: Miasmas → Enfermedades Infecciosas → Caja Negra."
+    },
+    {
+      "id": 7,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Según la OMS, ¿cuál es el propósito principal de la epidemiología en el control de problemas de salud?:",
+      "options": [
+        "Estudiar la distribución y los determinantes de estados o eventos relacionados con la salud.",
+        "Evaluar la efectividad de los tratamientos médicos en pacientes individuales.",
+        "Identificar exclusivamente los agentes infecciosos responsables de enfermedades.",
+        "Diseñar medicamentos para el tratamiento de enfermedades crónicas."
+      ],
+      "correct": 0,
+      "keyRule": "Definición OMS: Estudio de la distribución y determinantes de la salud y su aplicación al control de enfermedades",
+      "justification": "La OMS define la epidemiología como «el estudio de la distribución y los determinantes de estados o eventos (en particular enfermedades) relacionados con la salud y la aplicación de esos estudios al control de enfermedades y otros problemas de salud».",
+      "distractors": [
+        "B se refiere a la clínica individual, no a la población.",
+        "C y D restringen el objeto de estudio de forma reduccionista."
+      ],
+      "source": "Simulacro 5.pdf (P7) / Tema Epidemiología.pdf",
+      "correctiveAction": "Memorizar los pilares de la definición oficial de la OMS: distribución, determinantes y aplicación al control."
+    },
+    {
+      "id": 8,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué considera la epidemiología social al analizar los determinantes sociales de la salud?:",
+      "options": [
+        "Identificar la historia natural de la enfermedad.",
+        "Valorar las herramientas diagnósticas para enfermedades emergentes.",
+        "Determinar quiénes son afectados, cuándo y dónde.",
+        "Estudiar la frecuencia de los fenómenos patológicos en los brotes."
+      ],
+      "correct": 2,
+      "keyRule": "Tríada epidemiológica clásica: Persona (quién), Tiempo (cuándo) y Lugar (dónde)",
+      "justification": "Dentro de la faceta social, la epidemiología analiza las influencias de los determinantes sociales considerando las variables clásicas de la tríada epidemiológica: a qué personas afecta el factor (persona), cuándo (tiempo) y dónde (lugar).",
+      "distractors": [
+        "A, B y D son competencias de la clínica, la microbiología o la vigilancia de brotes."
+      ],
+      "source": "Simulacro 5.pdf (P8) / Tema Epidemiología.pdf",
+      "correctiveAction": "Asociar siempre las variables epidemiológicas básicas: Persona, Tiempo y Lugar."
+    },
+    {
+      "id": 9,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media-Alta",
+      "question": "¿Qué fase del proceso de planificación sanitaria NO utiliza la epidemiología de manera directa?:",
+      "options": [
+        "Ejecución de las actividades diseñadas.",
+        "Identificación del problema.",
+        "Evaluación de lo realizado.",
+        "Priorización de las necesidades del grupo afectado."
+      ],
+      "correct": 0,
+      "keyRule": "Planificación sanitaria: La epidemiología aporta datos para Diagnóstico, Priorización y Evaluación; NO para la Ejecución asistencial directa",
+      "justification": "La epidemiología proporciona la base científica indispensable para la identificación de problemas (diagnóstico de salud), la priorización de necesidades y la evaluación de resultados. Sin embargo, la ejecución directa de las actividades diseñadas es una función asistencial y administrativa, no del método epidemiológico.",
+      "distractors": [
+        "B, C y D son fases donde el método epidemiológico es la herramienta principal."
+      ],
+      "source": "Simulacro 5.pdf (P9) / Tema Epidemiología.pdf",
+      "correctiveAction": "Diferenciar la fase de ejecución de las fases analíticas y evaluativas de la planificación sanitaria."
+    },
+    {
+      "id": 10,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de los siguientes es un objetivo general de la epidemiología relacionado con las enfermedades infrecuentes o nuevas patologías en la población?:",
+      "options": [
+        "Estudiar la evolución de los procesos patológicos en una pandemia.",
+        "Describir los determinantes sociales de la salud.",
+        "Diseñar estrategias para la ejecución de programas sanitarios.",
+        "Identificar nuevas patologías y sus pruebas diagnósticas."
+      ],
+      "correct": 3,
+      "keyRule": "Objetivos epidemiológicos: Descubrimiento de patologías emergentes/infrecuentes para su caracterización rápida",
+      "justification": "Entre los objetivos generales de la epidemiología destaca el descubrimiento e identificación precoz de nuevas patologías o enfermedades infrecuentes que aparecen en la población, permitiendo la rápida descripción de su cuadro clínico y la elección de las pruebas diagnósticas.",
+      "distractors": [
+        "A, B y C son objetivos generales distintos de la disciplina, no específicos del hallazgo de patologías raras o emergentes."
+      ],
+      "source": "Simulacro 5.pdf (P10) / Tema Epidemiología.pdf",
+      "correctiveAction": "Revisar la lista de objetivos generales de la epidemiología."
+    },
+    {
+      "id": 11,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Uno de los objetivos de la epidemiología es la docencia e investigación en relaciones de causalidad. ¿Qué implica este objetivo para el desarrollo de la disciplina?:",
+      "options": [
+        "Confirmar que los tratamientos aplicados han tenido éxito en un grupo específico.",
+        "Aumentar el conocimiento científico y formar nuevos epidemiólogos.",
+        "Identificar precozmente enfermedades de declaración obligatoria.",
+        "Diseñar normativas legales para la declaración de enfermedades."
+      ],
+      "correct": 1,
+      "keyRule": "Docencia e investigación = Generar evidencia científica y capacitar a futuros profesionales",
+      "justification": "El objetivo de docencia e investigación implica que los estudios epidemiológicos aumentan el cuerpo de conocimiento científico y permiten formar a nuevos profesionales e investigadores que mantendrán la generación de evidencia científica.",
+      "distractors": [
+        "A se refiere a la evaluación de intervenciones.",
+        "C y D se refieren a la vigilancia epidemiológica y su marco normativo."
+      ],
+      "source": "Simulacro 5.pdf (P11) / Tema Epidemiología.pdf",
+      "correctiveAction": "Asociar investigación y docencia con la creación de evidencia y formación especializada."
+    },
+    {
+      "id": 12,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Dentro de los objetivos de la epidemiología, ¿cuál se relaciona con la vigilancia epidemiológica según lo establecido en el RD 2210/1995?:",
+      "options": [
+        "Evaluar las intervenciones aplicadas para controlar enfermedades crónicas.",
+        "Incrementar el conocimiento científico sobre nuevas patologías.",
+        "Detectar tempranamente y controlar enfermedades de declaración obligatoria.",
+        "Analizar las relaciones entre determinantes sociales y eventos de salud."
+      ],
+      "correct": 2,
+      "keyRule": "RD 2210/1995 (RENAVE) = Detección precoz y control de Enfermedades de Declaración Obligatoria (EDO)",
+      "justification": "El Real Decreto 2210/1995 creó la Red Nacional de Vigilancia Epidemiológica (RENAVE), cuyo cometido epidemiológico principal es la detección temprana y el control de las Enfermedades de Declaración Obligatoria (EDO) para prevenir brotes.",
+      "distractors": [
+        "A, B y D son objetivos epidemiológicos generales, pero no el cometido regulado por el RD 2210/1995."
+      ],
+      "source": "Simulacro 5.pdf (P12) / Tema Epidemiología.pdf",
+      "correctiveAction": "Memorizar el RD 2210/1995 como norma reguladora de la vigilancia epidemiológica y las EDO."
+    },
+    {
+      "id": 13,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál es la función principal de la epidemiología dentro de su marco conceptual propio y su relación con la planificación sanitaria?:",
+      "options": [
+        "Analizar los determinantes sociales de la salud en poblaciones vulnerables.",
+        "Identificar las razones detrás de las variaciones en los problemas de salud a lo largo del tiempo.",
+        "Recopilar datos experimentales para verificar hipótesis científicas en laboratorio.",
+        "Desarrollar estrategias para la ejecución de actividades de planificación sanitaria."
+      ],
+      "correct": 1,
+      "keyRule": "Función propia de la epidemiología = Identificar las razones/causas de las variaciones de enfermar",
+      "justification": "La función principal de la epidemiología dentro de su propio marco conceptual es identificar las razones o factores causales detrás de las variaciones observadas en los problemas de salud a lo largo del tiempo y entre diferentes poblaciones.",
+      "distractors": [
+        "A es una rama específica (epidemiología social).",
+        "C corresponde a la investigación clínica o de laboratorio.",
+        "D es competencia de la administración y gestión sanitaria."
+      ],
+      "source": "Simulacro 5.pdf (P13) / Tema Epidemiología.pdf",
+      "correctiveAction": "Distinguir la función propia explicativa (razones de las variaciones) de la función instrumental para la gestión."
+    },
+    {
+      "id": 14,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "En relación con el método epidemiológico, ¿qué fase implica la elaboración de una pregunta de investigación basada en los datos observados?:",
+      "options": [
+        "Valoración del fenómeno a estudiar.",
+        "Generación de la hipótesis de trabajo.",
+        "Verificación de la hipótesis.",
+        "Conclusiones y medidas a adoptar."
+      ],
+      "correct": 1,
+      "keyRule": "Fase 3 del Método Epidemiológico = Generación de la hipótesis de trabajo (pregunta de investigación)",
+      "justification": "El método epidemiológico consta de 5 fases: 1. Valoración del fenómeno; 2. Anotación y análisis; 3. Generación de la hipótesis de trabajo (donde se enuncia la pregunta de investigación basada en las observaciones); 4. Verificación de la hipótesis; 5. Conclusiones y medidas.",
+      "distractors": [
+        "A es la observación directa inicial (fase 1).",
+        "C es la comprobación mediante análisis (fase 4).",
+        "D es la adopción de soluciones (fase 5)."
+      ],
+      "source": "Simulacro 5.pdf (P14) / Tema Epidemiología.pdf",
+      "correctiveAction": "Memorizar las 5 fases en orden del método epidemiológico."
+    },
+    {
+      "id": 15,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de epidemiología se utiliza para medir la frecuencia y distribución de eventos epidemiológicos y contribuir a la planificación sanitaria?:",
+      "options": [
+        "Epidemiología descriptiva.",
+        "Epidemiología analítica.",
+        "Epidemiología experimental.",
+        "Epidemiología social."
+      ],
+      "correct": 0,
+      "keyRule": "Epidemiología Descriptiva = Mide frecuencia y distribución (persona, lugar, tiempo); genera hipótesis",
+      "justification": "La epidemiología descriptiva contabiliza y describe la frecuencia y distribución de los eventos de salud según las variables de persona, lugar y tiempo, aportando los datos básicos para la planificación sanitaria y generando hipótesis.",
+      "distractors": [
+        "B (analítica) verifica hipótesis mediante estudios observacionales.",
+        "C (experimental) comprueba hipótesis mediante ensayos con manipulación.",
+        "D (social) analiza determinantes de desigualdad."
+      ],
+      "source": "Simulacro 5.pdf (P15) / Tema Epidemiología.pdf",
+      "correctiveAction": "Diferenciar la epidemiología descriptiva (medir y describir) de la analítica (verificar causas)."
+    },
+    {
+      "id": 16,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media-Alta",
+      "question": "¿Qué característica fundamental define a una tasa como medida epidemiológica utilizada para medir la frecuencia y distribución de un proceso patológico?:",
+      "options": [
+        "Su numerador es mayor que el denominador para analizar tendencias.",
+        "Su fórmula matemática siempre depende de factores externos al fenómeno.",
+        "Su numerador representa una estimación de eventos posibles.",
+        "Su denominador incluye una unidad de tiempo para evaluar la progresión."
+      ],
+      "correct": 3,
+      "keyRule": "Tasa epidemiológica = Denominador incluye una UNIDAD DE TIEMPO (mide velocidad o progresión)",
+      "justification": "La característica diferencial fundamental de una tasa (a diferencia de una razón o una proporción simple) es que su denominador incluye explícitamente una unidad de tiempo de estudio, lo que permite medir la velocidad de aparición o progresión del fenómeno en la población.",
+      "distractors": [
+        "A es falso (el numerador está incluido en el denominador en proporciones/tasas).",
+        "B y C son incorrecciones conceptuales sobre la estructura matemática."
+      ],
+      "source": "Simulacro 5.pdf (P16) / Tema Epidemiología.pdf",
+      "correctiveAction": "Recordar que la presencia del TIEMPO en el denominador es el rasgo definitorio de la tasa."
+    },
+    {
+      "id": 17,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué criterio del modelo de causalidad de Bradford Hill establece que el riesgo relativo de los pacientes expuestos debe ser mayor que el de los no expuestos?:",
+      "options": [
+        "Reversibilidad.",
+        "Fuerza de asociación.",
+        "Gradiente biológico.",
+        "Consistencia de la asociación."
+      ],
+      "correct": 1,
+      "keyRule": "Bradford Hill - Fuerza de asociación = Magnitud del Riesgo Relativo (RR) en expuestos vs no expuestos",
+      "justification": "El criterio de «fuerza de asociación» (o magnitud) de Bradford Hill establece que cuanto mayor sea el Riesgo Relativo o la magnitud del exceso de riesgo en los expuestos comparados con los no expuestos, más probable es que la relación sea causal.",
+      "distractors": [
+        "A se refiere al descenso del riesgo al retirar la causa.",
+        "C se refiere a la relación dosis-respuesta.",
+        "D se refiere a la repetición del hallazgo en diferentes estudios."
+      ],
+      "source": "Simulacro 5.pdf (P17) / Tema Epidemiología.pdf",
+      "correctiveAction": "Repasar los 9 criterios de causalidad de Bradford Hill (1965)."
+    },
+    {
+      "id": 18,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de los criterios del modelo de Bradford Hill describe que el efecto debe aparecer tras la causa y no antes de esta?:",
+      "options": [
+        "Coherencia.",
+        "Analogía.",
+        "Especificidad de la asociación.",
+        "Temporalidad de la asociación."
+      ],
+      "correct": 3,
+      "keyRule": "Bradford Hill - Temporalidad = Causa precede necesariamente al efecto (criterio SINE QUA NON)",
+      "justification": "El criterio de «temporalidad» de Bradford Hill establece que la causa o factor de riesgo debe preceder necesariamente en el tiempo a la aparición de la enfermedad o efecto. Es el único criterio indispensable (sine qua non).",
+      "distractors": [
+        "A es la ausencia de conflicto con la historia natural conocida.",
+        "B es la comparación con modelos causales similares.",
+        "C es la asociación de una sola causa con un solo efecto."
+      ],
+      "source": "Simulacro 5.pdf (P18) / Tema Epidemiología.pdf",
+      "correctiveAction": "Identificar la temporalidad como el único criterio de causalidad estrictamente imprescindible."
+    },
+    {
+      "id": 19,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué criterio de Bradford Hill explica que una relación de causalidad es más probable si se ha observado en distintos escenarios y poblaciones?:",
+      "options": [
+        "Coherencia.",
+        "Fuerza de asociación.",
+        "Consistencia de la asociación.",
+        "Reversibilidad."
+      ],
+      "correct": 2,
+      "keyRule": "Bradford Hill - Consistencia = Mismo resultado en diferentes poblaciones, investigadores y diseños",
+      "justification": "El criterio de «consistencia» establece que la relación causal se refuerza cuando diferentes investigadores observan repetidamente la misma asociación utilizando distintos diseños de estudio, en diversas poblaciones y momentos temporales.",
+      "distractors": [
+        "A es la concordancia con los conocimientos biológicos de la época.",
+        "B es el tamaño del RR/OR.",
+        "D es la reducción de riesgo tras cesar la exposición."
+      ],
+      "source": "Simulacro 5.pdf (P19) / Tema Epidemiología.pdf",
+      "correctiveAction": "Asociar la consistencia a la reproducibilidad de resultados en distintos entornos."
+    },
+    {
+      "id": 20,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil-Media",
+      "question": "Según el modelo de Bradford Hill, ¿qué criterio sugiere que una mayor exposición al factor se asocia con un mayor riesgo de desarrollar la enfermedad?:",
+      "options": [
+        "Gradiente biológico.",
+        "Especificidad de la asociación.",
+        "Analogía.",
+        "Plausibilidad."
+      ],
+      "correct": 0,
+      "keyRule": "Bradford Hill - Gradiente biológico = Efecto dosis-respuesta (a mayor dosis/tiempo, mayor riesgo)",
+      "justification": "El criterio de «gradiente biológico» o relación dosis-respuesta sostiene que un incremento progresivo en la dosis, frecuencia o duración de la exposición al factor se acompaña de un incremento paralelo en la frecuencia o severidad del efecto.",
+      "distractors": [
+        "B implica una causa específica para una enfermedad.",
+        "C es la semejanza con otros modelos validados.",
+        "D es la explicación biológica racional."
+      ],
+      "source": "Simulacro 5.pdf (P20) / Tema Epidemiología.pdf",
+      "correctiveAction": "Asociar gradiente biológico con la curva o efecto dosis-respuesta."
+    },
+    {
+      "id": 21,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué criterio del modelo de Bradford Hill analiza si la eliminación de un factor de riesgo reduce significativamente la probabilidad de enfermedad?:",
+      "options": [
+        "Fuerza de asociación.",
+        "Plausibilidad.",
+        "Reversibilidad.",
+        "Consistencia de la asociación."
+      ],
+      "correct": 2,
+      "keyRule": "Bradford Hill - Reversibilidad = Cesación del factor reduce significativamente el riesgo de enfermar",
+      "justification": "El criterio de «reversibilidad» (o experimento de intervención / prueba experimental) señala que al suprimir o eliminar la exposición al factor de riesgo, se observa una reducción clara y significativa en la incidencia o riesgo del evento patológico.",
+      "distractors": [
+        "A mide el tamaño del riesgo relativo.",
+        "B es la coherencia biológica teórica.",
+        "D es la reproducibilidad interestudios."
+      ],
+      "source": "Simulacro 5.pdf (P21) / Tema Epidemiología.pdf",
+      "correctiveAction": "Relacionar reversibilidad con el descenso de riesgo tras retirar la causa."
+    },
+    {
+      "id": 22,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál es la definición más precisa de «causa suficiente» según el modelo determinista modificado de Rothman?:",
+      "options": [
+        "Es un único factor que por sí mismo provoca la aparición de una enfermedad.",
+        "Es un conjunto de factores que interactúan entre sí para producir un desenlace, como la aparición de una enfermedad.",
+        "Es cualquier característica de una persona o grupo asociada con un aumento en la probabilidad de desarrollar una enfermedad.",
+        "Es un único componente necesario en todos los casos para que ocurra una enfermedad."
+      ],
+      "correct": 1,
+      "keyRule": "Rothman - Causa suficiente = Conjunto de componentes causales que juntos producen inevitablemente la enfermedad",
+      "justification": "En el modelo multicausal de Rothman, una «causa suficiente» no suele ser un único factor, sino un conjunto o pastel («pie») de componentes causales que actúan conjuntamente de forma necesaria para desencadenar el desarrollo de la enfermedad.",
+      "distractors": [
+        "A y D son visiones monocausales rígidas.",
+        "C es la definición genérica de factor de riesgo."
+      ],
+      "source": "Simulacro 5.pdf (P22) / Tema Epidemiología.pdf",
+      "correctiveAction": "Recordar el modelo de causas suficientes y componentes causales de Rothman."
+    },
+    {
+      "id": 23,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Alta",
+      "question": "¿Qué factor se considera causa suficiente y necesaria a la vez en el modelo de causa suficiente de Rothman?:",
+      "options": [
+        "La predisposición genética en el caso del cáncer broncogénico.",
+        "La exposición al tabaco en el cáncer broncogénico.",
+        "La trisomía del cromosoma 21 en el síndrome de Down.",
+        "La contaminación ambiental como factor de riesgo de enfermedades respiratorias."
+      ],
+      "correct": 2,
+      "keyRule": "Causa suficiente y necesaria = Trisomía 21 en Síndrome de Down (factor único, imprescindible y desencadenante directo)",
+      "justification": "En el modelo de Rothman, un factor es «necesario y suficiente» cuando por sí solo provoca la enfermedad y además es imprescindible para su desarrollo. La trisomía del cromosoma 21 es causa necesaria (no hay Síndrome de Down sin ella) y suficiente (su sola presencia determina el síndrome).",
+      "distractors": [
+        "A, B y D son causas componentes (no suficientes por sí solas ni necesarias en el 100% de casos de cáncer o enfermedad respiratoria)."
+      ],
+      "source": "Simulacro 5.pdf (P23) / Tema Epidemiología.pdf",
+      "correctiveAction": "Diferenciar causas necesarias (imprescindibles) de causas suficientes (conjunto resolutivo) mediante el ejemplo de la Trisomía 21."
+    },
+    {
+      "id": 24,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál de las siguientes afirmaciones describe el propósito de los diseños de investigación epidemiológica, como cohortes, casos y controles o ensayos clínicos aleatorios, en el estudio de la relación entre una causa o factor y su efecto?:",
+      "options": [
+        "Identificar los factores de riesgo en una población sin calcular la magnitud de su efecto.",
+        "Establecer la temporalidad entre la exposición y el efecto en poblaciones específicas.",
+        "Determinar la fuerza de asociación entre la causa o factor y el efecto mediante medidas como el Riesgo Relativo y el Odds Ratio.",
+        "Evaluar el impacto de la probabilidad de causalidad sin realizar análisis cuantitativos."
+      ],
+      "correct": 2,
+      "keyRule": "Diseños analíticos (cohortes, casos y controles) = Cuantificar la fuerza de asociación mediante RR y OR",
+      "justification": "El propósito central de los estudios analíticos (cohortes, casos y controles) e intervencionistas (ensayos clínicos) es determinar y cuantificar objetivamente la fuerza de la asociación causal mediante indicadores cuantitativos como el Riesgo Relativo (RR) y la Odds Ratio (OR).",
+      "distractors": [
+        "A es incompleto (los analíticos sí miden la magnitud).",
+        "B es un objetivo específico o condición pero no la medida final de asociación.",
+        "D es erróneo porque sí realizan análisis epidemiológicos cuantitativos."
+      ],
+      "source": "Simulacro 5.pdf (P24) / Tema Epidemiología.pdf",
+      "correctiveAction": "Asociar los diseños analíticos con la cuantificación de RR y OR."
+    },
+    {
+      "id": 25,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué mide la incidencia en epidemiología?:",
+      "options": [
+        "El número de casos nuevos de una enfermedad en una población durante un período específico.",
+        "El total de casos existentes en un momento dado.",
+        "La duración de la enfermedad en una población determinada.",
+        "El impacto de una enfermedad en la calidad de vida de los pacientes."
+      ],
+      "correct": 0,
+      "keyRule": "Incidencia = Número de CASOS NUEVOS en un periodo de tiempo determinado",
+      "justification": "La incidencia mide la aparición de nuevos casos de una enfermedad que se desarrollan en una población en riesgo durante un periodo de tiempo específico. Representa el riesgo o la velocidad de enfermar.",
+      "distractors": [
+        "B mide la prevalencia (casos totales existentes, antiguos + nuevos).",
+        "C es la duración (D).",
+        "D mide la calidad de vida o discapacidad (DALYs/AVAD)."
+      ],
+      "source": "Simulacro 5.pdf (P25) / Tema Epidemiología.pdf",
+      "correctiveAction": "Diferenciar nítidamente Incidencia (casos nuevos) de Prevalencia (casos totales)."
+    },
+    {
+      "id": 26,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes características se considera adecuada al elegir calzado para niños según las recomendaciones de los podólogos?:",
+      "options": [
+        "Suela rígida y contrafuerte bajo para estabilizar el tobillo.",
+        "Puntera estrecha y contrafuerte bajo.",
+        "Materiales sintéticos y suela plana sin adherencia.",
+        "Calzado flexible, ligero, con puntera ancha y suela antideslizante."
+      ],
+      "correct": 3,
+      "keyRule": "Calzado infantil respetuoso = Flexible, ligero, puntera ancha (drop cero y suela antideslizante)",
+      "justification": "Las recomendaciones podológicas pediátricas actuales promueven el calzado respetuoso o fisiológico: suela fina y flexible, ligero, con puntera ancha para permitir la libre movilidad de los dedos, drop cero (sin taconcillo) y suela antideslizante.",
+      "distractors": [
+        "A, B y C restringen el desarrollo fisiológico del pie e incrementan el riesgo de deformidades o caídas."
+      ],
+      "source": "Tema traumatología.pdf / Simulacro 5.pdf (P26)",
+      "correctiveAction": "Recordar las 4 reglas del calzado respetuoso infantil: flexibilidad, ligereza, puntera ancha y suela antideslizante."
+    },
+    {
+      "id": 27,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre los riesgos de iniciar la alimentación complementaria de forma precoz o tardía es correcta?:",
+      "options": [
+        "Iniciar la alimentación complementaria antes de los 4 meses disminuye el riesgo de alergias alimentarias y favorece la ganancia ponderal.",
+        "Retrasar la introducción de alimentos sólidos más allá de los 7 meses puede aumentar el riesgo de deficiencias nutricionales y dificultades de aceptación de nuevas texturas.",
+        "La introducción precoz de alimentos sólidos mejora la maduración gastrointestinal y previene la obesidad infantil.",
+        "Introducir alimentos después de los 12 meses garantiza una menor incidencia de enfermedades infecciosas."
+      ],
+      "correct": 1,
+      "keyRule": "Alimentación complementaria: Introducción entre los 4-6 meses. Retrasar > 7 meses = Deficiencias (hierro/zinc) y rechazo a sólidos",
+      "justification": "Retrasar la alimentación complementaria más allá de los 7 meses se asocia con un mayor riesgo de carencias nutricionales (especialmente de hierro y zinc), peor aceptación de nuevas texturas y Sabores, y mayor prevalencia de trastornos de la conducta alimentaria.",
+      "distractors": [
+        "A es falsa porque iniciar < 4 meses AUMENTA el riesgo de alergias e infecciones.",
+        "C es falsa porque la introducción precoz se asocia con mayor riesgo de obesidad.",
+        "D no previene infecciones y compromete el desarrollo neuroconductual."
+      ],
+      "source": "Alimentación del recién nacido.pdf / Simulacro 5.pdf (P27)",
+      "correctiveAction": "Aprender los riesgos de la alimentación complementaria tardía (> 7 meses): déficit de hierro y rechazo a texturas."
+    },
+    {
+      "id": 28,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media-Alta",
+      "question": "En cuanto a la fluidoterapia intraoperatoria en cirugía pediátrica, ¿por qué se deben evitar las soluciones hipotónicas?:",
+      "options": [
+        "Pueden causar hiponatremia.",
+        "Pueden causar hipernatremia.",
+        "Retrasan la inducción anestésica.",
+        "Aceleran la inducción anestésica."
+      ],
+      "correct": 0,
+      "keyRule": "Fluidoterapia intraoperatoria pediátrica = Soluciones ISOTÓNICAS para prevenir la hiponatremia iatrogénica grave",
+      "justification": "El uso de soluciones hipotónicas (como suero glucosado al 5% o salino 0,45%) en el periodo perioperatorio pediátrico está formalmente contraindicado debido al elevado riesgo de desarrollo de hiponatremia iatrogénica grave por secreción no osmótica de ADH, pudiendo desencadenar edema cerebral y muerte.",
+      "distractors": [
+        "B es opuesto al efecto real de las soluciones hipotónicas.",
+        "C y D no se relacionan con la tonicidad del fluido de mantenimiento."
+      ],
+      "source": "QUIRURGICO.pdf / Simulacro 5.pdf (P28)",
+      "correctiveAction": "Memorizar que la fluidoterapia de mantenimiento intraoperatoria debe ser siempre isotónica para evitar hiponatremia."
+    },
+    {
+      "id": 29,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Quién es la autora y enfermera pediátrica que desarrolló su modelo después de observar durante su práctica clínica la capacidad que tienen los niños hospitalizados para recuperarse y adaptarse ante situaciones adversas?:",
+      "options": [
+        "Dorothea Orem.",
+        "Florence Nightingale.",
+        "Virginia Henderson.",
+        "Callista Roy."
+      ],
+      "correct": 3,
+      "keyRule": "Callista Roy = Modelo de Adaptación (inspirado en la resiliencia y adaptación de niños hospitalizados)",
+      "justification": "Sor Callista Roy formuló su Modelo de Adaptación a partir de sus observaciones como enfermera de pediatría, al percatarse de la gran capacidad de recuperación y adaptación fisiológica y psicosocial de los niños ante el estrés de la enfermedad y la hospitalización.",
+      "distractors": [
+        "A desarrolló el Modelo del Autocuidado.",
+        "B es la fundadora de la enfermería moderna (Modelo Entornista).",
+        "C formuló el Modelo de las 14 Necesidades Básicas."
+      ],
+      "source": "QUIRURGICO.pdf / Simulacro 5.pdf (P29)",
+      "correctiveAction": "Asociar la enfermería pediátrica y la resiliencia infantil con el Modelo de Adaptación de Callista Roy."
+    },
+    {
+      "id": 30,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media-Alta",
+      "question": "Si administramos un fármaco por vía nasal en la planta de pediatría, debemos tener en cuenta las siguientes recomendaciones excepto:",
+      "options": [
+        "Por esta vía podemos administrar fármacos en formato gotas, pomadas o soluciones de lavado.",
+        "Si administramos un fármaco intranasal conectado a un atomizador, es necesario tener en cuenta que debemos cargar 0,1 ml extra para poder purgarlo.",
+        "Al administrar un fármaco con una dosis total de 1 ml por vía intranasal, es aconsejable realizarlo por una única narina.",
+        "Esta vía de administración se trata de una vía indirecta o mediata."
+      ],
+      "correct": 2,
+      "keyRule": "Vía intranasal con atomizador: Máximo 0,5 - 1 ml por narina. Si la dosis es de 1 ml, se divide en AMBAS narinas",
+      "justification": "Al administrar fármacos por vía intranasal (como midazolam o fentanilo), si el volumen total alcanza o supera los 0,5–1 ml, se debe fraccionar la dosis repartiéndola entre ambas fosas nasales para maximizar la superficie de absorción mucosa y evitar que el exceso pase a la orofaringe y se degluta.",
+      "distractors": [
+        "A, B y D son recomendaciones correctas de la administración de fármacos intranasales atomizados."
+      ],
+      "source": "Tema primeros auxilios.pdf / Simulacro 5.pdf (P30)",
+      "correctiveAction": "Recordar que volúmenes > 0,5 ml en vía intranasal deben dividirse al 50% en ambas fosas nasales."
+    },
+    {
+      "id": 31,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "Acude a consulta de enfermería una madre con su hijo de 12 meses porque desde hace unos días presenta una herida en el brazo que no termina de cicatrizar. Al realizar la valoración por patrones funcionales de Marjory Gordon, ¿en qué patrón introduciría este dato?:",
+      "options": [
+        "Patrón 1: percepción-manejo del estrés.",
+        "Patrón 3: evitar los peligros del entorno.",
+        "Patrón 2: nutricional-metabólico.",
+        "Patrón 4: mantener la higiene corporal y la integridad de la piel."
+      ],
+      "correct": 2,
+      "keyRule": "Patrones Funcionales de Gordon: P2 Nutricional-Metabólico incluye integridad cutánea, lesiones y cicatrización",
+      "justification": "En la taxonomía de los 11 Patrones Funcionales de Marjory Gordon, el Patrón 2 (Nutricional-Metabólico) valora la ingesta de alimentos y líquidos, el estado de la piel, mucosas, uñas, pelo, temperatura corporal y los procesos de cicatrización y lesiones cutáneas.",
+      "distractors": [
+        "A es un patrón enfocado en la tolerancia al estrés.",
+        "B y D mezclan enunciados de las 14 necesidades de Virginia Henderson, no de Marjory Gordon."
+      ],
+      "source": "Tema Guías clínicas.pdf / Simulacro 5.pdf (P31)",
+      "correctiveAction": "Repasar la ubicación de la integridad cutánea y cicatrización en el Patrón 2 de Marjory Gordon."
+    },
+    {
+      "id": 32,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil-Media",
+      "question": "Indique cuál de las siguientes acciones es la más adecuada para prevenir accidentes en niños menores de 5 años:",
+      "options": [
+        "Colocar cojines blandos alrededor de las ventanas en lugar de usar barreras o cierres de seguridad.",
+        "Mantener los medicamentos y productos de limpieza en estanterías bajas para facilitar su acceso en caso de emergencia.",
+        "Utilizar siempre sillas de retención infantil homologadas y adaptadas al peso y la edad del niño al viajar en coche.",
+        "Permitir que los niños manipulen enchufes eléctricos bajo supervisión directa de un adulto."
+      ],
+      "correct": 2,
+      "keyRule": "Prevención de accidentes < 5 años = Sistemas de Retención Infantil (SRI) homologados según peso y talla",
+      "justification": "Los accidentes de tráfico son una de las principales causas de morbimortalidad infantil. El uso sistemático y correcto de Sistemas de Retención Infantil (SRI) homologados y adecuados a la talla/peso es la medida preventiva de mayor impacto en seguridad vial infantil.",
+      "distractors": [
+        "A, B y D son prácticas de altísimo riesgo que favorecen caídas, intoxicaciones graves y electrocuciones."
+      ],
+      "source": "Tema primeros auxilios.pdf / Simulacro 5.pdf (P32)",
+      "correctiveAction": "Identificar las medidas eficaces de prevención de traumatismos e intoxicaciones en la primera infancia."
+    },
+    {
+      "id": 33,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "La permetrina tópica, ivermectina oral, crema azufrada o lindano en crema, son productos farmacológicos empleados para el tratamiento de:",
+      "options": [
+        "Pediculosis.",
+        "Escabiosis.",
+        "Candidiasis.",
+        "Pitiriasis versicolor."
+      ],
+      "correct": 1,
+      "keyRule": "Escabiosis (sarna) = Permetrina 5% tópica o Ivermectina oral (Pediculosis usa Permetrina 1%)",
+      "justification": "El tratamiento de elección de la escabiosis (sarna provocada por Sarcoptes scabiei) es la permetrina al 5% en crema aplicada por todo el cuerpo, o la ivermectina oral. Para la pediculosis capitis se emplea permetrina al 1%.",
+      "distractors": [
+        "A utiliza permetrina al 1% como primera línea.",
+        "C y D precisan antifúngicos (azoles o nistatina)."
+      ],
+      "source": "Tema alteraciones alérgicas infantiles.pdf / Simulacro 5.pdf (P33)",
+      "correctiveAction": "Diferenciar las concentraciones terapéuticas de permetrina: 1% en pediculosis vs 5% en escabiosis."
+    },
+    {
+      "id": 34,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Qué hallazgo radiológico es típico en niños con pubertad precoz?:",
+      "options": [
+        "Retraso en la edad ósea.",
+        "Edad ósea normal con descalcificación en epífisis.",
+        "Avance en la edad ósea.",
+        "Descalcificación en epífisis."
+      ],
+      "correct": 2,
+      "keyRule": "Pubertad Precoz = Avance de la edad ósea (edad ósea > edad cronológica por cierre epifisario acelerado)",
+      "justification": "La exposición precoz a hormonas sexuales (estrógenos/andrógenos) acelera la maduración del cartílago de crecimiento, produciendo un avance significativo de la edad ósea en la radiografía de mano y muñeca izquierda respecto a la edad cronológica.",
+      "distractors": [
+        "A es característico del retraso constitucional del crecimiento o del hipotiroidismo.",
+        "B y D no son signos típicos de evaluación madurativa puberal."
+      ],
+      "source": "Tema endocrino.pdf / Simulacro 5.pdf (P34)",
+      "correctiveAction": "Asociar siempre la pubertad precoz con el avance de la edad ósea en la radiografía de muñeca."
+    },
+    {
+      "id": 35,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil-Media",
+      "question": "Entre los distintos procesos que lleva a cabo una institución sanitaria, el pago de nóminas es un proceso:",
+      "options": [
+        "Estratégico.",
+        "Clave.",
+        "Económico.",
+        "De soporte."
+      ],
+      "correct": 3,
+      "keyRule": "Gestión de Procesos: Pago de nóminas / gestión de personal = Proceso de SOPORTE o Apoyo",
+      "justification": "En la gestión por procesos asistencial, los procesos de soporte o apoyo proporcionan los recursos necesarios (financieros, de personal, mantenimiento o compras) para que los procesos clave (asistenciales) y estratégicos puedan desarrollarse.",
+      "distractors": [
+        "A define los procesos que guían la organización (dirección, planificación).",
+        "B son los procesos asistenciales directos con el paciente (asistencia, curación).",
+        "C no es una categoría formal de la mapa de procesos ISO/EFQM."
+      ],
+      "source": "Gestión y planificación de los servicios sanitarios.pdf / Simulacro 5.pdf (P35)",
+      "correctiveAction": "Clasificar adecuadamente los tipos de procesos: Estratégicos, Clave y de Soporte."
+    },
+    {
+      "id": 36,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media-Alta",
+      "question": "El transporte sanitario secundario ideal para un neonato con problemas graves es el que se realiza \"in útero\". La valoración para el traslado materno se puede realizar con la escala:",
+      "options": [
+        "Phoenix.",
+        "News.",
+        "Malinas.",
+        "Bristol."
+      ],
+      "correct": 2,
+      "keyRule": "Escala de Malinas = Valoración del riesgo de parto inminente en el transporte sanitario maternal",
+      "justification": "La escala de Malinas evalúa 5 parámetros (número de gestaciones, duración del trabajo de parto, frecuencia de contracciones, rotura de bolsa y sensación de empuje) para determinar el riesgo de parto inminente y decidir el traslado urgente o la atención in situ.",
+      "distractors": [
+        "A es la escala de valoración del shock séptico pediátrico (Phoenix Sepsis Score).",
+        "B evalúa el deterioro clínico en adultos (NEWS2).",
+        "D clasifica la consistencia de las heces."
+      ],
+      "source": "Tema primeros auxilios.pdf / Simulacro 5.pdf (P36)",
+      "correctiveAction": "Identificar la escala de Malinas para la valoración de parto inminente antes del traslado."
+    },
+    {
+      "id": 37,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál es la principal razón por la que se administra cafeína a los prematuros con apnea del prematuro?:",
+      "options": [
+        "Estimula la producción de surfactante.",
+        "Aumenta la contractilidad cardíaca.",
+        "Estimula el centro respiratorio bulbar.",
+        "Previene la displasia broncopulmonar."
+      ],
+      "correct": 2,
+      "keyRule": "Citrato de Cafeína = Estimulante directo del centro respiratorio bulbar y quimiorreceptores centrales",
+      "justification": "El citrato de cafeína (metilxantina) actúa estimulando el centro respiratorio bulbar en el sistema nervioso central, aumentando la sensibilidad al dióxido de carbono y mejorando el tono de la musculatura respiratoria.",
+      "distractors": [
+        "A es función de los corticoides antenatales.",
+        "B es un efecto secundario inotrópico no primordial para esta indicación.",
+        "D es un beneficio secundario derivado de reducir la ventilación mecánica, pero no el mecanismo primario."
+      ],
+      "source": "RN DE RIESGO Y BAJO PESO.pdf / Simulacro 5.pdf (P37)",
+      "correctiveAction": "Recordar el mecanismo central del citrato de cafeína: estimulación del centro respiratorio bulbar."
+    },
+    {
+      "id": 38,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media-Alta",
+      "question": "Señale cuál de los siguientes indicadores es de proceso:",
+      "options": [
+        "El manual de procedimientos de una unidad.",
+        "El porcentaje de pacientes de una unidad que desarrolla lesiones por presión durante el ingreso.",
+        "El porcentaje de aplicación del protocolo de prevención y tratamiento de las lesiones por presión.",
+        "El índice de ocupación de una unidad de hospitalización."
+      ],
+      "correct": 2,
+      "keyRule": "Indicadores de Donabedian: Proceso = Mide lo que se HACE (cumplimiento de protocolos/actividades)",
+      "justification": "Según el modelo de Avedis Donabedian, los indicadores de proceso miden las actividades asistenciales realizadas directamente en el paciente (como la tasa de adherencia a un protocolo de prevención de LPP).",
+      "distractors": [
+        "A es un indicador de Estructura (recursos documentales).",
+        "B es un indicador de Resultado (impacto en la salud o secuelas).",
+        "D es un indicador de Estructura/Gestión (uso de camas)."
+      ],
+      "source": "Gestión y planificación de los servicios sanitarios.pdf / Simulacro 5.pdf (P38)",
+      "correctiveAction": "Diferenciar indicadores de Donabedian: Estructura, Proceso y Resultado."
+    },
+    {
+      "id": 39,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "En relación con la dinámica demográfica reciente de Castilla y León, señale la opción correcta:",
+      "options": [
+        "En 2024 Castilla y León registró 12.541 nacimientos y 28.568 defunciones, por lo que presentó un saldo vegetativo negativo de 16.027 personas.",
+        "En 2024 Castilla y León presentó saldo vegetativo positivo, debido al incremento de los nacimientos respecto al año anterior.",
+        "En 2024 el número de divorcios en Castilla y León fue de 3.536.",
+        "En 2024 las defunciones descendieron en Castilla y León un 5,0% respecto a 2023."
+      ],
+      "correct": 0,
+      "keyRule": "Demografía CyL: Saldo vegetativo marcadamente negativo (Defunciones duplican a los nacimientos)",
+      "justification": "Castilla y León presenta un envejecimiento poblacional severo con un saldo vegetativo persistentemente negativo, donde las defunciones (~28.500) superan en más del doble a la cifra de nacimientos anuales (~12.500).",
+      "distractors": [
+        "B es totalmente falso debido al envejecimiento autonómico.",
+        "C y D citan datos estadísticos no correspondientes a la opción exacta."
+      ],
+      "source": "Tema Epidemiología.pdf / Simulacro 5.pdf (P39)",
+      "correctiveAction": "Memorizar el perfil demográfico de Castilla y León: natalidad muy baja y saldo vegetativo negativo."
+    },
+    {
+      "id": 40,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es el inicio de acción típico de los análogos rápidos de insulina?:",
+      "options": [
+        "30-60 minutos.",
+        "10-15 minutos.",
+        "2-3 horas.",
+        "Dos minutos."
+      ],
+      "correct": 1,
+      "keyRule": "Análogos rápidos de insulina (Lispro, Aspart, Glulisine) = Inicio de acción en 10-15 minutos",
+      "justification": "Los análogos ultra-rápidos de insulina (lispro, aspart, glulicina) inician su efecto hipoglucemiante entre los 10 y 15 minutos tras la administración subcutánea, con un pico de acción a la hora y duración de 3-5 horas.",
+      "distractors": [
+        "A es el inicio de acción de la insulina regular o rápida humana (30-60 min).",
+        "C corresponde a insulinas intermedias (NPH).",
+        "D es un tiempo demasiado breve no farmacológico."
+      ],
+      "source": "Tema endocrino.pdf / Simulacro 5.pdf (P40)",
+      "correctiveAction": "Aprender los tiempos de las insulinas: Análogos rápidos (10-15 min) vs Regular (30-60 min)."
+    },
+    {
+      "id": 41,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media-Alta",
+      "question": "Respecto al derecho a la información asistencial, señale la respuesta falsa:",
+      "options": [
+        "La información clínica forma parte de todas las actuaciones asistenciales.",
+        "Aunque el titular del derecho a la información es el paciente, también serán informadas las personas vinculadas a él, por razones familiares o de hecho, en la medida que el paciente lo permita de manera expresa o tácita.",
+        "El derecho a la información sanitaria de los pacientes puede limitarse por la existencia acreditada de un estado de necesidad terapéutica.",
+        "En caso de incapacidad el paciente no será informado. En este caso se debe informar a su representante legal."
+      ],
+      "correct": 3,
+      "keyRule": "Ley 41/2002 Art. 5: El paciente incapacitado TAMBIÉN será informado en función de su grado de comprensión",
+      "justification": "La Ley 41/2002 de Autonomía del Paciente establece explícitamente que en caso de incapacidad, el paciente será informado de un modo adecuado a sus posibilidades de comprensión, cumpliendo con el deber de informar también a su representante legal.",
+      "distractors": [
+        "A, B y C son preceptos literales y válidos recogidos en los artículos 4 y 5 de la Ley 41/2002."
+      ],
+      "source": "Legislación-ley41-2002.pdf / Simulacro 5.pdf (P41)",
+      "correctiveAction": "Recordar que la incapacidad no anula el derecho del paciente a recibir información adaptada a su capacidad."
+    },
+    {
+      "id": 42,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 24,
+      "topicName": "24. Protección del menor / Violencia de género",
+      "difficulty": "Alta",
+      "question": "En relación con la herramienta de evaluación familiar FACES IV, ¿cuál de las siguientes afirmaciones es correcta?:",
+      "options": [
+        "Los perfiles familiares considerados más funcionales son aquellos que presentan altos niveles de cohesión desligada y flexibilidad equilibrada.",
+        "Evalúa seis dimensiones centrales de funcionamiento familiar: cohesión equilibrada, cohesión desligada, cohesión enmeshed, flexibilidad equilibrada, flexibilidad rígida y flexibilidad caótica.",
+        "La herramienta se centra exclusivamente en la dimensión de cohesión familiar.",
+        "Evalúa dos dimensiones centrales de funcionamiento familiar: cohesión y flexibilidad."
+      ],
+      "correct": 1,
+      "keyRule": "FACES IV = Evalúa 6 dimensiones familiares (2 equilibradas y 4 desequilibradas)",
+      "justification": "El cuestionario FACES IV de Olson evalúa la funcionalidad familiar analizando 6 escalas: Cohesión Equilibrada, Cohesión Desligada, Cohesión Enmeshed (Aglutinada), Flexibilidad Equilibrada, Flexibilidad Rígida y Flexibilidad Caótica.",
+      "distractors": [
+        "A es falsa porque la cohesión desligada es una dimensión disfuncional.",
+        "C y D reducen erróneamente el modelo a versiones simplificadas previas (FACES I/II)."
+      ],
+      "source": "Tema 22 - Malos tratos.pdf / Simulacro 5.pdf (P42)",
+      "correctiveAction": "Memorizar las 6 escalas de evaluación del funcionamiento familiar del modelo FACES IV."
+    },
+    {
+      "id": 43,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media-Alta",
+      "question": "En relación con los problemas más comunes al inicio de la lactancia materna y sus medidas de resolución, ¿cuál de las siguientes afirmaciones es correcta?:",
+      "options": [
+        "Cuando existe pezón invertido o plano, puede favorecerse el acople del recién nacido mediante estimulación previa del pezón, uso de pezoneras temporales o extracción manual para protruir la areola.",
+        "En caso de ingurgitación mamaria, la recomendación es limitar las tomas a 2-3 al día para evitar mayor congestión y permitir que la mama descanse.",
+        "Si se presentan grietas en el pezón, la medida más adecuada es suspender la lactancia en ese pecho hasta la cicatrización completa para evitar dolor y riesgo de infección.",
+        "En caso de mastitis aguda, se debe suspender la lactancia en la mama afectada y extraer el exceso de producción con sacaleches estéril hasta que se complete el tratamiento antibiótico."
+      ],
+      "correct": 0,
+      "keyRule": "Pezón plano/invertido = Estimulación previa, técnica de enganche profundo o pezonera temporal (NO destete)",
+      "justification": "Ante pezones planos o invertidos no se debe desaconsejar la lactancia; la estimulación táctil o con sacaleches previo a la toma y, si es preciso, pezoneras de silicona ayudan al enganche. En ingurgitación, grietas y mastitis la indicación es MANTENER la lactancia y mejorar la técnica.",
+      "distractors": [
+        "B empeora gravemente la ingurgitación al estancar la leche.",
+        "C y D contraindican erróneamente el amamantamiento directo, cuando el vaciado frecuente es la clave del tratamiento."
+      ],
+      "source": "Alimentación del recién nacido.pdf / Simulacro 5.pdf (P43)",
+      "correctiveAction": "Recordar que ante ingurgitación, grietas o mastitis la regla de oro es NUNCA suspender la lactancia materna."
+    },
+    {
+      "id": 44,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "Un niño de 4 años (15 kg) con diabetes tipo 1 presenta pérdida de consciencia por hipoglucemia grave. No hay acceso venoso. ¿Cuál es la dosis de Glucagón Hypokit recomendada?:",
+      "options": [
+        "0,25 mg IM/SC.",
+        "0,5 mg IM/SC.",
+        "1 mg IM/SC.",
+        "0,1 mg/kg IM/SC."
+      ],
+      "correct": 1,
+      "keyRule": "Glucagón en hipoglucemia grave: < 25 kg (o < 12 años) = 0,5 mg (medio vial) | ≥ 25 kg = 1 mg (vial entero)",
+      "justification": "En hipoglucemia grave con pérdida de conocimiento fuera del hospital, el tratamiento de elección es Glucagón IM/SC. La dosis en niños de peso < 25 kg (o < 12 años) es de 0,5 mg (medio frasco), mientras que en ≥ 25 kg se administra 1 mg (frasco completo).",
+      "distractors": [
+        "A es una dosis insuficiente.",
+        "C es la dosis para niños mayores o peso ≥ 25 kg.",
+        "D utiliza un cálculo por kg no recomendado en la presentación Hypokit."
+      ],
+      "source": "Tema endocrino.pdf / Simulacro 5.pdf (P44)",
+      "correctiveAction": "Aprender el punto de corte del Glucagón Hypokit: 0,5 mg para < 25 kg y 1 mg para ≥ 25 kg."
+    },
+    {
+      "id": 45,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil-Media",
+      "question": "La presencia de lesiones en nariz y boca que evolucionan desde pápulas a vesículas, y posteriormente a pústulas, acabando en costras gruesas con un color parecido al de la miel, nos harán sospechar de la presencia de:",
+      "options": [
+        "Impétigo.",
+        "Molusco contagioso.",
+        "Erisipela.",
+        "Acné precoz."
+      ],
+      "correct": 0,
+      "keyRule": "Costras melicéricas (color miel) en cara/nariz = Impétigo contagioso (S. aureus / S. pyogenes)",
+      "justification": "Las costras melicéricas (de color amarillento-miel) son la lesión patognomónica del impétigo contagioso no ampolloso, la infección bacteriana cutánea más frecuente en la infancia, causada por Staphylococcus aureus o Streptococcus pyogenes.",
+      "distractors": [
+        "B presenta pápulas umbilicadas no exudativas.",
+        "C es una celulitis cutánea superficial en placa eritematosa bien delimitada.",
+        "D no forma costras melicéricas periorificiales."
+      ],
+      "source": "Tema enfermedades infecciosas / Simulacro 5.pdf (P45)",
+      "correctiveAction": "Asociar siempre las costras melicéricas periorificiales con el impétigo."
+    },
+    {
+      "id": 46,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media-Alta",
+      "question": "¿Qué tipo de incisión se realiza en el paciente pediátrico para la realización de una apendicectomía?:",
+      "options": [
+        "McBurney.",
+        "Rocky-Davis.",
+        "Chevron.",
+        "Rutherford-Morrison."
+      ],
+      "correct": 1,
+      "keyRule": "Apendicectomía abierta pediátrica = Incisión de Rocky-Davis (transversal en FID siguiendo las líneas de Langer)",
+      "justification": "En cirugía pediátrica abierta, la incisión preferida para la apendicectomía es la incisión de Rocky-Davis (incisión transversal sobre la fosa ilíaca derecha), por ofrecer mejor resultado estético al seguir las líneas de tensión cutánea (Langer) y facilitar el acceso en niños.",
+      "distractors": [
+        "A es la incisión oblicua clásica en adultos.",
+        "C se emplea en trasplante hepático o cirugía abdominal superior amplia.",
+        "D se utiliza en accesos retroperitoneales o trasplante renal."
+      ],
+      "source": "QUIRURGICO.pdf / Simulacro 5.pdf (P46)",
+      "correctiveAction": "Diferenciar la incisión de Rocky-Davis (transversal, preferida en pediatría) de la de McBurney (oblicua)."
+    },
+    {
+      "id": 47,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media-Alta",
+      "question": "Señale la respuesta incorrecta sobre la cefalea en la población pediátrica:",
+      "options": [
+        "Conforme aumenta la edad, la migraña se hace más frecuente en el sexo femenino.",
+        "Son de carácter opresivo.",
+        "Cada síntoma de aura tiene una duración de entre 5-60 minutos.",
+        "Si hay debilidad motora reversible puede deberse a causas genéticas."
+      ],
+      "correct": 1,
+      "keyRule": "Migraña en pediatría = Carácter PULSÁTIL (el carácter opresivo es propio de la cefalea tensional)",
+      "justification": "La migraña pediátrica se caracteriza por ser de dolor pulsátil (no opresivo), con frecuencia frontal o bitemporal en niños pequeños, asociada a fotofobia, fonofobia, náuseas o vómitos. El dolor de carácter opresivo «en banda» define a la cefalea tensional.",
+      "distractors": [
+        "A, C y D son características verdaderas de la migraña y la migraña hemipléjica familiar según la clasificación ICHD-3."
+      ],
+      "source": "Tema neuro.pdf / Simulacro 5.pdf (P47)",
+      "correctiveAction": "Distinguir el carácter del dolor: Migraña (Pulsátil) vs Cefalea Tensional (Opresiva)."
+    },
+    {
+      "id": 48,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media-Alta",
+      "question": "¿Para qué se utiliza la escala de Menten en cuidados paliativos pediátricos?:",
+      "options": [
+        "Para valorar la sintomatología dolorosa en niños con cáncer.",
+        "Para predecir el riesgo de desnutrición en el paciente terminal.",
+        "Para monitorizar la aparición de signos de agonía y estimar la cercanía de la muerte.",
+        "Para ajustar las dosis de sedación en la agonía pediátrica."
+      ],
+      "correct": 2,
+      "keyRule": "Escala de Menten = Valoración de signos de agonía en cuidados paliativos pediátricos",
+      "justification": "La escala o criterios de Menten se emplean en cuidados paliativos pediátricos para identificar la fase de agonía y la inminencia del fallecimiento, evaluando cambios en el patrón respiratorio, estertores agonicos, disminución de la perfusión distal y alteración del nivel de conciencia.",
+      "distractors": [
+        "A utiliza escalas como Wong-Baker, FLACC o LLANTO.",
+        "B emplea cribados de desnutrición en paliativos.",
+        "D se realiza mediante escalas de sedación como Ramsey o Richmond (RASS)."
+      ],
+      "source": "Dolor en la infancia.pdf / Simulacro 5.pdf (P48)",
+      "correctiveAction": "Asociar la escala de Menten con la identificación de la fase de agonía en paliativos."
+    },
+    {
+      "id": 49,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil-Media",
+      "question": "Según las estadísticas demográficas más recientes de 2024, señale la provincia de Castilla y León con mayor número de nacimientos:",
+      "options": [
+        "Burgos.",
+        "León.",
+        "Salamanca.",
+        "Valladolid."
+      ],
+      "correct": 3,
+      "keyRule": "Demografía CyL = Valladolid es la provincia con mayor volumen absoluto de nacimientos",
+      "justification": "Según los datos anuales del Instituto Nacional de Estadística (INE) e Instituto de Estadística de Castilla y León, la provincia de Valladolid ostenta el mayor número absoluto de nacimientos de toda la comunidad autónoma, seguida de León y Burgos.",
+      "distractors": [
+        "A, B y C son provincias con menor cifra bruta de natalidad anual."
+      ],
+      "source": "Tema Epidemiología.pdf / Simulacro 5.pdf (P49)",
+      "correctiveAction": "Recordar que Valladolid encabeza la cifra absoluta de nacimientos en Castilla y León."
+    },
+    {
+      "id": 50,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 24,
+      "topicName": "24. Protección del menor / Violencia de género",
+      "difficulty": "Media",
+      "question": "En el abordaje de un caso de bullying escolar detectado en un adolescente, ¿cuál de las siguientes intervenciones enfermeras, enmarcadas en la práctica basada en la evidencia, resulta más adecuada para disminuir el impacto en la salud mental y favorecer factores protectores?:",
+      "options": [
+        "Promover en el entorno escolar programas integrales de prevención del acoso que incluyan formación a docentes, alumnado y familias, junto con apoyo psicoemocional individual al adolescente afectado.",
+        "Recomendar a los padres que limiten el uso de dispositivos electrónicos para reducir el riesgo de ciberacoso.",
+        "Indicar tratamiento farmacológico de primera línea con ansiolíticos para reducir la ansiedad derivada del acoso.",
+        "Remitir al adolescente a servicios de salud mental infantojuvenil, para valoración y tratamiento."
+      ],
+      "correct": 0,
+      "keyRule": "Acoso escolar = Intervención comunitaria integral (colegio, familia, docentes) + apoyo psicoemocional individual",
+      "justification": "Las evidencias científicas demuestran que las intervenciones escolares multinivel o integrales (que abordan la formación de la comunidad educativa, reglas claras de convivencia y apoyo individualizado) son las más eficaces para frenar el acoso escolar y prevenir secuelas psicológicas graves.",
+      "distractors": [
+        "B es una medida parcial insuficiente que culpa a la víctima.",
+        "C contraindica el uso de ansiolíticos como primera línea sin abordaje psicosocial.",
+        "D pospone la intervención enfermera de atención primaria sin actuar en el entorno desencadenante."
+      ],
+      "source": "Tema 22 - Malos tratos.pdf / Simulacro 5.pdf (P50)",
+      "correctiveAction": "Reconocer el abordaje integral escolar y comunitario como la estrategia de elección ante el bullying."
+    },
+    {
+      "id": 51,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Alta",
+      "question": "Señale cuál de las siguientes condiciones CONTRAINDICA el uso de ECMO veno-arterial (VA):",
+      "options": [
+        "Insuficiencia aórtica grave.",
+        "Taquicardia ventricular sostenida.",
+        "Shock cardiogénico refractario.",
+        "Descompensación de insuficiencia cardíaca grave."
+      ],
+      "correct": 0,
+      "keyRule": "ECMO Veno-Arterial: CONTRAINDICADO en Insuficiencia Aórtica grave (dilata VIZ y causa edema pulmonar)",
+      "justification": "En el ECMO veno-arterial (VA), la sangre oxigenada se reinfunde en el sistema arterial retrógradamente aumentando la postcarga del ventrículo izquierdo. Si existe insuficiencia aórtica grave, este flujo retrógrado reentrante masivo en el VIZ provoca su dilatación extrema, estasis sanguínea, trombosis intracavitaria y edema pulmonar agudo secundario.",
+      "distractors": [
+        "B, C y D constituyen indicaciones clásicas de soporte circulatorio extracorpóreo veno-arterial (ECMO VA)."
+      ],
+      "source": "Tema primeros auxilios.pdf (P51) / OPO-SACYL",
+      "correctiveAction": "Recordar contraindicaciones hemodinámicas absolutas de ECMO VA (insuficiencia aórtica grave)."
+    },
+    {
+      "id": 52,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "La dosis recomendada de adrenalina mediante autoinyector en caso de shock anafiláctico en niños de menos de 25 kg de peso es:",
+      "options": [
+        "150 mcg (0,15 mg).",
+        "300 mcg (0,3 mg).",
+        "500 mcg (0,5 mg).",
+        "0,3 mg en bolo IV."
+      ],
+      "correct": 0,
+      "keyRule": "Autoinyector Adrenalina Anafilaxia: < 25 kg = 150 mcg (0,15 mg) | ≥ 25–30 kg = 300 mcg (0,3 mg)",
+      "justification": "En el manejo del shock anafiláctico pediátrico mediante autoinyector intramuscular en la cara anterolateral del muslo, la dosis recomendada para niños de menos de 25 kg es de 150 mcg (0,15 mg). Para niños de ≥ 25–30 kg la dosis es de 300 mcg (0,3 mg).",
+      "distractors": [
+        "B (300 mcg) está indicada en niños con peso superior a 25–30 kg.",
+        "C (500 mcg) es la dosis de adultos.",
+        "D cita una vía intravenosa no recomendada para autoinyección primaria."
+      ],
+      "source": "Tema primeros auxilios.pdf (P52) / Tema alteraciones alérgicas infantiles.pdf",
+      "correctiveAction": "Memorizar puntos de corte ponderales de autoinyectores de adrenalina (150 mcg < 25 kg)."
+    },
+    {
+      "id": 53,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media-Alta",
+      "question": "Señale cuál es el único tipo de shock en el que aparece inicialmente bradicardia, precisando en muchos casos la administración inicial de atropina:",
+      "options": [
+        "Shock vasogénico.",
+        "Shock medular (neurogénico).",
+        "Shock disociativo.",
+        "Shock obstructivo."
+      ],
+      "correct": 1,
+      "keyRule": "Shock Neurogénico / Medular: Denervación simpática (T1–L2) → Bradicardia + Hipotensión + Piel caliente",
+      "justification": "El shock medular o neurogénico (secundario a traumatismo medular por encima de T6) interrumpe las eferencias simpáticas cardiotorácicas (T1–T4), dejando un tono vagal parasimpático sin oposición. A diferencia de todos los demás tipos de shock (que cursan con taquicardia compensatoria), cursa con la tríada de bradicardia, hipotensión y vasoplejía periférica, requiriendo atropina y vasopresores.",
+      "distractors": [
+        "A, C y D cursan inicialmente con taquicardia refleja compensatoria."
+      ],
+      "source": "Tema primeros auxilios.pdf (P53) / OPO-SACYL",
+      "correctiveAction": "Asociar siempre shock medular/neurogénico con la presencia de bradicardia e hipotensión."
+    },
+    {
+      "id": 54,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál es el único tipo de shock en el que el paciente presentará la piel seca y caliente, con alto riesgo de desarrollar hipotermia por la vasodilatación masiva:",
+      "options": [
+        "Shock neurogénico.",
+        "Shock cardiogénico.",
+        "Shock hipovolémico.",
+        "Shock anafiláctico."
+      ],
+      "correct": 0,
+      "keyRule": "Shock Neurogénico: Vasodilatación por pérdida de tono simpático → Piel caliente, seca y poiquilotermia",
+      "justification": "En el shock neurogénico, la pérdida del tono vasomotor simpático causa una venodilatación y arteriolodilatación masiva por debajo del nivel de la lesión. A diferencia del shock cardiogénico u hipovolémico (piel fría, pálida y sudorosa por vasoconstricción periférica), el paciente presenta la piel caliente, rosada y seca, perdiendo calor por radiación y desarrollando hipotermia.",
+      "distractors": [
+        "B y C cursan con piel fría, pálida, sudorosa y relleno capilar lento por vasoconstricción.",
+        "D cursa con exantema, eritrodermia o angioedema exudativo."
+      ],
+      "source": "Tema primeros auxilios.pdf (P54) / OPO-SACYL",
+      "correctiveAction": "Diferenciar piel fría/sudorosa (hipovolémico/cardiogénico) de piel caliente/seca (neurogénico)."
+    },
+    {
+      "id": 55,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media-Alta",
+      "question": "Señale cuál de las siguientes herramientas de valoración clínica se emplea internacionalmente para identificar precozmente la presencia de shock séptico en pediatría:",
+      "options": [
+        "Índice de Katz.",
+        "Cuestionario COOP-WONCA.",
+        "Escala de Phoenix (Phoenix Sepsis Score).",
+        "Fórmula de Parkland."
+      ],
+      "correct": 2,
+      "keyRule": "Identificación de Sepsis / Shock Séptico Pediátrico = Criterios Phoenix (Phoenix Sepsis Score)",
+      "justification": "Los criterios de la escala de Phoenix (Phoenix Sepsis Score, actualizados internacionalmente por la Society of Critical Care Medicine) evalúan la disfunción orgánica (respiratoria, cardiovascular, de coagulación y neurológica) para el diagnóstico precoz de sepsis y shock séptico en la población pediátrica.",
+      "distractors": [
+        "A (Katz) evalúa actividades básicas de la vida diaria en adultos.",
+        "B (COOP-WONCA) mide calidad de vida en Atención Primaria.",
+        "D (Parkland) calcula la reanimación hídrica en quemados."
+      ],
+      "source": "Tema primeros auxilios.pdf (P55) / OPO-SACYL",
+      "correctiveAction": "Asociar la escala Phoenix al diagnóstico de sepsis y shock séptico pediátrico."
+    },
+    {
+      "id": 56,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuáles son los tres parámetros que evalúa la escala quick SOFA (qSOFA) para la detección rápida de riesgo de sepsis:",
+      "options": [
+        "Frecuencia cardíaca, frecuencia respiratoria y tensión arterial media.",
+        "Tensión arterial sistólica (<= 100 mmHg), frecuencia respiratoria (>= 22 rpm) y nivel de conciencia (alteración mental/Glasgow < 15).",
+        "Tensión arterial media, nivel de conciencia y frecuencia cardíaca.",
+        "Frecuencia cardíaca, nivel de conciencia y tiempo de relleno capilar."
+      ],
+      "correct": 1,
+      "keyRule": "qSOFA: TA sistólica <= 100 mmHg + FR >= 22 rpm + Alteración del estado mental (Glasgow < 15)",
+      "justification": "La escala qSOFA (quick SOFA) utiliza 3 criterios clínicos rápidos a pie de cama (1 punto cada uno): 1) Tensión arterial sistólica <= 100 mmHg; 2) Frecuencia respiratoria >= 22 respiraciones/minuto; y 3) Alteración del nivel de conciencia (Glasgow < 15). Una puntuación >= 2 indica elevado riesgo de mala evolución.",
+      "distractors": [
+        "A, C y D introducen la frecuencia cardíaca, el relleno capilar o la TAM, que no forman parte de qSOFA."
+      ],
+      "source": "Tema primeros auxilios.pdf (P56) / OPO-SACYL",
+      "correctiveAction": "Memorizar los 3 ítems exactos de la escala qSOFA (TAS <= 100, FR >= 22, alteración conciencia)."
+    },
+    {
+      "id": 57,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media-Alta",
+      "question": "Señale en cuál de los siguientes tipos de shock la medición de la Presión Venosa Central (PVC) mostrará típicamente valores ELEVADOS:",
+      "options": [
+        "Shock anafiláctico.",
+        "Shock neurogénico.",
+        "Shock medular.",
+        "Shock obstructivo."
+      ],
+      "correct": 3,
+      "keyRule": "PVC elevada = Shock Obstructivo y Cardiogénico | PVC baja = Shock Hipovolémico y Distributivo",
+      "justification": "En el shock obstructivo (tamponamiento cardíaco, neumotórax a tensión, tromboembolismo pulmonar) y en el shock cardiogénico existe un impedimento mecánico al llenado/vaciado del corazón o un fallo de bomba, lo que genera estasis venoso y elevación de la Presión Venosa Central (PVC). En los shocks distributivos (anafiláctico, neurogénico, medular) y en el hipovolémico, la PVC está disminuida.",
+      "distractors": [
+        "A, B y C cursan con venodilatación masiva y disminución del retorno venoso con PVC baja."
+      ],
+      "source": "Tema primeros auxilios.pdf (P57) / OPO-SACYL",
+      "correctiveAction": "Relacionar PVC elevada con shock obstructivo/cardiogénico y PVC baja con hipovolémico/distributivo."
+    },
+    {
+      "id": 58,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media-Alta",
+      "question": "La monitorización de la temperatura central durante la anestesia general en un paciente intervenido quirúrgicamente se puede llevar a cabo de forma fiable a través de sensores en:",
+      "options": [
+        "Sonda vesical de forma aislada.",
+        "Membrana timpánica, nasofaringe, esófago distal y catéter de arteria pulmonar.",
+        "Sonda rectal o axilar exclusiva.",
+        "Sonda bucal y piel del antebrazo."
+      ],
+      "correct": 1,
+      "keyRule": "Sitios de monitorización de Temperatura Central Rápida = Membrana timpánica, nasofaringe, esófago distal y arteria pulmonar",
+      "justification": "Los puntos anatómicos que reflejan con mayor precisión y rapidez la temperatura de la sangre central arterial y del encéfalo son la membrana timpánica, la nasofaringe, el tercio distal del esófago y el catéter de arteria pulmonar. La temperatura rectal o vesical refleja la temperatura central con cierto retraso.",
+      "distractors": [
+        "A, C y D incluyen lugares periféricos o de respuesta térmica más lenta."
+      ],
+      "source": "Tema primeros auxilios.pdf (P58) / Tema quirúrgico.pdf",
+      "correctiveAction": "Diferenciar puntos de temperatura central inmediata (esófago distal, nasofaringe, timpano, PA)."
+    },
+    {
+      "id": 59,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil-Media",
+      "question": "Un termómetro graduado en grados Fahrenheit muestra una lectura de 97 °F. Al realizar la conversión a grados Celsius (°C), ¿en qué situación térmica se encuentra el paciente?",
+      "options": [
+        "Situación de normotermia (36,1 °C).",
+        "Hipotermia moderada (< 35 °C).",
+        "Febrícula (37,5 °C).",
+        "Fiebre alta (> 38,5 °C)."
+      ],
+      "correct": 0,
+      "keyRule": "Conversión Fahrenheit a Celsius: °C = (°F − 32) × 5 / 9 → (97 − 32) × 5 / 9 = 36,1 °C (Normotermia)",
+      "justification": "Aplicando la fórmula de conversión de Fahrenheit a Celsius: °C = (97 − 32) × 5 / 9 = 65 × 5 / 9 = 36,11 °C. Una cifra de 36,1 °C se encuentra dentro del rango de normotermia (36,0 °C − 37,0 °C).",
+      "distractors": [
+        "B, C y D corresponden a interpretaciones numéricas erróneas sin realizar la conversión."
+      ],
+      "source": "Tema primeros auxilios.pdf (P59) / OPO-SACYL",
+      "correctiveAction": "Recordar la fórmula de conversión: °C = (°F − 32) × 5 / 9."
+    },
+    {
+      "id": 60,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Cuando un paciente presenta periodos temporales de fiebre que se alternan con días o semanas de apirexia completa, este patrón febril se denomina:",
+      "options": [
+        "Fiebre ondulante.",
+        "Fiebre remitente.",
+        "Fiebre recurrente.",
+        "Fiebre mantenida o continua."
+      ],
+      "correct": 2,
+      "keyRule": "Patrones febriles: Recurrente (días febriles alternados con días afebriles) | Remitente (varía sin llegar a lo normal)",
+      "justification": "La fiebre recurrente se caracteriza por la alternancia de episodios febriles de varios días con periodos de apirexia (temperatura normal) de días o semanas de duración (típica de malaria, borreliosis o linfomas). La fiebre remitente oscila diariamente más de 1 °C sin llegar a la normalidad, y la continua oscila menos de 1 °C.",
+      "distractors": [
+        "A (ondulante) asciende y desciende paulatinamente en oleadas (ej. Brucelosis).",
+        "B (remitente) no llega a la cifra normal.",
+        "D (continua) se mantiene elevada con oscilaciones mínimas."
+      ],
+      "source": "Tema primeros auxilios.pdf (P60) / Tema Epidemiología.pdf",
+      "correctiveAction": "Diferenciar los patrones de la curva febril (recurrente vs remitente vs ondulante)."
+    },
+    {
+      "id": 61,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media-Alta",
+      "question": "Dentro de las complicaciones asociadas a la exposición a altas temperaturas ambientales se incluyen el estrés por calor, el síncope por calor y el golpe de calor. Señale cuál de las siguientes características NO concurre cuando un paciente sufre un golpe de calor:",
+      "options": [
+        "Daño en el centro de termorregulación hipotalámico.",
+        "Temperatura corporal central superior a 40 °C.",
+        "Alteración severa del nivel de conciencia (estupor, coma o convulsiones).",
+        "Deshidratación isotónica sin afectación neurológica."
+      ],
+      "correct": 3,
+      "keyRule": "Golpe de calor = Triada: Tª > 40 °C + Fallo termorregulador (anhidrosis) + Disfunción del SNC (coma/confusión)",
+      "justification": "El golpe de calor es una emergencia médica caracterizada por la falla del centro termorregulador hipotalámico, hiperpirexia con temperatura central > 40 °C y alteración severa del sistema nervioso central (delirio, convulsiones o coma). La deshidratación isotónica simple sin afectación neurológica corresponde al agotamiento por calor, no al golpe de calor.",
+      "distractors": [
+        "A, B y C son los tres pilares diagnósticos definitorios del golpe de calor."
+      ],
+      "source": "Tema primeros auxilios.pdf (P61) / OPO-SACYL",
+      "correctiveAction": "Diferenciar agotamiento por calor (sin afectación neurológica) de golpe de calor (Tª > 40 °C + afectación SNC)."
+    },
+    {
+      "id": 62,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La medida considerada como el pilar fundamental e insustituible del tratamiento inmediato de un paciente con golpe de calor es:",
+      "options": [
+        "Medidas de enfriamiento corporal rápido inmediato.",
+        "Control e reposición hidroelectrolítica masiva.",
+        "Tratamiento farmacológico de las complicaciones neurológicas con antipiréticos.",
+        "Soporte cardiopulmonar mediante vasopresores."
+      ],
+      "correct": 0,
+      "keyRule": "Tratamiento #1 del Golpe de Calor = Enfriamiento corporal rápido (inmersión en agua fría o evaporación con aire)",
+      "justification": "El pilar fundamental que determina la supervivencia en el golpe de calor es el enfriamiento corporal rápido e inmediato (idealmente inmersión en agua fría o pulverización con agua tibia y ventilación forzada) para reducir la temperatura central por debajo de 39 °C en los primeros 30 minutos. Los antipiréticos habituales (paracetamol/metamizol) son ineficaces porque el centro hipotalámico está lesionado.",
+      "distractors": [
+        "B, C y D son medidas de soporte secundario que no reemplazan el enfriamiento físico urgente."
+      ],
+      "source": "Tema primeros auxilios.pdf (P62) / OPO-SACYL",
+      "correctiveAction": "Priorizar el enfriamiento físico inmediato sobre cualquier fármaco en el golpe de calor."
+    },
+    {
+      "id": 63,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media-Alta",
+      "question": "Señale cuál de los siguientes perfiles de pacientes NO se clasifica dentro del Golpe de Calor Clásico (pasivo) por exposición a altas temperaturas ambientales:",
+      "options": [
+        "Lactante de 5 meses de edad en cuna o vehículo.",
+        "Persona joven que trabaja o realiza ejercicio físico intenso al aire libre durante el día.",
+        "Anciano con pluripatología y medicación diurética o anticolinérgica.",
+        "Paciente con alcoholismo crónico o patología psiquiátrica."
+      ],
+      "correct": 1,
+      "keyRule": "Golpe de calor: Clásico (pasivo en lactantes/ancianos/enfermos) vs Por Esfuerzo (activo en trabajadores/deportistas)",
+      "justification": "Existen dos formas clínicas de golpe de calor: 1) El golpe de calor clásico o pasivo, que afecta a personas vulnerables (ancianos, lactantes, enfermos crónicos) expuestas a olas de calor sin esfuerzo físico; y 2) El golpe de calor por esfuerzo o activo, que ocurre en personas jóvenes que realizan trabajo o ejercicio físico intenso al aire libre.",
+      "distractors": [
+        "A, C y D son los colectivos diana típicos del golpe de calor clásico."
+      ],
+      "source": "Tema primeros auxilios.pdf (P63) / OPO-SACYL",
+      "correctiveAction": "Diferenciar golpe de calor clásico (pasivo, vulnerables) frente a golpe de calor por esfuerzo (jóvenes, trabajo/deporte)."
+    },
+    {
+      "id": 64,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media-Alta",
+      "question": "En la transferencia de un paciente de 17 años atendido por un golpe de calor por esfuerzo, señale cuál de los siguientes hallazgos NO es un signo habitual en la fase aguda inicial del cuadro:",
+      "options": [
+        "Bajo nivel de conciencia (estupor o coma).",
+        "Shock distributivo con hiperemia cutánea.",
+        "Hipoglucemia sintomática de debut.",
+        "Síndrome de Distrés Respiratorio Agudo (SDRA) o coagulopatía."
+      ],
+      "correct": 2,
+      "keyRule": "Golpe de Calor: Cursa con hipoperfusión, SIRS masivo, shock distributivo y SDRA (hipoglucemia NO es inicial)",
+      "justification": "El golpe de calor desencadena una respuesta inflamatoria sistémica masiva (SIRS), provocando disfunción multiorgánica con shock distributivo, afectación del nivel de conciencia, SDRA, rhabdomiólisis y CID. La hipoglucemia no forma parte del cuadro sintomático cardinal inicial (habitualmente cursa con hiperglucemia por respuesta al estrés adrenérgico).",
+      "distractors": [
+        "A, B y D son manifestaciones graves habituales secundarias al fallo multiorgánico hipertérmico."
+      ],
+      "source": "Tema primeros auxilios.pdf (P64) / OPO-SACYL",
+      "correctiveAction": "Reconocer el fracaso multiorgánico e hiperinflamación sistémica en el golpe de calor."
+    },
+    {
+      "id": 65,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La postura corporal indicada para colocar a un paciente estuporoso/comatoso por golpe de calor mientras se aplican medidas de enfriamiento rápido e hidratación es:",
+      "options": [
+        "Decúbito lateral (posición lateral de seguridad) para mantener permeabilidad de vía aérea y prevenir broncoaspiración.",
+        "Decúbito prono estricto con la cabeza sumergida.",
+        "Posición de Antitrendelenburg a 45°.",
+        "Decúbito lateral con flexión forzada de extremidades (posición fetal)."
+      ],
+      "correct": 0,
+      "keyRule": "Paciente inconsciente en enfriamiento por golpe de calor = Posición Lateral de Seguridad (evitar broncoaspiración)",
+      "justification": "En pacientes con afectación del nivel de conciencia por golpe de calor, la colocación en decúbito lateral (Posición Lateral de Seguridad) es fundamental para garantizar la permeabilidad de la vía aérea y evitar la broncoaspiración de vómitos durante las maniobras de enfriamiento e hidratación.",
+      "distractors": [
+        "B, C y D comprometen la ventilación o dificultan las maniobras de soporte respiratorio."
+      ],
+      "source": "Tema primeros auxilios.pdf (P65) / OPO-SACYL",
+      "correctiveAction": "Priorizar la protección de la vía aérea mediante posición lateral en pacientes inconscientes."
+    },
+    {
+      "id": 66,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "En condiciones fisiológicas basales a temperatura ambiente, ¿cuál es el mecanismo físico principal por el que el cuerpo humano pierde la mayor cantidad de calor corporal?",
+      "options": [
+        "Radiación (~ 60 % de la pérdida térmica basal).",
+        "Evaporación.",
+        "Convección.",
+        "Conducción."
+      ],
+      "correct": 0,
+      "keyRule": "Pérdida térmica basal fisiológica principal = Radiación (~ 60 %) | Seguido de Evaporación y Convección",
+      "justification": "En reposo y a temperatura ambiente neutra (~ 21 °C), la radiación (emisión de ondas infrarrojas desde la piel hacia objetos más fríos a distancia) representa aproximadamente el 60 % del total del calor perdido por el organismo. La evaporación representa el 20–25 %, la convección el 12–15 % y la conducción el 3 %.",
+      "distractors": [
+        "B (evaporación) es el mecanismo principal cuando la temperatura ambiental supera la corporal.",
+        "C y D representan porcentajes menores en condiciones basales."
+      ],
+      "source": "Tema primeros auxilios.pdf (P66) / Tema prematuridad y termorregulación",
+      "correctiveAction": "Memorizar porcentajes de pérdida calórica basal (radiación 60 %, evaporación 20 %, convección 15 %, conducción 3 %)."
+    },
+    {
+      "id": 67,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media-Alta",
+      "question": "Señale la manifestación clínica y el rango térmico característicos de la HIPOTERMIA MODERADA por inmersión accidental en agua fría:",
+      "options": [
+        "Temperatura corporal central entre 30 °C y 34 °C (o 28 °C–32 °C), con desaparición de escalofríos, estupor y disminución del gasto cardíaco.",
+        "Temperatura central entre 35 °C y 36.5 °C con temblor violento consciente.",
+        "Temperatura central < 24 °C con rigidez cadavérica aparente.",
+        "Temperatura central de 38 °C con rubor facial."
+      ],
+      "correct": 0,
+      "keyRule": "Hipotermia Moderada (30–34 °C / 28–32 °C): Desaparición de escalofríos + Estupor + Cae Gasto Cardíaco",
+      "justification": "En la hipotermia moderada (temperatura central entre 30 °C y 34 °C o 28 °C–32 °C según la escala utilizada), los mecanismos compensatorios fallan: desaparecen los escalofríos/tiritona (que consumían glucosa), aparece obnubilación/estupor, bradicardia, disminución del gasto cardíaco y riesgo de arritmias.",
+      "distractors": [
+        "B corresponde a la hipotermia leve (conserva escalofríos y conciencia).",
+        "C corresponde a la hipotermia profunda/muy grave.",
+        "D es hipertermia."
+      ],
+      "source": "Tema primeros auxilios.pdf (P67) / OPO-SACYL",
+      "correctiveAction": "Asociar la hipotermia moderada a la pérdida de la tiritona/escalofríos y deterioro de conciencia."
+    },
+    {
+      "id": 68,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La «onda J de Osborn», hallazgo electrocardiográfico característico aunque no patognomónico de los pacientes con hipotermia, se describe como:",
+      "options": [
+        "Una deflexión negativa muescada al final del complejo QRS.",
+        "Una deflexión positiva tras la onda P.",
+        "Una onda P picuda de alto voltaje.",
+        "Una deflexión o joroba positiva en la porción terminal del complejo QRS (en la unión J)."
+      ],
+      "correct": 3,
+      "keyRule": "Onda J de Osborn en Hipotermia = Deflexión o joroba positiva al final del complejo QRS (punto J)",
+      "justification": "La onda J de Osborn es una muesca o deflexión positiva en la unión del complejo QRS con el segmento ST (punto J), cuya amplitud es proporcional al grado de hipotermia corporal. Refleja una repolarización ventricular heterogénea provocada por el frío.",
+      "distractors": [
+        "A, B y C desvirtúan la localización anatómica de la onda J en el ECG."
+      ],
+      "source": "Tema primeros auxilios.pdf (P68) / OPO-SACYL",
+      "correctiveAction": "Identificar la onda J de Osborn como la muesca positiva al final del QRS en hipotermia."
+    },
+    {
+      "id": 69,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "El recalentamiento de un paciente pediátrico que presenta hipotermia leve posquirúrgica mediante la aplicación de una manta térmica de aire caliente forzado se clasifica como una medida de:",
+      "options": [
+        "Calentamiento externo activo.",
+        "Calentamiento externo pasivo.",
+        "Calentamiento interno activo.",
+        "Calentamiento interno pasivo."
+      ],
+      "correct": 0,
+      "keyRule": "Técnicas de Recalentamiento: Manta de aire caliente / lámparas = Externo Activo | Manta de lana = Externo Pasivo",
+      "justification": "El calentamiento externo activo consiste en la aplicación directa de calor externo mediante dispositivos calóricos (mantas de aire caliente forzado, calientasuelos, lámparas de radiación o bolsas de agua caliente). El externo pasivo utiliza mantas convencionales para retener el propio calor del paciente.",
+      "distractors": [
+        "B (externo pasivo) se limita al aislamiento térmico con mantas textiles.",
+        "C y D (interno activo/pasivo) emplean sueros templados IV, lavado peritoneal o gases humidificados calientes."
+      ],
+      "source": "Tema primeros auxilios.pdf (P69) / Tema quirúrgico.pdf",
+      "correctiveAction": "Clasificar las técnicas de recalentamiento (manta de aire forzado = externo activo)."
+    },
+    {
+      "id": 70,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Dentro del tratamiento urgente de las lesiones tisulares producidas por frío en extremidades con congelación, ¿cuál de las siguientes actuaciones está expresamente CONTRAINDICADA?",
+      "options": [
+        "Recalentamiento progresivo en baño de agua.",
+        "Realizar masajes o frotar suavemente la zona congelada para intentar recuperar el riego sanguíneo.",
+        "Sumergir la zona en agua a 37 °C–39 °C (o progresiva desde 10–15 °C hasta 38 °C) sin tocar los recipientes.",
+        "Utilizar antiséptico suave o jabón neutro en el agua de inmersión y mantener elevado el miembro tras el baño."
+      ],
+      "correct": 1,
+      "keyRule": "Tratamiento Congelaciones: CONTRAINDICADO frotar, dar masajes o romper flictenas (aumenta necrosis tisular)",
+      "justification": "En el tratamiento de las congelaciones está strictly prohibido frotar o dar masajes sobre la piel congelada, ya que los microcristales de hielo intracelulares desgarran mecánicamente los tejidos friables agravando la necrosis tisular. El recalentamiento se realiza mediante inmersión pasiva en agua tibia sin fricción.",
+      "distractors": [
+        "A, C y D forman parte del protocolo correcto de inmersión y cura aséptica de congelaciones."
+      ],
+      "source": "Tema primeros auxilios.pdf (P70) / OPO-SACYL",
+      "correctiveAction": "Recordar la prohibición absoluta de frotar o masajear lesiones por congelación."
+    },
+    {
+      "id": 71,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Alta",
+      "question": "En caso de parada cardiorrespiratoria en un paciente con hipotermia severa (< 30 °C), señale la pauta de administración de adrenalina y fármacos de reanimación según las recomendaciones internacionales (ERC / AHA):",
+      "options": [
+        "No se deben administrar fármacos de reanimación (adrenalina) hasta que la temperatura corporal central no supere los 30 °C.",
+        "Administrar atropina a dosis dobles de forma continuada.",
+        "Aumentar la dosis de adrenalina al triple de lo habitual independientemente de la temperatura.",
+        "La adrenalina es plenamente eficaz por debajo de 28 °C pero está contraindicada la desfibrilación."
+      ],
+      "correct": 0,
+      "keyRule": "RCP en Hipotermia Severa (< 30 °C): Retener adrenalina y fármacos hasta Tª >= 30 °C | Entre 30–35 °C: duplicar intervalo (6–10 min)",
+      "justification": "En la parada cardiorrespiratoria con hipotermia severa (< 30 °C), el metabolismo hepático y renal está abrumadoramente reducido. Los fármacos se acumulan sin metabolizarse alcanzando niveles tóxicos al recalentar; por ello las guías ERC indican retener la adrenalina y fármacos de RCP hasta alcanzar una temperatura >= 30 °C. Entre 30 °C y 35 °C se duplica el intervalo de administración a 6–10 minutos.",
+      "distractors": [
+        "B, C y D incumplen las recomendaciones internacionales de resucitación en hipotermia."
+      ],
+      "source": "Tema primeros auxilios.pdf (P71) / OPO-SACYL",
+      "correctiveAction": "Memorizar el umbral de 30 °C para la administración de fármacos en RCP con hipotermia."
+    },
+    {
+      "id": 72,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Un lactante de 12 meses es traído a Urgencias por gastroenteritis de varios días. Presenta piel seca, mucosas algo secas y ojos moderadamente hundidos, pero mantiene el peso y la estabilidad hemodinámica con relleno capilar < 2 segundos. ¿Cómo se clasifica su deshidratación?",
+      "options": [
+        "Deshidratación leve (< 5 %).",
+        "Deshidratación moderada (5–10 %).",
+        "Deshidratación grave (> 10 %) con shock.",
+        "Deshidratación hipernatrémica con colapso."
+      ],
+      "correct": 1,
+      "keyRule": "Grados de Deshidratación en Lactante: Leve (< 5 %) | Moderada (5–10 %: mucosa seca, ojos hundidos, hemodinámica estable) | Grave (> 10 %: shock)",
+      "justification": "La presencia de signos claros de pérdida hídrica (ojos hundidos, piel y mucosas secas, llanto con escasa lágrima) pero sin afectación hemodinámica (pulsos conservados, relleno capilar < 2 s) define la deshidratación moderada (pérdida ponderal del 5–10 % en lactantes). Si existiera inestabilidad hemodinámica sería grave (> 10 %).",
+      "distractors": [
+        "A (leve) presenta exploración casi normal o mínimos signos.",
+        "C (grave) cursa con shock, hipotensión y relleno capilar muy lento.",
+        "D es un diagnóstico osmolar que requiere ionograma."
+      ],
+      "source": "Tema primeros auxilios.pdf (P72) / Valoración del estado nutricional.pdf",
+      "correctiveAction": "Diferenciar deshidratación moderada (signos físicos sin shock) de grave (con shock)."
+    },
+    {
+      "id": 73,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media-Alta",
+      "question": "Calcule el grado de deshidratación de un niño que presenta mal estado general, llanto sin lágrimas, elasticidad cutánea disminuida, relleno capilar de 1,5 segundos, mucosas secas y diuresis conservada, tomando como referencia la Escala de Gorelick:",
+      "options": [
+        "Deshidratación leve (1–2 puntos).",
+        "Deshidratación moderada (3–4 puntos).",
+        "Deshidratación grave (>= 5 puntos).",
+        "Deshidratación muy grave de 10 puntos."
+      ],
+      "correct": 1,
+      "keyRule": "Escala de Gorelick (4 ítems): 1–2 pts = Leve | 3–4 pts = Moderada | >= 5 pts (escala 10) = Grave",
+      "justification": "En la escala de Gorelick (que evalúa 4 o 10 variables clínicas): 1) Llanto sin lágrimas (1 pt); 2) Mucosas secas (1 pt); 3) Mal estado general (1 pt); 4) Relleno capilar normal < 2 s (0 pts). Suma 3 puntos, lo que corresponde a una Deshidratación Moderada (3–4 puntos en la versión ampliada de 10 ítems).",
+      "distractors": [
+        "A corresponde a 1–2 puntos.",
+        "C y D exigen >= 5 puntos con inestabilidad hemodinámica o relleno capilar > 3 s."
+      ],
+      "source": "Tema primeros auxilios.pdf (P73) / Valoración del estado nutricional.pdf",
+      "correctiveAction": "Aplicar los puntos de la Escala de Gorelick para graduar la deshidratación."
+    },
+    {
+      "id": 74,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la cantidad de líquido basal a perfundir en 24 horas en una paciente de 12 años y 50 kg de peso utilizando la fórmula de Holliday-Segar:",
+      "options": [
+        "5.000 ml/día.",
+        "2.500 ml/día.",
+        "2.100 ml/día.",
+        "2.000 ml/día."
+      ],
+      "correct": 2,
+      "keyRule": "Holliday-Segar (50 kg): (10 × 100) + (10 × 50) + (30 × 20) = 1.000 + 500 + 600 = 2.100 ml/día",
+      "justification": "Según la fórmula de Holliday-Segar: primeros 10 kg × 100 ml/kg = 1.000 ml; siguientes 10 kg (11–20 kg) × 50 ml/kg = 500 ml; y resto de peso por encima de 20 kg (30 kg restantes) × 20 ml/kg = 600 ml. Suma total: 1.000 + 500 + 600 = 2.100 ml en 24 horas.",
+      "distractors": [
+        "A, B y D aplican erróneamente multiplicadores lineales sin escalonar por tramos de peso."
+      ],
+      "source": "Tema primeros auxilios.pdf (P74) / Valoración del estado nutricional.pdf",
+      "correctiveAction": "Practicar el cálculo escalonado de Holliday-Segar para pesos superiores a 20 kg."
+    },
+    {
+      "id": 75,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Para valorar y registrar el estado de conciencia en pacientes que han sufrido una intoxicación o urgencia neurológica se utiliza el acrónimo ALEC (o AVDN). Señale con qué parámetro se corresponde la letra «L» en el sistema ALEC:",
+      "options": [
+        "Levedad.",
+        "Lavado del tóxico.",
+        "Letargia (responde a estímulos verbales/somnoliento).",
+        "Limitación funcional."
+      ],
+      "correct": 2,
+      "keyRule": "Escala ALEC de conciencia: A = Alerta | L = Letargia | E = Estupor | C = Coma",
+      "justification": "El sistema ALEC es una escala rápida de valoración del nivel de conciencia en urgencias intoxicantes y pediátricas: A = Alerta (despierto y orientado); L = Letargia (somnoliento, responde al estímulo verbal); E = Estupor (responde únicamente al estímulo doloroso); C = Coma (no responde a ningún estímulo).",
+      "distractors": [
+        "A, B y D son términos ajenos a la graduación neurológica de la escala ALEC."
+      ],
+      "source": "Tema primeros auxilios.pdf (P75) / OPO-SACYL",
+      "correctiveAction": "Memorizar el significado de cada letra del acrónimo ALEC (Alerta, Letargia, Estupor, Coma)."
+    },
+    {
+      "id": 76,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "¿A partir de qué edad se considera, con carácter general según la Ley 41/2002 de Autonomía del Paciente, que el menor tiene capacidad para prestar su consentimiento informado por sí mismo si no se encuentra incapacitado ni el procedimiento entraña un riesgo grave para su vida o salud?:",
+      "options": [
+        "A los 12 años cumplidos.",
+        "A los 14 años cumplidos.",
+        "A los 16 años cumplidos.",
+        "Únicamente al alcanzar la mayoría de edad (18 años)."
+      ],
+      "correct": 2,
+      "keyRule": "Ley 41/2002: Mayoría de edad sanitaria = 16 años cumplidos (menor maduro).",
+      "justification": "Según el artículo 9.3c de la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente, cuando el menor tenga 16 años cumplidos no cabe prestar el consentimiento por representación (salvo en supuestos de grave riesgo para la vida o salud o incapacitación).",
+      "distractors": [
+        "A y B (12 y 14 años) requieren escuchar al menor si tiene suficiente juicio, pero el consentimiento legal formal recae en los tutores hasta los 16 años.",
+        "D invalida la figura del menor maduro regulada a los 16 años en el ordenamiento sanitario español."
+      ],
+      "source": "Legislación-ley41-2002.pdf / Ley 41/2002 (Art. 9)",
+      "correctiveAction": "Fijar los 16 años como el umbral de capacidad legal para el consentimiento informado sanitario."
+    },
+    {
+      "id": 77,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "En la manipulación de medicamentos citostáticos y hazardous drugs en unidades de oncología pediátrica, ¿cuál es la medida fundamental de protección colectiva de primera línea?:",
+      "options": [
+        "El uso individual de doble guante de nitrilo y mascarilla FFP2.",
+        "La preparación en Cabina de Seguridad Biológica (CSB) de Clase II Tipo B o Clase III ubicada en sala limpia con presión negativa.",
+        "La ventilación natural continua de las salas de hospitalización mediante apertura de ventanas.",
+        "El empleo de delantales plásticos no estériles desechables."
+      ],
+      "correct": 1,
+      "keyRule": "PRL Citostáticos: Protección colectiva = Cabina de Seguridad Biológica en sala limpia con presión negativa.",
+      "justification": "La normativa de Prevención de Riesgos Laborales establece que la protección colectiva prima sobre la individual. La preparación de citostáticos debe realizarse en una Cabina de Seguridad Biológica (CSB Clase II B o III) con flujo laminar vertical y extracción al exterior, ubicada en una sala limpia limpia con presión negativa.",
+      "distractors": [
+        "A y D constituyen Equipos de Protección Individual (EPI), que son complementarios pero no sustituyen a la barrera de protección colectiva.",
+        "C aumenta el riesgo de dispersión ambiental no controlada y contaminación del personal y enfermos."
+      ],
+      "source": "Tema prevención de riesgos laborales.pdf / Orden ESS/1451/2013",
+      "correctiveAction": "Diferenciar protección colectiva (CSB, presión negativa) de EPIs individuales en manipulación de fármacos de alto riesgo."
+    },
+    {
+      "id": 78,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "En el desarrollo psicomotor del lactante sano, ¿a qué edad se adquiere de forma sistemática la sedestación independiente (sin apoyo de las manos)?:",
+      "options": [
+        "A los 3 - 4 meses.",
+        "A los 6 - 7 meses.",
+        "A los 9 - 10 meses.",
+        "A los 12 - 14 meses."
+      ],
+      "correct": 1,
+      "keyRule": "Hitos desarrollo: Sedestación independiente = 6-7 meses.",
+      "justification": "La sedestación firme sin apoyo de las manos se alcanza de forma característica entre los 6 y 7 meses de edad. A los 3-4 meses mantiene la cabeza (sostén cefálico); a los 9-10 meses adquiere la bipedestación con apoyo/gateo; y a los 12-14 meses la marcha autónoma.",
+      "distractors": [
+        "A (3-4 meses) corresponde al sostén cefálico completo.",
+        "C (9-10 meses) corresponde al gateo o bipedestación con apoyo.",
+        "D (12-14 meses) corresponde al inicio de la marcha independiente."
+      ],
+      "source": "Tema períodos de evolución.pdf / Escala de Denver",
+      "correctiveAction": "Repasar cronología exacta de hitos motores gruesos en el primer año de vida."
+    },
+    {
+      "id": 79,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál es la pauta recomendada en el Calendario Sistemático de Vacunación de Castilla y León para la vacunación frente al Meningococo B (Bexsero) en lactantes nacidos a partir de 2023?:",
+      "options": [
+        "Pauta de 3 dosis: a los 2, 4 y 12 meses de edad.",
+        "Pauta de 2 dosis: a los 4 y 12 meses de edad.",
+        "Pauta de 4 dosis: a los 2, 4, 6 y 18 meses de edad.",
+        "Una dosis única al cumplir los 12 meses."
+      ],
+      "correct": 0,
+      "keyRule": "Vacunación MenB (CyL): Pauta 2 + 1 = 2 meses, 4 meses y refuerzo a los 12 meses.",
+      "justification": "El Calendario de Vacunación Infantil de Castilla y León incluye la vacuna frente a Meningococo B (Bexsero) financiada con una pauta 2+1: primovacunación a los 2 y 4 meses de edad, seguida de una dosis de refuerzo a los 12 meses.",
+      "distractors": [
+        "B omite la primera dosis de los 2 meses.",
+        "C corresponde a la pauta antigua de 4 dosis empleada en fichas técnicas previas sin estrategia acelerada 2+1.",
+        "D es incorrecta porque la primovacunación precoz en el lactante es imprescindible."
+      ],
+      "source": "Tema Vacunas.pdf / Calendario Vacunal SACYL 2024-2026",
+      "correctiveAction": "Memorizar pauta 2-4-12 meses para la vacuna Bexsero en el calendario sistemático de CyL."
+    },
+    {
+      "id": 80,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 24,
+      "topicName": "24. Protección del menor / Violencia de género",
+      "difficulty": "Media",
+      "question": "Ante la sospecha fundada de maltrato infantil físico o sospecha de abuso sexual en un menor atendido en un servicio de urgencias pediátricas, ¿cuál es la primera actuación prioritaria de enfermería?:",
+      "options": [
+        "Entrevistar inmediatamente a los progenitores a solas para exigirles una confesión de los hechos.",
+        "Garantizar la seguridad inmediata física del menor, prestar la atención sanitaria requerida y cumplimentar el Parte Judicial de Lesiones e informe a los Servicios Sociales.",
+        "Dar el alta al menor encomendando el seguimiento a la enfermera de atención primaria en la siguiente semana.",
+        "Filmar las lesiones del menor con el teléfono móvil personal para asegurar las pruebas."
+      ],
+      "correct": 1,
+      "keyRule": "Maltrato Infantil: Prioridad = Seguridad del menor + Asistencia sanitaria + Parte Judicial / Servicios Sociales.",
+      "justification": "La prioridad absoluta de la enfermera ante la sospecha de maltrato o abuso en urgencias es la protección y seguridad del menor, asegurando la atención clínica adecuada y la notificación obligatoria mediante el Parte de Lesiones al Juzgado de Guardia y la comunicación al sistema de protección de menores / servicios sociales.",
+      "distractors": [
+        "A rompe la neutralidad, puede poner en riesgo al menor y entorpecer la investigación judicial.",
+        "C pone en peligro inminente la integridad física del niño al devolverlo al entorno agresor.",
+        "D vulnera la Ley de Protección de Datos (LOPD) y las garantías de la cadena de custodia probatoria."
+      ],
+      "source": "Tema 22 - Malos tratos.pdf / Protocolo Marco Maltrato Infantil",
+      "correctiveAction": "Asociar siempre la sospecha de maltrato a la protección inmediata del menor y notificación judicial/social."
+    },
+    {
+      "id": 81,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil-Media",
+      "question": "En la metodología de mejora continua de la calidad sanitaria, ¿cuáles son las cuatro etapas consecutivas del Ciclo de Deming (PDCA)?:",
+      "options": [
+        "Planificar (Plan), Hacer (Do), Verificar (Check) y Actuar (Act).",
+        "Programar, Diagnosticar, Controlar y Analizar.",
+        "Prevenir, Desarrollar, Evaluar y Auditar.",
+        "Planificar, Dirigir, Coordinar y Administrar."
+      ],
+      "correct": 0,
+      "keyRule": "Ciclo de Deming: PDCA = Plan (Planificar) -> Do (Hacer) -> Check (Verificar) -> Act (Actuar).",
+      "justification": "El ciclo de mejora continua de Deming o espiral de mejora continua se compone de 4 etapas sistemáticas: Plan (Planificar las acciones o mejoras), Do (Hacer / ejecutar lo planificado), Check (Verificar / evaluar los resultados obtenidos) y Act (Actuar para estandarizar el cambio o corregir desviaciones).",
+      "distractors": [
+        "B, C y D mezclan términos de la administración clásica de Fayol o gestión general sin respetar las siglas PDCA."
+      ],
+      "source": "Gestión y planificación de los servicios sanitarios.pdf / Ciclo de Deming",
+      "correctiveAction": "Memorizar secuencia exacta PDCA: Planificar, Hacer, Verificar, Actuar."
+    },
+    {
+      "id": 82,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil-Media",
+      "question": "En la Gerencia Regional de Salud de Castilla y León (SACYL), ¿cómo se denomina la herramienta informática corporativa empleada como Historia Clínica Electrónica en el ámbito de Atención Especializada / Hospitalaria?:",
+      "options": [
+        "MEDORA.",
+        "JIMENA.",
+        "TURRIANO.",
+        "HP-HIS."
+      ],
+      "correct": 1,
+      "keyRule": "Informática SACYL: Atención Primaria = MEDORA | Atención Hospitalaria = JIMENA.",
+      "justification": "En el Servicio de Salud de Castilla y León (SACYL), la Historia Clínica Electrónica integrada en Atención Especializada/Hospitalaria es JIMENA, mientras que MEDORA es el sistema propio de Atención Primaria.",
+      "distractors": [
+        "A (MEDORA) es la aplicación de la Historia Clínica Electrónica en Atención Primaria de SACYL.",
+        "C (TURRIANO) es la herramienta de la HCE del Servicio de Salud de Castilla-La Mancha (SESCAM).",
+        "D (HP-HIS) es un software antiguo gestor de pacientes previo a la implantación completa de JIMENA."
+      ],
+      "source": "Tema informática.pdf / Sistemas de Información SACYL",
+      "correctiveAction": "Diferenciar claramente las dos aplicaciones clave de SACYL: Medora (Primaria) y Jimena (Hospital)."
+    },
+    {
+      "id": 83,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 6,
+      "topicName": "6. RCP neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "Según las recomendaciones de la ERC 2025 / SENeo, ¿cuál es la relación compresión:ventilación indicada en la Reanimación Cardiopulmonar (RCP) Pediátrica cuando es realizada por dos o más reanimadores entrenados / personal sanitario?:",
+      "options": [
+        "30 compresiones : 2 ventilaciones (30:2).",
+        "15 compresiones : 2 ventilaciones (15:2).",
+        "3 compresiones : 1 ventilación (3:1).",
+        "5 compresiones : 1 ventilación (5:1)."
+      ],
+      "correct": 1,
+      "keyRule": "RCP Pediátrica Sanitaria (2 reanimadores) = 15:2 (En RN inmediatamente tras el nacimiento es 3:1).",
+      "justification": "En RCP pediátrica (lactantes y niños fuera del periodo neonatal inmediato tras el parto), la relación compresión:ventilación para personal de salud o dos reanimadores entrenados es de 15:2. La relación 30:2 se reserva para un único reanimador lego y 3:1 es exclusiva de la reanimación neonatal inmediata en sala de partos.",
+      "distractors": [
+        "A (30:2) se aplica en reanimador único lego o en adultos.",
+        "C (3:1) es la relación específica de la reanimación neonatal inmediata tras el nacimiento.",
+        "D (5:1) es una pauta obsoleta de recomendaciones ERC antiguas."
+      ],
+      "source": "COMPARATIVA ERC 2025 vs ERC_SENeo 2021 vs SENeo 2026.pdf / Algoritmo RCP Pediátrica",
+      "correctiveAction": "Fijar la relación 15:2 para RCP pediátrica por personal sanitario y 3:1 para RCP neonatal."
+    },
+    {
+      "id": 84,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Cuál es la complicación metabólica aguda más grave y frecuente en niños con Diabetes Mellitus Tipo 1 debutante o con mal control glucémico?:",
+      "options": [
+        "Estado Hiperosmolar Hiperglucémico No Cetósico.",
+        "Cetoacidosis Diabética (CAD).",
+        "Hipoglucemia reactiva grave con convulsión.",
+        "Acidosis láctica hiperclorémica."
+      ],
+      "correct": 1,
+      "keyRule": "Debut DM1 Pediátrica = Cetoacidosis Diabética (Glucemia > 200 mg/dl + pH < 7.30 + Cetonuria/Cetonemia).",
+      "justification": "La Cetoacidosis Diabética (CAD) es la urgencia endocrina más frecuente y grave en la infancia. Está causada por el déficit absoluto de insulina que desencadena hiperglucemia (>200 mg/dl), cetosis (cetonemia/cetonuria) y acidosis metabólica (pH < 7,30 o bicarbonato < 15 mEq/l).",
+      "distractors": [
+        "A es típica de la DM2 en pacientes adultos o ancianos con deshidratación extrema.",
+        "C ocurre por exceso de dosis de insulina o ayuno, no por debut/déficit insulinico agudo.",
+        "D no es la complicación metabólica característica del debut diabético pediátrico."
+      ],
+      "source": "Tema endocrino.pdf / Cetoacidosis Diabética Pediátrica",
+      "correctiveAction": "Asociar el debut de DM1 pediátrica a la cetoacidosis diabética y la tríada hiperglucemia + cetosis + acidosis."
+    },
+    {
+      "id": 85,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "¿A qué edad está indicada la realización sistemática del cuestionario M-CHAT (Modified Checklist for Autism in Toddlers) para el cribado precoz de Trastornos del Espectro Autista (TEA) en los exámenes de salud infantil?:",
+      "options": [
+        "A los 6 y 12 meses.",
+        "Entre los 18 y 24 meses.",
+        "A los 4 y 6 años.",
+        "Únicamente al inicio de la escolarización obligatoria (6 años)."
+      ],
+      "correct": 1,
+      "keyRule": "Cribado TEA (M-CHAT) = Aplicación sistemática entre los 18 y 24 meses de edad.",
+      "justification": "El cuestionario M-CHAT / M-CHAT-R/F es la herramienta validada de cribado poblacional del TEA que se aplica sistemáticamente en las revisiones del Programa de Salud Infantil a los 18 y 24 meses de vida para la detección precoz de señales de alerta en la comunicación y respuesta social.",
+      "distractors": [
+        "A es demasiado precoz para valorar ítems sociocomunicativos estandarizados del M-CHAT.",
+        "C y D suponen un diagnóstico tardío que priva al niño de atención temprana en la etapa de mayor plasticidad cerebral."
+      ],
+      "source": "Tema neuro.pdf / Programa Salud Infantil CyL",
+      "correctiveAction": "Memorizar los 18-24 meses como el momento clave para el cribado de autismo con M-CHAT."
+    },
+    {
+      "id": 86,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "¿Qué escala observacional del dolor está expresamente validada para valorar la intensidad del dolor en lactantes y niños pequeños (de 2 meses a 7 años) no verbales o no colaboradores, basándose en la cara, piernas, actividad, llanto y consolabilidad?:",
+      "options": [
+        "Escala FLACC (Face, Legs, Activity, Cry, Consolability).",
+        "Escala Visual Analógica (EVA).",
+        "Escala Numérica Verbal (ENV).",
+        "Escala de Caras de Wong-Baker."
+      ],
+      "correct": 0,
+      "keyRule": "Escala FLACC = Dolor en lactantes/niños de 2 meses a 7 años (observacional: Cara, Piernas, Actividad, Llanto, Consolabilidad).",
+      "justification": "La escala FLACC es una escala observacional conductual validada en lactantes y preescolares (2 meses a 7 años). Puntúa de 0 a 2 cada uno de los 5 parámetros (Cara, Piernas, Actividad, Llanto y Consolabilidad), ofreciendo una puntuación total de 0 a 10.",
+      "distractors": [
+        "B (EVA) y C (ENV) son escalas de autoevaluación que requieren capacidad abstracta y numérica (a partir de los 6-7 años).",
+        "D (Wong-Baker) es de autoevaluación gráfica por caras para niños a partir de los 3-4 años de edad."
+      ],
+      "source": "Dolor en la infancia.pdf / Escalas de valoración del dolor",
+      "correctiveAction": "Asociar FLACC a valoración conductual/observacional del dolor de 2 meses a 7 años."
+    },
+    {
+      "id": 87,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es el objetivo principal de los Cuidados Paliativos Pediátricos según las directrices de la Organización Mundial de la Salud (OMS)?:",
+      "options": [
+        "Acelerar el desenlace fatal para evitar el sufrimiento del niño.",
+        "Conseguir la curación de la enfermedad mediante tratamientos experimentales agresivos.",
+        "Mejorar la calidad de vida del niño y de su familia a través de la prevención y el alivio del sufrimiento físico, psicológico, social y espiritual.",
+        "Sustituir la atención de la familia delegando el cuidado exclusivo en las unidades de cuidados intensivos."
+      ],
+      "correct": 2,
+      "keyRule": "Cuidados Paliativos Pediátricos: Objetivo = Calidad de vida integral del niño y su familia + Alivio del sufrimiento.",
+      "justification": "Los cuidados paliativos pediátricos se centran en la atención integral y activa del cuerpo, la mente y el espíritu del niño con enfermedad amenazante o limitante para la vida, incluyendo el soporte continuo a su familia, con el objetivo primordial de maximizar la calidad de vida.",
+      "distractors": [
+        "A es falso porque los cuidados paliativos ni aceleran ni posponen la muerte, sino que respetan el proceso natural.",
+        "B no es el objetivo de los cuidados paliativos, que se inician independientemente de que existan o no tratamientos curativos.",
+        "D contradice el principio de atención centrada en la familia y preferencia del cuidado domiciliario."
+      ],
+      "source": "Enfermedad crónica.pdf / Cuidados Paliativos Pediátricos",
+      "correctiveAction": "Recordar que el centro de los paliativos pediátricos es la calidad de vida y el alivio integral del sufrimiento de la unidad niño-familia."
+    },
+    {
+      "id": 88,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál es el agente bacteriano causal más frecuente de Neumonía Adquirida en la Comunidad (NAC) típica en niños mayores de 3 semanas y menores de 5 años?:",
+      "options": [
+        "Streptococcus pneumoniae (Neumococo).",
+        "Mycoplasma pneumoniae.",
+        "Staphylococcus aureus.",
+        "Pseudomonas aeruginosa."
+      ],
+      "correct": 0,
+      "keyRule": "Etiología NAC Pediátrica: Streptococcus pneumoniae es la bacteria más frecuente entre los 3 meses y 5 años.",
+      "justification": "Streptococcus pneumoniae (neumococo) es el agente bacteriano dominante de las neumonías adquiridas en la comunidad en todos los grupos de edad pediátrica por encima de las 3 semanas de vida. Mycoplasma pneumoniae cobra relevancia a partir de los 5 años (edad escolar).",
+      "distractors": [
+        "B (Mycoplasma pneumoniae) es la causa bacteriana atípica predominante en escolares (>5 años) y adolescentes.",
+        "C (Staphylococcus aureus) causa neumonías graves/necrotizantes menos frecuentes.",
+        "D (Pseudomonas) es patógeno nosocomial o en pacientes con Fibrosis Quística."
+      ],
+      "source": "Tema problemas respiratorios.pdf / Neumonía Pediátrica",
+      "correctiveAction": "Fijar al Neumococo como la causa bacteriana típica principal de NAC en lactantes y preescolares."
+    },
+    {
+      "id": 89,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "En la valoración de una crisis asmática en lactantes y niños pequeños, ¿qué puntuación en la Escala de Wood-Downes modificada por Ferrés indica una crisis de asma GRAVE?:",
+      "options": [
+        "Puntuación entre 0 y 3 puntos.",
+        "Puntuación entre 4 y 7 puntos.",
+        "Puntuación igual o superior a 8 puntos (8 a 14).",
+        "Puntuación exactamente de 1 punto."
+      ],
+      "correct": 2,
+      "keyRule": "Wood-Downes modificada: Leve (1-3) | Moderada (4-7) | Grave (8-14 puntos).",
+      "justification": "En la escala de Wood-Downes modificada por Ferrés (que evalúa sibilancias, tiraje, frecuencia respiratoria, frecuencia cardíaca, entrada de aire y cianosis): 1 a 3 puntos = Leve; 4 a 7 puntos = Moderada; y 8 a 14 puntos = Grave (requiere tratamiento intensivo y valoración hospitalaria inmediata).",
+      "distractors": [
+        "A (0-3) corresponde a crisis leve o ausencia de compromiso grave.",
+        "B (4-7) define la crisis de gravedad moderada.",
+        "D es una puntuación de crisis leve."
+      ],
+      "source": "Tema problemas respiratorios.pdf / Escala Wood-Downes Ferrés",
+      "correctiveAction": "Memorizar los cortes de la escala Wood-Downes: ≤3 leve, 4-7 moderada, ≥8 grave."
+    },
+    {
+      "id": 90,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es la medida preventiva domiciliaria de mayor impacto demostrado para reducir la incidencia del Síndrome de Muerte Súbita del Lactante (SMSL)?:",
+      "options": [
+        "Colocar al lactante a dormir en posición de decúbito prono (boca abajo).",
+        "Colocar al lactante a dormir siempre en posición de decúbito supino (boca arriba) en un colchón firme.",
+        "Acostar al bebé con ropa abundante de abrigo y edredones de pluma gruesos.",
+        "Mantener la temperatura de la habitación por encima de 26 °C."
+      ],
+      "correct": 1,
+      "keyRule": "Prevención SMSL: Posición decúbito supino (boca arriba) para dormir + Evitar sobrecalentamiento y tabaquismo.",
+      "justification": "La colocación del lactante para dormir en decúbito supino (boca arriba) es la medida preventiva individual más eficaz para reducir el riesgo de SMSL. El decúbito prono y el sobrecalentamiento son los principales factores de riesgo modificables.",
+      "distractors": [
+        "A (decúbito prono) es el factor de riesgo independiente principal que desencadena la muerte súbita.",
+        "C y D aumentan el riesgo de hipertermia/sobrecalentamiento, estrechamente asociado al SMSL."
+      ],
+      "source": "Recién nacido Sano.pdf / Prevención SMSL",
+      "correctiveAction": "Asociar siempre la prevención del SMSL al decúbito supino para el sueño."
+    },
+    {
+      "id": 91,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "En la ictericia neonatal tratada con fototerapia convencional, ¿cuál es el mecanismo principal por el cual la luz azul/blanca transforma la bilirrubina indirecta no conjugada en un compuesto hidrosoluble excretable sin conjugación hepática?:",
+      "options": [
+        "Glucuronización enzimática acelerada.",
+        "Fotoisomerización estructural y fotooxidación (formación de lumirrubina).",
+        "Precipitación de sales biliares duodenales.",
+        "Lisis eritrocitaria directa."
+      ],
+      "correct": 1,
+      "keyRule": "Fototerapia ictericia: Mecanismo = Fotoisomerización (conversión de bilirrubina 4Z,15Z a lumirrubina hidrosoluble).",
+      "justification": "La fototerapia actúa transformando la bilirrubina indirecta liposoluble presente en los capilares cutáneos mediante fotoisomerización estructural en lumirrubina (e isómeros 4Z,15E), un compuesto hidrosoluble que se excreta directamente por el riñón y el hígado sin necesidad de conjugación hepática.",
+      "distractors": [
+        "A la glucuronización es la vía fisiológica hepática lenta mediada por la UDP-glucuroniltransferasa.",
+        "C y D no intervienen en el mecanismo fotoquímico de la fototerapia."
+      ],
+      "source": "RN DE RIESGO Y BAJO PESO.pdf / Fototerapia e Ictericia Neonatal",
+      "correctiveAction": "Recordar que la fototerapia convierte la bilirrubina no conjugada en lumirrubina hidrosoluble por fotoisomerización."
+    },
+    {
+      "id": 92,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál es el tratamiento sustitutivo de elección en el recién nacido prematuro que presenta Síndrome de Dificultad Respiratoria Neonatal (SDR / Enfermedad de Membrana Hialina) por déficit de surfactante?:",
+      "options": [
+        "Administración intravenosa continua de albúmina humana al 20%.",
+        "Administración endotraqueal de Surfactante Exógeno (porcino o bovino).",
+        "Aerosolterapia intermitente con Budesonida cada 8 horas.",
+        "Infusión parenteral de Bicarbonato sódico 1 M."
+      ],
+      "correct": 1,
+      "keyRule": "SDR Prematuro: Tratamiento específico = Surfactante exógeno por vía endotraqueal + Soporte ventilatorio (CPAP).",
+      "justification": "La enfermedad de membrana hialina se debe a la deficiencia cuantitativa y cualitativa de surfactante pulmonar (sintetizado por los neumocitos tipo II). El tratamiento específico consiste en la administración de surfactante exógeno por vía endotraqueal (técnicas InSurE, LISA o MISA).",
+      "distractors": [
+        "A, C y D no reponen la tensión superficial alveolar ni corrigen la causa etiológica del colapso alveolar."
+      ],
+      "source": "RN DE RIESGO Y BAJO PESO.pdf / SDR y Surfactante",
+      "correctiveAction": "Fijar la administración de surfactante exógeno endotraqueal como pilar del SDR neonatal."
+    },
+    {
+      "id": 93,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "En un paciente pediátrico portador de una vía venosa central para Nutrición Parenteral Total (NPT), ¿cuál es la complicación metabólica aguda que debe prevenirse mediante la retirada progresiva y escalonada de la infusión?:",
+      "options": [
+        "Hipoglucemia reactiva grave.",
+        "Hiperglucemia osmolar.",
+        "Síndrome de Lisis Tumoral.",
+        "Hipercalcemia aguda."
+      ],
+      "correct": 0,
+      "keyRule": "Retirada NPT: Desconexión paulatina/escalonada para prevenir la hipoglucemia reactiva por hiperinsulinismo endógeno.",
+      "justification": "Durante la NPT continua, el páncreas secreta niveles elevados de insulina para mantener la normoglucemia ante el aporte glucosado alto. Si la NPT se interrumpe de forma brusca, los niveles circulantes de insulina provocan una rápida captación celular de glucosa, desencadenando una hipoglucemia reactiva severa.",
+      "distractors": [
+        "B (hiperglucemia) ocurre si el aporte inicial es excesivamente rápido, no por la interrupción brusca.",
+        "C y D responden a complicaciones oncológicas o del metabolismo fosfocálcico no ligadas al ritmo de perfusión de NPT."
+      ],
+      "source": "Valoración del estado nutricional.pdf / Complicaciones de la NPT",
+      "correctiveAction": "Asociar la suspensión paulatina de NPT a la prevención de hipoglucemias reactivas."
+    },
+    {
+      "id": 94,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "¿Cuál es la variedad anatómica más frecuente de Atresia de Esófago en el recién nacido (aprox. 85-90% de los casos)?:",
+      "options": [
+        "Atresia esofágica aislada sin fístula (Tipo I).",
+        "Atresia esofágica con fístula traqueoesofágica distal (Tipo III de Vogt / Tipo C de Gross).",
+        "Atresia esofágica con fístula traqueoesofágica proximal (Tipo II).",
+        "Fístula traqueoesofágica en 'H' sin atresia (Tipo E)."
+      ],
+      "correct": 1,
+      "keyRule": "Atresia de Esófago más frecuente = Tipo III / Tipo C (Cabo superior ciego + Fístula distal).",
+      "justification": "La forma anatómica más habitual de atresia de esófago es el Tipo III (Gross C / Vogt IIIb), caracterizada por un cabo esofágico superior ciego y una fístula traqueoesofágica desde el cabo distal a la tráquea.",
+      "distractors": [
+        "A (Tipo I) representa el 5-7% de los casos (atresia pura sin fístula).",
+        "C (Tipo II) y D (Tipo E o en H) son formas infrecuentes de la malformación esofágica."
+      ],
+      "source": "Tema Alteraciones Gastrointestinales. Estenosis hipertrofica de piloto.pdf / Atresia de Esófago",
+      "correctiveAction": "Memorizar que la atresia de esófago tipo III (cabo superior ciego con fístula distal) representa el 85-90% de los casos."
+    },
+    {
+      "id": 95,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "En el manejo agudo de una convulsión febril típica/simple en el lactante que no cede espontáneamente tras 5 minutos de duración en el ámbito extrahospitalario, ¿cuál es la primera medida farmacológica de elección?:",
+      "options": [
+        "Administración de Diazepam vía rectal (0,5 mg/kg) o Midazolam bucal/intranasal (0,2 mg/kg).",
+        "Infusión IV rápida de Fenitoína a dosis de carga de 20 mg/kg.",
+        "Inyección IM inmediata de Fenobarbital 20 mg/kg.",
+        "Administración de Paracetamol oral para bajar la fiebre."
+      ],
+      "correct": 0,
+      "keyRule": "Tratamiento crisis convulsiva >5 min = Diazepam rectal o Midazolam bucal/intranasal (las antitérmicos no paran la crisis).",
+      "justification": "Si una crisis febril dura más de 5 minutos, la primera línea de actuación de rescate es una benzodiazepina de rápida acción y fácil administración fuera de la vía venosa: Diazepam rectal (solución/microenema) o Midazolam bucal/intranasal.",
+      "distractors": [
+        "B y C son fármacos anticonvulsivantes de segunda línea empleados en medio hospitalario bajo monitorización.",
+        "D (antitérmicos) disminuye el confort térmico pero no yugula ni detiene la actividad eléctrica convulsiva desencadenada."
+      ],
+      "source": "Tema neuro.pdf / Convulsión febril",
+      "correctiveAction": "Recordar que el rescate anticonvulsivante de primera línea extrahospitalario es Diazepam rectal o Midazolam bucal/intranasal."
+    },
+    {
+      "id": 96,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál es la prueba de imagen de primera elección para confirmar el diagnóstico de Apendicitis Aguda en el paciente pediátrico, minimizando la radiación ionizante?:",
+      "options": [
+        "Tomografía Computarizada (TAC) abdominal con contraste IV.",
+        "Ecografía abdominal.",
+        "Radiografía simple de abdomen en bipedestación.",
+        "Resonancia Magnética Abdominal con sedación."
+      ],
+      "correct": 1,
+      "keyRule": "Apendicitis Pediátrica: Prueba de imagen de elección = Ecografía abdominal (evita radiación ionizante).",
+      "justification": "La ecografía abdominal es la técnica diagnóstica de imagen de primera elección en niños con sospecha de apendicitis aguda, debido a su elevada sensibilidad y especificidad, accesibilidad y ausencia total de radiación ionizante.",
+      "distractors": [
+        "A (TAC) ofrece gran precisión pero irradia al niño, reservándose únicamente para ecografías dudosas o complejas.",
+        "C (Rx simple) tiene muy baja especificidad (solo muestra signos indirectos como escoliosis o fecalito ocasional).",
+        "D no es una prueba de urgencia accesible ni de primera línea."
+      ],
+      "source": "QUIRURGICO.pdf / Apendicitis Pediátrica",
+      "correctiveAction": "Fijar la ecografía abdominal como la técnica de imagen inicial en la apendicitis pediátrica."
+    },
+    {
+      "id": 97,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "En la estimación rápida de la Extensión de la Superficie Corporal Quemada (SCQ) en niños pequeños o quemaduras dispersas/irregulares, ¿a qué porcentaje equivale la palma de la mano completa del propio niño (incluyendo los dedos)?:",
+      "options": [
+        "1% de la Superficie Corporal Total.",
+        "3% de la Superficie Corporal Total.",
+        "5% de la Superficie Corporal Total.",
+        "9% de la Superficie Corporal Total."
+      ],
+      "correct": 0,
+      "keyRule": "Regla de la palma de la mano: La palma completa del paciente (con dedos) = 1% de su SC Total.",
+      "justification": "La regla de la palma de la mano establece que la superficie que abarca la palma de la mano del propio niño (con los dedos extendidos juntos) representa aproximadamente el 1% de su superficie corporal total, siendo de gran utilidad en quemaduras pequeñas, dispersas o de extensión irregular.",
+      "distractors": [
+        "B, C y D sobreestiman drásticamente la superficie corporal, conduciendo a una reanimación hídrica excesiva perjudicial."
+      ],
+      "source": "Tema primeros auxilios.pdf / Quemaduras Pediátricas",
+      "correctiveAction": "Memorizar que la palma de la mano del propio niño equivale al 1% de su SC Total."
+    },
+    {
+      "id": 98,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "¿Cuál es la tríada clínica característica del Síndrome Nefrótico Infantil de cambios mínimos?:",
+      "options": [
+        "Hematuria macroscópica, hipertensión arterial y oliguria.",
+        "Proteinuria masiva (>40 mg/m²/hora), Hipoalbuminemia (<2,5 g/dl) y Edemas generalizados.",
+        "Leucocituria, fiebre alta y dolor lumbar en puño percusión.",
+        "Glucosuria, aminoaciduria y acidosis tubular."
+      ],
+      "correct": 1,
+      "keyRule": "Síndrome Nefrótico: Tríada = Proteinuria masiva + Hipoalbuminemia + Edemas (a menudo con hiperlipidemia).",
+      "justification": "El Síndrome Nefrótico se caracteriza típicamente por el aumento de la permeabilidad glomerular a las proteínas, desencadenando la tríada: proteinuria masiva (>40 mg/m²/h o cociente pr/cr >2 en orina), hipoalbuminemia (<2,5 g/dl) y edemas generalizados (frecuentemente anasarca y edema palpebral matutino).",
+      "distractors": [
+        "A (hematuria, HTA, oliguria) constituye la tríada clásica del Síndrome Nefrítico (p. ej., Glomerulonefritis postestreptocócica).",
+        "C es el cuadro clínico característico de una Pielonefritis Aguda.",
+        "D corresponde al Síndrome de Fanconi (tubulopatía compleja)."
+      ],
+      "source": "Tema genitourinario.pdf / Síndrome Nefrótico",
+      "correctiveAction": "Diferenciar claramente Síndrome Nefrótico (Proteinuria + Hipoalbuminemia + Edema) de Síndrome Nefrítico (Hematuria + HTA + Oliguria)."
+    },
+    {
+      "id": 99,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "Según el Real Decreto Legislativo 5/2015 por el que se aprueba el Texto Refundido de la Ley del Estatuto Básico del Empleado Público (EBEP), ¿qué porcentaje de reducción de jornada de trabajo retribuida le corresponde al personal estatutario para el cuidado de un menor afectado por cáncer u otra enfermedad grave?:",
+      "options": [
+        "Al menos un 50% de la jornada de trabajo, manteniendo el percibo íntegro de sus retribuciones.",
+        "Exactamente un 10% de la jornada sin derecho a retribución.",
+        "Un 25% con deducción proporcional de haberes.",
+        "Un permiso obligatorio de excedencia sin reserva de plaza."
+      ],
+      "correct": 0,
+      "keyRule": "EBEP Permiso Cuidado Menor Enfermedad Grave = Reducción de jornada de al menos un 50% con retribución íntegra.",
+      "justification": "El artículo 49.e del EBEP establece el permiso por cuidado de hijo menor afectado por cáncer o enfermedad grave, reconociendo el derecho a una reducción de la jornada de trabajo de al menos el 50% percibiendo las retribuciones íntegras durante la hospitalización y tratamiento continuado.",
+      "distractors": [
+        "B, C y D recortan los derechos laborales protegidos específicamente por el Estatuto Básico para la conciliación en enfermedades graves de menores."
+      ],
+      "source": "Legislación - ley7-2007.pdf / EBEP (Art. 49)",
+      "correctiveAction": "Recordar la retribución del 100% en la reducción de jornada de al menos el 50% por menor con cáncer u otra enfermedad grave."
+    },
+    {
+      "id": 100,
+      "simulacro": 5,
+      "simulacroName": "Simulacro 5",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "Según la Ley 8/2010 de Ordenación del Sistema de Salud de Castilla y León, ¿cuál es la delimitación geográfica y administrativa básica del Sistema de Salud de Castilla y León a nivel asistencial primario?:",
+      "options": [
+        "El Área de Salud.",
+        "La Zona Básica de Salud (ZBS).",
+        "El Municipio.",
+        "La Provincia."
+      ],
+      "correct": 1,
+      "keyRule": "Ordenación Sanitaria CyL: ZBS = Demarcación básica de Atención Primaria | Área de Salud = Unidad de gestión y especialidades.",
+      "justification": "Según la Ley 8/2010 de Ordenación del Sistema de Salud de Castilla y León (y la Ley General de Sanidad 14/1986), la Zona Básica de Salud es la demarcación geográfica y poblacional básica sobre la que se organiza la Atención Primaria y donde presta servicio el Equipo de Atención Primaria.",
+      "distractors": [
+        "A (Área de Salud) es la unidad fundamental de gestión y planificación asistencial integradora de Primaria y Especializada.",
+        "C y D son divisiones político-administrativas territoriales generales, no la estructura sanitaria asistencial básica."
+      ],
+      "source": "Test ley ordenación del sistema de salud.pdf / Ley 8/2010 de Sanidad de CyL",
+      "correctiveAction": "Diferenciar la Zona Básica de Salud (marco asistencial básico de Primaria) del Área de Salud (unidad principal de gestión del sistema)."
+    }
+  ]
+}
