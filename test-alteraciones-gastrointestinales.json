@@ -1,0 +1,965 @@
+{
+  "metadata": {
+    "source": "Test Alteraciones gastrointestinales.pdf",
+    "simulacro": 0,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 40
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Al valorar las capas del tubo digestivo. ¿Cuál de las siguientes está formada principalmente por una capa de tejido conectivo?:",
+      "options": [
+        "Mucosa.",
+        "Submucosa.",
+        "Muscular.",
+        "Adventicia."
+      ],
+      "correct": 1,
+      "keyRule": "Submucosa: tejido conectivo + vasos sanguíneos/linfáticos + plexo de Meissner.",
+      "justification": "La submucosa está formada por tejido conectivo laxo que contiene vasos sanguíneos, linfáticos y el plexo submucoso de Meissner, encargado de regular la secreción y el flujo sanguíneo.",
+      "distractors": [
+        "A es incorrecta porque la mucosa consta de epitelio, lámina propia y muscularis mucosae.",
+        "C es incorrecta porque la capa muscular contiene fibras lisas circulares y longitudinales con el plexo de Auerbach.",
+        "D es incorrecta porque la adventicia o serosa es la capa externa de revestimiento."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P1)",
+      "correctiveAction": "Repasar las cuatro capas histológicas del tubo digestivo y la localización de los plexos de Meissner y Auerbach."
+    },
+    {
+      "id": 2,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Indique la opción correcta sobre el test de Bristol:",
+      "options": [
+        "El tipo 1 corresponde con diarrea leve.",
+        "El tipo 2 corresponde con estreñimiento severo.",
+        "El tipo 5 corresponde con evacuación normal.",
+        "El tipo 6 corresponde con diarrea moderada."
+      ],
+      "correct": 3,
+      "keyRule": "Bristol: 1-2 estreñimiento (1 severo), 3-4 normal, 5-7 diarrea/blandas (6 diarrea moderada, 7 severa).",
+      "justification": "En la escala de Bristol, el tipo 6 (fragmentos blandos o esponjosos con bordes irregulares y consistencia pastosa) se corresponde con diarrea moderada/leve-moderada según la clasificación del temario.",
+      "distractors": [
+        "A es incorrecta porque el tipo 1 (bolas duras separadas) corresponde a estreñimiento severo.",
+        "B es incorrecta porque el tipo 2 corresponde a estreñimiento leve/moderado (el severo es el tipo 1).",
+        "C es incorrecta porque la evacuación normal corresponde a los tipos 3 y 4."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P2)",
+      "correctiveAction": "Memorizar los 7 tipos de la escala de heces de Bristol y su correspondencia clínica."
+    },
+    {
+      "id": 3,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Sobre la caries en pediatría, señale la opción correcta:",
+      "options": [
+        "Un factor de riesgo es tener niveles elevados en Streptococcus.",
+        "La pasta dentífrica fluorada será de 1.000 ppm de flúor, cantidad equivalente a un guisante, en niños entre 0 y 3 años.",
+        "La pasta dentífrica fluorada será de 1.800 ppm a partir de los 6 años.",
+        "Un factor de riesgo es tener un flujo salival aumentado."
+      ],
+      "correct": 0,
+      "keyRule": "Caries: riesgo por Streptococcus mutans y flujo salival disminuido; 0-3 años = 1.000 ppm (grano arroz).",
+      "justification": "La colonización precoz y niveles elevados de bacterias cariogénicas como Streptococcus mutans constituyen un factor de riesgo principal para la caries dental infantil.",
+      "distractors": [
+        "B es incorrecta porque entre 0 y 3 años con pasta de 1.000 ppm la cantidad equivale a un grano de arroz (el tamaño guisante es de 3 a 6 años).",
+        "C es incorrecta porque a partir de los 6 años se recomienda pasta de 1.450 ppm de flúor.",
+        "D es incorrecta porque el factor de riesgo es la disminución del flujo salival, no su aumento."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P3)",
+      "correctiveAction": "Repasar las concentraciones y cantidades de pasta fluorada por tramos de edad y los factores de riesgo de caries."
+    },
+    {
+      "id": 4,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Dentro de las herramientas a usar en la disfagia, encontramos el cuestionario para la Iniciativa para la Estandarización de la Dieta de la Disfagia (IDDSI), cuyos niveles de alimentos sólidos corresponde con:",
+      "options": [
+        "Nivel 3: puré.",
+        "Nivel 4: licuado/moderadamente espeso.",
+        "Nivel 2: picado fino y húmedo.",
+        "Nivel 6: suave y troceado."
+      ],
+      "correct": 3,
+      "keyRule": "IDDSI sólidos: 3 licuado, 4 puré, 5 picado fino y húmedo, 6 suave y troceado, 7 fácil masticación/normal.",
+      "justification": "En el marco IDDSI (niveles 0 a 7), el nivel 6 corresponde específicamente a alimentos sólidos de textura suave y troceados en bocados pequeños.",
+      "distractors": [
+        "A y B son incorrectas porque están invertidas: el nivel 3 es licuado/moderadamente espeso y el nivel 4 es puré/extremadamente espeso.",
+        "C es incorrecta porque el nivel 2 es líquido poco espeso (néctar), mientras que picado fino y húmedo es el nivel 5."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P4)",
+      "correctiveAction": "Repasar la escala completa de texturas IDDSI (niveles 0-4 bebidas y 3-7 alimentos)."
+    },
+    {
+      "id": 5,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "El cuestionario que consta de 10 ítems, utilizado en la disfagia, y en el que con una puntuación igual o superior a 3 se considera indicativa de la presencia de disfagia, se conoce como:",
+      "options": [
+        "Cuestionario Pediatric EAT-10.",
+        "Iniciativa para la Estandarización de la Dieta de la Disfagia (IDDSI).",
+        "Índice de Disfagia de Sydney.",
+        "Método de Exploración Clínica Volumen-Viscosidad (MECV-V)."
+      ],
+      "correct": 0,
+      "keyRule": "Pediatric EAT-10: 10 ítems (0-40 pt), punto de corte ≥ 3 indica disfagia.",
+      "justification": "El Pediatric EAT-10 (Eating Assessment Tool-10) es un cuestionario validado de 10 preguntas puntuadas de 0 a 4 en el que una puntuación total ≥ 3 sugiere disfagia.",
+      "distractors": [
+        "B es incorrecta porque IDDSI clasifica texturas de alimentos y bebidas.",
+        "C es incorrecta porque el Índice de Disfagia de Sydney tiene otra estructura.",
+        "D es incorrecta porque el MECV-V es una prueba clínica de exploración con bolos de distintas viscosidades y volúmenes."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P5)",
+      "correctiveAction": "Distinguir las herramientas de cribado (Pediatric EAT-10 ≥ 3) de las de exploración (MECV-V) y dietéticas (IDDSI)."
+    },
+    {
+      "id": 6,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Respecto al Método de Exploración Clínica Volumen-Viscosidad (MECV-V), para la evaluación clínica de la disfagia orofaríngea, es correcto afirmar que:",
+      "options": [
+        "Se administran tres volúmenes diferentes y dos viscosidades distintas.",
+        "Se administran tres volúmenes diferentes y tres viscosidades distintas.",
+        "Se administran cuatro volúmenes diferentes y tres viscosidades distintas.",
+        "Se administran dos volúmenes y dos viscosidades distintas."
+      ],
+      "correct": 1,
+      "keyRule": "MECV-V: 3 volúmenes (5, 10, 20 ml) × 3 viscosidades (néctar, líquido, pudin).",
+      "justification": "El MECV-V evalúa la eficacia y seguridad de la deglución mediante la administración secuencial de bolos con tres volúmenes crecientes (5, 10 y 20 ml) y tres viscosidades (néctar, líquido y pudin).",
+      "distractors": [
+        "A, C y D son incorrectas porque alteran el número estándar de volúmenes (3) o viscosidades (3) del protocolo MECV-V."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P6)",
+      "correctiveAction": "Recordar la matriz 3x3 del MECV-V: 3 volúmenes (5, 10, 20 ml) y 3 viscosidades (néctar, líquido, pudin)."
+    },
+    {
+      "id": 7,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Con respecto a la atresia de esófago, indique la opción correcta:",
+      "options": [
+        "Es común en bebés postérmino.",
+        "Se clasifica en seis tipos.",
+        "Un hallazgo de sospecha es el polihidramnios.",
+        "El tipo más frecuente es el tipo I."
+      ],
+      "correct": 2,
+      "keyRule": "Atresia de esófago: polihidramnios prenatal, 5 tipos, tipo III más frecuente.",
+      "justification": "La incapacidad del feto para deglutir líquido amniótico en la atresia de esófago produce polihidramnios materno, siendo un signo prenatal clave de sospecha.",
+      "distractors": [
+        "A es incorrecta porque es más frecuente en recién nacidos pretérmino y de bajo peso.",
+        "B es incorrecta porque la clasificación clásica de Ladd/Gross comprende 5 tipos (I a V).",
+        "D es incorrecta porque el tipo más frecuente (> 85 %) es el tipo III (atresia proximal con fístula traqueoesofágica distal)."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P7)",
+      "correctiveAction": "Repasar los 5 tipos de atresia de esófago y su clínica de sospecha prenatal y posnatal."
+    },
+    {
+      "id": 8,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "Indique la opción incorrecta sobre la estenosis hipertrófica del píloro:",
+      "options": [
+        "Se debe al engrosamiento de la musculatura lisa del antro gástrico.",
+        "Provoca vómitos biliosos en escopetazo.",
+        "Se identifica la \"oliva pilórica\".",
+        "El estudio de elección es la ecografía abdominal."
+      ],
+      "correct": 1,
+      "keyRule": "EHP: vómitos NO biliosos en escopetazo + oliva pilórica + alcalosis metabólica hipoclorémica.",
+      "justification": "La obstrucción pilórica es proximal a la desembocadura de la ampolla de Vater en el duodeno, por lo que los vómitos en escopetazo son característicamente NO biliosos (contenido lácteo).",
+      "distractors": [
+        "A, C y D son afirmaciones verdaderas sobre la fisiopatología, exploración física y diagnóstico de elección de la estenosis hipertrófica del píloro."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P8)",
+      "correctiveAction": "Recordar que en la estenosis hipertrófica del píloro los vómitos nunca son biliosos."
+    },
+    {
+      "id": 9,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "Los criterios de Wessel pertenecen a una de las siguientes entidades:",
+      "options": [
+        "Cólico del lactante.",
+        "Enfermedad de Hirschprung.",
+        "Enfermedad celíaca.",
+        "Atresia de esófago."
+      ],
+      "correct": 0,
+      "keyRule": "Criterios de Wessel (regla del 3): > 3 h/día, ≥ 3 días/semana, > 3 semanas.",
+      "justification": "Los criterios de Wessel definen clásicamente el cólico del lactante mediante la regla del 3: llanto inconsolable de > 3 horas al día, al menos 3 días a la semana, durante más de 3 semanas en un lactante sano.",
+      "distractors": [
+        "B, C y D son incorrectas porque ninguna de estas patologías utiliza los criterios de Wessel para su definición."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P9)",
+      "correctiveAction": "Asociar criterios de Wessel al cólico del lactante y criterios de Roma IV al estreñimiento/SII."
+    },
+    {
+      "id": 10,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Señale la opción incorrecta respecto al estreñimiento en pediatría:",
+      "options": [
+        "Debe hacerse un diagnóstico diferencial con la disquecia del lactante.",
+        "En la actualidad el diagnóstico clínico se basa en los criterios de Roma, con diferentes requisitos según la edad del niño, siendo el punto de corte los 5 años de edad.",
+        "El estreñimiento secundario puede relacionarse con la enfermedad de Hirschprung.",
+        "Una herramienta útil para valorar las características de las heces es el test de Bristol, que las clasifica en siete tipos según su forma y consistencia."
+      ],
+      "correct": 1,
+      "keyRule": "Criterios de Roma IV en estreñimiento funcional: punto de corte 4 años (< 4 años vs ≥ 4 años).",
+      "justification": "Los criterios de Roma IV para el diagnóstico clínico del estreñimiento funcional en pediatría dividen a los pacientes según el punto de corte de los 4 años de edad, no de los 5 años.",
+      "distractors": [
+        "A, C y D son afirmaciones correctas sobre el diagnóstico diferencial, etiología secundaria y valoración de las heces en el estreñimiento pediátrico."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P10)",
+      "correctiveAction": "Memorizar el punto de corte de 4 años en los criterios diagnósticos de Roma IV."
+    },
+    {
+      "id": 11,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes características no se asocia con una úlcera gástrica?:",
+      "options": [
+        "Cursa con un dolor epigástrico, que empeora después de las comidas.",
+        "Tiene menor riesgo de malignización.",
+        "Es menos frecuente que la úlcera duodenal.",
+        "El dolor tiende a aparecer 20-30 minutos tras la ingesta."
+      ],
+      "correct": 1,
+      "keyRule": "Úlcera gástrica: dolor 20-30 min tras ingesta (no cede), menor frecuencia pero MAYOR riesgo de malignización.",
+      "justification": "La úlcera gástrica presenta un mayor riesgo de malignización que la úlcera duodenal, motivo por el cual suele requerir biopsia y seguimiento endoscópico.",
+      "distractors": [
+        "A, C y D son características reales de la úlcera gástrica frente a la duodenal (que es más frecuente, duele a los 90-180 min y alivia con la ingesta)."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P11)",
+      "correctiveAction": "Repasar la tabla diferencial entre úlcera gástrica y úlcera duodenal."
+    },
+    {
+      "id": 12,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Con respecto a la enfermedad inflamatoria intestinal, ¿cuál de las siguientes opciones es la que se considera como correcta?:",
+      "options": [
+        "Como manifestaciones extraintestinales, puede aparecer una artritis periférica.",
+        "La enfermedad de Crohn puede afectar desde la boca hasta el ano, limitado a las capas mucosa y submucosa.",
+        "En la enfermedad de Crohn es muy frecuente un dolor abdominal en la fosa ilíaca izquierda.",
+        "En la enfermedad de Crohn el dolor cede con la deposición."
+      ],
+      "correct": 0,
+      "keyRule": "EII: manifestaciones extraintestinales (artritis periférica, eritema nodoso, uveítis). Crohn = transmural, FID, no cede al defecar.",
+      "justification": "Tanto la enfermedad de Crohn como la colitis ulcerosa pueden cursar con manifestaciones extraintestinales como artritis periférica, espondilitis, eritema nodoso o pioderma gangrenoso.",
+      "distractors": [
+        "B es incorrecta porque la afectación en Crohn es transmural (todas las capas), no limitada a mucosa y submucosa (propia de la colitis ulcerosa).",
+        "C es incorrecta porque el dolor en Crohn se localiza típicamente en fosa ilíaca derecha (íleon terminal).",
+        "D es incorrecta porque el dolor que cede con la deposición es característico de la colitis ulcerosa, no del Crohn."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P12)",
+      "correctiveAction": "Repasar el cuadro comparativo entre Enfermedad de Crohn y Colitis Ulcerosa."
+    },
+    {
+      "id": 13,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Alguna de las características que no se asocia con la enfermedad celíaca sería:",
+      "options": [
+        "En cuanto a la fisiopatología, destaca un infiltrado linfocítico.",
+        "Se produce por un fenómeno de maldigestión.",
+        "Afecta en torno al 1 % de la población mundial.",
+        "Se relaciona con el uso de antibióticos en el primer año de vida."
+      ],
+      "correct": 1,
+      "keyRule": "Celiaquía = síndrome de MALABSORCIÓN (lesión mucosa/vellositaria), NO maldigestión.",
+      "justification": "La enfermedad celíaca es un síndrome de malabsorción por lesión autoinmune de la mucosa del intestino delgado (atrofia vellositaria e infiltrado linfocítico), mientras que la maldigestión se debe a déficit enzimático con mucosa sana.",
+      "distractors": [
+        "A, C y D corresponden a características o factores asociados descritos en la enfermedad celíaca."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P13)",
+      "correctiveAction": "Diferenciar claramente síndrome de malabsorción (celiaquía) frente a síndrome de maldigestión (insuficiencia pancreática)."
+    },
+    {
+      "id": 14,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes es una característica correcta sobre el factor intrínseco gástrico:",
+      "options": [
+        "Es necesario para la absorción de vitamina B12 a nivel yeyunal.",
+        "También se le conoce con el término de factor de Castle.",
+        "El déficit está relacionado con una trombopenia.",
+        "El déficit puede causar anemia megaloblástica (con hematíes más pequeños de lo normal)."
+      ],
+      "correct": 1,
+      "keyRule": "Factor intrínseco (factor de Castle): células parietales, absorbe B12 en íleon; déficit = anemia megaloblástica (macrocítica).",
+      "justification": "El factor intrínseco gástrico, producido por las células parietales u oxínticas del cuerpo y fundus gástrico, recibe también el nombre de factor de Castle.",
+      "distractors": [
+        "A es incorrecta porque la vitamina B12 unida al factor intrínseco se absorbe en el íleon terminal, no en el yeyuno.",
+        "C es incorrecta porque su déficit produce anemia perniciosa/megaloblástica.",
+        "D es incorrecta porque la anemia megaloblástica cursa con hematíes más grandes de lo normal (macrocitosis), no más pequeños."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P14)",
+      "correctiveAction": "Repasar las secreciones de las glándulas gástricas y el lugar de absorción de la vitamina B12."
+    },
+    {
+      "id": 15,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "En relación con el Síndrome del Intestino irritable (SII), señale cuál de las siguientes afirmaciones es CORRECTA:",
+      "options": [
+        "Se diagnostica cuando las manifestaciones clínicas no se relacionan con otra causa orgánica.",
+        "Incluye dolor abdominal no recurrente.",
+        "Puede producir diarrea, pero no estreñimiento.",
+        "Puede cursar con dolor abdominal crónico que no mejora tras la defecación."
+      ],
+      "correct": 0,
+      "keyRule": "SII: trastorno funcional sin causa orgánica, dolor abdominal recurrente que mejora tras la defecación.",
+      "justification": "El Síndrome del Intestino Irritable es un trastorno funcional gastrointestinal que se diagnostica tras descartar patología orgánica, cumpliendo criterios de Roma IV.",
+      "distractors": [
+        "B es incorrecta porque el dolor abdominal es recurrente (al menos 1 vez/semana los últimos 2 meses en 4-18 años).",
+        "C es incorrecta porque existen subtipos con diarrea (SII-D), estreñimiento (SII-E) y mixto (SII-M).",
+        "D es incorrecta porque uno de los criterios típicos es precisamente que el dolor mejora con la defecación."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P15)",
+      "correctiveAction": "Repasar los criterios diagnósticos de Roma IV para el Síndrome del Intestino Irritable."
+    },
+    {
+      "id": 16,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes características NO corresponde a una de las principales causas de hepatitis:",
+      "options": [
+        "Medicamentos.",
+        "Galactosemia.",
+        "Virus hepatotropos como el virus de Epstein-Barr (VEB).",
+        "Autoinmunidad."
+      ],
+      "correct": 2,
+      "keyRule": "Virus hepatotropos primarios = VHA, VHB, VHC, VHD, VHE; el VEB no es un virus hepatotropo primario.",
+      "justification": "Los virus hepatotropos primarios son los de la hepatitis A, B, C, D y E. El virus de Epstein-Barr (VEB) o el citomegalovirus pueden causar afectación hepática secundaria, pero no se clasifican como virus hepatotropos.",
+      "distractors": [
+        "A, B y D son causas reconocidas de hepatitis en pediatría (tóxica/medicamentosa, metabólica como galactosemia y autoinmune)."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P16)",
+      "correctiveAction": "Diferenciar los virus hepatotropos primarios (A-E) de otros virus sistémicos con afectación hepática."
+    },
+    {
+      "id": 17,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes es una recomendación en caso de ileostomía?:",
+      "options": [
+        "Utilizará preferentemente dispositivos de bolsa cerradas.",
+        "Asegurar una ingesta hídrica.",
+        "Vaciar la bolsa cuando esté llena.",
+        "El uso de bolsas cerradas tiene la ventaja que disminuyen las lesiones periostomales."
+      ],
+      "correct": 1,
+      "keyRule": "Ileostomía: heces líquidas/irritantes → bolsas abiertas, vaciar al 1/3-1/2, asegurar hidratación.",
+      "justification": "La ileostomía produce un débito continuo, líquido y abundante rico en electrolitos y enzimas, por lo que es fundamental asegurar una adecuada ingesta hídrica para prevenir la deshidratación.",
+      "distractors": [
+        "A y D son incorrectas porque en ileostomías se utilizan bolsas abiertas (drenables) para evitar cambios constantes que lesionarían la piel periostomal.",
+        "C es incorrecta porque la bolsa debe vaciarse cuando alcanza entre 1/3 y 1/2 de su capacidad, nunca esperar a que esté completamente llena."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P17)",
+      "correctiveAction": "Repasar los cuidados de enfermería y tipo de dispositivo indicado según el nivel de la ostomía."
+    },
+    {
+      "id": 18,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Difícil",
+      "question": "Indique cuál de las siguientes es una complicación tardía frecuente en una ostomía de eliminación:",
+      "options": [
+        "Hernia paraestomal.",
+        "Dermatitis.",
+        "Hemorragia.",
+        "Dehiscencia."
+      ],
+      "correct": 1,
+      "keyRule": "Complicación tardía más frecuente de las ostomías (plantilla): dermatitis periostomal.",
+      "justification": "La dermatitis periostomal por irritación del efluente o fugas del dispositivo constituye la complicación tardía más frecuente en las ostomías de eliminación.",
+      "distractors": [
+        "C y D son incorrectas porque la hemorragia y la dehiscencia son complicaciones precoces del posoperatorio inmediato.",
+        "A es incorrecta en esta pregunta según la plantilla porque, aunque la hernia paraestomal es tardía, es menos frecuente que la dermatitis."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P18)",
+      "correctiveAction": "Clasificar las complicaciones de los estomas en precoces (hemorragia, edema, necrosis, dehiscencia, infección) y tardías (dermatitis, estenosis, prolapso, retracción, hernia)."
+    },
+    {
+      "id": 19,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "El tipo de diarrea que se caracteriza por sustancias no absorbidas en el intestino y que cede con el ayuno, se le conoce con el término de:",
+      "options": [
+        "Diarrea secretora.",
+        "Diarrea osmótica.",
+        "Diarrea exudativa.",
+        "Diarrea por alteración de la motilidad."
+      ],
+      "correct": 1,
+      "keyRule": "Diarrea osmótica: solutos no absorbidos atraen agua a la luz; CEDE con el ayuno.",
+      "justification": "La diarrea osmótica se produce por la presencia de solutos no absorbidos en la luz intestinal que atraen agua por ósmosis, caracterizándose por ceder al suspender la ingesta (ayuno).",
+      "distractors": [
+        "A es incorrecta porque la diarrea secretora se debe a hipersecreción activa de agua/electrolitos y NO cede con el ayuno.",
+        "C es incorrecta porque la diarrea exudativa o inflamatoria cursa con moco, sangre o pus por lesión mucosa.",
+        "D es incorrecta porque la alteración de la motilidad modifica el tiempo de tránsito intestinal."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P19)",
+      "correctiveAction": "Recordar la prueba del ayuno: la diarrea osmótica cede con el ayuno y la secretora persiste."
+    },
+    {
+      "id": 20,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Una de las siguientes características corresponde con la colostomía de tipo transversa:",
+      "options": [
+        "Produce heces formadas.",
+        "Se utilizarán bolsas abiertas.",
+        "Produce heces semiformadas.",
+        "Son las colostomías más frecuentes."
+      ],
+      "correct": 2,
+      "keyRule": "Colostomía ascendente: líquidas; transversa: semiformadas/pastosas; descendente/sigmoidea: formadas (más frecuente).",
+      "justification": "En el colon transverso ya se ha reabsorbido parte del agua, por lo que una colostomía a este nivel produce heces de consistencia semiformada o pastosa.",
+      "distractors": [
+        "A y D son incorrectas porque corresponden a la colostomía descendente o sigmoidea (heces formadas y la más frecuente).",
+        "B es incorrecta porque las bolsas abiertas son características de ileostomías y colostomías ascendentes."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P20)",
+      "correctiveAction": "Relacionar cada segmento del colon con la consistencia de las heces en las colostomías."
+    },
+    {
+      "id": 21,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "Una de las siguientes opciones corresponde con una complicación tardía de los estomas tras la cirugía digestiva:",
+      "options": [
+        "Hemorragia.",
+        "Infección.",
+        "Retracción.",
+        "Dehiscencia."
+      ],
+      "correct": 2,
+      "keyRule": "Retracción, estenosis, prolapso, dermatitis y hernia = complicaciones tardías de los estomas.",
+      "justification": "La retracción del estoma (hundimiento por debajo del nivel cutáneo) es una complicación tardía tras la cirugía digestiva.",
+      "distractors": [
+        "A, B y D son incorrectas porque hemorragia, infección y dehiscencia son complicaciones precoces del estoma."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P21)",
+      "correctiveAction": "Distinguir complicaciones precoces vs tardías de los estomas digestivos."
+    },
+    {
+      "id": 22,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Señale la opción correcta con relación a las características de la enfermedad por reflujo gastroesofágico (ERGE):",
+      "options": [
+        "Un síntoma típico en estos pacientes es la odinofagia.",
+        "La enfermedad por reflujo gastroesofágico (ERGE) tiene una causa única, por una excesiva producción de ácido clorhídrico.",
+        "Una de las complicaciones es la estenosis esofágica.",
+        "Parte de su tratamiento es evitar bebidas muy calientes, estando recomendadas las muy frías por disminuir la inflamación local."
+      ],
+      "correct": 2,
+      "keyRule": "ERGE: síntoma típico = pirosis/regurgitación; complicaciones = esofagitis, estenosis, esófago de Barrett.",
+      "justification": "La exposición crónica de la mucosa esofágica al ácido gástrico en la ERGE puede provocar esofagitis erosiva y evolucionar hacia estenosis esofágica cicatricial.",
+      "distractors": [
+        "A es incorrecta porque el síntoma típico es la pirosis y la regurgitación, no la odinofagia.",
+        "B es incorrecta porque su etiología es multifactorial (relajaciones transitorias del EEI, retraso del vaciamiento, etc.).",
+        "D es incorrecta porque deben evitarse tanto las bebidas muy calientes como las muy frías."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P22)",
+      "correctiveAction": "Repasar clínica, medidas higiénico-dietéticas y complicaciones de la ERGE."
+    },
+    {
+      "id": 23,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Entre las diferencias entre la enfermedad de Crohn y la colitis ulcerosa, señale la opción correcta:",
+      "options": [
+        "Ambas patologías cursan con un defecto en la absorción de nutrientes, pero sin alteración de la mucosa del intestino delgado.",
+        "La colitis ulcerosa (CU) es una patología inflamatoria crónica que puede afectar a cualquier parte del tracto gastrointestinal.",
+        "La enfermedad de Crohn se limita a la capa mucosa y submucosa.",
+        "En la colitis ulcerosa (CU) el tabaco disminuye los brotes."
+      ],
+      "correct": 3,
+      "keyRule": "Tabaco en EII: EMPEORA la Enfermedad de Crohn y DISMINUYE los brotes en la Colitis Ulcerosa.",
+      "justification": "Paradójicamente, el tabaco se asocia a menor frecuencia y gravedad de los brotes en la colitis ulcerosa, mientras que empeora la evolución de la enfermedad de Crohn.",
+      "distractors": [
+        "A es incorrecta porque la colitis ulcerosa afecta al colon (no al intestino delgado) y el Crohn sí altera la mucosa del intestino delgado.",
+        "B es incorrecta porque la afectación desde la boca hasta el ano corresponde a la enfermedad de Crohn; la CU se limita al colon y recto.",
+        "C es incorrecta porque el Crohn es transmural (la CU se limita a mucosa y submucosa)."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P23)",
+      "correctiveAction": "Repasar la tabla comparativa de Crohn vs Colitis Ulcerosa, incluyendo el efecto opuesto del tabaco."
+    },
+    {
+      "id": 24,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Señale la opción que considere correcta sobre cuál suele ser la primera manifestación clínica de una cirrosis descompensada:",
+      "options": [
+        "Una peritonitis bacteriana espontánea (PBE).",
+        "La ascitis.",
+        "Una encefalopatía hepática.",
+        "Las varices esofágicas."
+      ],
+      "correct": 1,
+      "keyRule": "Cirrosis descompensada: la ASCITIS suele ser su primera manifestación clínica.",
+      "justification": "La acumulación de líquido en la cavidad peritoneal (ascitis) es habitualmente la primera manifestación clínica que marca la descompensación de la cirrosis hepática.",
+      "distractors": [
+        "A, C y D son complicaciones graves de la cirrosis descompensada e hipertensión portal, pero suelen aparecer posteriormente o sobre la ascitis previa."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P24)",
+      "correctiveAction": "Repasar las complicaciones de la cirrosis y distinguir la primera manifestación (ascitis) de la más grave."
+    },
+    {
+      "id": 25,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "Señale de las siguientes afirmaciones, cuál es la determinación que nos orienta hacia un diagnóstico temprano de la pancreatitis aguda:",
+      "options": [
+        "Elevación de amilasa y lipasa séricas 2-3 veces su valor.",
+        "Radiografía.",
+        "Urocultivo.",
+        "Recuento de plaquetas."
+      ],
+      "correct": 0,
+      "keyRule": "Pancreatitis aguda: elevación temprana de amilasa y lipasa séricas (≥ 2-3 veces su valor normal).",
+      "justification": "El diagnóstico temprano de pancreatitis aguda se apoya en la elevación significativa de las enzimas pancreáticas séricas (amilasa y, más específicamente, lipasa) al menos 2-3 veces por encima de su límite normal.",
+      "distractors": [
+        "B, C y D son incorrectas porque no constituyen determinaciones diagnósticas tempranas específicas de pancreatitis aguda."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P25)",
+      "correctiveAction": "Recordar los marcadores enzimáticos diagnósticos de pancreatitis aguda (amilasa y lipasa)."
+    },
+    {
+      "id": 26,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "De los siguientes enunciados, señale cuál es una causa de hemorragia digestiva baja:",
+      "options": [
+        "Síndrome de Mallory-Weiss.",
+        "Neoplasias.",
+        "Fisura anal.",
+        "Úlcera péptica."
+      ],
+      "correct": 2,
+      "keyRule": "HDB: distal al ángulo de Treitz (fisura anal, invaginación, Meckel, EII, pólipos).",
+      "justification": "La fisura anal se localiza por debajo del ángulo de Treitz (región anorrectal) y es una causa frecuente de hemorragia digestiva baja (rectorragia) en pediatría.",
+      "distractors": [
+        "A y D son incorrectas porque el síndrome de Mallory-Weiss y la úlcera péptica son causas de hemorragia digestiva alta.",
+        "B es incorrecta porque, aunque pueden causar sangrado, no es una causa característica pediátrica frente a la fisura anal."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P26)",
+      "correctiveAction": "Diferenciar causas de HDA (encima del ángulo de Treitz) vs HDB (debajo del ángulo de Treitz)."
+    },
+    {
+      "id": 27,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "La definición de vómitos en posos de café, se corresponde con el siguiente enunciado:",
+      "options": [
+        "Vómito de sangre roja fresca.",
+        "Heces negras.",
+        "Sangre parcialmente digerida.",
+        "Sangrado a nivel del esófago."
+      ],
+      "correct": 2,
+      "keyRule": "Vómitos en posos de café = sangre parcialmente digerida por el ácido clorhídrico gástrico.",
+      "justification": "Los vómitos en posos de café reflejan la presencia de sangre parcialmente digerida por la acción del ácido clorhídrico del estómago, lo que les confiere ese aspecto oscuro y granuloso.",
+      "distractors": [
+        "A es incorrecta porque corresponde a hematemesis de sangre roja fresca (sangrado activo rápido).",
+        "B es incorrecta porque las heces negras y alquitranosas se denominan melenas.",
+        "D es incorrecta porque un sangrado esofágico rápido no permanece en contacto con el ácido gástrico."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P27)",
+      "correctiveAction": "Distinguir hematemesis roja fresca, vómitos en posos de café, melenas y hematoquecia/rectorragia."
+    },
+    {
+      "id": 28,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "Señale la que considere como la prueba diagnóstica más específica para confirmar una sospecha de colitis ulcerosa:",
+      "options": [
+        "Ecografía abdominal con Doppler.",
+        "La colonoscopia, que permite toma de biopsia.",
+        "Determinación de la proteína C reactiva (PCR).",
+        "Determinación de la velocidad de sedimentación globular (VSG) durante los brotes."
+      ],
+      "correct": 1,
+      "keyRule": "Confirmación diagnóstica de EII (CU y Crohn): colonoscopia con toma de biopsias.",
+      "justification": "La colonoscopia con visualización directa de la mucosa colónica y toma de biopsias para estudio histológico es la prueba diagnóstica más específica para confirmar la colitis ulcerosa.",
+      "distractors": [
+        "A, C y D son incorrectas porque son pruebas complementarias o reactantes de fase aguda inespecíficos que no confirman por sí solos la EII."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P28)",
+      "correctiveAction": "Diferenciar pruebas de cribado/seguimiento (calprotectina, PCR, VSG) de la prueba confirmatoria (colonoscopia + biopsia)."
+    },
+    {
+      "id": 29,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Difícil",
+      "question": "¿Cuál de las siguientes opciones se considera la complicación más grave de la descompensación de la hipertensión portal?:",
+      "options": [
+        "Síndrome hepatorrenal (SHR).",
+        "Peritonitis bacteriana espontánea (PBE).",
+        "Varices esofágicas o gástricas.",
+        "Ascitis."
+      ],
+      "correct": 2,
+      "keyRule": "Complicación más grave de la HTP descompensada (plantilla): varices esofágicas o gástricas (riesgo de hemorragia masiva).",
+      "justification": "Según la plantilla del tema, las varices esofágicas o gástricas constituyen la complicación más grave de la descompensación de la hipertensión portal por el elevado riesgo vital de hemorragia digestiva alta masiva tras su rotura.",
+      "distractors": [
+        "A, B y D son incorrectas según el criterio de gravedad establecido en la plantilla de este test, aunque también son complicaciones mayores de la cirrosis."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P29)",
+      "correctiveAction": "Recordar la distinción del temario: primera manifestación (ascitis) vs complicación más grave por riesgo hemorrágico (varices esofagogástricas)."
+    },
+    {
+      "id": 30,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes síntomas de la colangitis no presentaría un paciente en la tríada de Charcot:",
+      "options": [
+        "Dolor en el cuadrante superior derecho.",
+        "Confusión mental.",
+        "Ictericia.",
+        "Fiebre."
+      ],
+      "correct": 1,
+      "keyRule": "Tríada de Charcot = Fiebre + Ictericia + Dolor CSD. (+ Hipotensión + Confusión mental = Péntada de Reynolds).",
+      "justification": "La tríada de Charcot de la colangitis aguda incluye fiebre, ictericia y dolor en cuadrante superior derecho; la confusión mental aparece junto con la hipotensión formando la péntada de Reynolds.",
+      "distractors": [
+        "A, C y D son incorrectas porque son precisamente los tres componentes de la tríada de Charcot."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P30)",
+      "correctiveAction": "Diferenciar la tríada de Charcot (3 signos) de la péntada de Reynolds (5 signos)."
+    },
+    {
+      "id": 31,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "El Cuestionario Pediatric EAT-10 (Eating Assessment Tool-10), tiene unos ítems que exploran desde la dificultad física para deglutir hasta el impacto emocional. Entre ellos no se contempla el ítem:",
+      "options": [
+        "Mi hijo/a no gana peso debido a su problema para tragar.",
+        "Mi hijo no es capaz de mirarse en el espejo.",
+        "El problema para tragar de mi hijo/a afecta a nuestras posibilidades de salir a comer fuera de casa.",
+        "A mi hijo/a le supone un esfuerzo extra tragar líquidos."
+      ],
+      "correct": 1,
+      "keyRule": "Pediatric EAT-10 evalúa deglución, esfuerzo, ganancia ponderal e impacto social/emocional al comer.",
+      "justification": "La incapacidad para mirarse en el espejo no guarda relación con la evaluación de la disfagia ni forma parte de los 10 ítems del cuestionario Pediatric EAT-10.",
+      "distractors": [
+        "A, C y D son ítems reales incluidos en el cuestionario Pediatric EAT-10."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P31)",
+      "correctiveAction": "Revisar los ítems del cuestionario Pediatric EAT-10."
+    },
+    {
+      "id": 32,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "No es característico de la apendicitis gangrenosa:",
+      "options": [
+        "Puede aparecer fiebre alta.",
+        "Se considera como el estadio final de la apendicitis no tratada.",
+        "La isquemia del apéndice provoca necrosis.",
+        "El dolor puede volverse más severo."
+      ],
+      "correct": 1,
+      "keyRule": "Fases apendicitis: catarral/edematosa → flemonosa/supurativa → gangrenosa → perforada (estadio final).",
+      "justification": "La fase gangrenosa no es el estadio final de la apendicitis no tratada; si continúa su evolución, progresa hacia la apendicitis perforada con peritonitis.",
+      "distractors": [
+        "A, C y D son características reales de la apendicitis en fase gangrenosa."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P32)",
+      "correctiveAction": "Repasar las 4 fases evolutivas de la apendicitis aguda."
+    },
+    {
+      "id": 33,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "En el síndrome de maldigestión se puede utilizar la prueba del aliento con hidrógeno, que tiene las siguientes características:",
+      "options": [
+        "No es necesario el ayuno en la preparación.",
+        "No permite la detección del sobrecrecimiento bacteriano intestinal (SIBO).",
+        "Se debe evitar la toma de antibióticos al menos 2 semanas antes.",
+        "Permite la detección de la intolerancia a azúcares, como la lactosa."
+      ],
+      "correct": 3,
+      "keyRule": "Test de aliento con hidrógeno: detecta malabsorción/intolerancia a azúcares (lactosa, fructosa) y SIBO.",
+      "justification": "La prueba del aliento con hidrógeno mide el hidrógeno espirado tras la fermentación bacteriana de azúcares no absorbidos, permitiendo detectar intolerancias a azúcares como la lactosa.",
+      "distractors": [
+        "A es incorrecta porque requiere ayuno previo en su preparación.",
+        "B es incorrecta porque también permite detectar SIBO (pico temprano de hidrógeno/metano).",
+        "C es incorrecta en este test según la plantilla (en la preparación estándar se suelen evitar antibióticos 4 semanas antes)."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P33)",
+      "correctiveAction": "Repasar la utilidad clínica y preparación del test de aliento con hidrógeno."
+    },
+    {
+      "id": 34,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "El Método de Exploración Clínica Volumen-Viscosidad (MECV-V), tiene una serie de características, entre las que no destaca que:",
+      "options": [
+        "Sirve para la evaluación clínica de la disfagia esofágica.",
+        "Facilita la detección de una potencial aspiración.",
+        "La evaluación puede necesitar pruebas complementarias.",
+        "Con el MECV-V se administran tres volúmenes diferentes."
+      ],
+      "correct": 0,
+      "keyRule": "MECV-V evalúa la disfagia OROFARÍNGEA (fase oral y faríngea), NO la disfagia esofágica.",
+      "justification": "El MECV-V está específicamente diseñado para evaluar la disfagia orofaríngea y detectar signos de alteración de la seguridad (aspiración) y eficacia, no para la disfagia esofágica.",
+      "distractors": [
+        "B, C y D son afirmaciones verdaderas sobre el método MECV-V."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P34)",
+      "correctiveAction": "Distinguir disfagia orofaríngea (MECV-V) de disfagia esofágica."
+    },
+    {
+      "id": 35,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes opciones describe correctamente al enema anterógrado?:",
+      "options": [
+        "Se usa para la eliminación de gases.",
+        "Pueden ser de tipo enemas de limpieza altos o bajos.",
+        "Hay que realizar previamente la técnica Malone.",
+        "Es conocido también como la lavativa de Harris."
+      ],
+      "correct": 2,
+      "keyRule": "Enema anterógrado: requiere cecostomía previa mediante técnica de Malone (MACE).",
+      "justification": "El enema anterógrado (utilizado en casos graves de disfunción intestinal, estreñimiento refractario o incontinencia neurológica) requiere la realización quirúrgica previa de una cecostomía o apendicostomía continente mediante la técnica de Malone.",
+      "distractors": [
+        "A y D son incorrectas porque corresponden al enema carminativo o lavativa de Harris.",
+        "B es incorrecta porque corresponde a los enemas de limpieza retrógrados."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P35)",
+      "correctiveAction": "Repasar la técnica de Malone y los distintos tipos de enemas."
+    },
+    {
+      "id": 36,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Para realizar una paracentesis evacuadora, es correcto afirmar que:",
+      "options": [
+        "Aplicaremos en el punto de punción clorhexidina alcohólica al 2 %.",
+        "Colocaremos al paciente en posición supina, ligeramente inclinado hacia el lado derecho.",
+        "El punto de punción es la línea que une el ombligo con la espina ilíaca anterosuperior derecha.",
+        "Se extraerá a través de catéter sobre guía."
+      ],
+      "correct": 0,
+      "keyRule": "Paracentesis: antisepsia con clorhexidina alcohólica al 2 %, decúbito supino inclinado a la IZQUIERDA, punción en FII.",
+      "justification": "La técnica de paracentesis evacuadora exige desinfección cutánea estéril del punto de punción con clorhexidina alcohólica al 2 %.",
+      "distractors": [
+        "B y C son incorrectas porque el paciente se coloca ligeramente inclinado hacia el lado izquierdo y la punción se realiza en el cuadrante inferior izquierdo (línea ombligo-EIAS izquierda) para evitar el ciego.",
+        "D es incorrecta porque no se realiza con técnica Seldinger sobre guía sino mediante aguja/catéter de paracentesis."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P36)",
+      "correctiveAction": "Repasar el procedimiento completo y las referencias anatómicas de la paracentesis."
+    },
+    {
+      "id": 37,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "La esteatorrea forma parte de la clínica de muchas patologías intestinales, entre las que no se encuentra generalmente:",
+      "options": [
+        "La enfermedad celíaca.",
+        "El sobrecrecimiento bacteriano del intestino delgado (SIBO).",
+        "La pancreatitis crónica.",
+        "La apendicitis aguda."
+      ],
+      "correct": 3,
+      "keyRule": "Esteatorrea = malabsorción/maldigestión grasa (celiaquía, SIBO, pancreatitis crónica); NO en apendicitis aguda.",
+      "justification": "La apendicitis aguda es un cuadro quirúrgico agudo inflamatorio del apéndice vermiforme que no cursa con malabsorción de grasas ni esteatorrea.",
+      "distractors": [
+        "A, B y C son causas clásicas de esteatorrea por malabsorción mucosa o insuficiencia pancreática."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P37)",
+      "correctiveAction": "Asociar esteatorrea a síndromes de malabsorción y maldigestión."
+    },
+    {
+      "id": 38,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Señale qué pruebas hay que realizar y cuáles se encuentran alteradas más frecuentemente en la enfermedad celíaca:",
+      "options": [
+        "Serología en la que determinamos los anticuerpos antitransglutaminasa tisular (anti-tTG), y se encuentran elevados.",
+        "Los estudios genéticos muestran la presencia de los alelos HLA-DQ1.",
+        "La biopsia es necesaria para el diagnóstico de celiaquía en todas las personas.",
+        "Los anticuerpos anti-endomisio (EMA), de clase IgA, no se consideran una prueba de apoyo confirmatoria, ya que no son bastante específicos."
+      ],
+      "correct": 0,
+      "keyRule": "Celiaquía: serología inicial = anti-tTG IgA (+ IgA total); genética = HLA-DQ2 / HLA-DQ8.",
+      "justification": "La determinación serológica de elección inicial en la enfermedad celíaca son los anticuerpos antitransglutaminasa tisular (anti-tTG) de clase IgA, que se encuentran elevados.",
+      "distractors": [
+        "B es incorrecta porque los alelos asociados son HLA-DQ2 y HLA-DQ8, no HLA-DQ1.",
+        "C es incorrecta porque en niños sintomáticos con anti-tTG > 10 veces el límite superior y EMA positivos puede omitirse la biopsia.",
+        "D es incorrecta porque los anticuerpos anti-endomisio (EMA) tienen altísima especificidad y se usan como prueba confirmatoria."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P38)",
+      "correctiveAction": "Repasar el algoritmo diagnóstico serológico, genético e histológico de la enfermedad celíaca."
+    },
+    {
+      "id": 39,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Fácil",
+      "question": "Indique la localización de la ampolla de Vater en la anatomía del intestino delgado, en concreto en el duodeno:",
+      "options": [
+        "Porción superior.",
+        "Porción descendente.",
+        "Porción horizontal.",
+        "Porción ascendente."
+      ],
+      "correct": 1,
+      "keyRule": "Ampolla de Vater (colédoco + conducto pancreático de Wirsung) = 2.ª porción o porción descendente del duodeno.",
+      "justification": "La ampolla hepatopancreática de Vater, donde desembocan el colédoco y el conducto pancreático principal de Wirsung, se localiza en la segunda porción o porción descendente del duodeno.",
+      "distractors": [
+        "A, C y D corresponden a las porciones primera, tercera y cuarta del duodeno, donde no desemboca la ampolla de Vater."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P39)",
+      "correctiveAction": "Memorizar las cuatro porciones del duodeno y sus relaciones anatómicas."
+    },
+    {
+      "id": 40,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 2,
+      "topicName": "2. Digestivo",
+      "difficulty": "Media",
+      "question": "Señale cuál es el enunciado incorrecto sobre la sonda Miller-Abbott:",
+      "options": [
+        "Es una sonda de una luz.",
+        "Sirve para descompresión intestinal.",
+        "Tiene una longitud de 90-150 cm.",
+        "El balón lleva una sustancia radiopaca."
+      ],
+      "correct": 0,
+      "keyRule": "Sonda Miller-Abbott: DOBLE luz (aspiración intestinal + inflado de balón con sustancia radiopaca/mercurio).",
+      "justification": "La sonda nasointestinal de Miller-Abbott es una sonda de doble luz (no de una sola luz): una luz sirve para el drenaje/descompresión intestinal y la otra para llenar el balón distal con una sustancia radiopaca.",
+      "distractors": [
+        "B, C y D son enunciados correctos sobre las características y función de la sonda Miller-Abbott."
+      ],
+      "source": "Test Alteraciones gastrointestinales.pdf (P40)",
+      "correctiveAction": "Diferenciar sondas de una luz (Levin) frente a sondas de doble luz (Salem, Miller-Abbott)."
+    }
+  ]
+}

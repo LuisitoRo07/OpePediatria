@@ -1,0 +1,1160 @@
+{
+  "metadata": {
+    "source": "Test cuidados Rn.pdf",
+    "simulacro": 0,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "El cribado metabólico neonatal es un programa de salud pública que se lleva a cabo en todo el territorio español para detectar enfermedades congénitas en los recién nacidos. ¿Cuántas patologías detecta el programa de Castilla y León de cribado metabólico frente al cribado básico nacional?:",
+      "options": [
+        "11 vs 7.",
+        "18 vs 7.",
+        "20 vs 11.",
+        "51 vs 11."
+      ],
+      "correct": 2,
+      "keyRule": "Cribado metabólico CyL: 20 patologías frente a 11 del cribado básico nacional",
+      "justification": "El programa de cribado endocrino-metabólico neonatal de Castilla y León detecta 20 enfermedades congénitas primarias frente a las 11 del cribado básico nacional.",
+      "distractors": [
+        "A, B y D muestran cifras desactualizadas o incorrectas respecto a la cartera de servicios vigente en CyL."
+      ],
+      "source": "Test cuidados Rn.pdf (P1)",
+      "correctiveAction": "Memorizar el número de patologías del cribado metabólico en CyL (20 vs 11)."
+    },
+    {
+      "id": 2,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué examen no se realiza de forma rutinaria en el neonato sano al nacimiento?:",
+      "options": [
+        "Exploración física general.",
+        "Test de Apgar.",
+        "Electroencefalograma.",
+        "Valoración del tono y reflejos."
+      ],
+      "correct": 2,
+      "keyRule": "El EEG NO es una prueba rutinaria en el recién nacido sano",
+      "justification": "Al nacimiento del neonato sano se realizan de rutina el test de Apgar, la exploración física general y la valoración del tono y reflejos arcaicos; el electroencefalograma solo se indica ante sospecha de patología neurológica.",
+      "distractors": [
+        "A, B y D forman parte de la valoración sistemática habitual del recién nacido sano."
+      ],
+      "source": "Test cuidados Rn.pdf (P2)",
+      "correctiveAction": "Repasar las pruebas rutinarias vs. específicas en el recién nacido sano."
+    },
+    {
+      "id": 3,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué herramienta se utiliza para detectar la displasia de cadera en los primeros 7 días de vida de un neonato?:",
+      "options": [
+        "El TAC.",
+        "La ecografía de cadera.",
+        "Las maniobras de Ortolani y Barlow.",
+        "La radiografía."
+      ],
+      "correct": 2,
+      "keyRule": "Cribado clínico inicial de DDC en primeros días = Maniobras de Ortolani y Barlow",
+      "justification": "Las maniobras de Ortolani (reduce una cadera luxada) y Barlow (luxa una cadera inestable) son la herramienta de cribado físico inicial de la displasia del desarrollo de la cadera en la primera semana de vida.",
+      "distractors": [
+        "A, B y D son pruebas de imagen; la ecografía se indica ante maniobras positivas o factores de riesgo, no como cribado universal inicial."
+      ],
+      "source": "Test cuidados Rn.pdf (P3)",
+      "correctiveAction": "Distinguir cribado clínico (Ortolani/Barlow) de confirmación ecográfica en DDC."
+    },
+    {
+      "id": 4,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "El retraso en la eliminación del meconio, que se refiere a la primera evacuación del neonato, puede indicar problemas de salud subyacentes. ¿Cuál de las siguientes afirmaciones describe mejor una posible complicación asociada con el retraso en la eliminación del meconio en el neonato?:",
+      "options": [
+        "Incremento de la frecuencia respiratoria en las primeras horas de vida.",
+        "Desarrollo de ictericia debido a la acumulación de bilirrubina no conjugada.",
+        "Aumento del riesgo de infecciones cutáneas en el neonato.",
+        "Problemas de alimentación y pérdida de peso."
+      ],
+      "correct": 1,
+      "keyRule": "Retraso eliminación meconio → ↑ Circulación enterohepática → Ictericia por bilirrubina no conjugada",
+      "justification": "El meconio contiene abundante bilirrubina; el retraso en su expulsión aumenta la reabsorción intestinal (circulación enterohepática) y favorece la acumulación de bilirrubina no conjugada e ictericia.",
+      "distractors": [
+        "A, C y D no explican la complicación metabólica directa del retraso meconial."
+      ],
+      "source": "Test cuidados Rn.pdf (P4)",
+      "correctiveAction": "Relacionar eliminación de meconio con metabolismo de la bilirrubina."
+    },
+    {
+      "id": 5,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "La evaluación de los genitales masculinos en el recién nacido es una parte importante del examen físico neonatal. ¿Cuál de las siguientes afirmaciones describe mejor una característica normal de los genitales masculinos en un recién nacido a término?:",
+      "options": [
+        "Presencia de hidrocele bilateral que requiere intervención quirúrgica inmediata.",
+        "Testículos no descendidos que se palpan en el canal inguinal.",
+        "Ausencia de pliegues escrotales y coloración rosada del escroto.",
+        "Presencia de fimosis fisiológica, donde el prepucio no se retrae completamente."
+      ],
+      "correct": 3,
+      "keyRule": "Genitales masculinos RNT normales: Fimosis fisiológica + testículos en escroto + pliegues escrotales",
+      "justification": "En el recién nacido a término es fisiológica la fimosis (el prepucio no se retrae completamente), así como la presencia de pliegues escrotales y testículos descendidos en la bolsa escrotal.",
+      "distractors": [
+        "A es falso (el hidrocele fisiológico suele reabsorberse espontáneamente); B y C describen criptorquidia e inmadurez."
+      ],
+      "source": "Test cuidados Rn.pdf (P5)",
+      "correctiveAction": "Diferenciar hallazgos genitales fisiológicos vs. patológicos en el RN."
+    },
+    {
+      "id": 6,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Alta",
+      "question": "Se encuentra valorando a un recién nacido por parto eutócico de un día de vida. En el examen clínico observa: reflejo de Moro incompleto, espasticidad del músculo esternocleidomastoideo derecho con desaparición de la depresión supraclavicular. ¿Cuál es el diagnóstico?:",
+      "options": [
+        "Parálisis de Klumpke.",
+        "Fractura de clavícula.",
+        "Parálisis de Duchenne.",
+        "Fractura de húmero."
+      ],
+      "correct": 0,
+      "keyRule": "Nota plantilla oficial: marca A (Klumpke); clínicamente Moro incompleto + ECM + fosa supraclavicular = Fractura de clavícula",
+      "justification": "La plantilla oficial de respuestas de este test señala la opción 1 (Parálisis de Klumpke). No obstante, desde el punto de vista clínico (Recién nacido Sano.pdf), la espasticidad del músculo esternocleidomastoideo derecho, la desaparición de la depresión supraclavicular y el reflejo de Moro incompleto son signos característicos de fractura de clavícula.",
+      "distractors": [
+        "C afecta a C5–C6 (brazo en aducción y rotación interna); D produce impotencia funcional del brazo."
+      ],
+      "source": "Test cuidados Rn.pdf (P6)",
+      "correctiveAction": "Recordar la discrepancia de plantilla en esta pregunta y los signos de fractura de clavícula."
+    },
+    {
+      "id": 7,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes afirmaciones hace referencia a una característica normal de los genitales femeninos en una recién nacida a término?:",
+      "options": [
+        "Presencia de labios mayores fusionados que requieren intervención quirúrgica inmediata.",
+        "Clítoris prominente y labios mayores hinchados debido a la exposición a hormonas maternas.",
+        "Ausencia de secreciones vaginales en los primeros días de vida.",
+        "Coloración azulada persistente de los labios menores."
+      ],
+      "correct": 1,
+      "keyRule": "Genitales femeninos RNT: Labios mayores edematosos, clítoris prominente, leucorrea y pseudomenstruación fisiológicas",
+      "justification": "Por paso transplacentario de hormonas maternas es normal observar labios mayores hinchados/edematosos, clítoris prominente y secreción vaginal blanquecina (leucorrea) o incluso pseudomenstruación.",
+      "distractors": [
+        "A corresponde a sinequia vulvar (patológico); C y D no describen hallazgos fisiológicos."
+      ],
+      "source": "Test cuidados Rn.pdf (P7)",
+      "correctiveAction": "Repasar hallazgos genitales femeninos fisiológicos por estímulo hormonal materno."
+    },
+    {
+      "id": 8,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "La edad gestacional es un criterio importante para clasificar a los recién nacidos en función de su desarrollo. ¿Cómo se clasificaría un recién nacido con una edad gestacional de 33 semanas y 6 días?:",
+      "options": [
+        "Recién nacido a término.",
+        "Recién nacido postérmino.",
+        "Recién nacido prematuro moderado.",
+        "Recién nacido prematuro tardío."
+      ],
+      "correct": 2,
+      "keyRule": "32 a 33+6 semanas = Prematuro moderado | 34 a 36+6 semanas = Prematuro tardío",
+      "justification": "Según la clasificación por edad gestacional, el tramo de 32 a 33+6 semanas corresponde al recién nacido prematuro moderado (el tardío abarca de 34 a 36+6 semanas).",
+      "distractors": [
+        "A es ≥ 37 semanas; B es ≥ 42 semanas; D es 34–36+6 semanas."
+      ],
+      "source": "Test cuidados Rn.pdf (P8)",
+      "correctiveAction": "Memorizar los puntos de corte exactos de edad gestacional."
+    },
+    {
+      "id": 9,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe mejor una diferencia clave entre el Caput y el cefalohematoma?:",
+      "options": [
+        "El caput succedaneum se limita a un lado del cráneo, mientras que el cefalohematoma afecta a todo el cráneo.",
+        "El cefalohematoma generalmente se resuelve en las primeras 24 horas, mientras que el caput succedaneum puede persistir durante semanas.",
+        "El caput succedaneum cruza las suturas craneales, mientras que el cefalohematoma se limita a una sola sutura.",
+        "El cefalohematoma se asocia con coloración amarillenta de la piel, mientras que el caput succedaneum no afecta la coloración de la piel."
+      ],
+      "correct": 2,
+      "keyRule": "Caput succedaneum CRUZA suturas (48–72 h) | Cefalohematoma NO cruza suturas (semanas)",
+      "justification": "El caput succedaneum es un edema subcutáneo que rebasa las líneas de sutura y desaparece en pocos días, mientras que el cefalohematoma es una hemorragia subperióstica delimitada por las suturas de un hueso craneal.",
+      "distractors": [
+        "A y B invierten las características anatómicas y evolutivas de ambos procesos."
+      ],
+      "source": "Test cuidados Rn.pdf (P9)",
+      "correctiveAction": "Diferenciar caput succedaneum y cefalohematoma según suturas y evolución."
+    },
+    {
+      "id": 10,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "El surfactante pulmonar es una sustancia crucial para el funcionamiento adecuado de los pulmones en los recién nacidos. ¿Cuál de las siguientes opciones describe mejor las células responsables de producir el surfactante pulmonar en los pulmones del neonato?:",
+      "options": [
+        "Células caliciformes en los bronquios.",
+        "Neumocitos tipo II en los alvéolos pulmonares.",
+        "Macrófagos alveolares.",
+        "Células de Clara en los bronquiolos."
+      ],
+      "correct": 1,
+      "keyRule": "Surfactante pulmonar = Producido por Neumocitos tipo II",
+      "justification": "Los neumocitos tipo II del epitelio alveolar sintetizan y secretan el surfactante pulmonar, que reduce la tensión superficial alveolar y evita el colapso al final de la espiración.",
+      "distractors": [
+        "A producen moco; C realizan fagocitosis; D secretan proteínas bronquiolares."
+      ],
+      "source": "Test cuidados Rn.pdf (P10)",
+      "correctiveAction": "Asociar neumocitos tipo II con producción de surfactante."
+    },
+    {
+      "id": 11,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿A partir de qué día de vida se realiza la toma de muestra para el cribado metabólico y auditivo en Castilla y León?:",
+      "options": [
+        "1.º día.",
+        "2º-3er día.",
+        "5º día.",
+        "7º día."
+      ],
+      "correct": 1,
+      "keyRule": "Toma de muestra cribado metabólico y auditivo CyL: 2.º–3.er día (48–72 h)",
+      "justification": "En Castilla y León el cribado metabólico (prueba del talón) y el cribado auditivo se realizan a partir de las 48–72 horas de vida (2.º–3.er día) antes del alta hospitalaria.",
+      "distractors": [
+        "A supone alto riesgo de falsos negativos en el cribado metabólico; C y D retrasan innecesariamente el cribado."
+      ],
+      "source": "Test cuidados Rn.pdf (P11)",
+      "correctiveAction": "Recordar la ventana de 48–72 horas (2.º–3.er día) para los cribados en CyL."
+    },
+    {
+      "id": 12,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "Según normativa, el cribado neonatal en Castilla y León debe ser:",
+      "options": [
+        "Universal y con cobertura >98 %.",
+        "Opcional.",
+        "Solo en hospitales públicos.",
+        "Solo en recién nacidos prematuros."
+      ],
+      "correct": 0,
+      "keyRule": "Cribado neonatal en CyL: Universal y cobertura > 98 %",
+      "justification": "La normativa del programa de detección precoz en Castilla y León exige que el cribado neonatal tenga carácter universal (para todos los recién nacidos) y alcance una cobertura superior al 98 %.",
+      "distractors": [
+        "B, C y D restringirían la equidad y universalidad del programa."
+      ],
+      "source": "Test cuidados Rn.pdf (P12)",
+      "correctiveAction": "Cobertura objetivo del cribado neonatal en CyL (> 98 %)."
+    },
+    {
+      "id": 13,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "La fototerapia es el tratamiento más común para reducir los niveles de bilirrubina en la sangre. ¿Cuál de las siguientes recomendaciones sobre el cuidado de un bebé sometido a fototerapia es incorrecta?:",
+      "options": [
+        "La mayor parte del cuerpo del recién nacido debe colocarse en el centro de la luz, donde la irradiación es mayor.",
+        "Durante la fototerapia, se debe usar un antifaz o una protección opaca para evitar daños en la retina del recién nacido.",
+        "En la mayoría de los casos, es necesario quitar los pañales durante la fototerapia.",
+        "Se deben limpiar cuidadosamente los ojos del recién nacido con una gasa de algodón estéril, suavemente humedecida con agua estéril o salina, comenzando desde el ángulo interno del ojo y moviéndose hacia el exterior."
+      ],
+      "correct": 2,
+      "keyRule": "Fototerapia: Se mantiene el pañal (protección gonadal) y antifaz opaco (protección retiniana)",
+      "justification": "La opción C es incorrecta (respuesta buscada): durante la fototerapia debe mantenerse el pañal para proteger las gónadas (genitales) de la radiación lumínica, dejando el resto de la piel expuesta.",
+      "distractors": [
+        "A, B y D son cuidados enfermeros correctos durante la fototerapia."
+      ],
+      "source": "Test cuidados Rn.pdf (P13)",
+      "correctiveAction": "Cuidados en fototerapia: mantener pañal + antifaz opaco + higiene ocular."
+    },
+    {
+      "id": 14,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué periodo abarca las últimas 28 semanas de gestación hasta el día 28 de vida?:",
+      "options": [
+        "Intrauterino.",
+        "Perinatal.",
+        "Ampliado.",
+        "Lactante."
+      ],
+      "correct": 1,
+      "keyRule": "Periodo perinatal: desde las 28 semanas de gestación hasta los 28 días de vida",
+      "justification": "El periodo perinatal comprende desde la semana 28 de gestación (o 22 semanas según algunas definiciones ampliadas, pero 28 en la definición clásica recogida aquí) hasta los primeros 28 días de vida extrauterina.",
+      "distractors": [
+        "A finaliza en el parto; D abarca hasta el año/2 años tras el periodo neonatal."
+      ],
+      "source": "Test cuidados Rn.pdf (P14)",
+      "correctiveAction": "Definición de periodo perinatal (28 sem EG – 28 días de vida)."
+    },
+    {
+      "id": 15,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes estructuras fetales se cierra más tempranamente?:",
+      "options": [
+        "Vasos umbilicales.",
+        "Agujero oval.",
+        "Conducto venoso.",
+        "Conducto arterioso."
+      ],
+      "correct": 0,
+      "keyRule": "Cierre funcional más precoz al nacer = Vasos umbilicales (al pinzar el cordón)",
+      "justification": "Los vasos umbilicales (dos arterias y una vena umbilical) se ocluyen de forma inmediata al pinzar el cordón umbilical y por vasoconstricción tras el nacimiento, antes que el agujero oval, conducto arterioso y conducto venoso.",
+      "distractors": [
+        "B, C y D presentan un cierre funcional y anatómico más tardío en las horas o días siguientes."
+      ],
+      "source": "Test cuidados Rn.pdf (P15)",
+      "correctiveAction": "Secuencia de cierre de los cortocircuitos fetales tras el nacimiento."
+    },
+    {
+      "id": 16,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuánto tiempo tarda aproximadamente en cerrarse el ductus arterioso tras el nacimiento?:",
+      "options": [
+        "10 horas.",
+        "12 horas.",
+        "15 horas.",
+        "20 horas."
+      ],
+      "correct": 2,
+      "keyRule": "Cierre funcional del ductus arterioso ≈ 15 horas de vida (anatómico en semanas)",
+      "justification": "El cierre funcional del conducto (ductus) arterioso por vasoconstricción mediada por oxígeno se produce aproximadamente a las 15 horas tras el nacimiento en el recién nacido a término.",
+      "distractors": [
+        "A, B y D no corresponden con el valor de referencia recogido en el temario (15 horas)."
+      ],
+      "source": "Test cuidados Rn.pdf (P16)",
+      "correctiveAction": "Memorizar tiempo aproximado de cierre funcional del ductus arterioso (15 h)."
+    },
+    {
+      "id": 17,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "Para llevar a cabo la atención al neonato en la sala de partos, una vez se produce el nacimiento, se debe iniciar un cronómetro, situado en un punto que todos los profesionales conozcan y visualicen, y responder ¿a qué tres preguntas iniciales?:",
+      "options": [
+        "¿La gestación es a término?, ¿El neonato respira?, ¿El neonato llora?",
+        "¿Es una gestación pretérmino?, ¿El neonato respira?, ¿El neonato llora?",
+        "¿La gestación es a término?, ¿El neonato tiene buen tono?, ¿El neonato llora?",
+        "¿Es una gestación postérmino?, ¿El neonato respira?, ¿El neonato tiene buen tono?"
+      ],
+      "correct": 2,
+      "keyRule": "3 preguntas iniciales al nacer: ¿Gestación a término? ¿Respira/llora? ¿Buen tono muscular?",
+      "justification": "Las tres preguntas iniciales de valoración en paritorio son: ¿la gestación es a término?, ¿el neonato respira o llora? y ¿el neonato tiene buen tono muscular?.",
+      "distractors": [
+        "A y B omiten el tono muscular; D pregunta por gestación postérmino."
+      ],
+      "source": "Test cuidados Rn.pdf (P17)",
+      "correctiveAction": "Recordar las 3 preguntas iniciales del algoritmo de transición neonatal."
+    },
+    {
+      "id": 18,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "Entre las siguientes medidas de prevención de muerte súbita en el lactante, señale la que se ha mostrado más eficaz:",
+      "options": [
+        "Promoción de la lactancia materna.",
+        "Evitar el exceso de abrigo.",
+        "Posición supina para dormir.",
+        "Evitar inhalación pasiva de humo."
+      ],
+      "correct": 2,
+      "keyRule": "Medida más eficaz frente al SMSL = Dormir en decúbito supino (boca arriba)",
+      "justification": "Aunque todas son medidas protectoras frente al Síndrome de Muerte Súbita del Lactante (SMSL), acostar al lactante en posición supina (boca arriba) es la intervención que ha demostrado mayor eficacia.",
+      "distractors": [
+        "A, B y D son medidas coadyuvantes importantes, pero secundarias frente al decúbito supino."
+      ],
+      "source": "Test cuidados Rn.pdf (P18)",
+      "correctiveAction": "Priorizar la posición supina al dormir en la prevención del SMSL."
+    },
+    {
+      "id": 19,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes patologías de columna es una consecuencia directa de la deficiencia de ácido fólico en mujeres embarazadas?:",
+      "options": [
+        "Espondilosis.",
+        "Síndrome de cauda equina.",
+        "Espina bífida.",
+        "Síndrome de la columna vertebral torcida."
+      ],
+      "correct": 2,
+      "keyRule": "Déficit de ácido fólico materno → Defectos del tubo neural (Espina bífida)",
+      "justification": "La deficiencia de ácido fólico periconcepcional se asocia directamente con defectos del cierre del tubo neural como la espina bífida (prevención con 0,4 mg/día desde al menos 1 mes antes de la gestación).",
+      "distractors": [
+        "A, B y D no corresponden a defectos del cierre del tubo neural por déficit de folatos."
+      ],
+      "source": "Test cuidados Rn.pdf (P19)",
+      "correctiveAction": "Relacionar déficit de ácido fólico con espina bífida."
+    },
+    {
+      "id": 20,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto al método de pinzamiento tardío del cordón umbilical, ¿cuál es su principal beneficio documentado en neonatos a término?:",
+      "options": [
+        "Disminución del riesgo de ictericia.",
+        "Disminución del riesgo materno de hemorragia.",
+        "Aumento del volumen de sangre y depósitos de hierro.",
+        "Mayor duración del trabajo de parto."
+      ],
+      "correct": 2,
+      "keyRule": "Pinzamiento tardío cordón (> 1 min) → ↑ Volemia neonatal y depósitos de hierro",
+      "justification": "El pinzamiento tardío del cordón umbilical (> 1 minuto) permite la transfusión placentaria al recién nacido, aumentando su volumen sanguíneo, el gasto cardíaco y los depósitos de hierro.",
+      "distractors": [
+        "A es falso (puede aumentar levemente la necesidad de fototerapia por mayor masa eritrocitaria); B y D no son el beneficio neonatal principal."
+      ],
+      "source": "Test cuidados Rn.pdf (P20)",
+      "correctiveAction": "Beneficios del pinzamiento tardío del cordón umbilical en el RNT."
+    },
+    {
+      "id": 21,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál es la razón principal por la que no se debe realizar aspiración sistemática de las vías aéreas en neonatos al nacer?:",
+      "options": [
+        "Riesgo de hipertensión pulmonar.",
+        "Inducción de hipoxia por retraso en el inicio respiratorio espontáneo.",
+        "Cierre prematuro del ductus.",
+        "Lesión del nervio frénico."
+      ],
+      "correct": 1,
+      "keyRule": "NO aspirar de rutina al nacer: retrasa la respiración espontánea y puede inducir hipoxia/bradicardia vagal",
+      "justification": "La aspiración rutinaria de vía aérea en el recién nacido vigoroso está desaconsejada porque puede retrasar el inicio de la respiración espontánea, inducir hipoxia y desencadenar reflejo vagal.",
+      "distractors": [
+        "A, C y D no constituyen el motivo principal de su abandono como práctica sistemática."
+      ],
+      "source": "Test cuidados Rn.pdf (P21)",
+      "correctiveAction": "Justificación de evitar la aspiración sistemática en sala de partos."
+    },
+    {
+      "id": 22,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "En neonatos que requieren reanimación en la sala de partos, ¿qué frecuencia cardíaca se considera umbral crítico para iniciar compresiones torácicas?:",
+      "options": [
+        "< 100 lpm.",
+        "< 80 lpm.",
+        "< 70 lpm.",
+        "< 60 lpm."
+      ],
+      "correct": 3,
+      "keyRule": "Umbral compresiones torácicas RCP neonatal = FC < 60 lpm tras 30 s de ventilación eficaz",
+      "justification": "Si tras 30 segundos de ventilación con presión positiva eficaz la frecuencia cardíaca permanece por debajo de 60 lpm, se deben iniciar compresiones torácicas coordinadas con ventilación (3:1).",
+      "distractors": [
+        "A es el umbral para iniciar VPP (< 100 lpm); B y C no son puntos de corte del algoritmo."
+      ],
+      "source": "Test cuidados Rn.pdf (P22)",
+      "correctiveAction": "Distinguir umbral de VPP (< 100 lpm) y de compresiones (< 60 lpm)."
+    },
+    {
+      "id": 23,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es la utilidad principal de la escala de Ballard en la valoración neonatal?:",
+      "options": [
+        "Determinar el tipo de alimentación ideal.",
+        "Calcular la edad gestacional postnatalmente.",
+        "Evaluar el nivel de dificultad respiratoria.",
+        "Diagnosticar errores congénitos del metabolismo."
+      ],
+      "correct": 1,
+      "keyRule": "Escala/Test de Ballard = Estimación postnatal de la Edad Gestacional (madurez física + neuromuscular)",
+      "justification": "El test de Ballard (New Ballard Score) evalúa parámetros de madurez física y neuromuscular para estimar la edad gestacional del recién nacido tras el nacimiento.",
+      "distractors": [
+        "C corresponde a Silverman-Andersen; A y D no son funciones de la escala de Ballard."
+      ],
+      "source": "Test cuidados Rn.pdf (P23)",
+      "correctiveAction": "Recordar la finalidad del Test de Ballard."
+    },
+    {
+      "id": 24,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál es la razón por la que el cribado metabólico se debe realizar tras al menos 48 horas de vida en condiciones normales?:",
+      "options": [
+        "Porque el RN no puede metabolizar proteínas antes de ese momento.",
+        "Porque aún no ha comenzado la alimentación enteral.",
+        "Porque algunas enfermedades metabólicas no se expresan antes de esa edad.",
+        "Porque antes de las 48 h hay alto riesgo de falsos negativos."
+      ],
+      "correct": 3,
+      "keyRule": "Cribado metabólico ≥ 48 h: antes de las 48 h existe alto riesgo de FALSOS NEGATIVOS",
+      "justification": "Según la plantilla oficial, realizar la prueba del talón antes de las 48 horas de vida conlleva un elevado riesgo de falsos negativos (al requerirse un tiempo mínimo de ingesta y metabolismo postnatal para que se acumulen los metabolitos detectables).",
+      "distractors": [
+        "A y B son falsas; C es menos precisa que D según la clave oficial del test."
+      ],
+      "source": "Test cuidados Rn.pdf (P24)",
+      "correctiveAction": "Motivo de esperar a las 48 h para el cribado metabólico (evitar falsos negativos)."
+    },
+    {
+      "id": 25,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué complicación puede surgir si no se detecta precozmente una hipoacusia congénita bilateral?:",
+      "options": [
+        "Retraso del crecimiento.",
+        "Trastornos graves de aprendizaje y del lenguaje.",
+        "Parálisis cerebral.",
+        "Alteraciones visuales asociadas."
+      ],
+      "correct": 1,
+      "keyRule": "Hipoacusia congénita no detectada → Trastornos graves del lenguaje y aprendizaje",
+      "justification": "La detección precoz mediante PEATC-a antes del alta evita retrasos en la adquisición del habla, el lenguaje y el desarrollo cognitivo/aprendizaje.",
+      "distractors": [
+        "A, C y D no son consecuencias directas de la hipoacusia aislada."
+      ],
+      "source": "Test cuidados Rn.pdf (P25)",
+      "correctiveAction": "Importancia del cribado auditivo neonatal precoz."
+    },
+    {
+      "id": 26,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál es el tratamiento inicial del granuloma umbilical?:",
+      "options": [
+        "Antibiótico tópico.",
+        "Cura diaria con antisépticos.",
+        "Cauterización con nitrato de plata.",
+        "Cura con tira de hidrocoloide."
+      ],
+      "correct": 2,
+      "keyRule": "Tratamiento del granuloma umbilical = Cauterización con nitrato de plata",
+      "justification": "El granuloma umbilical (tejido de granulación húmedo y rosado tras la caída del cordón) se trata habitualmente mediante cauterización con barritas de nitrato de plata, protegiendo la piel sana circundante.",
+      "distractors": [
+        "A, B y D no resuelven el tejido granulomatoso."
+      ],
+      "source": "Test cuidados Rn.pdf (P26)",
+      "correctiveAction": "Tratamiento de elección del granuloma umbilical."
+    },
+    {
+      "id": 27,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "Un recién nacido presenta salida persistente de líquido amarillo claro transparente por el ombligo, con un pH ácido sin otras alteraciones. ¿Cuál es el diagnóstico más probable?:",
+      "options": [
+        "Persistencia del conducto onfalomesentérico.",
+        "Onfalitis.",
+        "Persistencia del uraco.",
+        "Gastrosquisis."
+      ],
+      "correct": 2,
+      "keyRule": "Líquido amarillo claro + pH ácido por ombligo = Orina = Persistencia del uraco",
+      "justification": "La comunicación persistente entre la cúpula vesical y el ombligo (persistencia del uraco) provoca emisión de orina (líquido amarillo claro de pH ácido) a través del ombligo.",
+      "distractors": [
+        "A elimina contenido fecal/entérico; B cursa con eritema, induración y exudado purulento; D es un defecto de pared abdominal con evisceración."
+      ],
+      "source": "Test cuidados Rn.pdf (P27)",
+      "correctiveAction": "Diagnóstico diferencial de la patología umbilical neonatal."
+    },
+    {
+      "id": 28,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿En qué porcentaje puede disminuir el peso de un recién nacido a término en la primera semana?:",
+      "options": [
+        "5 %.",
+        "7 %.",
+        "10 %.",
+        "15 %."
+      ],
+      "correct": 2,
+      "keyRule": "Pérdida ponderal fisiológica máxima en RNT primera semana = hasta 10 %",
+      "justification": "En los primeros días de vida el recién nacido a término puede perder fisiológicamente hasta un 10 % de su peso al nacimiento (recuperándolo entre los 10 y 14 días).",
+      "distractors": [
+        "A y B quedan por debajo del límite superior fisiológico; D es ya una pérdida patológica."
+      ],
+      "source": "Test cuidados Rn.pdf (P28)",
+      "correctiveAction": "Recordar límite máximo de pérdida ponderal fisiológica (10 %)."
+    },
+    {
+      "id": 29,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es la causa más probable de dificultad respiratoria en un recién nacido de 32 semanas?:",
+      "options": [
+        "Neumonía neonatal.",
+        "Pulmón húmedo.",
+        "Ausencia de surfactante producido por los neumocitos II.",
+        "Aspiración meconial."
+      ],
+      "correct": 2,
+      "keyRule": "Distrés respiratorio en prematuro (32 sem) = Déficit de surfactante (EMH/SDR)",
+      "justification": "En el recién nacido prematuro (32 semanas), la causa más probable de dificultad respiratoria es la Enfermedad de Membrana Hialina (SDR) por déficit de surfactante producido por los neumocitos tipo II.",
+      "distractors": [
+        "B (taquipnea transitoria) es más típica de RNT/cesárea; D es característica del RN a término o postérmino."
+      ],
+      "source": "Test cuidados Rn.pdf (P29)",
+      "correctiveAction": "Relacionar edad gestacional con causa principal de distrés respiratorio."
+    },
+    {
+      "id": 30,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media-Alta",
+      "question": "¿Qué laboratorio actúa como referencia para el programa de detección neonatal de enfermedades metabólicas en Castilla y León?:",
+      "options": [
+        "Hospital Universitario Río Hortega de Valladolid.",
+        "Hospital Universitario de Salamanca.",
+        "Hospital Universitario de Burgos.",
+        "Fundación de Hemoterapia y Hemodonación de Castilla y León."
+      ],
+      "correct": 3,
+      "keyRule": "Laboratorio referencia cribado metabólico CyL = Fundación de Hemoterapia y Hemodonación de CyL",
+      "justification": "Según el programa autonómico de Castilla y León, las muestras de sangre en papel secante se remiten al laboratorio de referencia de la Fundación de Hemoterapia y Hemodonación de Castilla y León (CHEMCYL).",
+      "distractors": [
+        "A, B y C son centros asistenciales que no actúan como laboratorio autonómico único de referencia para el cribado."
+      ],
+      "source": "Test cuidados Rn.pdf (P30)",
+      "correctiveAction": "Memorizar el laboratorio de referencia del cribado metabólico en CyL."
+    },
+    {
+      "id": 31,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la fontanela más grande y de forma romboidal que se encuentra en la parte superior del cráneo del recién nacido?:",
+      "options": [
+        "Fontanela anterior.",
+        "Fontanela posterior.",
+        "Fontanela esfenoidal.",
+        "Fontanela mastoidea."
+      ],
+      "correct": 0,
+      "keyRule": "Fontanela anterior (bregmática): romboidal, mayor tamaño, cierra 12–18 meses",
+      "justification": "La fontanela anterior o bregmática tiene forma romboidal, es la de mayor tamaño y cierra entre los 12 y 18 meses; la posterior o lambdoidea es triangular y cierra a los 2–4 meses.",
+      "distractors": [
+        "B es triangular y pequeña; C y D son fontanelas laterales menores."
+      ],
+      "source": "Test cuidados Rn.pdf (P31)",
+      "correctiveAction": "Diferenciar forma y cierre de fontanela anterior vs. posterior."
+    },
+    {
+      "id": 32,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes procesos bucales se considera fisiológico en el recién nacido?:",
+      "options": [
+        "Muguet.",
+        "Anquiloglosia.",
+        "Fisura palatina.",
+        "Dientes congénitos."
+      ],
+      "correct": 3,
+      "keyRule": "Hallazgos bucales fisiológicos RN: Callo succión, perlas de Epstein, nódulos de Bohn, dientes congénitos",
+      "justification": "En el temario se incluyen como hallazgos fisiológicos de la boca neonatal el callo de succión, los dientes congénitos, las perlas de Epstein, los quistes de inclusión y los nódulos de Bohn.",
+      "distractors": [
+        "A (candidiasis oral), B (frenillo corto) y C (malformación) se clasifican como patológicos."
+      ],
+      "source": "Test cuidados Rn.pdf (P32)",
+      "correctiveAction": "Memorizar el listado de hallazgos bucales fisiológicos vs. patológicos."
+    },
+    {
+      "id": 33,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál de las siguientes afirmaciones se relaciona con la gastrosquisis y/o onfalocele?:",
+      "options": [
+        "Es más frecuente en varones en el lado derecho del abdomen.",
+        "Es más frecuente en varones en el lado izquierdo del abdomen.",
+        "Es más frecuente en mujeres en el lado derecho del abdomen.",
+        "Es más frecuente en mujeres en el lado izquierdo del abdomen."
+      ],
+      "correct": 0,
+      "keyRule": "Gastrosquisis: defecto paraumbilical DERECHO, más frecuente en varones",
+      "justification": "La gastrosquisis se localiza característicamente a la derecha del cordón umbilical (lado derecho del abdomen) y presenta mayor frecuencia en varones.",
+      "distractors": [
+        "B, C y D cambian el sexo o el lado anatómico predominante."
+      ],
+      "source": "Test cuidados Rn.pdf (P33)",
+      "correctiveAction": "Localización habitual de la gastrosquisis (lado derecho, varones)."
+    },
+    {
+      "id": 34,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es la longitud promedio de un recién nacido a término?:",
+      "options": [
+        "45-48 cm.",
+        "48-53 cm.",
+        "53-57 cm.",
+        "55-60 cm."
+      ],
+      "correct": 1,
+      "keyRule": "Longitud promedio RNT = 48–53 cm (media ~50 cm)",
+      "justification": "La longitud normal promedio del recién nacido a término sano se sitúa entre 48 y 53 cm (con una media en torno a 50 cm).",
+      "distractors": [
+        "A corresponde a valores bajos/prematuros; C y D superan el rango promedio normal."
+      ],
+      "source": "Test cuidados Rn.pdf (P34)",
+      "correctiveAction": "Cifras de somatometría normal al nacimiento (talla 48–53 cm)."
+    },
+    {
+      "id": 35,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué es el vérnix caseoso en un recién nacido a término?:",
+      "options": [
+        "Una capa de pelo.",
+        "Una capa de grasa amarillenta protectora.",
+        "Una capa de piel seca.",
+        "Una capa de sustancia blanca protectora."
+      ],
+      "correct": 3,
+      "keyRule": "Vérnix caseoso = Sustancia blanca/blanquecina grasa protectora frente a infección y deshidratación",
+      "justification": "El vérnix caseoso es una sustancia blanquecina y untuosa que recubre la piel del recién nacido y actúa como barrera protectora térmica, hidratante y antimicrobiana.",
+      "distractors": [
+        "A describe el lanugo; B y C no corresponden a su aspecto ni composición."
+      ],
+      "source": "Test cuidados Rn.pdf (P35)",
+      "correctiveAction": "Diferenciar vérnix caseoso, lanugo y milium."
+    },
+    {
+      "id": 36,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué causa la enfermedad hemorrágica del recién nacido?:",
+      "options": [
+        "Deficiencia de vitamina C.",
+        "Deficiencia de vitamina K.",
+        "Deficiencia de hierro.",
+        "Deficiencia de calcio."
+      ],
+      "correct": 1,
+      "keyRule": "Enfermedad hemorrágica del RN = Déficit de Vitamina K (factores II, VII, IX y X)",
+      "justification": "El déficit fisiológico de vitamina K impide la activación hepática de los factores de coagulación dependientes de esta vitamina, motivo por el cual se administra profilaxis con 1 mg IM al nacer.",
+      "distractors": [
+        "A, C y D no producen la coagulopatía hemorrágica neonatal."
+      ],
+      "source": "Test cuidados Rn.pdf (P36)",
+      "correctiveAction": "Etiología y profilaxis de la enfermedad hemorrágica del RN."
+    },
+    {
+      "id": 37,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes es una posible complicación de la enfermedad hemorrágica del recién nacido si no se trata?:",
+      "options": [
+        "Anemia leve.",
+        "Infección bacteriana.",
+        "Ictericia.",
+        "Hemorragia intracraneal."
+      ],
+      "correct": 3,
+      "keyRule": "Complicación grave de la EHRN no tratada (especialmente forma tardía) = Hemorragia intracraneal",
+      "justification": "La enfermedad hemorrágica del recién nacido puede provocar sangrados graves, siendo la hemorragia intracraneal la complicación más temida por su elevada mortalidad y secuelas neurológicas.",
+      "distractors": [
+        "A, B y C no reflejan el riesgo vital grave de esta coagulopatía."
+      ],
+      "source": "Test cuidados Rn.pdf (P37)",
+      "correctiveAction": "Complicaciones graves del déficit de vitamina K."
+    },
+    {
+      "id": 38,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es una causa común de convulsiones en recién nacidos?:",
+      "options": [
+        "Deficiencia de hierro.",
+        "Hipoglucemia.",
+        "Asma.",
+        "Enfermedad celíaca."
+      ],
+      "correct": 1,
+      "keyRule": "Causa metabólica frecuente de convulsiones neonatales = Hipoglucemia",
+      "justification": "La hipoglucemia neonatal es una de las causas metabólicas más frecuentes y tratables de crisis convulsivas en el periodo neonatal.",
+      "distractors": [
+        "A, C y D no provocan convulsiones neonatales agudas."
+      ],
+      "source": "Test cuidados Rn.pdf (P38)",
+      "correctiveAction": "Causas metabólicas de convulsiones en el recién nacido."
+    },
+    {
+      "id": 39,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cómo se denomina a los recién nacidos con un peso entre 1.500 g y 2.500 g?:",
+      "options": [
+        "Recién nacido con peso normal.",
+        "Recién nacido con bajo peso.",
+        "Recién nacido con muy bajo peso.",
+        "Recién nacido con peso extremadamente bajo."
+      ],
+      "correct": 1,
+      "keyRule": "Bajo peso: < 2.500 g (1.500–2.499 g) | Muy bajo peso: < 1.500 g | Extremado bajo peso: < 1.000 g",
+      "justification": "Se denomina recién nacido de bajo peso al que pesa menos de 2.500 g (entre 1.500 y 2.500 g), muy bajo peso < 1.500 g y extremado bajo peso < 1.000 g.",
+      "distractors": [
+        "A es ≥ 2.500 g; C es < 1.500 g; D es < 1.000 g."
+      ],
+      "source": "Test cuidados Rn.pdf (P39)",
+      "correctiveAction": "Cortes de clasificación neonatal por peso."
+    },
+    {
+      "id": 40,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "Javier y Cristina se encuentran en la planta de maternidad tras dar a luz a un bebé a término. ¿Cuándo se le debe realizar la prueba del talón a su hijo?:",
+      "options": [
+        "El cribado de metabolopatías congénitas se realiza entre las 24 y 48 horas posteriores al nacimiento.",
+        "Se realiza entre las 48 y 72 horas tras el nacimiento.",
+        "Debe realizarse a las 24 horas de vida.",
+        "Se realiza en el centro de salud al quinto día de vida."
+      ],
+      "correct": 1,
+      "keyRule": "Prueba del talón: entre las 48 y 72 horas tras el nacimiento",
+      "justification": "La toma de muestra del cribado endocrino-metabólico (prueba del talón) en Castilla y León se realiza entre las 48 y 72 horas de vida.",
+      "distractors": [
+        "A y C son precoces (riesgo de falsos negativos); D es tardía respecto al protocolo."
+      ],
+      "source": "Test cuidados Rn.pdf (P40)",
+      "correctiveAction": "Ventana temporal de la prueba del talón (48–72 h)."
+    },
+    {
+      "id": 41,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "Los reflejos arcaicos son respuestas automáticas que desaparecen en los primeros meses de vida. ¿Cuál de los siguientes reflejos persiste durante más tiempo?:",
+      "options": [
+        "Moro.",
+        "Babinski.",
+        "Tónico del cuello.",
+        "Gallant."
+      ],
+      "correct": 1,
+      "keyRule": "Reflejo arcaico más persistente = Babinski (hasta los 12–24 meses)",
+      "justification": "El reflejo de Babinski (extensión del primer dedo y apertura en abanico al estimular la planta del pie) puede persistir fisiológicamente hasta los 12–24 meses, mucho más que Moro, Gallant o tónico del cuello.",
+      "distractors": [
+        "A, C y D desaparecen habitualmente entre los 2 y 6 meses."
+      ],
+      "source": "Test cuidados Rn.pdf (P41)",
+      "correctiveAction": "Cronología de desaparición de los reflejos arcaicos."
+    },
+    {
+      "id": 42,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "Un recién nacido presenta una frecuencia cardíaca de 90 latidos por minuto, respiración irregular, ligero tono muscular, reflejo débil al estímulo y coloración de extremidades azuladas. ¿Cuál es la puntuación de Apgar correcto para este bebé a los 5 minutos?:",
+      "options": [
+        "3.",
+        "5.",
+        "7.",
+        "9."
+      ],
+      "correct": 1,
+      "keyRule": "Apgar: FC 90 (1) + Resp irregular (1) + Tono ligero (1) + Gestos débiles (1) + Acrocianosis (1) = 5",
+      "justification": "Cada uno de los 5 parámetros del test de Apgar puntúa 1 punto: Apariencia (extremidades azuladas = 1), Pulso (90 lpm, < 100 = 1), Gestos (reflejo débil = 1), Actividad (ligero tono = 1) y Respiración (irregular = 1). Total = 5 puntos.",
+      "distractors": [
+        "A, C y D suman incorrectamente los 5 parámetros del test de Apgar."
+      ],
+      "source": "Test cuidados Rn.pdf (P42)",
+      "correctiveAction": "Practicar puntuación del Test de Apgar."
+    },
+    {
+      "id": 43,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media-Alta",
+      "question": "Un recién nacido prematuro presenta aleteo nasal, retracciones intercostales moderadas, retracciones xifoideas leves, movimientos toracoabdominales paradójicos y quejido respiratorio moderado. ¿Cuál es la puntuación de Silverman correcta para este bebé?:",
+      "options": [
+        "2.",
+        "5.",
+        "7.",
+        "9."
+      ],
+      "correct": 2,
+      "keyRule": "Silverman: Disociación paradójica (2) + Quejido aud./mod. (1-2) + Aleteo (1-2) + Intercostal (1) + Xifoidea (1) = 7",
+      "justification": "La plantilla oficial establece 7 puntos (distrés respiratorio moderado-grave): movimientos paradójicos (2), tiraje intercostal moderado (1), retracción xifoidea leve (1), aleteo nasal (1–2) y quejido respiratorio moderado (1–2).",
+      "distractors": [
+        "A, B y D infravaloran o sobrevaloran la suma de los 5 signos de Silverman."
+      ],
+      "source": "Test cuidados Rn.pdf (P43)",
+      "correctiveAction": "Practicar puntuación de la escala de Silverman-Andersen."
+    },
+    {
+      "id": 44,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿En cuál de los siguientes periodos de reactividad los recién nacidos suelen estar más alerta y activos, respondiendo bien a estímulos externos?:",
+      "options": [
+        "Periodo de transición.",
+        "Periodo de reactividad inicial.",
+        "Periodo de sueño profundo.",
+        "Periodo de reactividad tardía."
+      ],
+      "correct": 1,
+      "keyRule": "1.er periodo de reactividad (15–30 min): alerta, taquicárdico, taquipneico y succión enérgica",
+      "justification": "Durante el primer periodo de reactividad (primeros 15–30 minutos tras el nacimiento), el recién nacido está muy alerta, activo, con reflejo de succión enérgico y alta reactividad a estímulos.",
+      "distractors": [
+        "C cursa con sueño y descenso de constantes (1–4 h); D ocurre a las 2–6 h con menor intensidad."
+      ],
+      "source": "Test cuidados Rn.pdf (P44)",
+      "correctiveAction": "Fases y tiempos de los periodos de reactividad neonatal."
+    },
+    {
+      "id": 45,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media-Alta",
+      "question": "La finalidad del cribado de cardiopatías críticas es identificar aquellos casos en los que el recién nacido, aunque no presente síntomas, puede desarrollar repentinamente una condición clínica compleja que ponga en peligro su vida y cause consecuencias graves a corto, medio y largo plazo. Indique cuál de las siguientes opciones corresponde a un valor absoluto de negatividad en este cribado:",
+      "options": [
+        "Saturación preductal 88 %; saturación postductal 92 %.",
+        "Saturación preductal 96 %; saturación postductal 94 %.",
+        "Saturación preductal 97 %; saturación postductal 95 %.",
+        "Saturación preductal 100 %; saturación postductal 96 %."
+      ],
+      "correct": 2,
+      "keyRule": "Cribado CCC negativo = Ambas SpO₂ (mano derecha y pie) ≥ 95 % Y diferencia ≤ 3 %",
+      "justification": "Un cribado de cardiopatías congénitas críticas es negativo (normal) cuando tanto la saturación preductal como la postductal son ≥ 95 % y la diferencia entre ambas es ≤ 3 %. En la opción C (97 % y 95 %), ambas son ≥ 95 % y la diferencia es del 2 %.",
+      "distractors": [
+        "A tiene SpO₂ < 90 % (positivo directo); B tiene postductal de 94 % (dudoso); D tiene diferencia de 4 % (> 3 %, dudoso)."
+      ],
+      "source": "Test cuidados Rn.pdf (P45)",
+      "correctiveAction": "Criterios de negatividad, duda y positividad en cribado de CCC."
+    },
+    {
+      "id": 46,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "El retraso en la eliminación del meconio, que se refiere a la primera evacuación del neonato, puede indicar problemas de salud subyacentes. ¿Cuál de las siguientes afirmaciones describe mejor una posible complicación asociada con el retraso en la eliminación del meconio en el neonato?:",
+      "options": [
+        "Incremento de la frecuencia respiratoria en las primeras horas de vida.",
+        "Desarrollo de ictericia debido a la acumulación de bilirrubina no conjugada.",
+        "Aumento del riesgo de infecciones cutáneas en el neonato.",
+        "Problemas de alimentación y pérdida de peso."
+      ],
+      "correct": 1,
+      "keyRule": "Retraso eliminación meconio → ↑ Reabsorción enterohepática de bilirrubina → Ictericia",
+      "justification": "El retraso en la expulsión del meconio favorece el aumento de la circulación enterohepática de bilirrubina no conjugada y el desarrollo de ictericia neonatal (pregunta repetida en la batería original del tema).",
+      "distractors": [
+        "A, C y D no describen la complicación fisiopatológica directa del retraso meconial."
+      ],
+      "source": "Test cuidados Rn.pdf (P46)",
+      "correctiveAction": "Relacionar eliminación del meconio con ictericia neonatal."
+    },
+    {
+      "id": 47,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué medida se toma para prevenir infecciones en el neonato en la sala de partos?:",
+      "options": [
+        "Aplicar vitamina K intramuscular.",
+        "Limpiar los ojos del neonato con una pomada antibiótica.",
+        "Alimentar al neonato con leche de fórmula.",
+        "Hacer un análisis de sangre completo."
+      ],
+      "correct": 1,
+      "keyRule": "Prevención infecciosa ocular en paritorio (Credé) = Pomada/colirio antibiótico (eritromicina 0,5 % o tetraciclina 1 %)",
+      "justification": "La profilaxis oftálmica (método de Credé) con pomada o colirio antibiótico de eritromicina al 0,5 % o tetraciclina al 1 % previene la oftalmía neonatal por N. gonorrhoeae y C. trachomatis.",
+      "distractors": [
+        "A previene la enfermedad hemorrágica; C y D no son medidas antiinfecciosas rutinarias."
+      ],
+      "source": "Test cuidados Rn.pdf (P47)",
+      "correctiveAction": "Finalidad antiinfecciosa de la profilaxis oftálmica de Credé."
+    },
+    {
+      "id": 48,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es uno de los beneficios de retrasar el pinzamiento del cordón umbilical en un recién nacido a término?:",
+      "options": [
+        "Reducir el riesgo de ictericia neonatal.",
+        "Disminuir el riesgo de hemorragia materna.",
+        "Prevenir infecciones neonatales.",
+        "Aumentar el volumen de sangre y hierro almacenado en el neonato."
+      ],
+      "correct": 3,
+      "keyRule": "Pinzamiento tardío = ↑ Volemia y depósitos de hierro en el neonato",
+      "justification": "Retrasar el pinzamiento del cordón umbilical permite el paso de sangre placentaria al recién nacido, incrementando su volumen sanguíneo circulante y sus reservas de hierro.",
+      "distractors": [
+        "A, B y C no son los beneficios principales documentados de esta maniobra."
+      ],
+      "source": "Test cuidados Rn.pdf (P48)",
+      "correctiveAction": "Beneficios hematológicos del pinzamiento tardío."
+    },
+    {
+      "id": 49,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el momento recomendado para realizar el pinzamiento del cordón umbilical en un recién nacido a término?:",
+      "options": [
+        "Inmediatamente después del nacimiento.",
+        "Antes de que el neonato respire por primera vez.",
+        "Entre 1 y 3 minutos después del nacimiento.",
+        "Al cabo de una hora después del nacimiento."
+      ],
+      "correct": 2,
+      "keyRule": "Pinzamiento tardío recomendado en RNT vigoroso: entre 1 y 3 minutos (≥ 60 s)",
+      "justification": "En recién nacidos a término que no precisen reanimación inmediata, se recomienda esperar entre 1 y 3 minutos tras el nacimiento (al menos 60 segundos) para pinzar el cordón umbilical.",
+      "distractors": [
+        "A y B privan al neonato de la transfusión placentaria; D excede el tiempo fisiológico de cese de latido."
+      ],
+      "source": "Test cuidados Rn.pdf (P49)",
+      "correctiveAction": "Tiempo recomendado para el pinzamiento tardío del cordón (1–3 min)."
+    },
+    {
+      "id": 50,
+      "simulacro": 0,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil-Media",
+      "question": "La evaluación de la función cardiopulmonar es crucial en los primeros momentos de vida del recién nacido. ¿Cuál de los siguientes parámetros se considera un indicador clave de una buena adaptación cardiopulmonar al nacer?:",
+      "options": [
+        "Frecuencia cardíaca menor a 60 latidos por minuto.",
+        "Frecuencia respiratoria mayor a 100 respiraciones por minuto.",
+        "Saturación de oxígeno mayor al 90 % a los 10 minutos de vida.",
+        "Coloración cianótica persistente en las extremidades."
+      ],
+      "correct": 2,
+      "keyRule": "Buena adaptación cardiopulmonar al nacer: SpO₂ > 90 % a los 10 minutos de vida",
+      "justification": "La saturación preductal asciende progresivamente tras el parto hasta superar el 90 % a los 10 minutos de vida en el recién nacido a término con buena adaptación cardiopulmonar.",
+      "distractors": [
+        "A indica bradicardia crítica; B taquipnea severa; D acrocianosis persistente."
+      ],
+      "source": "Test cuidados Rn.pdf (P50)",
+      "correctiveAction": "Parámetros de adaptación cardiopulmonar normal en los primeros 10 minutos."
+    }
+  ]
+}
