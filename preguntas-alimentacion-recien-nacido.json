@@ -1,0 +1,717 @@
+{
+  "metadata": {
+    "source": "Preguntas alimentación del recién nacido.pdf",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál es el principal carbohidrato de la leche materna y qué porcentaje del total calórico aporta?:",
+      "options": [
+        "Oligosacáridos, aportan el 30 % del total calórico.",
+        "Lactosa, aporta el 40 % del total calórico.",
+        "Lactosa, aporta el 20 % del total calórico.",
+        "Glucosa, aporta el 60 % del total calórico."
+      ],
+      "correct": 1,
+      "keyRule": "Lactosa = principal carbohidrato de la LM (40 % de las calorías totales).",
+      "justification": "La lactosa es el carbohidrato mayoritario de la leche materna y aporta aproximadamente el 40 % del total calórico, favoreciendo además la absorción de calcio y otros minerales.",
+      "distractors": [
+        "A es incorrecta porque los oligosacáridos (HMO) representan alrededor del 20 % de los carbohidratos totales y actúan como prebióticos.",
+        "C y D indican porcentajes o glúcidos erróneos."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P1)",
+      "correctiveAction": "Repasar macronutrientes y porcentaje calórico de la lactosa en la leche materna."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué hormona, almacenada en la neurohipófisis, permite la eyección de la leche mediante contracción de células mioepiteliales?:",
+      "options": [
+        "Oxitocina.",
+        "GnRH.",
+        "Estrógeno.",
+        "Prolactina."
+      ],
+      "correct": 0,
+      "keyRule": "Oxitocina (neurohipófisis) = eyección láctea | Prolactina (adenohipófisis) = producción.",
+      "justification": "La oxitocina se almacena en la neurohipófisis y provoca la contracción de las células mioepiteliales alveolares, produciendo el reflejo de eyección o bajada de la leche.",
+      "distractors": [
+        "D es incorrecta porque la prolactina se segrega en la adenohipófisis y estimula la síntesis láctea, no la eyección.",
+        "B y C regulan el eje reproductor o bloquean la lactogénesis durante la gestación."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P2)",
+      "correctiveAction": "Diferenciar origen y función de prolactina (adenohipófisis, producción) vs oxitocina (neurohipófisis, eyección)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es el principal objetivo del método Marmet?:",
+      "options": [
+        "Calcular el volumen de leche necesario para el recién nacido.",
+        "Mejorar la postura durante la lactancia.",
+        "Establecer el vínculo afectivo madre-hijo.",
+        "Extraer leche de forma manual y eficiente sin equipo adicional."
+      ],
+      "correct": 3,
+      "keyRule": "Método Marmet = técnica de extracción manual de leche materna sin sacaleches.",
+      "justification": "La técnica de Marmet es un método de extracción manual suave y eficaz que permite vaciar el pecho en cualquier lugar sin necesidad de equipo adicional.",
+      "distractors": [
+        "A, B y C no corresponden a la finalidad específica de esta técnica de extracción manual."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P3)",
+      "correctiveAction": "Recordar qué es y para qué sirve el método Marmet."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Qué alimento no debe evitarse durante el primer año de vida del bebé?:",
+      "options": [
+        "Cereales con gluten.",
+        "Miel.",
+        "Frutos secos enteros.",
+        "Alimentos salados, azucarados o altamente procesados."
+      ],
+      "correct": 0,
+      "keyRule": "Cereales con gluten se introducen a partir de los 6 meses; miel, sal, azúcar y frutos secos enteros se evitan el 1.er año.",
+      "justification": "Los cereales con gluten forman parte de la alimentación complementaria a partir de los 6 meses y no deben evitarse durante el primer año.",
+      "distractors": [
+        "B debe evitarse hasta los 12 meses por riesgo de botulismo.",
+        "C debe evitarse por riesgo de atragantamiento (hasta > 3 años enteros).",
+        "D son alimentos superfluos desaconsejados al menos hasta los 12 meses."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P4)",
+      "correctiveAction": "Repasar calendario orientativo de incorporación de alimentos en el primer año."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuáles son los signos de que un bebé está preparado para comenzar la alimentación complementaria?:",
+      "options": [
+        "Poder mantenerse sentado con apoyo.",
+        "Mostrar interés en la comida.",
+        "Pérdida del reflejo de extrusión.",
+        "Todos son signos de que se puede iniciar la alimentación complementaria."
+      ],
+      "correct": 3,
+      "keyRule": "4 requisitos de madurez para AC: sedestación con apoyo, interés activo, pérdida reflejo extrusión y coger comida con la mano.",
+      "justification": "El inicio de la alimentación complementaria requiere sedestación con apoyo, interés activo por la comida, desaparición del reflejo de extrusión y capacidad para llevar comida a la boca.",
+      "distractors": [
+        "A, B y C son correctas de forma individual, por lo que D las engloba a todas."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P5)",
+      "correctiveAction": "Memorizar los cuatro hitos psicomotores de preparación para la alimentación complementaria."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál es la postura para la lactancia materna, que se recomienda a los bebes que presentan reflujo gastroesofágico?:",
+      "options": [
+        "Dancer.",
+        "Rugby.",
+        "Cuna.",
+        "Crianza biológica."
+      ],
+      "correct": 0,
+      "keyRule": "Posición de caballito (o Dancer) = indicada en RGE importante, labio leporino/fisura palatina e hipotonía.",
+      "justification": "La posición de caballito o de Dancer mantiene al lactante sentado verticalmente sobre una pierna de la madre, siendo especialmente útil en casos de reflujo gastroesofágico importante, grietas o fisura palatina.",
+      "distractors": [
+        "B se indica especialmente en gemelos, prematuros y cesáreas.",
+        "C y D son posturas generales o de inicio precoz, no específicas de reflujo."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P6)",
+      "correctiveAction": "Asociar la posición de caballito/Dancer con reflujo gastroesofágico y malformaciones orofaciales."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál de las siguientes es una contraindicación absoluta para la administración de lactancia materna?:",
+      "options": [
+        "Madre en tratamiento con metadona.",
+        "Tuberculosis materna con esputo negativo.",
+        "Deficiencia congénita de lactasa.",
+        "Fenilcetonuria neonatal."
+      ],
+      "correct": 2,
+      "keyRule": "Contraindicaciones absolutas neonatales de LM: Galactosemia y Deficiencia congénita de lactasa.",
+      "justification": "La deficiencia congénita de lactasa (junto con la galactosemia) impide hidrolizar la lactosa de la leche y constituye una contraindicación absoluta neonatal para la lactancia materna.",
+      "distractors": [
+        "A no contraindica la lactancia materna según las guías del tema.",
+        "B y D son situaciones para valorar que permiten lactancia (con esputo negativo o de forma parcial/mixta monitorizando fenilalanina)."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P7)",
+      "correctiveAction": "Distinguir contraindicaciones absolutas de LM (galactosemia, alactasia congénita, VIH/HTLV) frente a situaciones relativas."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué tipo de inmunoglobulina está más presente en el calostro?:",
+      "options": [
+        "Ig M.",
+        "Ig G.",
+        "Ig A.",
+        "Ig E."
+      ],
+      "correct": 2,
+      "keyRule": "Inmunoglobulina predominante en el calostro y leche materna = IgA (secretora).",
+      "justification": "El calostro presenta una concentración muy elevada de inmunoglobulinas, especialmente IgA secretora, que protege las mucosas del recién nacido frente a infecciones.",
+      "distractors": [
+        "A, B y D están presentes en proporciones menores respecto a la IgA secretora."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P8)",
+      "correctiveAction": "Recordar la IgA secretora como principal anticuerpo del calostro."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Qué técnica es útil en recién nacidos con reflejo de succión débil?:",
+      "options": [
+        "Cuna biológica.",
+        "Posición en caballito.",
+        "Método Marmet.",
+        "Alimentación con dedo sonda."
+      ],
+      "correct": 3,
+      "keyRule": "Succión débil o transición al pecho = técnica dedo-sonda o dedo-jeringa.",
+      "justification": "La alimentación con dedo-sonda o dedo-jeringa entrena el patrón de succión sin usar tetina ni pecho, estando indicada en recién nacidos con reflejo de succión débil o en transición al amamantamiento.",
+      "distractors": [
+        "A y B son posturas al pecho, no técnicas alternativas de suplementación para succión débil.",
+        "C es una técnica de extracción manual de leche materna."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P9)",
+      "correctiveAction": "Repasar métodos alternativos de alimentación neonatal (dedo-sonda, relactador, vaso, paced feeding)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué microorganismo es el más común en mastitis puerperal?:",
+      "options": [
+        "Escherichia coli.",
+        "Streptococcus agalactiae.",
+        "Staphylococcus aureus.",
+        "Candida albicans."
+      ],
+      "correct": 2,
+      "keyRule": "Agente etiológico más frecuente de la mastitis puerperal = Staphylococcus aureus.",
+      "justification": "El patógeno aislado con mayor frecuencia en la mastitis puerperal aguda es Staphylococcus aureus.",
+      "distractors": [
+        "A y B son gérmenes frecuentes en otras infecciones neonatales o urinarias.",
+        "D produce candidiasis del pezón o muguet oral, pero no es el agente más común de mastitis."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P10)",
+      "correctiveAction": "Memorizar Staphylococcus aureus como causa más habitual de mastitis puerperal."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué tipo de leche contiene más inmunoglobulinas?:",
+      "options": [
+        "Leche madura.",
+        "Precalostro.",
+        "Leche de transición.",
+        "Calostro."
+      ],
+      "correct": 3,
+      "keyRule": "Calostro (primeros 2–4 días) = máxima concentración de inmunoglobulinas y proteínas.",
+      "justification": "En la clasificación evolutiva de la leche materna tras el parto, el calostro destaca por su altísimo contenido en inmunoglobulinas (especialmente IgA) y función inmunológica.",
+      "distractors": [
+        "A y C presentan concentraciones progresivamente menores de inmunoglobulinas.",
+        "B es la secreción previa al parto."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P11)",
+      "correctiveAction": "Repasar evolución composicional de calostro, leche de transición y leche madura."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué componente de la leche humana actúa como prebiótico?:",
+      "options": [
+        "Lactosa.",
+        "Oligosacáridos (HMO).",
+        "Caseína.",
+        "Colesterol."
+      ],
+      "correct": 1,
+      "keyRule": "HMO (oligosacáridos de la leche humana) = función prebiótica e inmunomoduladora.",
+      "justification": "Los oligosacáridos de la leche humana (HMO) actúan como prebióticos favoreciendo el crecimiento de microbiota beneficiosa y modulando la respuesta inmunitaria.",
+      "distractors": [
+        "A, C y D cumplen funciones energéticas, plásticas o estructurales, no prebióticas."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P12)",
+      "correctiveAction": "Asociar HMO con función prebiótica en la leche materna."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál es el efecto de altos niveles de prolactina en el eje hormonal femenino?:",
+      "options": [
+        "Inhibe la secreción de GnRH y por tanto la ovulación.",
+        "Aumenta la liberación de estrógenos.",
+        "Estimula la secreción de LH.",
+        "Disminuye la liberación de oxitocina."
+      ],
+      "correct": 0,
+      "keyRule": "Hiperprolactinemia lactacional → inhibe GnRH → inhibe FSH/LH → anovulación.",
+      "justification": "Niveles elevados y constantes de prolactina inhiben la secreción hipotalámica de GnRH y, en consecuencia, la liberación de gonadotropinas (FSH y LH), bloqueando la ovulación.",
+      "distractors": [
+        "B y C afirman el efecto contrario sobre estrógenos y LH.",
+        "D es falsa; la succión estimula simultáneamente prolactina y oxitocina."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P13)",
+      "correctiveAction": "Repasar fisiología del eje hipotálamo-hipofisario durante la lactancia."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué efecto tiene el contacto piel con piel inmediatamente tras el parto en la lactancia?:",
+      "options": [
+        "Disminuye la producción de leche.",
+        "Aumenta el riesgo de infecciones.",
+        "Retrasa el vaciamiento del pecho.",
+        "Favorece el inicio precoz de la lactancia."
+      ],
+      "correct": 3,
+      "keyRule": "Contacto piel con piel inmediato = activa reflejos de búsqueda/succión e inicio precoz de la LM.",
+      "justification": "El contacto piel con piel ininterrumpido tras el parto activa los reflejos neonatales de búsqueda y succión, facilitando el agarre espontáneo precoz y el éxito de la lactancia.",
+      "distractors": [
+        "A, B y C describen efectos opuestos a la evidencia clínica."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P14)",
+      "correctiveAction": "Recordar los beneficios del contacto piel con piel inmediato en paritorio."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Qué indica una pérdida de peso mayor al 7 % en los primeros días de vida del recién nacido?:",
+      "options": [
+        "El bebé debe ser hospitalizado en observación.",
+        "Es completamente normal y no requiere intervención.",
+        "Debe evaluarse y corregirse la técnica de lactancia.",
+        "Se debe iniciar alimentación artificial inmediatamente."
+      ],
+      "correct": 2,
+      "keyRule": "Pérdida de peso > 7 % en los primeros días = señal de alerta para evaluar y corregir la técnica de lactancia.",
+      "justification": "Una pérdida ponderal superior al 7 % respecto al peso al nacer obliga a revisar la postura, el agarre y la transferencia efectiva de leche antes de decidir suplementación.",
+      "distractors": [
+        "A y D son medidas desproporcionadas sin valoración previa de la toma.",
+        "B ignora una señal de alerta en la instauración de la lactancia."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P15)",
+      "correctiveAction": "Distinguir pérdida ponderal fisiológica de la necesidad de revisar la técnica."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál es el beneficio de ofrecer ambos pechos en cada toma?:",
+      "options": [
+        "Garantiza el vaciamiento completo y estimula la producción.",
+        "Disminuye la temperatura del pecho.",
+        "Evita el cólico del lactante.",
+        "Previene las grietas."
+      ],
+      "correct": 0,
+      "keyRule": "Ofrecer ambos pechos (empezando por el menos vaciado en la toma previa) estimula la producción láctea.",
+      "justification": "Tras permitir que el lactante vacíe el primer pecho hasta soltarlo espontáneamente, ofrecer el segundo asegura el vaciamiento glandular y estimula la síntesis de prolactina y leche.",
+      "distractors": [
+        "B, C y D no son efectos directos de ofrecer ambos pechos."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P16)",
+      "correctiveAction": "Recordar la dinámica de alternancia de pechos por toma."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Qué técnica de lactancia se recomienda para madres con cesárea?:",
+      "options": [
+        "Posición en balón de rugby.",
+        "Posición sentada.",
+        "Cuna biológica.",
+        "Acostada lateral."
+      ],
+      "correct": 0,
+      "keyRule": "Balón de rugby = postura recomendada tras cesárea (evita presión sobre herida quirúrgica), gemelos y prematuros.",
+      "justification": "La posición en balón de rugby o invertida coloca el cuerpo del bebé bajo la axila materna, evitando el apoyo sobre la incisión abdominal de la cesárea.",
+      "distractors": [
+        "B puede comprimir la herida abdominal si no se protege.",
+        "C y D también pueden adaptarse, pero el temario asigna específicamente la cesárea al balón de rugby."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P17)",
+      "correctiveAction": "Asociar balón de rugby con cesárea, gemelos, prematuros y mamas grandes."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es el contenido calórico aproximado de la leche materna?:",
+      "options": [
+        "100-120 kcal/100 mL.",
+        "67-70 kcal/100 mL.",
+        "50-55 kcal/100 mL.",
+        "80-90 kcal/100 mL."
+      ],
+      "correct": 1,
+      "keyRule": "Densidad energética de la leche materna = 67–70 kcal/100 mL.",
+      "justification": "La leche materna aporta aproximadamente entre 67 y 70 kcal por cada 100 mL.",
+      "distractors": [
+        "A, C y D reflejan valores calóricos incorrectos para la leche materna estándar."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P18)",
+      "correctiveAction": "Memorizar el aporte calórico de la leche materna (67–70 kcal/100 mL)."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Qué vitamina debe incrementarse en la dieta de la madre durante la lactancia?:",
+      "options": [
+        "Vitamina C.",
+        "Vitamina K.",
+        "Vitamina B12.",
+        "Vitamina D."
+      ],
+      "correct": 2,
+      "keyRule": "Durante la lactancia aumentar en dieta materna: B1, B2, B6, B12, vitamina E y vitamina A.",
+      "justification": "El tema recomienda incrementar en la dieta materna la ingesta de tiamina (B1), riboflavina (B2), piridoxina (B6), cianocobalamina (B12), vitamina E y vitamina A.",
+      "distractors": [
+        "A, B y D no figuran en ese listado específico de incremento materno (la vitamina D se suplementa al lactante y la K al nacer)."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P19)",
+      "correctiveAction": "Repasar micronutrientes a incrementar en la madre lactante."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media-Alta",
+      "question": "¿Qué microorganismos predominan en la microbiota de la leche humana?:",
+      "options": [
+        "Bacillus y Escherichia.",
+        "Streptococcus y Staphylococcus.",
+        "Clostridium y Pseudomonas.",
+        "Lactococcus y Bacteroides."
+      ],
+      "correct": 1,
+      "keyRule": "Microbiota predominante en la leche materna: Streptococcus y Staphylococcus.",
+      "justification": "En la microbiota fisiológica de la leche humana predominan los géneros Streptococcus y Staphylococcus (junto a bacterias lácticas y bifidobacterias).",
+      "distractors": [
+        "A, C y D no constituyen los géneros predominantes en la leche humana sana."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P20)",
+      "correctiveAction": "Recordar los géneros bacterianos predominantes en la microbiota de la leche humana."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Qué posición se recomienda para bebés con labio leporino o fisura palatina?:",
+      "options": [
+        "Posición sentada.",
+        "Posición en balón de rugby.",
+        "Posición acostada lateral.",
+        "Posición de caballito."
+      ],
+      "correct": 3,
+      "keyRule": "Labio leporino o fisura palatina = Posición de caballito (verticalizada).",
+      "justification": "La posición de caballito (o Dancer) coloca al bebé erguido facilitando el sellado labial, el control de la succión y la prevención de regurgitación nasal en fisura palatina o labio leporino.",
+      "distractors": [
+        "A, B y C no ofrecen el mismo soporte vertical de la mandíbula y el pecho que la posición de caballito."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P21)",
+      "correctiveAction": "Asociar posición de caballito con labio leporino/fisura palatina."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es la principal indicación del uso de relactador?:",
+      "options": [
+        "Mejorar el vaciado gástrico.",
+        "Estimular la producción de leche y contacto afectivo.",
+        "Administrar antibióticos al bebé.",
+        "Evitar el rechazo al biberón."
+      ],
+      "correct": 1,
+      "keyRule": "Relactador = suplementar al pecho estimulando la producción materna y el vínculo afectivo.",
+      "justification": "El sistema de relactación aporta leche suplementaria a través de una sonda fina colocada junto al pezón mientras el bebé succiona, estimulando la producción materna y el vínculo.",
+      "distractors": [
+        "A, C y D no corresponden a la función del relactador."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P22)",
+      "correctiveAction": "Recordar indicaciones del relactador (hipogalactia, adopciones, relactación)."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es el componente mayoritario de las fórmulas infantiles en polvo?:",
+      "options": [
+        "Lácteos fermentados.",
+        "Leche de vaca modificada.",
+        "Extracto de cereales.",
+        "Soja sin modificar."
+      ],
+      "correct": 1,
+      "keyRule": "Fórmulas infantiles estándar = elaboradas a base de leche de vaca modificada.",
+      "justification": "Las fórmulas infantiles de inicio y continuación utilizan mayoritariamente leche de vaca modificada para aproximar su composición nutricional a la leche humana.",
+      "distractors": [
+        "A, C y D no son la base mayoritaria de las fórmulas infantiles estándar."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P23)",
+      "correctiveAction": "Repasar composición básica de las fórmulas infantiles."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Qué se debe hacer si la leche extraída está tibia y se quiere mezclar con leche ya congelada?:",
+      "options": [
+        "Enfriarla primero en el frigorífico antes de mezclar.",
+        "Mezclar directamente sin problema.",
+        "Añadir conservantes antes de mezclar.",
+        "Calentar ambas y después mezclar."
+      ],
+      "correct": 0,
+      "keyRule": "Nunca mezclar leche recién extraída tibia con congelada: enfriarla antes en nevera.",
+      "justification": "La leche recién extraída debe enfriarse primero en el frigorífico antes de añadirla sobre leche ya congelada para evitar que esta se descongele parcialmente.",
+      "distractors": [
+        "B y D rompen la cadena de frío de la leche congelada.",
+        "C es una práctica prohibida en conservación de leche materna."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P24)",
+      "correctiveAction": "Repasar normas de mezcla y conservación de leche materna extraída."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media",
+      "question": "¿Cuál es una recomendación frente al consumo de cafeína durante la lactancia?:",
+      "options": [
+        "Beber café solo si el bebé está dormido.",
+        "Evitar totalmente cualquier tipo de café.",
+        "No superar los 300 mg diarios.",
+        "Tomar solo descafeinado una vez al día."
+      ],
+      "correct": 2,
+      "keyRule": "Límite recomendado de cafeína durante la lactancia = ≤ 300 mg/día.",
+      "justification": "El consumo moderado de cafeína durante la lactancia es compatible siempre que no se superen los 300 mg diarios para evitar irritabilidad o alteraciones del sueño en el lactante.",
+      "distractors": [
+        "B y D plantean restricciones absolutas innecesarias.",
+        "A no evita el paso de cafeína a la leche."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P25)",
+      "correctiveAction": "Memorizar el umbral de 300 mg/día de cafeína durante la lactancia."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál es el riesgo principal del uso de microondas para calentar leche materna?:",
+      "options": [
+        "Desnaturalización de proteínas y calentamiento desigual.",
+        "Aumento de grasas trans.",
+        "Reducción de lactosa.",
+        "Pérdida de minerales esenciales."
+      ],
+      "correct": 0,
+      "keyRule": "Microondas desaconsejado en leche materna: calentamiento desigual (quemaduras) y desnaturalización de proteínas/Ig.",
+      "justification": "El calentamiento en microondas genera puntos calientes con riesgo de quemadura oral y desnaturaliza proteínas y factores inmunológicos termolábiles de la leche materna.",
+      "distractors": [
+        "B, C y D no constituyen el riesgo principal descrito para el uso de microondas."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P26)",
+      "correctiveAction": "Recordar método seguro de calentamiento (baño María templado / calientabiberones, nunca microondas)."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Alta",
+      "question": "¿Cuál de las siguientes afirmaciones es incorrecta respecto a la Escala LATCH?:",
+      "options": [
+        "Es una herramienta confiable y sencilla que influye positivamente en el proceso de lactancia al valorar tanto al lactante como a la madre.",
+        "Permite analizar factores como el agarre del lactante al pecho, el nivel de deglución audible, el tipo de pezón materno, la comodidad de la madre al amamantar, y la ayuda requerida para mantener la postura adecuada.",
+        "Dos de los indicadores evaluados en esta escala presentan limitaciones de mejora durante la hospitalización: el agarre del bebé y la deglución audible.",
+        "La puntuación mínima es 0 (requiere intervención profesional) y la máxima es 10 (situación óptima sin necesidad de ayuda)."
+      ],
+      "correct": 2,
+      "keyRule": "Escala LATCH (0–10): L (agarre), A (deglución audible), T (tipo pezón), C (confort), H (ayuda postura).",
+      "justification": "La opción C es incorrecta: tanto el agarre como la deglución audible son parámetros dinámicos susceptibles de mejora mediante educación y apoyo enfermero durante el ingreso.",
+      "distractors": [
+        "A, B y D recogen fielmente la estructura, ítems y rango de puntuación (0 a 10) de la escala LATCH."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P27)",
+      "correctiveAction": "Repasar los 5 ítems de la escala LATCH y su interpretación clínica."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "El calostro se genera en los primeros 3-4 días tras el parto. ¿Cuál de las siguientes características no corresponde al calostro?:",
+      "options": [
+        "Posee menores niveles de lactosa, grasas y vitaminas liposolubles en comparación con la leche madura.",
+        "Es más rico en proteínas, carotenos, sodio y zinc que la leche madura.",
+        "Contiene altas concentraciones de vitamina A, E y K.",
+        "Presenta bajas concentraciones de Ig A y lactoferrina."
+      ],
+      "correct": 3,
+      "keyRule": "Calostro = MUY ALTO en IgA y lactoferrina, proteínas, carotenos, sodio y zinc; bajo en grasa y lactosa.",
+      "justification": "La opción D es falsa porque el calostro presenta concentraciones muy elevadas (no bajas) de IgA secretora y lactoferrina, fundamentales para la inmunidad neonatal.",
+      "distractors": [
+        "A, B y C describen características reales del calostro frente a la leche madura."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P28)",
+      "correctiveAction": "Repasar propiedades bioquímicas e inmunológicas del calostro."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Media-Alta",
+      "question": "La alimentación complementaria suele comenzar alrededor de los 6 meses de vida, manteniendo la lactancia a demanda. Según la Asociación Española de Pediatría (AEP), ¿cuál de las siguientes afirmaciones es correcta?:",
+      "options": [
+        "Es aconsejable evitar verduras de hoja verde con alto contenido en cadmio, como acelgas o espinacas, durante el primer año por el riesgo de metahemoglobinemia.",
+        "Retrasar la introducción de alimentos potencialmente alergénicos (huevo, pescado, frutos secos, lácteos...) más allá de los 6 meses ayuda a prevenir alergias.",
+        "La introducción del gluten debería realizarse entre los 4 y 6 meses de edad.",
+        "La fruta debe ofrecerse inicialmente triturada y luego en trozos pequeños, aumentando progresivamente el tamaño."
+      ],
+      "correct": 0,
+      "keyRule": "Evitar acelgas/espinacas en < 1 año por riesgo de metahemoglobinemia (por nitratos; nota: el PDF dice literalmente 'cadmio').",
+      "justification": "La AEP recomienda evitar acelgas y espinacas durante el primer año por el riesgo de metahemoglobinemia (el texto del test contiene la errata 'cadmio' en lugar de 'nitratos').",
+      "distractors": [
+        "B es falsa porque retrasar alérgenos > 6 meses no previene alergias.",
+        "C y D contradicen las recomendaciones vigentes de la AEP sobre lactancia exclusiva hasta los 6 meses y texturas."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P29)",
+      "correctiveAction": "Recordar la prevención de metahemoglobinemia evitando acelgas/espinacas el primer año."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 4,
+      "topicName": "4. Alimentación neonatal",
+      "difficulty": "Fácil-Media",
+      "question": "La correcta instauración de la lactancia materna es fundamental para asegurar una alimentación adecuada del recién nacido y el bienestar de la madre. ¿Cuál de los siguientes signos indica mejor que la lactancia materna se está llevando a cabo correctamente?:",
+      "options": [
+        "El bebé se despierta frecuentemente durante la noche para alimentarse.",
+        "El bebé tiene deposiciones poco frecuentes y oscuras.",
+        "La madre experimenta dolor intenso y constante en los pezones durante la lactancia.",
+        "El bebé se agarra bien al pecho, succiona rítmicamente y muestra señales de satisfacción después de alimentarse."
+      ],
+      "correct": 3,
+      "keyRule": "Transferencia eficaz = agarre profundo indoloro + succión rítmica/deglución + saciedad tras la toma.",
+      "justification": "Un buen agarre al pecho, succión rítmica y profunda con deglución y signos de saciedad y relajación tras la toma confirman una transferencia adecuada de leche.",
+      "distractors": [
+        "B sugiere ingesta insuficiente (las deposiciones deben pasar a amarillentas y frecuentes).",
+        "C indica mal agarre o patología del pezón.",
+        "A es habitual fisiológicamente pero no confirma por sí solo una transferencia eficaz."
+      ],
+      "source": "Preguntas alimentación del recién nacido.pdf (P30)",
+      "correctiveAction": "Repasar signos de transferencia adecuada de leche materna en el lactante."
+    }
+  ]
+}
