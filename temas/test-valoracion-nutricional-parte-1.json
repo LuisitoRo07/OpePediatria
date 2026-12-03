@@ -1,0 +1,1202 @@
+{
+  "metadata": {
+    "source": "Test valoración del estado nutricional.pdf (Parte 1: Preguntas 1 a 50)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué síntoma es más característico de intoxicación por plomo en niños?:",
+      "options": [
+        "Tos seca persistente.",
+        "Hiperglucemia.",
+        "Taquicardia y fibrilación auricular.",
+        "Trastornos del desarrollo neurológico y aprendizaje."
+      ],
+      "correct": 3,
+      "keyRule": "Intoxicación por plomo (saturnismo) en niños → afectación del desarrollo neurológico y aprendizaje.",
+      "justification": "El plomo es un metal pesado neurotóxico en la infancia; su acumulación altera el desarrollo del sistema nervioso central provocando trastornos del desarrollo neurológico y del aprendizaje.",
+      "distractors": [
+        "A, B y C son incorrectas porque no representan la manifestación clínica característica de la toxicidad por plomo en pediatría."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P1)",
+      "correctiveAction": "Repasar las manifestaciones clínicas de la intoxicación por metales pesados (plomo) en la infancia."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "En qué situación no está recomendado el aumento del aporte proteico?:",
+      "options": [
+        "En el embarazo.",
+        "En pacientes en tratamiento con diálisis.",
+        "En la adolescencia.",
+        "En pacientes que padecen litiasis por cistina."
+      ],
+      "correct": 3,
+      "keyRule": "Litiasis por cistina → NO aumentar aporte proteico (restringir proteínas ricas en metionina/cistina).",
+      "justification": "En pacientes con litiasis por cistina no está recomendado aumentar el aporte proteico (se restringe la ingesta de proteínas animales ricas en metionina, precursora de la cistina). En embarazo, adolescencia y diálisis sí aumentan los requerimientos proteicos.",
+      "distractors": [
+        "A, B y C son incorrectas porque son situaciones fisiológicas o clínicas con requerimientos proteicos aumentados."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P2)",
+      "correctiveAction": "Repasar indicaciones y contraindicaciones de dietas hiperproteicas."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "El ácido oleico:",
+      "options": [
+        "Es la grasa poliinsaturada base del aceite de oliva.",
+        "Se considera cardioprotector por su efecto en el perfil lipídico al aumentar el LDL.",
+        "Se encuentra en frutos secos como avellanas y cacahuetes.",
+        "Es un ácido graso esencial."
+      ],
+      "correct": 2,
+      "keyRule": "Ácido oleico (omega-9) = monoinsaturado, presente en aceite de oliva, aguacate, avellanas y cacahuetes.",
+      "justification": "El ácido oleico es un ácido graso monoinsaturado (no poliinsaturado ni esencial) presente en el aceite de oliva y en frutos secos como avellanas y cacahuetes, con efecto cardioprotector al reducir el LDL.",
+      "distractors": [
+        "A es incorrecta porque el ácido oleico es monoinsaturado, no poliinsaturado.",
+        "B es incorrecta porque disminuye el colesterol LDL, no lo aumenta.",
+        "D es incorrecta porque los ácidos grasos esenciales son el linoleico (omega-6) y el alfa-linolénico (omega-3)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P3)",
+      "correctiveAction": "Diferenciar ácidos grasos monoinsaturados, poliinsaturados y esenciales."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes es una complicación infecciosa de la nutrición enteral?:",
+      "options": [
+        "Síndrome dumping.",
+        "Neumonía.",
+        "Flebitis.",
+        "Bacteriemia."
+      ],
+      "correct": 1,
+      "keyRule": "Complicación infecciosa típica de Nutrición Enteral → Neumonía (por broncoaspiración).",
+      "justification": "La neumonía por broncoaspiración es la principal complicación infecciosa de la nutrición enteral.",
+      "distractors": [
+        "A es incorrecta porque el síndrome dumping es una complicación gastrointestinal/metabólica, no infecciosa.",
+        "C y D son incorrectas porque flebitis y bacteriemia asociada a catéter corresponden a la nutrición parenteral."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P4)",
+      "correctiveAction": "Distinguir complicaciones mecánicas, metabólicas e infecciosas de la nutrición enteral frente a la parenteral."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Teniendo en cuenta las recomendaciones generales, una dieta sana para una persona de 42 años debe aportar unas necesidades energéticas medias de:",
+      "options": [
+        "50-55 kcal/kg/día.",
+        "30-35 kcal/kg/día.",
+        "65-70 kcal/kg/día.",
+        "20-25 kcal/kg/día."
+      ],
+      "correct": 1,
+      "keyRule": "Necesidades energéticas medias en adulto sano: 30-35 kcal/kg/día.",
+      "justification": "Para un adulto sano de mediana edad, las recomendaciones energéticas medias se sitúan en 30-35 kcal/kg/día.",
+      "distractors": [
+        "A, C y D son incorrectas por sobreestimar o infraestimar el requerimiento energético basal medio del adulto sano."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P5)",
+      "correctiveAction": "Memorizar los requerimientos calóricos medios por kg y día en el adulto sano."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "En qué situación podemos encontrar las manchas de Bitot:",
+      "options": [
+        "En hipocalcemia.",
+        "En exceso de tocoferol.",
+        "En déficit de vitamina A.",
+        "En dietas con alto contenido en carotenos."
+      ],
+      "correct": 2,
+      "keyRule": "Manchas de Bitot (placas espumosas conjuntivales) = signo clásico de déficit de vitamina A (retinol).",
+      "justification": "Las manchas de Bitot son acumulaciones de queratina en la conjuntiva bulbar características de la xeroftalmia por déficit de vitamina A.",
+      "distractors": [
+        "A, B y D son incorrectas porque no producen xerosis conjuntival ni manchas de Bitot."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P6)",
+      "correctiveAction": "Asociar cada déficit vitamínico con su signo clínico patognomónico."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál es la necesidad diaria de líquidos según la fórmula de Holliday Segar para un niño que pesa 15 kg?:",
+      "options": [
+        "1.250 ml/día.",
+        "1.500 ml/día.",
+        "1.100 ml/día.",
+        "750 ml/día."
+      ],
+      "correct": 0,
+      "keyRule": "Holliday-Segar 15 kg: (10 × 100) + (5 × 50) = 1.000 + 250 = 1.250 ml/día.",
+      "justification": "Aplicando Holliday-Segar: los primeros 10 kg requieren 100 ml/kg/día (1.000 ml) y los siguientes 5 kg requieren 50 ml/kg/día (250 ml), sumando 1.250 ml/día.",
+      "distractors": [
+        "B, C y D son incorrectas por cálculo erróneo de los tramos de la fórmula de Holliday-Segar."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P7)",
+      "correctiveAction": "Practicar el cálculo de necesidades hídricas con la fórmula de Holliday-Segar (100/50/20)."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué síntoma es característico de la deficiencia de riboflavina?:",
+      "options": [
+        "Dolor abdominal agudo.",
+        "Queilitis.",
+        "Estreñimiento severo.",
+        "Hipotensión."
+      ],
+      "correct": 1,
+      "keyRule": "Déficit de riboflavina (vitamina B2) → queilitis, estomatitis angular y glositis.",
+      "justification": "La deficiencia de riboflavina (vitamina B2) se manifiesta de forma característica mediante lesiones mucocutáneas como queilitis, boqueras (estomatitis angular) y glositis.",
+      "distractors": [
+        "A, C y D son incorrectas porque no son síntomas característicos de la arriboflavinosis."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P8)",
+      "correctiveAction": "Repasar las manifestaciones clínicas del déficit de vitaminas del grupo B."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Respecto al calcio, señale la afirmación falsa:",
+      "options": [
+        "El exceso de cafeína y bebidas carbonatadas disminuye su absorción.",
+        "Se absorbe alrededor de un 70-80 % del calcio proveniente de los alimentos.",
+        "Una dieta rica en oxalatos disminuye la excreción de calcio.",
+        "Su déficit provoca alteraciones óseas."
+      ],
+      "correct": 1,
+      "keyRule": "Absorción de calcio dietético: es baja (~20-40 %), NO del 70-80 %.",
+      "justification": "Es falso que se absorba el 70-80 % del calcio dietético; su biodisponibilidad es mucho menor (en torno al 20-40 % dependiendo de la edad y vitamina D).",
+      "distractors": [
+        "A y D son incorrectas como respuesta porque son afirmaciones verdaderas sobre el metabolismo del calcio.",
+        "C es incorrecta frente a la plantilla oficial que señala B como la afirmación falsa principal."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P9)",
+      "correctiveAction": "Repasar biodisponibilidad y factores que facilitan o inhiben la absorción del calcio."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "La proteína considerada proteína patrón o de referencia por su composición es:",
+      "options": [
+        "La ovoalbúmina.",
+        "La lactoalbúmina.",
+        "La lisina.",
+        "La caseína."
+      ],
+      "correct": 0,
+      "keyRule": "Proteína patrón o de referencia (máximo valor biológico = 100) → Ovoalbúmina (huevo).",
+      "justification": "La ovoalbúmina del huevo es la proteína patrón o de referencia por su perfil óptimo de aminoácidos esenciales y alta digestibilidad.",
+      "distractors": [
+        "B y D son incorrectas porque son proteínas de la leche, de alto valor biológico pero no la proteína patrón de referencia.",
+        "C es incorrecta porque la lisina es un aminoácido esencial, no una proteína."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P10)",
+      "correctiveAction": "Recordar qué proteína se toma como referencia de valor biológico."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Respecto al hierro, señale la afirmación correcta:",
+      "options": [
+        "Se absorbe mejor en medio alcalino.",
+        "Su déficit produce disgeusia.",
+        "Los taninos provenientes del té, café y vino interfieren en su absorción.",
+        "Necesita la presencia de vitamina D."
+      ],
+      "correct": 2,
+      "keyRule": "Hierro: inhiben absorción los taninos (té, café, vino) y fitatos; la favorece el medio ácido (vitamina C).",
+      "justification": "Los taninos presentes en el té, café y vino forman complejos insolubles con el hierro no hemo e interfieren en su absorción intestinal.",
+      "distractors": [
+        "A es incorrecta porque el hierro se absorbe mejor en medio ácido (pH gástrico ácido y vitamina C).",
+        "B es incorrecta porque la disgeusia se asocia típicamente al déficit de zinc.",
+        "D es incorrecta porque la vitamina que facilita su absorción es la vitamina C, no la D."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P11)",
+      "correctiveAction": "Repasar facilitadores e inhibidores de la absorción del hierro."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la respuesta más adecuada sobre la pirámide de Naos:",
+      "options": [
+        "Es una herramienta educativa que promueve la nutrición saludable con la actividad física para la prevención de la obesidad.",
+        "Incluye el equilibrio emocional en la base.",
+        "Subdivide los alimentos en 6 grupos según la frecuencia de consumo recomendada y su función reguladora, plástica o energética.",
+        "Ninguna respuesta es correcta."
+      ],
+      "correct": 0,
+      "keyRule": "Pirámide NAOS (AESAN): combina alimentación saludable + actividad física para prevenir la obesidad.",
+      "justification": "La pirámide NAOS es una herramienta educativa de la estrategia NAOS que integra pautas de alimentación saludable y actividad física diaria para prevenir la obesidad.",
+      "distractors": [
+        "B es incorrecta porque el equilibrio emocional en la base corresponde a la pirámide de la SENC.",
+        "C es incorrecta porque mezcla la pirámide NAOS con la clasificación funcional de la rueda EDALNU."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P12)",
+      "correctiveAction": "Diferenciar Pirámide NAOS, Pirámide SENC y Rueda EDALNU."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale qué recomendación está indicada en el síndrome Dumping producido por la nutrición enteral:",
+      "options": [
+        "Beber agua durante la ingesta.",
+        "Aumentar consumo de fibra insoluble.",
+        "Tumbarse después de comer.",
+        "Evitar alimentos triturados."
+      ],
+      "correct": 2,
+      "keyRule": "Síndrome Dumping → tumbarse 30-60 min tras comer, comidas frecuentes/poco copiosas, sin líquidos durante la ingesta ni azúcares simples.",
+      "justification": "Tumbarse después de comer enlentece el vaciamiento gástrico por gravedad y ayuda a atenuar los síntomas del síndrome Dumping.",
+      "distractors": [
+        "A es incorrecta porque los líquidos deben separarse de las comidas (tomarlos 30-60 min antes o después).",
+        "B y D son incorrectas porque en Dumping se favorece la fibra soluble (pectinas) que enlentece el vaciado, no la insoluble."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P13)",
+      "correctiveAction": "Repasar medidas dietéticas y posturales en el síndrome Dumping."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué es la dieta baja en FODMAP?:",
+      "options": [
+        "Es la dieta indicada en personas con alergia a la proteína de la leche.",
+        "Es una dieta baja en grasas saturadas y azúcares complejos.",
+        "Es una dieta que evita un grupo de hidratos de carbono que provocan sintomatología en personas con síndrome de intestino irritable entre otras patologías.",
+        "Es una dieta enfocada en la producción de cetonemia controlada."
+      ],
+      "correct": 2,
+      "keyRule": "Dieta baja en FODMAP = restringe oligosacáridos, disacáridos, monosacáridos y polioles fermentables (indicada en SII).",
+      "justification": "La dieta baja en FODMAP restringe hidratos de carbono fermentables de cadena corta mal absorbidos que producen distensión, dolor y diarrea en el síndrome de intestino irritable.",
+      "distractors": [
+        "A es incorrecta porque la APLV requiere exclusión de proteínas lácteas.",
+        "B y D son incorrectas porque describen dietas hipolipídicas o cetogénicas."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P14)",
+      "correctiveAction": "Recordar el significado de las siglas FODMAP y su indicación en el SII."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes alimentos tiene un contenido alto en oxalatos:",
+      "options": [
+        "Carne de pollo.",
+        "Café.",
+        "Espinacas.",
+        "Plátanos."
+      ],
+      "correct": 2,
+      "keyRule": "Alimentos ricos en oxalatos: espinacas, acelgas, remolacha, cacao/chocolate, frutos secos.",
+      "justification": "Las espinacas son un alimento vegetal con muy alto contenido en oxalatos, los cuales disminuyen la absorción de calcio y favorecen cálculos de oxalato cálcico.",
+      "distractors": [
+        "A, B y D son incorrectas porque presentan un contenido bajo o no destacado de oxalatos frente a las espinacas."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P15)",
+      "correctiveAction": "Identificar alimentos ricos en oxalatos y fitatos."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "El consumo de sodio recomendado por la OMS a la población general es:",
+      "options": [
+        "Inferior a 5 gramos diarios.",
+        "Inferior a 4 gramos diarios.",
+        "Inferior a 3 gramos diarios.",
+        "Inferior a 2 gramos diarios."
+      ],
+      "correct": 3,
+      "keyRule": "OMS población general: Sodio < 2 g/día (equivale a Sal < 5 g/día).",
+      "justification": "La OMS recomienda un consumo de sodio inferior a 2 gramos diarios en adultos, lo que equivale a menos de 5 gramos diarios de sal común.",
+      "distractors": [
+        "A es incorrecta porque 5 gramos diarios es el límite máximo de sal (NaCl), no de sodio (Na).",
+        "B y C son incorrectas por superar el umbral de 2 gramos diarios de sodio."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P16)",
+      "correctiveAction": "No confundir el límite de sodio (< 2 g/día) con el de sal (< 5 g/día)."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre la listeriosis:",
+      "options": [
+        "Es una toxoinfección de alta incidencia en embarazadas.",
+        "Se asocia al consumo de quesos suaves tipo camembert.",
+        "La causa más frecuente el consumo de latas en mal estado.",
+        "La medida de prevención más eficaz es el lavado de manos."
+      ],
+      "correct": 1,
+      "keyRule": "Listeria monocytogenes → quesos blandos/suaves sin pasteurizar (camembert, brie), embutidos, patés y ahumados.",
+      "justification": "La listeriosis se asocia clásicamente al consumo de lácteos sin pasteurizar y quesos blandos tipo camembert o brie.",
+      "distractors": [
+        "A es incorrecta porque aunque las embarazadas son población especialmente vulnerable, la incidencia global no es alta.",
+        "C es incorrecta porque las latas en mal estado o conservas caseras se asocian al botulismo.",
+        "D es incorrecta porque la prevención principal es evitar alimentos de riesgo y cocinarlos adecuadamente."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P17)",
+      "correctiveAction": "Asociar cada toxiinfección alimentaria (Listeria, Salmonella, Botulismo, Anisakis) con su alimento típico."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "En las personas que siguen una dieta vegana puede aparecer con frecuencia:",
+      "options": [
+        "Déficit de cobalamina.",
+        "Déficit de ácido fólico.",
+        "Exceso de vitamina B1.",
+        "Déficit de retinol."
+      ],
+      "correct": 0,
+      "keyRule": "Dieta vegana estricta → riesgo frecuente de déficit de vitamina B12 (cobalamina), presente solo en origen animal.",
+      "justification": "La vitamina B12 o cobalamina se encuentra de forma natural exclusivamente en alimentos de origen animal, por lo que las personas veganas requieren suplementación para evitar su déficit.",
+      "distractors": [
+        "B y D son incorrectas porque los vegetales aportan folatos y betacarotenos (provitamina A).",
+        "C es incorrecta porque no provoca exceso de tiamina."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P18)",
+      "correctiveAction": "Recordar los déficits nutricionales típicos en dietas vegetarianas/veganas."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "El valor nutritivo dominante de las proteínas es:",
+      "options": [
+        "Regulador.",
+        "Protector.",
+        "Plástico.",
+        "Energético."
+      ],
+      "correct": 2,
+      "keyRule": "Función dominante: Proteínas = Plástica/estructural | Hidratos y grasas = Energética | Vitaminas y minerales = Reguladora.",
+      "justification": "La función principal o dominante de las proteínas es la plástica o estructural (formación y reparación de tejidos).",
+      "distractors": [
+        "A y B son incorrectas porque corresponden fundamentalmente a micronutrientes (vitaminas y minerales).",
+        "D es incorrecta porque la función energética es dominante en hidratos de carbono y lípidos."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P19)",
+      "correctiveAction": "Diferenciar funciones plástica, energética y reguladora de los nutrientes."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "De los siguientes conceptos, señale cuál de ellos se refiere al estudio de la relación entre genes y la respuesta individual a los nutrientes y componentes de la dieta:",
+      "options": [
+        "Nutrigenómica.",
+        "Dietética.",
+        "Nutrigenética.",
+        "Bromatología."
+      ],
+      "correct": 2,
+      "keyRule": "Nutrigenética = genes → respuesta individual a la dieta | Nutrigenómica = nutrientes → expresión de los genes.",
+      "justification": "La nutrigenética estudia la relación entre los genes y la respuesta individual a los nutrientes y componentes de la dieta (ej. predisposición genética a obesidad).",
+      "distractors": [
+        "A es incorrecta porque la nutrigenómica estudia cómo los nutrientes regulan la expresión génica.",
+        "B y D son incorrectas porque la dietética estudia los regímenes alimentarios terapéuticos y la bromatología los alimentos."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P20)",
+      "correctiveAction": "No confundir nutrigenética con nutrigenómica."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Según la AESAN, ¿qué contenido de cafeína puede provocar efectos adversos en adolescentes de 11 a 17 años?:",
+      "options": [
+        "Más de 30 mg.",
+        "Más de 60 mg.",
+        "Más de 90 mg.",
+        "Más de 120 mg."
+      ],
+      "correct": 1,
+      "keyRule": "AESAN adolescentes (11-17 años): > 60 mg de cafeína puede provocar efectos adversos según la plantilla del tema.",
+      "justification": "La plantilla oficial del test establece el umbral de más de 60 mg de cafeína para la aparición de efectos adversos en adolescentes de 11 a 17 años según el contenido recogido en el temario AESAN.",
+      "distractors": [
+        "A, C y D son incorrectas según la referencia recogida en el tema y la plantilla oficial del test."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P21)",
+      "correctiveAction": "Repasar los umbrales de cafeína de la AESAN por grupos de edad."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Una dieta equilibrada de 2.100 kcal, ¿cuántos gramos de carbohidratos debería aportar?:",
+      "options": [
+        "Entre 116,6- 128,3 gramos.",
+        "Entre 150-165 gramos.",
+        "Entre 262,5-288,75 gramos.",
+        "Entre 85 y 95 gramos."
+      ],
+      "correct": 2,
+      "keyRule": "Carbohidratos = 50-55 % de 2.100 kcal (1.050–1.155 kcal) ÷ 4 kcal/g = 262,5–288,75 g.",
+      "justification": "Los carbohidratos aportan el 50-55 % del valor calórico total (1.050 a 1.155 kcal de 2.100 kcal). Dividiendo entre 4 kcal por gramo se obtienen 262,5 a 288,75 gramos.",
+      "distractors": [
+        "A, B y D son incorrectas por aplicar porcentajes erróneos o dividir entre un factor calórico incorrecto (ej. 9 kcal/g)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P22)",
+      "correctiveAction": "Practicar cálculos de macronutrientes aplicando porcentajes de dieta equilibrada y números de Atwater."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Por qué se recomienda un aporte adecuado de ácidos grasos esenciales (linoleico y alfa-linolénico) en la dieta infantil?:",
+      "options": [
+        "Porque facilitan la absorción de calcio en el intestino.",
+        "Porque reducen la formación de cuerpos cetónicos en la infancia temprana.",
+        "Porque son precursores de eicosanoides y favorecen el desarrollo neuronal y visual.",
+        "Porque aumentan la resistencia a infecciones gastrointestinales."
+      ],
+      "correct": 2,
+      "keyRule": "Ácidos grasos esenciales (omega-6 linoleico y omega-3 alfa-linolénico) → precursores de eicosanoides + desarrollo neuronal y visual.",
+      "justification": "El ácido linoleico y el alfa-linolénico son precursores de ácidos grasos poliinsaturados de cadena larga (ARA y DHA) y de eicosanoides, esenciales para la mielinización y el desarrollo neuronal y visual infantil.",
+      "distractors": [
+        "A, B y D son incorrectas porque no describen la función biológica principal de los ácidos grasos esenciales."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P23)",
+      "correctiveAction": "Repasar el papel de los ácidos grasos esenciales en el neurodesarrollo y la retina."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Si una persona necesita tomar alimentos ricos en vitamina D le recomendaría consumir:",
+      "options": [
+        "Pan.",
+        "Salmón ahumado.",
+        "Plátanos.",
+        "Lentejas."
+      ],
+      "correct": 1,
+      "keyRule": "Fuentes dietéticas de vitamina D: pescados grasos/azules (salmón, caballa, sardina), aceite de hígado de bacalao y yema de huevo.",
+      "justification": "El salmón es un pescado azul graso con elevado contenido natural en vitamina D.",
+      "distractors": [
+        "A, C y D son incorrectas porque pan, plátanos y lentejas apenas contienen vitamina D."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P24)",
+      "correctiveAction": "Recordar las principales fuentes alimentarias de vitaminas liposolubles."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta acerca de las grasas trans de producción industrial:",
+      "options": [
+        "Según la OMS, una ingesta excesiva de grasas trans se considera cuando supera el 1 % de la ingesta total de grasas.",
+        "La reducción en su ingesta reduce a la vez el LDL.",
+        "No se conoce ningún efecto beneficioso para la salud en la ingesta de este tipo de sustancias.",
+        "Se obtienen de la hidrogenación parcial de aceites vegetales y de pescado."
+      ],
+      "correct": 0,
+      "keyRule": "OMS grasas trans: el límite es < 1 % de la ingesta ENERGÉTICA total (no del total de grasas).",
+      "justification": "La opción A es falsa porque la OMS establece el umbral de ingesta excesiva de grasas trans cuando supera el 1 % del aporte calórico/energético total diario, no el 1 % de la ingesta total de grasas.",
+      "distractors": [
+        "B, C y D son incorrectas como respuesta porque son afirmaciones verdaderas sobre las grasas trans industriales."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P25)",
+      "correctiveAction": "Vigilar si los porcentajes recomendados por la OMS se refieren a energía total o a grasas totales."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes recomendaciones daría a una persona en fase de prediálisis?:",
+      "options": [
+        "Implementar consumo de verduras frescas.",
+        "Consumir frutas mejor en almíbar.",
+        "Seguir una dieta hiperproteica.",
+        "Todas son correctas."
+      ],
+      "correct": 1,
+      "keyRule": "Prediálisis (ERC): restringir potasio (fruta cocida o en almíbar sin el jugo) y evitar dieta hiperproteica.",
+      "justification": "En fase de prediálisis debe controlarse el potasio; consumir frutas en almíbar (desechando el líquido) reduce su contenido en potasio frente a la fruta fresca.",
+      "distractors": [
+        "A es incorrecta porque las verduras frescas aportan mucho potasio (requieren remojo/doble cocción).",
+        "C y D son incorrectas porque en prediálisis se indica restricción proteica moderada, no dieta hiperproteica."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P26)",
+      "correctiveAction": "Diferenciar la pauta proteica en prediálisis (hipo/normoproteica) frente a diálisis (hiperproteica)."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué recomendación daría a un niño con alergia a proteínas transportadoras de lípidos?:",
+      "options": [
+        "Llevar una dieta a base de productos descremados como la leche desnatada, suplementando vitaminas y minerales si es necesario.",
+        "Consumir la fruta con piel por el contenido en fibra y nunca en zumos.",
+        "Consumir preferentemente pescado magro a pescado azul.",
+        "Evitar mermeladas, frutas en almíbar y zumos."
+      ],
+      "correct": 3,
+      "keyRule": "Alergia a LTP (proteínas transportadoras de lípidos vegetales) → evitar frutas con piel, mermeladas, frutas en almíbar y zumos comerciales.",
+      "justification": "Las LTP son proteínas vegetales termorresistentes y resistentes a la digestión presentes principalmente en la piel de frutas (rosáceas), frutos secos y derivados procesados como mermeladas, frutas en almíbar y zumos.",
+      "distractors": [
+        "A y C son incorrectas porque la alergia a LTP no afecta a grasas animales ni lácteos.",
+        "B es incorrecta porque precisamente la mayor concentración de LTP se encuentra en la piel de la fruta."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P27)",
+      "correctiveAction": "Repasar las características de la alergia a LTP (proteínas de origen vegetal, termorresistentes)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿En qué situación no aconsejaría una dieta hiposódica?:",
+      "options": [
+        "En mujeres en etapa fértil.",
+        "En tratamiento con litio.",
+        "En diabetes tipo 2 en tratamiento con insulina.",
+        "Enfermedad de Addison."
+      ],
+      "correct": 1,
+      "keyRule": "Tratamiento con litio → contraindicada dieta hiposódica estricta (↑ reabsorción renal de litio → toxicidad).",
+      "justification": "La depleción de sodio o una dieta hiposódica aumenta la reabsorción tubular proximal de litio, elevando sus niveles plasmáticos y el riesgo de intoxicación por litio.",
+      "distractors": [
+        "A, C y D son incorrectas respecto a la plantilla oficial del test (nota: en Addison también hay pérdida renal de sodio, pero la clave del tema señala el tratamiento con litio)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P28)",
+      "correctiveAction": "Recordar la interacción entre el sodio dietético y los niveles séricos de litio."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes no es un aminoácido esencial?:",
+      "options": [
+        "Isoleucina.",
+        "Treonina.",
+        "Triptófano.",
+        "Arginina."
+      ],
+      "correct": 3,
+      "keyRule": "Arginina es semiesencial/condicionalmente esencial (no esencial en el adulto sano); isoleucina, treonina y triptófano sí son esenciales.",
+      "justification": "La arginina no forma parte de los aminoácidos esenciales clásicos del adulto (aunque puede ser condicionalmente esencial en crecimiento o estrés), mientras que isoleucina, treonina y triptófano sí son esenciales.",
+      "distractors": [
+        "A, B y C son incorrectas porque isoleucina, treonina y triptófano son aminoácidos esenciales."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P29)",
+      "correctiveAction": "Memorizar los aminoácidos esenciales (Val, Leu, Ile, Thr, Met, Phe, Trp, Lys, His)."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la afirmación correcta con relación a las proteínas de la leche de vaca:",
+      "options": [
+        "En niños con APLV se recomienda evitar también la carne de ternera por el alto riesgo de reacciones cruzadas.",
+        "La seroproteína beta-lactoglobulina está presente en la mayoría de las leches de los mamíferos, pero característicamente no se encuentra en la leche materna.",
+        "La alfa-lactoalbúmina es la seroproteína más alergénica de la leche.",
+        "Se puede consumir leche de soja o de cabra que son mejor toleradas."
+      ],
+      "correct": 1,
+      "keyRule": "Beta-lactoglobulina: principal seroproteína alergénica de la leche de vaca y otros mamíferos, AUSENTE en la leche materna.",
+      "justification": "La beta-lactoglobulina está presente en la leche de vaca y de la mayoría de los mamíferos, pero no existe en la leche humana, lo que explica su alto poder alergénico en el lactante.",
+      "distractors": [
+        "A es incorrecta porque la mayoría de niños con APLV toleran la carne de ternera.",
+        "C es incorrecta porque la seroproteína más alergénica es la beta-lactoglobulina (junto a la caseína).",
+        "D es incorrecta porque la leche de cabra presenta reactividad cruzada muy alta en APLV."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P30)",
+      "correctiveAction": "Repasar las proteínas alergénicas de la leche de vaca y su reactividad cruzada."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "El factor que más variabilidad genera en las necesidades energéticas de una persona es:",
+      "options": [
+        "Clima.",
+        "El consumo de proteínas en la dieta.",
+        "Sexo.",
+        "La actividad física."
+      ],
+      "correct": 3,
+      "keyRule": "Mayor variabilidad del gasto energético total → Actividad física.",
+      "justification": "La actividad física es el componente más variable del gasto energético total diario entre individuos.",
+      "distractors": [
+        "A, B y C son incorrectas porque generan menor variabilidad porcentual que la actividad física."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P31)",
+      "correctiveAction": "Distinguir los componentes del gasto energético total (metabolismo basal, efecto térmico y actividad física)."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué alimento no incluiría en el menú de un paciente que tiene pautada dieta líquida?:",
+      "options": [
+        "Infusiones.",
+        "Leche desnatada.",
+        "Zumo de uva.",
+        "Líquidos ricos en maltodextrinas."
+      ],
+      "correct": 1,
+      "keyRule": "Dieta líquida clara → infusiones, caldos desgrasados, zumos colados y maltodextrinas; NO leche.",
+      "justification": "En la dieta líquida clara/estricta se excluye la leche (incluida la desnatada) porque deja residuo gástrico y puede resultar mal tolerada.",
+      "distractors": [
+        "A, C y D son incorrectas porque sí forman parte habitual de las dietas líquidas claras."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P32)",
+      "correctiveAction": "Diferenciar dieta líquida clara de dieta líquida completa o semilíquida."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes alimentos puede comer de forma habitual un niño de 2 años?:",
+      "options": [
+        "Pez emperador.",
+        "Nueces.",
+        "Borraja.",
+        "Huevo de codorniz."
+      ],
+      "correct": 3,
+      "keyRule": "En < 3 años evitar: grandes pescados azules (emperador/atún rojo por mercurio), frutos secos enteros (atragantamiento) y borraja/acelgas/espinacas (nitratos).",
+      "justification": "Un niño de 2 años puede consumir huevo de codorniz bien cocinado. Debe evitar pez emperador (< 10 años por mercurio), nueces enteras (< 3-5 años por asfixia) y borraja (< 3 años por nitratos).",
+      "distractors": [
+        "A es incorrecta por alto contenido en metilmercurio.",
+        "B es incorrecta por riesgo de atragantamiento con frutos secos enteros.",
+        "C es incorrecta por alto contenido en nitratos en menores de 3 años."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P33)",
+      "correctiveAction": "Repasar las restricciones alimentarias por edad en menores de 3 y 10 años (AESAN/AEP)."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué tipo de vitaminas se recomienda suplementar en diálisis?:",
+      "options": [
+        "Las vitaminas liposolubles.",
+        "Las vitaminas hidrosolubles.",
+        "Las vitaminas no solubles.",
+        "No se recomienda suplementar vitaminas ni minerales durante la diálisis."
+      ],
+      "correct": 1,
+      "keyRule": "Diálisis → suplementar vitaminas HIDROSOLUBLES (se pierden en el dializado); evitar exceso de liposolubles (salvo vit D activa).",
+      "justification": "Durante las sesiones de diálisis se pierden vitaminas hidrosolubles (complejo B y vitamina C) a través de la membrana, por lo que se recomienda su suplementación.",
+      "distractors": [
+        "A y C son incorrectas porque las liposolubles no se dializan y tienden a acumularse (riesgo de toxicidad, especialmente vitamina A).",
+        "D es incorrecta porque sí se requiere suplementación específica."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P34)",
+      "correctiveAction": "Recordar qué micronutrientes se pierden y cuáles se acumulan en diálisis."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "En relación con las medidas de prevención de toxiinfección la OMS recomienda:",
+      "options": [
+        "Mantener los alimentos elaborados a una temperatura de 60 °C hasta su consumo.",
+        "Descongelar los alimentos 2 horas antes del consumo a temperatura ambiente.",
+        "Lavar los huevos antes de meterlos al frigorífico.",
+        "No recalentar los excedentes de alimentos."
+      ],
+      "correct": 0,
+      "keyRule": "OMS seguridad alimentaria: zona segura caliente ≥ 60 °C (o fría < 5 °C); evitar zona de peligro 5–60 °C.",
+      "justification": "La OMS recomienda mantener los alimentos cocinados fuera de la zona de peligro térmico, a temperatura igual o superior a 60 °C hasta su consumo (o refrigerados por debajo de 5 °C).",
+      "distractors": [
+        "B es incorrecta porque la descongelación debe hacerse en frigorífico, nunca a temperatura ambiente.",
+        "C es incorrecta porque lavar los huevos daña la cutícula protectora de la cáscara y favorece la entrada de bacterias.",
+        "D es incorrecta porque los excedentes pueden recalentarse si alcanzan > 70 °C en el centro."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P35)",
+      "correctiveAction": "Repasar las 5 claves de la OMS para la inocuidad de los alimentos."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta acerca de la nutrición enteral:",
+      "options": [
+        "Previene la atrofia y conserva la funcionalidad del sistema digestivo.",
+        "Tiene un mayor coste-efectividad.",
+        "No está totalmente contraindicada en fístulas intestinales.",
+        "La diarrea es la complicación más frecuente."
+      ],
+      "correct": 1,
+      "keyRule": "Pregunta de plantilla oficial (P36): opción B marcada como incorrecta en el test original.",
+      "justification": "La plantilla oficial del test señala la opción B como respuesta incorrecta (el tema destaca su carácter más fisiológico, preservación de la mucosa y menor coste frente a la parenteral, mientras que en el enunciado del test se plantea como falsa esa formulación).",
+      "distractors": [
+        "A, C y D se consideran verdaderas en el contexto de este test: la NE previene la atrofia vellositaria, puede usarse en determinadas fístulas y la diarrea es su complicación gastrointestinal más frecuente."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P36)",
+      "correctiveAction": "Revisar las ventajas y complicaciones de la nutrición enteral en el manual del tema."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Se consideran medidas eficaces en la prevención de la contaminación de acrilamida:",
+      "options": [
+        "Cocinar de forma uniforme el pescado.",
+        "Lavar las frutas y verduras antes de consumir.",
+        "Evitar galletas y patatas fritas.",
+        "Evitar calentar los guisos de carne de caza a temperatura inferior a 70 °C."
+      ],
+      "correct": 2,
+      "keyRule": "Acrilamida = contaminante químico formado al hornear/freír > 120 °C alimentos ricos en almidón (patatas fritas, galletas, pan tostado).",
+      "justification": "La acrilamida se genera durante el cocinado a altas temperaturas de alimentos ricos en almidón y asparagina, por lo que evitar o limitar galletas y patatas fritas reduce su exposición.",
+      "distractors": [
+        "A, B y D son incorrectas porque se refieren a medidas frente a parásitos o toxiinfecciones microbiológicas, no frente a la acrilamida."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P37)",
+      "correctiveAction": "Diferenciar contaminantes de procesado (acrilamida) de peligros biológicos."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "La maltosa está constituida por la unión de moléculas de:",
+      "options": [
+        "Glucosa.",
+        "Fructosa.",
+        "Galactosa.",
+        "Glucosa y galactosa."
+      ],
+      "correct": 0,
+      "keyRule": "Disacáridos: Maltosa = Glu + Glu | Sacarosa = Glu + Fru | Lactosa = Glu + Gal.",
+      "justification": "La maltosa o azúcar de malta es un disacárido formado exclusivamente por la unión de dos moléculas de glucosa.",
+      "distractors": [
+        "B y C son incorrectas porque son monosacáridos simples.",
+        "D es incorrecta porque glucosa + galactosa forman la lactosa."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P38)",
+      "correctiveAction": "Memorizar la composición de los tres disacáridos principales."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta:",
+      "options": [
+        "La leche sin lactosa es leche a la que previamente se le añade la enzima lactasa, para que rompa las uniones de la lactosa y las personas con intolerancia puedan consumirla.",
+        "En la leche pasteurizada se aplican temperaturas superiores a 100 °C durante 15 segundos.",
+        "La leche UHT se conserva menos tiempo que la pasteurizada.",
+        "La leche desnatada conserva las vitaminas liposolubles si es pasteurizada."
+      ],
+      "correct": 0,
+      "keyRule": "Leche sin lactosa = leche a la que se añade enzima lactasa (hidroliza lactosa en glucosa + galactosa).",
+      "justification": "Para obtener leche sin lactosa se añade lactasa, que desdobla la lactosa en glucosa y galactosa permitiendo su consumo en intolerantes.",
+      "distractors": [
+        "B es incorrecta porque la pasteurización aplica temperaturas inferiores a 100 °C (ej. 72-75 °C 15 s); > 135 °C corresponde a UHT.",
+        "C es incorrecta porque la leche UHT se conserva mucho más tiempo que la pasteurizada.",
+        "D es incorrecta porque al desnatar la leche se elimina la grasa y con ella las vitaminas liposolubles (A, D, E, K)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P39)",
+      "correctiveAction": "Repasar tratamientos térmicos de la leche (pasteurización vs UHT) y leches modificadas."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "El valor nutricional de la leche se caracteriza por:",
+      "options": [
+        "Tener un predominio de grasas insaturadas.",
+        "Ser deficiente en aminoácidos esenciales.",
+        "Tener un alto contenido de calcio y hierro.",
+        "Presentar un contenido de fósforo de alta disponibilidad."
+      ],
+      "correct": 3,
+      "keyRule": "Leche de vaca: rica en calcio, fósforo de alta disponibilidad y aminoácidos esenciales; deficitaria en hierro y vitamina C.",
+      "justification": "La leche presenta un contenido elevado de calcio y fósforo de alta disponibilidad.",
+      "distractors": [
+        "A es incorrecta porque en la leche predominan las grasas saturadas.",
+        "B es incorrecta porque sus proteínas (caseína, lactoalbúmina) son de alto valor biológico con todos los aminoácidos esenciales.",
+        "C es incorrecta porque la leche es deficitaria en hierro."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P40)",
+      "correctiveAction": "Recordar los déficits y fortalezas nutricionales de la leche."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Indique qué característica de los azúcares alcohol es correcta:",
+      "options": [
+        "Su poder endulzante es menor que la sacarosa.",
+        "Su valor energético es mayor que la sacarosa.",
+        "El exceso de consumo puede provocar diarrea.",
+        "En caso de fenilcetonuria, la sacarina no debe consumirse."
+      ],
+      "correct": 2,
+      "keyRule": "Polialcoholes (sorbitol, xilitol, manitol): absorción incompleta → su exceso provoca diarrea osmótica y flatulencia.",
+      "justification": "Los azúcares alcohol o polialcoholes se absorben parcialmente en el intestino, por lo que un consumo excesivo ejerce efecto osmótico y provoca diarrea.",
+      "distractors": [
+        "B es incorrecta porque aportan menos calorías que la sacarosa (~2,4-2,5 kcal/g frente a 4 kcal/g).",
+        "D es incorrecta porque el edulcorante contraindicado en fenilcetonuria es el aspartamo (fuente de fenilalanina), no la sacarina.",
+        "A se descarta frente a C según la plantilla oficial del test."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P41)",
+      "correctiveAction": "Repasar propiedades y efectos adversos de polialcoholes y edulcorantes (aspartamo en PKU)."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Respecto a la absorción de calcio en la dieta, es cierto que:",
+      "options": [
+        "Se ve disminuida por la presencia de caseína en la leche.",
+        "Es menor en asociación de ácido láctico del yogurt.",
+        "Aumenta con la presencia de oxalatos.",
+        "Disminuye con la presencia de fitatos."
+      ],
+      "correct": 3,
+      "keyRule": "Absorción de calcio: ↓ con fitatos y oxalatos | ↑ con vitamina D, lactosa, caseína y ácido láctico.",
+      "justification": "Los fitatos (presentes en cereales integrales y legumbres) y los oxalatos forman sales insolubles con el calcio y disminuyen su absorción intestinal.",
+      "distractors": [
+        "A y B son incorrectas porque la caseína y el ácido láctico favorecen la absorción de calcio.",
+        "C es incorrecta porque los oxalatos la disminuyen, no la aumentan."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P42)",
+      "correctiveAction": "Repasar factores dietéticos que aumentan o disminuyen la absorción del calcio."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "En la etapa de alimentación del preescolar debemos tener en cuenta:",
+      "options": [
+        "Se produce un aumento de las necesidades calóricas.",
+        "En caso de rechazo a un alimento, se debe dar obligatoriamente para educar en hábitos.",
+        "En caso de dar frutos secos, deben ser sin sal añadida ni tostados.",
+        "No se debe dar borraja en menores de 3 años."
+      ],
+      "correct": 3,
+      "keyRule": "Preescolar (1-3 años): ↓ velocidad de crecimiento (menor apetito), evitar borraja/espinacas/acelgas en < 3 años por nitratos y frutos secos enteros hasta los 5 años.",
+      "justification": "No se debe administrar borraja (ni cantidades elevadas de acelgas o espinacas) en menores de 3 años por su alto contenido en nitratos y riesgo de metahemoglobinemia.",
+      "distractors": [
+        "A es incorrecta porque en la etapa preescolar disminuye la velocidad de crecimiento y las necesidades calóricas relativas por kg.",
+        "B es incorrecta porque nunca debe forzarse la ingesta ante el rechazo.",
+        "C es incorrecta porque no deben darse frutos secos enteros en menores de 3-5 años por riesgo de atragantamiento."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P43)",
+      "correctiveAction": "Repasar recomendaciones nutricionales de la etapa preescolar."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Según las recomendaciones de actividad física del Ministerio de Sanidad, un niño de 3 años debería:",
+      "options": [
+        "No permanecer frente una pantalla en actitud sedentaria más de 2 horas.",
+        "Mínimo realizar 180 minutos a lo largo de la semana de actividad física moderada.",
+        "No deben permanecer sujetos en sillas, carritos ni balancines durante más de una hora seguida.",
+        "Mínimo dos días a la semana se deben realizar actividades de fortalecimiento muscular."
+      ],
+      "correct": 2,
+      "keyRule": "Actividad física 1–4 años (Ministerio de Sanidad): ≥ 180 min/día de actividad física y NO permanecer sujetos en sillas/carritos > 1 hora seguida.",
+      "justification": "Las recomendaciones del Ministerio de Sanidad para niños de 1 a 4 años indican no permanecer sujetos en sillas, carritos o balancines durante más de 1 hora seguida ni sentados periodos prolongados.",
+      "distractors": [
+        "A es incorrecta porque a los 3 años el límite recomendado de pantallas es < 1 hora/día (y según AEP 0-6 años cero pantallas).",
+        "B es incorrecta porque los 180 minutos son AL DÍA, no a la semana.",
+        "D es incorrecta porque el fortalecimiento muscular mínimo 3 días/semana corresponde al grupo de 5-17 años."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P44)",
+      "correctiveAction": "Memorizar las recomendaciones de actividad física por franjas de edad (< 1 año, 1-4 años, 5-17 años)."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la afirmación correcta respecto a la nutrición parenteral:",
+      "options": [
+        "La nutrición parenteral periférica es de primera elección por el menor riesgo de sepsis relacionada con el catéter.",
+        "La correcta colocación de la sonda se comprobará radiológicamente o, en su defecto, con la medición de pH.",
+        "El ritmo de administración del soporte nutricional será más alto en casos de desnutrición severa.",
+        "En el caso de administración domiciliaria, se requiere un acceso venoso central, preferentemente de una sola luz."
+      ],
+      "correct": 3,
+      "keyRule": "Nutrición parenteral domiciliaria → acceso venoso central, preferentemente de una sola luz (menor riesgo infeccioso).",
+      "justification": "Para la nutrición parenteral domiciliaria se requiere un catéter venoso central tunelizado o reservorio, preferentemente de una sola luz para minimizar el riesgo de infección.",
+      "distractors": [
+        "A es incorrecta porque la NP periférica solo admite osmolaridades bajas y duraciones cortas (< 7-10 días).",
+        "B es incorrecta porque la comprobación de sonda por pH corresponde a la nutrición enteral, no parenteral.",
+        "C es incorrecta porque en desnutrición severa el inicio debe ser lento y progresivo para evitar el síndrome de realimentación."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P45)",
+      "correctiveAction": "Diferenciar cuidados y accesos de la nutrición parenteral hospitalaria y domiciliaria."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "En relación con la actividad física vigorosa, señale la incorrecta:",
+      "options": [
+        "Hay dificultad para hablar mientras se practica.",
+        "Son > 6 equivalentes metabólicos de gasto de energía.",
+        "Se recomienda mínimo 60 min/día de este tipo de actividad en adultos entre 18-65 años.",
+        "Consume más de 7,2 kcal /kg /hora."
+      ],
+      "correct": 2,
+      "keyRule": "Adultos 18-65 años: 150 min/semana moderada o 75 min/semana vigorosa (NO 60 min/día).",
+      "justification": "Es falso que en adultos de 18 a 65 años se recomienden 60 min/día de actividad vigorosa; la recomendación mínima semanal es de 75 minutos de actividad vigorosa (o 150 min moderada).",
+      "distractors": [
+        "A, B y D son incorrectas como respuesta porque definen correctamente la intensidad vigorosa (> 6 METs, dificultad para hablar, > 7,2 kcal/kg/h)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P46)",
+      "correctiveAction": "Distinguir las recomendaciones semanales en adultos frente a los 60 min/día en niños de 5-17 años."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes factores puede contribuir al aumento del residuo gástrico en un paciente con nutrición enteral?:",
+      "options": [
+        "Altura elevada del cabecero de la cama.",
+        "Administración continua por bomba.",
+        "Uso de fármacos procinéticos.",
+        "Uso de fármacos opiáceos."
+      ],
+      "correct": 3,
+      "keyRule": "Aumentan residuo gástrico: opiáceos, anticolinérgicos, hiperglucemia, posición supina; lo disminuyen procinéticos y cabecero elevado.",
+      "justification": "Los fármacos opiáceos enlentecen el vaciamiento gástrico y la motilidad intestinal, favoreciendo el aumento del residuo gástrico.",
+      "distractors": [
+        "A, B y C son incorrectas porque elevar el cabecero, usar bomba continua y administrar procinéticos mejoran la tolerancia y reducen el residuo gástrico."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P47)",
+      "correctiveAction": "Repasar factores farmacológicos y posturales que modifican el vaciamiento gástrico en nutrición enteral."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "En relación con las vitaminas es cierto que:",
+      "options": [
+        "La vitamina K o filoquinona interviene en la coagulación sanguínea.",
+        "La vitamina E o tocoferol previene el aborto espontáneo.",
+        "La avidina del huevo crudo bloquea la absorción de vitamina K.",
+        "Las respuestas 1 y 2 son correctas."
+      ],
+      "correct": 3,
+      "keyRule": "Vitamina K (filoquinona) = coagulación | Vitamina E (tocoferol) = antioxidante/previene aborto | Avidina = bloquea biotina (B7/B8).",
+      "justification": "Tanto la afirmación 1 (vitamina K/filoquinona en la coagulación) como la 2 (vitamina E/tocoferol en la fertilidad y prevención de aborto espontáneo) son verdaderas según el temario.",
+      "distractors": [
+        "A y B son incorrectas de forma aislada por ser incompletas.",
+        "C es incorrecta porque la avidina de la clara de huevo crudo bloquea la absorción de biotina (vitamina B7/B8), no de vitamina K."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P48)",
+      "correctiveAction": "Repasar sinonimia química y funciones de las vitaminas liposolubles e hidrosolubles."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "La energía (kcal) que debe aportar la dieta en un paciente con diabetes mellitus tipo 1 debe ser:",
+      "options": [
+        "Un 10 % menor que en individuos sanos.",
+        "Hipercalórica.",
+        "Debe ser igual que en individuos sanos.",
+        "Hipocalórica en presencia de estrés."
+      ],
+      "correct": 2,
+      "keyRule": "Dieta en DM tipo 1 pediátrica: aporte calórico igual al de individuos sanos de su misma edad, sexo y actividad.",
+      "justification": "El aporte energético en el paciente con diabetes mellitus tipo 1 debe ser igual al de los individuos sanos de su edad, sexo y nivel de actividad física para garantizar un crecimiento adecuado.",
+      "distractors": [
+        "A, B y D son incorrectas porque no se aplican restricciones ni aumentos calóricos sistemáticos por el mero hecho de padecer DM1."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P49)",
+      "correctiveAction": "Recordar los principios de la dietoterapia en diabetes mellitus tipo 1."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "La deficiencia de ácido fólico genera:",
+      "options": [
+        "Anemia megaloblástica.",
+        "Escorbuto.",
+        "El síndrome Wernicke-Korsakoff en presencia de alcoholismo.",
+        "Ceguera nocturna."
+      ],
+      "correct": 0,
+      "keyRule": "Déficit ácido fólico (B9) o B12 → Anemia megaloblástica | Vit C → Escorbuto | Vit B1 → Wernicke-Korsakoff | Vit A → Ceguera nocturna.",
+      "justification": "La deficiencia de ácido fólico (vitamina B9) altera la síntesis de ADN en los precursores eritropoyéticos y produce anemia megaloblástica.",
+      "distractors": [
+        "B es incorrecta porque el escorbuto se debe al déficit de vitamina C.",
+        "C es incorrecta porque el síndrome de Wernicke-Korsakoff se debe al déficit de tiamina (vitamina B1).",
+        "D es incorrecta porque la ceguera nocturna se debe al déficit de vitamina A."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P50)",
+      "correctiveAction": "Asociar cada déficit vitamínico con su cuadro clínico clásico."
+    }
+  ]
+}

@@ -1,0 +1,527 @@
+{
+  "metadata": {
+    "source": "Test recién nacido bajo peso.pdf (Parte 2: Preguntas 36–38 y 52–70; falta página 5 del PDF con cierre de P39 y P40–P51 en el índice del cuaderno)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 22
+  },
+  "questions": [
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes intervenciones forma parte de las estrategias de mínima manipulación en el prematuro ingresado en UCIN?:",
+      "options": [
+        "Realizar cuidados frecuentes para aumentar la estimulación neurológica.",
+        "Evitar agrupación de procedimientos para mantener vigilancia continua.",
+        "Priorizar manipulaciones repetidas de corta duración.",
+        "Agrupar cuidados respetando los ciclos de sueño-vigilia del neonato."
+      ],
+      "correct": 3,
+      "keyRule": "Mínima manipulación en UCIN = Agrupar cuidados + respetar ciclos de sueño-vigilia",
+      "justification": "La manipulación mínima consiste en agrupar las intervenciones de enfermería y adaptar los cuidados al estado conductual del prematuro, respetando sus periodos de sueño-vigilia para reducir el estrés fisiológico.",
+      "distractors": [
+        "A, B y C son incorrectas porque las manipulaciones frecuentes, aisladas o repetidas provocan estrés, desaturaciones y mayor gasto energético."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P36)",
+      "correctiveAction": "Repasar las estrategias de mínima manipulación y cuidados centrados en el desarrollo (CCDF)."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Respecto a la clasificación de los niveles asistenciales neonatales propuesta por la Sociedad Española de Neonatología (SEN), señale la opción correcta:",
+      "options": [
+        "Los hospitales de nivel III están preparados para proporcionar cuidados neonatales altamente especializados.",
+        "Los hospitales de nivel II atienden exclusivamente neonatos sanos.",
+        "Los hospitales de nivel I disponen de UCIN de alta complejidad.",
+        "La clasificación se basa únicamente en el número de incubadoras disponibles."
+      ],
+      "correct": 0,
+      "keyRule": "Niveles SEN: Nivel I (básico/sano) | Nivel II (patología moderada) | Nivel III (UCIN altamente especializada)",
+      "justification": "La SEN organiza la asistencia neonatal en tres niveles según capacidad asistencial: el nivel III corresponde a hospitales de referencia regional con capacidad para cuidados intensivos altamente especializados y soporte avanzado.",
+      "distractors": [
+        "B y C son incorrectas porque invierten las funciones de los niveles I y II.",
+        "D es incorrecta porque la clasificación se basa en la capacidad asistencial y complejidad clínica, no solo en el número de incubadoras."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P37)",
+      "correctiveAction": "Repasar los niveles asistenciales neonatales (I, II y III) de la SEN."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál es la principal finalidad del uso de envoltura de polietileno en el prematuro extremo durante la estabilización inicial?:",
+      "options": [
+        "Favorecer la maduración pulmonar.",
+        "Reducir el riesgo de hemorragia digestiva.",
+        "Facilitar la canalización umbilical.",
+        "Disminuir la pérdida de calor por evaporación."
+      ],
+      "correct": 3,
+      "keyRule": "Bolsa/envoltura de polietileno en prematuro extremo = Evitar pérdida de calor por evaporación",
+      "justification": "La piel fina y muy permeable del prematuro extremo pierde agua y calor rápidamente al nacer; la envoltura de polietileno (sin secar previamente) reduce drásticamente la pérdida térmica por evaporación.",
+      "distractors": [
+        "A, B y C son incorrectas porque la bolsa térmica actúa sobre la termorregulación, no sobre la maduración pulmonar, el tubo digestivo ni el acceso umbilical."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P38)",
+      "correctiveAction": "Repasar las medidas de control térmico en sala de partos para el prematuro extremo."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes complicaciones respiratorias se asocia clásicamente al recién nacido postmaduro?:",
+      "options": [
+        "Enfermedad de membrana hialina por déficit de surfactante.",
+        "Síndrome de aspiración meconial.",
+        "Hernia diafragmática congénita.",
+        "Taquipnea transitoria del recién nacido exclusivamente."
+      ],
+      "correct": 1,
+      "keyRule": "RN postmaduro (≥ 42 SG) + insuficiencia placentaria/hipoxia = Síndrome de aspiración meconial (SAM)",
+      "justification": "En el recién nacido postmaduro (≥ 42 semanas), el envejecimiento placentario y la hipoxia fetal favorecen la emisión intrauterina de meconio y su aspiración hacia la vía aérea (síndrome de aspiración meconial).",
+      "distractors": [
+        "A es característica del recién nacido prematuro por inmadurez pulmonar.",
+        "C es una malformación congénita y D es típica del término/cesárea por retraso en la reabsorción de líquido pulmonar."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P52)",
+      "correctiveAction": "Diferenciar la patología respiratoria típica del prematuro (EMH) frente al postmaduro (SAM)."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de los siguientes hallazgos físicos es característico del recién nacido postmaduro?:",
+      "options": [
+        "Piel fina y gelatinosa con abundante vérnix caseoso.",
+        "Acúmulo importante de grasa subcutánea.",
+        "Lanugo abundante y edema generalizado.",
+        "Uñas largas y aspecto adelgazado."
+      ],
+      "correct": 3,
+      "keyRule": "RN postmaduro = Uñas largas + piel seca/descamada + escaso vérnix + aspecto adelgazado",
+      "justification": "El síndrome de postmadurez cursa con consumo de reservas grasas subcutáneas (aspecto adelgazado), piel seca y descamada con ausencia o escasez de vérnix caseoso, y uñas largas.",
+      "distractors": [
+        "A y C describen rasgos propios del recién nacido prematuro.",
+        "B es característico del hijo de madre diabética macrosómico."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P53)",
+      "correctiveAction": "Repasar los rasgos físicos del recién nacido postmaduro frente al prematuro."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Respecto a la policitemia neonatal, señale la afirmación correcta:",
+      "options": [
+        "Se define exclusivamente por leucocitosis mantenida.",
+        "Puede provocar síndrome de hiperviscosidad y alteración de la perfusión tisular.",
+        "Disminuye el riesgo de hiperbilirrubinemia neonatal.",
+        "No presenta repercusión neurológica."
+      ],
+      "correct": 1,
+      "keyRule": "Policitemia neonatal (Hto venoso > 65 %) → Síndrome de hiperviscosidad + ↑ hiperbilirrubinemia",
+      "justification": "La policitemia neonatal (hematocrito venoso > 65 %) secundaria a hipoxia intrauterina crónica aumenta la viscosidad sanguínea, pudiendo provocar síndrome de hiperviscosidad, hipoperfusión tisular y manifestaciones neurológicas.",
+      "distractors": [
+        "A es incorrecta porque afecta a los eritrocitos/hematocrito, no a los leucocitos.",
+        "C y D son incorrectas porque la policitemia aumenta la hiperbilirrubinemia (por mayor recambio eritrocitario) y puede causar letargia o convulsiones."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P54)",
+      "correctiveAction": "Repasar definición (Hto > 65 %) y complicaciones de la policitemia neonatal."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes medidas favorece la neuroprotección en el prematuro?:",
+      "options": [
+        "Exposición continua a ruido ambiental elevado.",
+        "Cambios posturales bruscos frecuentes.",
+        "Estimulación táctil intensa mantenida.",
+        "Agrupación de cuidados y respeto del sueño."
+      ],
+      "correct": 3,
+      "keyRule": "Neuroprotección en UCIN = Agrupar cuidados + respetar el sueño profundo + ↓ ruido y luz",
+      "justification": "La neuroprotección del prematuro se basa en reducir el estrés ambiental y fisiológico mediante la agrupación de procedimientos, el respeto a los ciclos de sueño, el control del ruido (< 40–45 dB) y de la luz.",
+      "distractors": [
+        "A, B y C son incorrectas porque el ruido excesivo, los movimientos bruscos y la sobreestimulación alteran la estabilidad fisiológica y el neurodesarrollo."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P55)",
+      "correctiveAction": "Repasar las intervenciones de neuroprotección en macroambiente y microambiente."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "En relación con el control térmico del recién nacido prematuro, señale la opción correcta:",
+      "options": [
+        "El ambiente térmico neutro minimiza el gasto energético.",
+        "La hipertermia carece de repercusión clínica.",
+        "La hipotermia reduce el consumo metabólico.",
+        "La grasa parda está aumentada en el gran prematuro."
+      ],
+      "correct": 0,
+      "keyRule": "Ambiente térmico neutro = Mínimo consumo de O₂ y glucosa (T.ª axilar objetivo 36,5–37,5 °C)",
+      "justification": "El ambiente térmico neutro permite mantener la temperatura corporal normal (36,5–37,5 °C) con el menor consumo posible de oxígeno y glucosa.",
+      "distractors": [
+        "B es incorrecta porque la hipertermia aumenta el metabolismo y las pérdidas insensibles.",
+        "C es incorrecta porque la hipotermia aumenta el consumo de oxígeno y glucosa, agravando la hipoglucemia y la acidosis.",
+        "D es incorrecta porque los depósitos de grasa parda están disminuidos en el prematuro."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P56)",
+      "correctiveAction": "Repasar el concepto de ambiente térmico neutro y la respuesta metabólica al frío."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes características cutáneas es típica del prematuro extremo?:",
+      "options": [
+        "Estrato córneo bien desarrollado.",
+        "Elevada cohesión epidérmica.",
+        "Piel fina y elevada permeabilidad cutánea.",
+        "Disminución de pérdidas insensibles de agua."
+      ],
+      "correct": 2,
+      "keyRule": "Piel del prematuro extremo = Fina, frágil, escaso estrato córneo y ↑ permeabilidad/pérdidas de agua",
+      "justification": "La piel del prematuro es fina, frágil y muy permeable por inmadurez del estrato córneo, lo que favorece grandes pérdidas insensibles de agua y calor y lesiones por adhesivos.",
+      "distractors": [
+        "A, B y D son incorrectas porque describen una piel madura, opuesta a la del prematuro extremo."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P57)",
+      "correctiveAction": "Repasar los cuidados de la piel y el control de humedad en el prematuro extremo."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto a la fototerapia neonatal, señale la afirmación correcta:",
+      "options": [
+        "Disminuye el riesgo de deshidratación.",
+        "Requiere protección ocular durante su administración.",
+        "Está indicada exclusivamente en hiperbilirrubinemia conjugada.",
+        "Reduce las pérdidas insensibles de agua."
+      ],
+      "correct": 1,
+      "keyRule": "Fototerapia = Protección ocular opaca + vigilancia térmica e hídrica (↑ pérdidas insensibles)",
+      "justification": "La fototerapia exige colocar protección ocular opaca para evitar daño retiniano y vigilar la temperatura y el balance hídrico, ya que aumenta las pérdidas insensibles de agua.",
+      "distractors": [
+        "A y D son incorrectas porque la fototerapia incrementa las pérdidas insensibles de agua y el riesgo de deshidratación.",
+        "C es incorrecta porque trata la hiperbilirrubinemia no conjugada (indirecta)."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P58)",
+      "correctiveAction": "Repasar los cuidados de enfermería durante la fototerapia neonatal."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de los siguientes factores aumenta el riesgo de infección nosocomial en el prematuro?:",
+      "options": [
+        "Lactancia materna precoz.",
+        "Método canguro.",
+        "Uso de dispositivos invasivos prolongados.",
+        "Agrupación de cuidados."
+      ],
+      "correct": 2,
+      "keyRule": "Sepsis nosocomial en UCIN = Asociada a dispositivos invasivos prolongados (catéteres, TET) y contaminación cruzada",
+      "justification": "Los procedimientos invasivos frecuentes y el mantenimiento prolongado de catéteres o tubos endotraqueales rompen las barreras defensivas e incrementan el riesgo de infección nosocomial en el prematuro.",
+      "distractors": [
+        "A, B y D son incorrectas porque la lactancia materna, el método canguro y la agrupación de cuidados actúan como factores protectores."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P59)",
+      "correctiveAction": "Repasar los factores de riesgo de infección nosocomial en UCIN."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto a la prevención de infecciones en UCIN, señale la opción correcta:",
+      "options": [
+        "El lavado de manos constituye la medida preventiva más eficaz.",
+        "El uso de guantes sustituye completamente la higiene de manos.",
+        "Las medidas de aislamiento no influyen en la transmisión cruzada.",
+        "La lactancia materna aumenta el riesgo infeccioso neonatal."
+      ],
+      "correct": 0,
+      "keyRule": "Prevención de infecciones en UCIN = Higiene de manos (medida #1 más eficaz); los guantes NO la sustituyen",
+      "justification": "La higiene de manos constituye la medida individual más eficaz para prevenir las infecciones nosocomiales neonatales y debe realizarse antes y después de cada contacto aunque se utilicen guantes.",
+      "distractors": [
+        "B, C y D son incorrectas porque los guantes no sustituyen al lavado de manos, el aislamiento reduce la transmisión cruzada y la leche materna protege frente a infecciones."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P60)",
+      "correctiveAction": "Recordar las medidas prioritarias de prevención de infección nosocomial en neonatología."
+    },
+    {
+      "id": 61,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes manifestaciones puede indicar sepsis neonatal en el prematuro?:",
+      "options": [
+        "Succión vigorosa con buena tolerancia digestiva.",
+        "Ganancia ponderal acelerada aislada.",
+        "Hipertonía persistente sin otros signos.",
+        "Inestabilidad térmica y dificultad respiratoria."
+      ],
+      "correct": 3,
+      "keyRule": "Signos de alarma de sepsis en prematuro = Inestabilidad térmica (hipo/hipertermia), dificultad respiratoria, letargia, rechazo de tomas",
+      "justification": "La sepsis neonatal en el prematuro suele manifestarse con signos inespecíficos como inestabilidad térmica, apneas o dificultad respiratoria, letargia, hipotonía, rechazo alimentario o mala perfusión.",
+      "distractors": [
+        "A y B son incorrectas porque reflejan estabilidad clínica.",
+        "C es incorrecta porque la sepsis suele cursar con hipotonía o letargia más que con hipertonía aislada."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P61)",
+      "correctiveAction": "Repasar los signos clínicos precoces e inespecíficos de sepsis neonatal."
+    },
+    {
+      "id": 62,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "En relación con el método canguro, señale la afirmación correcta:",
+      "options": [
+        "Solo aporta beneficios emocionales.",
+        "Está contraindicado en neonatos monitorizados.",
+        "Favorece estabilidad térmica y cardiorrespiratoria.",
+        "Debe iniciarse exclusivamente tras el alta hospitalaria."
+      ],
+      "correct": 2,
+      "keyRule": "Método Canguro = Estabilidad térmica + estabilidad cardiorrespiratoria + ↓ apneas + lactancia + vínculo",
+      "justification": "El método canguro no solo fortalece el vínculo afectivo, sino que actúa como regulador térmico y mejora la estabilidad cardiorrespiratoria, reduciendo apneas, bradicardias y desaturaciones.",
+      "distractors": [
+        "A, B y D son incorrectas porque aporta beneficios fisiológicos demostrados, puede practicarse en neonatos monitorizados estables y se inicia precozmente durante el ingreso en UCIN."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P62)",
+      "correctiveAction": "Repasar los beneficios fisiológicos y criterios de aplicación del método canguro."
+    },
+    {
+      "id": 63,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto a la alimentación enteral del prematuro, señale la opción correcta:",
+      "options": [
+        "Los residuos gástricos siempre contraindican continuar la alimentación.",
+        "La nutrición enteral debe retrasarse sistemáticamente.",
+        "La alimentación oral es eficaz desde las 24 semanas.",
+        "La leche materna reduce el riesgo de enterocolitis necrosante."
+      ],
+      "correct": 3,
+      "keyRule": "Leche materna en prematuros = Opción de elección, ↓ significativamente el riesgo de enterocolitis necrotizante",
+      "justification": "La leche materna posee propiedades inmunológicas, antiinflamatorias y tróficas sobre el intestino inmaduro que disminuyen significativamente la incidencia de enterocolitis necrosante.",
+      "distractors": [
+        "A y B son incorrectas porque se promueve la nutrición trófica precoz y solo los residuos patológicos (biliosos, hemáticos o con distensión) obligan a suspender.",
+        "C es incorrecta porque la coordinación succión-deglución-respiración madura hacia las 32–36 semanas."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P63)",
+      "correctiveAction": "Repasar los beneficios de la leche materna y la maduración de la succión-deglución."
+    },
+    {
+      "id": 64,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes alteraciones neurológicas es más frecuente en el prematuro?:",
+      "options": [
+        "Leucomalacia periventricular.",
+        "Síndrome de West neonatal.",
+        "Espina bífida oculta.",
+        "Enfermedad de Huntington neonatal."
+      ],
+      "correct": 0,
+      "keyRule": "Lesión neurológica característica del prematuro = Hemorragia intraventricular (HIV) y Leucomalacia periventricular (LPV)",
+      "justification": "La leucomalacia periventricular (lesión isquémica de la sustancia blanca periventricular) junto con la hemorragia intraventricular son las alteraciones neurológicas características asociadas a la prematuridad.",
+      "distractors": [
+        "B, C y D son incorrectas porque corresponden a un síndrome epiléptico del lactante, un defecto del tubo neural y una enfermedad neurodegenerativa hereditaria."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P64)",
+      "correctiveAction": "Repasar las complicaciones neurológicas del prematuro (HIV y leucomalacia periventricular)."
+    },
+    {
+      "id": 65,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto al posicionamiento terapéutico en el prematuro, señale la afirmación correcta:",
+      "options": [
+        "El objetivo es favorecer extensión y separación de extremidades.",
+        "Las posturas en flexión favorecen la autorregulación y organización neuromuscular.",
+        "El decúbito prono está absolutamente contraindicado en UCIN.",
+        "El posicionamiento no influye sobre el desarrollo psicomotor."
+      ],
+      "correct": 1,
+      "keyRule": "Posicionamiento terapéutico en UCIN = Flexión + línea media + contención («nidos») → autorregulación",
+      "justification": "El posicionamiento terapéutico busca mantener una postura en flexión y línea media simulando el ambiente intrauterino, lo que favorece la autorregulación, la organización neuromuscular y el desarrollo psicomotor.",
+      "distractors": [
+        "A y D son incorrectas porque la extensión sin contención genera desorganización motora y secuelas posturales.",
+        "C es incorrecta porque el decúbito prono puede mejorar la oxigenación y reducir el trabajo respiratorio en neonatos monitorizados en UCIN."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P65)",
+      "correctiveAction": "Repasar los principios del posicionamiento terapéutico y el uso de nidos en UCIN."
+    },
+    {
+      "id": 66,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes medidas no farmacológicas puede utilizarse para disminuir el dolor neonatal?:",
+      "options": [
+        "Succión no nutritiva.",
+        "Estimulación lumínica intensa.",
+        "Manipulación repetida.",
+        "Interrupción del sueño profundo."
+      ],
+      "correct": 0,
+      "keyRule": "Analgesia no farmacológica neonatal = Sacarosa oral + succión no nutritiva + contención + método canguro",
+      "justification": "La succión no nutritiva (especialmente asociada a sacarosa oral), la contención manual y el método canguro constituyen medidas analgésicas no farmacológicas eficaces frente a procedimientos dolorosos en neonatos.",
+      "distractors": [
+        "B, C y D son incorrectas porque constituyen estímulos nocivos que aumentan el estrés y el dolor neonatal."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P66)",
+      "correctiveAction": "Repasar las medidas de analgesia no farmacológica en procedimientos neonatales."
+    },
+    {
+      "id": 67,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "En relación con la teoría sinactiva del desarrollo, señale la opción correcta:",
+      "options": [
+        "Considera al prematuro como un sujeto pasivo frente al entorno.",
+        "Analiza la interacción entre subsistemas fisiológicos y conductuales del neonato.",
+        "Se centra exclusivamente en la maduración respiratoria.",
+        "Excluye la participación familiar en los cuidados."
+      ],
+      "correct": 1,
+      "keyRule": "Teoría sinactiva del desarrollo (CCDF) = Interacción entre subsistemas fisiológicos, conductuales y entorno",
+      "justification": "Los CCDF se basan en la teoría sinactiva del desarrollo, que considera al prematuro un ser activo cuya conducta expresa la interacción continua entre sus subsistemas fisiológicos y conductuales y el entorno.",
+      "distractors": [
+        "A, C y D son incorrectas porque el prematuro es un sujeto activo, la teoría integra múltiples subsistemas (autonómico, motor, estados, atención) e incluye a la familia."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P67)",
+      "correctiveAction": "Repasar la base conceptual de la teoría sinactiva del desarrollo en el programa NIDCAP/CCDF."
+    },
+    {
+      "id": 68,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto al método canguro en el recién nacido prematuro, señale la opción CORRECTA:",
+      "options": [
+        "Debe evitarse en neonatos monitorizados o con soporte respiratorio.",
+        "Favorece la estabilidad térmica, la lactancia materna y el vínculo afectivo.",
+        "Su principal utilidad consiste en disminuir las pérdidas insensibles de agua.",
+        "Solo puede iniciarse tras el alta hospitalaria."
+      ],
+      "correct": 1,
+      "keyRule": "Método Canguro = Estabilidad térmica + lactancia materna + vínculo afectivo (viable con monitorización)",
+      "justification": "El contacto piel con piel del método canguro regula la temperatura corporal, estimula la producción de leche materna y fortalece el vínculo afectivo entre el neonato y sus progenitores.",
+      "distractors": [
+        "A y D son incorrectas porque puede realizarse con neonatos monitorizados o en soporte respiratorio estable dentro de la UCIN.",
+        "C es incorrecta porque su efecto principal es térmico, cardiorrespiratorio, nutricional y vincular, no reducir pérdidas insensibles como una incubadora húmeda."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P68)",
+      "correctiveAction": "Consolidar indicaciones y beneficios del método madre canguro."
+    },
+    {
+      "id": 69,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto al equilibrio hidroelectrolítico del prematuro, señale la afirmación correcta:",
+      "options": [
+        "La capacidad de concentración urinaria está aumentada.",
+        "La diuresis no refleja perfusión renal.",
+        "El balance hídrico carece de relevancia clínica.",
+        "Existe mayor riesgo de alteraciones electrolíticas por inmadurez renal."
+      ],
+      "correct": 3,
+      "keyRule": "Equilibrio hidroelectrolítico del prematuro = Inmadurez renal (↓ filtración y concentración) → ↑ riesgo desequilibrios",
+      "justification": "La inmadurez renal del prematuro reduce la capacidad de filtración glomerular y de concentración urinaria, incrementando la susceptibilidad a desequilibrios hídricos y electrolíticos.",
+      "distractors": [
+        "A, B y C son incorrectas porque la capacidad de concentración está disminuida, la diuresis es un indicador clave de perfusión renal y el balance hídrico diario es esencial."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P69)",
+      "correctiveAction": "Repasar el control de líquidos, electrolitos y función renal en el neonato prematuro."
+    },
+    {
+      "id": 70,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto al papel enfermero en UCIN, señale la opción correcta:",
+      "options": [
+        "Se limita exclusivamente a la ejecución de prescripciones médicas.",
+        "La monitorización electrónica sustituye la valoración clínica continua.",
+        "La educación y apoyo a la familia forman parte integral de los cuidados neonatales.",
+        "La participación familiar dificulta la estabilidad fisiológica del neonato."
+      ],
+      "correct": 2,
+      "keyRule": "Enfermería en UCIN = Vigilancia clínica continua + soporte avanzado + educación y apoyo integral a la familia",
+      "justification": "Además de la vigilancia clínica continua y los cuidados especializados, el apoyo emocional, la educación sanitaria y la preparación progresiva de los padres para el alta forman parte fundamental de los cuidados en UCIN.",
+      "distractors": [
+        "A, B y D son incorrectas porque la enfermería tiene rol propio de valoración y neuroprotección, los monitores nunca sustituyen la observación clínica y la familia mejora la estabilidad del neonato."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P70)",
+      "correctiveAction": "Repasar las competencias de enfermería neonatal y el enfoque centrado en la familia."
+    }
+  ]
+}

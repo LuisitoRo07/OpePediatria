@@ -1,0 +1,834 @@
+{
+  "metadata": {
+    "source": "Test recién nacido bajo peso.pdf (Parte 1: Preguntas 1 a 35)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 35
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Respecto a la fisiopatología del recién nacido hijo de madre diabética (RNHM), señale la opción correcta:",
+      "options": [
+        "La glucosa materna atraviesa la placenta, pero la insulina fetal no.",
+        "La insulina materna atraviesa libremente la placenta y provoca hiperinsulinismo fetal.",
+        "El hiperinsulinismo fetal disminuye el crecimiento intrauterino.",
+        "La hiperglucemia materna reduce el riesgo de macrosomía fetal."
+      ],
+      "correct": 0,
+      "keyRule": "RNHM: La glucosa materna atraviesa la placenta; la insulina materna/fetal NO → hiperinsulinismo fetal → macrosomía",
+      "justification": "La glucosa materna atraviesa la placenta por difusión facilitada, pero la insulina (ni materna ni fetal) atraviesa la barrera placentaria. La hiperglucemia materna estimula el páncreas fetal produciendo hiperinsulinismo fetal y macrosomía.",
+      "distractors": [
+        "B es incorrecta porque la insulina materna no atraviesa la placenta.",
+        "C y D son incorrectas porque el hiperinsulinismo fetal y la hiperglucemia materna aumentan el crecimiento intrauterino y el riesgo de macrosomía."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P1)",
+      "correctiveAction": "Repasar la fisiopatología placentaria del hijo de madre diabética (glucosa vs. insulina)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes características constituye una ventaja principal de las unidades neonatales cerradas?:",
+      "options": [
+        "Eliminan la necesidad de monitorización continua.",
+        "Favorecen la intimidad familiar y reducen el riesgo de infecciones cruzadas.",
+        "Disminuyen la participación de la familia en los cuidados.",
+        "Permiten vigilancia visual simultánea de todos los pacientes sin monitorización electrónica."
+      ],
+      "correct": 1,
+      "keyRule": "Unidades neonatales cerradas = Boxes individuales → ↑ intimidad familiar + ↓ infecciones cruzadas",
+      "justification": "En las unidades cerradas cada neonato dispone de un espacio individualizado junto a su familia, lo que favorece la intimidad, el contacto precoz, la participación parental y reduce el riesgo de infecciones nosocomiales cruzadas.",
+      "distractors": [
+        "A y D son incorrectas porque las unidades cerradas pierden la visión directa global y requieren sistemas de monitorización electrónica continua.",
+        "C es incorrecta porque precisamente fomentan la participación activa de la familia."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P2)",
+      "correctiveAction": "Diferenciar ventajas y limitaciones de unidades neonatales abiertas, mixtas y cerradas."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Respecto a la aspiración de secreciones en el recién nacido prematuro, señale la opción CORRECTA:",
+      "options": [
+        "Debe realizarse de forma rutinaria cada 2 horas para evitar atelectasias.",
+        "La aspiración profunda y prolongada disminuye el riesgo de desaturación.",
+        "Se recomienda limitar el tiempo de aspiración y monitorizar al neonato durante el procedimiento.",
+        "La preoxigenación está contraindicada antes de la aspiración de secreciones."
+      ],
+      "correct": 2,
+      "keyRule": "Aspiración en prematuro: Solo si precisa (NO rutinaria), tiempo limitado y monitorización continua",
+      "justification": "La aspiración de secreciones debe hacerse solo cuando esté indicada clínicamente, limitando la duración y profundidad para evitar hipoxemia, bradicardia y fluctuaciones de presión intracraneal, bajo monitorización continua.",
+      "distractors": [
+        "A es incorrecta porque no debe realizarse de forma rutinaria.",
+        "B y D son incorrectas porque la aspiración profunda/prolongada aumenta el riesgo de desaturación y puede valorarse preoxigenación según protocolo."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P3)",
+      "correctiveAction": "Repasar cuidados de vía aérea y prevención de hipoxia/HIV durante la aspiración."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes manifestaciones puede sugerir osteopenia del prematuro?:",
+      "options": [
+        "Fracturas espontáneas y alteraciones en la mineralización ósea.",
+        "Hipertonía y rigidez muscular precoz.",
+        "Macrocefalia rápidamente progresiva.",
+        "Policitemia persistente."
+      ],
+      "correct": 0,
+      "keyRule": "Osteopenia del prematuro (déficit Ca/P) → Desmineralización ósea y fracturas espontáneas",
+      "justification": "La osteopenia del prematuro (enfermedad ósea metabólica) se produce por déficit de calcio y fósforo al interrumpirse la mineralización del tercer trimestre, manifestándose con alteraciones en la mineralización ósea y fracturas espontáneas.",
+      "distractors": [
+        "B, C y D corresponden a otros cuadros neurológicos o hematológicos, no a la osteopenia del prematuro."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P4)",
+      "correctiveAction": "Asociar osteopenia del prematuro con déficit de Ca/P y fracturas patológicas."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "En relación con la hipoxia intrauterina crónica en el CIR, señale la afirmación correcta:",
+      "options": [
+        "Disminuye la producción fetal de eritropoyetina.",
+        "Disminuye el riesgo de hiperviscosidad.",
+        "Reduce la viscosidad sanguínea neonatal.",
+        "Favorece la aparición de policitemia neonatal."
+      ],
+      "correct": 3,
+      "keyRule": "Hipoxia intrauterina crónica (CIR) → ↑ Eritropoyetina → Policitemia (Hto > 65 %) e hiperviscosidad",
+      "justification": "La hipoxia intrauterina crónica en el crecimiento intrauterino retardado (CIR) estimula la producción fetal de eritropoyetina, favoreciendo la aparición de policitemia neonatal (hematocrito venoso > 65 %) y síndrome de hiperviscosidad.",
+      "distractors": [
+        "A, B y C afirman exactamente lo contrario a la respuesta hematológica compensatoria frente a la hipoxia crónica."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P5)",
+      "correctiveAction": "Relacionar hipoxia fetal crónica con eritropoyetina, policitemia e hiperviscosidad."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto al control glucémico del RN hijo de madre diabética, señale la opción correcta:",
+      "options": [
+        "La monitorización de glucemia solo se realiza si aparecen síntomas.",
+        "La hipoglucemia neonatal carece de repercusión neurológica.",
+        "La alimentación precoz aumenta el riesgo de hipoglucemia.",
+        "Debe iniciarse precozmente durante las primeras horas de vida."
+      ],
+      "correct": 3,
+      "keyRule": "Control glucémico en RNHM: Inicio precoz en las primeras horas de vida (a la hora de vida / preprandial)",
+      "justification": "El recién nacido hijo de madre diabética presenta hiperinsulinismo fetal y alto riesgo de hipoglucemia asintomática en las primeras horas tras interrumpirse el aporte materno de glucosa, por lo que el control glucémico debe iniciarse precozmente.",
+      "distractors": [
+        "A es incorrecta porque la hipoglucemia suele ser asintomática y requiere cribado seriado.",
+        "B y C son incorrectas porque la hipoglucemia daña el SNC y la alimentación precoz la previene."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P6)",
+      "correctiveAction": "Recordar protocolo de cribado precoz de glucemia en RNHM y PEG."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de los siguientes signos puede indicar intolerancia digestiva o enterocolitis necrosante en el prematuro?:",
+      "options": [
+        "Aumento progresivo de la tolerancia enteral.",
+        "Distensión abdominal y residuos gástricos biliosos.",
+        "Succión coordinada y ganancia ponderal adecuada.",
+        "Deposiciones amarillentas sin sangre."
+      ],
+      "correct": 1,
+      "keyRule": "Signos de alarma ECN / intolerancia: Distensión abdominal + residuos gástricos biliosos/patológicos + sangre en heces",
+      "justification": "La aparición de distensión abdominal progresiva, residuos gástricos biliosos o patológicos, vómitos y sangre en heces obliga a sospechar intolerancia digestiva o enterocolitis necrosante y requiere valoración inmediata.",
+      "distractors": [
+        "A, C y D describen signos de evolución digestiva favorable y tolerancia normal."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P7)",
+      "correctiveAction": "Identificar signos precoces de alarma digestiva en el prematuro."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Respecto a los Cuidados Centrados en el Desarrollo y en la Familia (CCDF), señale la opción correcta:",
+      "options": [
+        "Constituyen un modelo basado en la individualización de los cuidados y la neuroprotección.",
+        "Se aplican exclusivamente a prematuros extremos.",
+        "Excluyen la participación activa de los padres durante el ingreso.",
+        "Su objetivo principal es aumentar la estimulación sensorial para acelerar la maduración neurológica."
+      ],
+      "correct": 0,
+      "keyRule": "CCDF: Individualización de cuidados + neuroprotección + participación activa familiar",
+      "justification": "Los Cuidados Centrados en el Desarrollo y en la Familia (CCDF) adaptan el entorno y los cuidados a las necesidades individuales del neonato, minimizando estímulos nocivos, promoviendo la neuroprotección e integrando a los padres en el cuidado.",
+      "distractors": [
+        "B y C son incorrectas porque se aplican en toda la unidad neonatal e integran a las familias.",
+        "D es incorrecta porque buscan reducir la sobreestimulación sensorial nociva, no aumentarla."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P8)",
+      "correctiveAction": "Repasar principios de los Cuidados Centrados en el Desarrollo y la Familia."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes complicaciones metabólicas es más frecuente en el recién nacido con CIR?:",
+      "options": [
+        "Hiperglucemia persistente.",
+        "Hipernatremia severa precoz.",
+        "Hipoglucemia neonatal.",
+        "Alcalosis metabólica mantenida."
+      ],
+      "correct": 2,
+      "keyRule": "Complicación metabólica más frecuente en CIR / PEG = Hipoglucemia neonatal (por escasas reservas de glucógeno)",
+      "justification": "El recién nacido con crecimiento intrauterino retardado (CIR) presenta agotamiento o escasez de reservas de glucógeno hepático y grasa, lo que convierte a la hipoglucemia neonatal en su alteración metabólica más frecuente.",
+      "distractors": [
+        "A, B y D no representan la complicación metabólica predominante del neonato con CIR."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P9)",
+      "correctiveAction": "Asociar CIR con depleción de glucógeno e hipoglucemia precoz."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "En relación con las alteraciones respiratorias del recién nacido hijo de madre diabética, señale la afirmación correcta:",
+      "options": [
+        "El hiperinsulinismo fetal puede retrasar la maduración pulmonar.",
+        "La diabetes materna elimina prácticamente el riesgo de membrana hialina.",
+        "El distrés respiratorio solo aparece en prematuros extremos.",
+        "El surfactante pulmonar aumenta precozmente por hiperinsulinismo fetal."
+      ],
+      "correct": 0,
+      "keyRule": "RNHM: Hiperinsulinismo fetal antagoniza el cortisol → retrasa maduración pulmonar y síntesis de surfactante",
+      "justification": "El hiperinsulinismo fetal interfiere con la maduración pulmonar y reduce la producción de surfactante por los neumocitos tipo II, incrementando el riesgo de síndrome de distrés respiratorio (enfermedad de membrana hialina) incluso en neonatos a término o cercanos al término.",
+      "distractors": [
+        "B, C y D son incorrectas porque el RNHM tiene mayor riesgo de membrana hialina y menor síntesis de surfactante."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P10)",
+      "correctiveAction": "Recordar la relación entre hiperinsulinismo fetal y déficit de surfactante."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto a la clasificación del recién nacido prematuro según la edad gestacional, señale la opción correcta:",
+      "options": [
+        "El prematuro extremo corresponde a una edad gestacional inferior a 30 semanas.",
+        "Los prematuros tardíos comprenden entre las 34 y 36+6 semanas de gestación.",
+        "Los grandes prematuros incluyen a todos los menores de 34 semanas.",
+        "El prematuro moderado comprende entre las 28 y 32 semanas."
+      ],
+      "correct": 1,
+      "keyRule": "Prematuro tardío = 34 a 36+6 semanas | Extremo < 28 sem | Muy prematuro 28–31+6 (o 28–30+6 según corte)",
+      "justification": "Los prematuros tardíos comprenden inequívocamente el tramo entre las 34 y las 36+6 semanas de gestación.",
+      "distractors": [
+        "A es incorrecta porque el prematuro extremo es < 28 semanas.",
+        "C y D mezclan los tramos de prematuro moderado y gran prematuro."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P11)",
+      "correctiveAction": "Consolidar los rangos de edad gestacional en el recién nacido pretérmino."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál es el principal objetivo de la alimentación trófica o mínima enteral en el prematuro?:",
+      "options": [
+        "Cubrir completamente las necesidades calóricas.",
+        "Favorecer la maduración y motilidad intestinal.",
+        "Sustituir precozmente la nutrición parenteral total.",
+        "Disminuir el flujo sanguíneo esplácnico."
+      ],
+      "correct": 1,
+      "keyRule": "Nutrición trófica (mínima enteral): Pequeños volúmenes (idealmente LM) → maduración y motilidad intestinal",
+      "justification": "En los primeros días de vida del prematuro se combina la nutrición parenteral con pequeñas cantidades de nutrición enteral (nutrición enteral mínima o trófica) para evitar el catabolismo mucoso, estimular la maduración y motilidad intestinal y favorecer la tolerancia digestiva.",
+      "distractors": [
+        "A y C son incorrectas porque no busca cubrir requerimientos calóricos totales ni sustituir aún la nutrición parenteral.",
+        "D es incorrecta porque la nutrición trófica mejora la perfusión y trofismo mucoso."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P12)",
+      "correctiveAction": "Diferenciar objetivos de la nutrición trófica frente a la fase de crecimiento."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Qué aspecto diferencia principalmente al programa NIDCAP de los CCDF?:",
+      "options": [
+        "El NIDCAP elimina la participación familiar para disminuir estímulos.",
+        "Los CCDF requieren certificación internacional obligatoria.",
+        "El NIDCAP constituye una metodología estructurada basada en observación conductual individualizada.",
+        "El NIDCAP se limita exclusivamente al control ambiental de la UCIN."
+      ],
+      "correct": 2,
+      "keyRule": "NIDCAP = Metodología estructurada basada en observación conductual individualizada del prematuro",
+      "justification": "El programa NIDCAP se basa en la observación continua y sistemática del comportamiento del recién nacido prematuro para interpretar su lenguaje conductual (signos de estrés, estabilidad y autorregulación) y adaptar los cuidados de forma individualizada.",
+      "distractors": [
+        "A es incorrecta porque NIDCAP integra activamente a la familia.",
+        "B y D son incorrectas porque los CCDF son un marco asistencial general y el NIDCAP abarca también el posicionamiento y cuidado individualizado."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P13)",
+      "correctiveAction": "Distinguir el marco general CCDF de la metodología observacional NIDCAP."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de los siguientes signos clínicos puede indicar hipoglucemia neonatal en un recién nacido hijo de madre diabética?:",
+      "options": [
+        "Hipertonía aislada sin alteraciones conductuales.",
+        "Bradipnea fisiológica transitoria.",
+        "Eritema cutáneo localizado.",
+        "Temblores, letargia o dificultad para la alimentación."
+      ],
+      "correct": 3,
+      "keyRule": "Clínica hipoglucemia neonatal: Temblores (tremulaciones), irritabilidad, letargia, hipotonía, rechazo tomas, apnea o convulsiones",
+      "justification": "La hipoglucemia neonatal puede ser asintomática o manifestarse con signos inespecíficos como temblores (tremulaciones), irritabilidad, llanto débil, letargia, hipotonía, dificultad/rechazo de la alimentación, apnea o convulsiones.",
+      "distractors": [
+        "A, B y C no constituyen manifestaciones características de la hipoglucemia neonatal."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P14)",
+      "correctiveAction": "Repasar signos clínicos de sospecha de hipoglucemia neonatal."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Respecto a la persistencia del conducto arterioso en el recién nacido prematuro, señale la opción correcta:",
+      "options": [
+        "Es más frecuente en recién nacidos a término macrosómicos.",
+        "Suele producir disminución del flujo pulmonar.",
+        "Puede manifestarse con soplo cardíaco, dificultad respiratoria e inestabilidad hemodinámica.",
+        "Carece de repercusión sobre la perfusión sistémica."
+      ],
+      "correct": 2,
+      "keyRule": "DAP en prematuro: Cortocircuito izquierda-derecha → hiperaflujo pulmonar + robo sistémico → soplo, distrés e inestabilidad",
+      "justification": "El ductus arterioso persistente (DAP) es típico del prematuro y produce un cortocircuito izquierda-derecha con hiperaflujo pulmonar y robo de flujo sistémico, manifestándose con soplo cardíaco, dificultad respiratoria, dependencia de oxígeno e inestabilidad hemodinámica.",
+      "distractors": [
+        "A, B y D son incorrectas porque el DAP es propio de prematuros, aumenta el flujo pulmonar y compromete la perfusión sistémica."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P15)",
+      "correctiveAction": "Repasar fisiopatología y clínica del ductus arterioso persistente en el prematuro."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "En relación con el sistema digestivo del recién nacido con CIR, señale la afirmación correcta:",
+      "options": [
+        "La redistribución fetal del flujo sanguíneo puede comprometer la perfusión intestinal.",
+        "El CIR disminuye el riesgo de enterocolitis necrosante.",
+        "La tolerancia digestiva suele estar aumentada.",
+        "La lactancia materna carece de efecto protector intestinal."
+      ],
+      "correct": 0,
+      "keyRule": "CIR: Centralización del flujo fetal (cerebro/corazón) → isquemia esplácnica → ↑ riesgo de ECN",
+      "justification": "En el CIR la hipoxia crónica induce centralización del flujo sanguíneo hacia órganos vitales (cerebro, corazón, suprarrenales), comprometiendo la perfusión intestinal (esplácnica) y aumentando el riesgo de intolerancia digestiva y enterocolitis necrosante.",
+      "distractors": [
+        "B y C son incorrectas porque el CIR aumenta el riesgo de ECN y reduce la tolerancia digestiva.",
+        "D es incorrecta porque la leche materna es el principal factor protector frente a la ECN."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P16)",
+      "correctiveAction": "Relacionar redistribución vascular en el CIR con el riesgo digestivo."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Según las recomendaciones ambientales en UCIN, el nivel de ruido recomendado por la Sociedad Española de Neonatología no debería superar:",
+      "options": [
+        "80 dB.",
+        "40 dB.",
+        "60 dB.",
+        "20 dB."
+      ],
+      "correct": 1,
+      "keyRule": "Ruido recomendado en UCIN (SENeo): ≤ 40–45 dB (límite de esta pregunta: 40 dB)",
+      "justification": "La Sociedad Española de Neonatología (SENeo) y los estándares NIDCAP recomiendan mantener los niveles de ruido en UCIN por debajo de 40–45 dB (recogido en los esquemas del tema como < 40 dB) para proteger el neurodesarrollo y evitar estrés fisiológico.",
+      "distractors": [
+        "A y C superan ampliamente el umbral seguro (los picos no deben superar 65 dB).",
+        "D es un nivel prácticamente inalcanzable en un entorno hospitalario con equipamiento."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P17)",
+      "correctiveAction": "Memorizar umbrales ambientales de ruido (< 40–45 dB) y luz en UCIN."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes situaciones puede incrementar las pérdidas insensibles de agua en el prematuro?:",
+      "options": [
+        "Humedad elevada dentro de incubadora.",
+        "Ambiente térmico neutro.",
+        "Fototerapia y baja humedad ambiental.",
+        "Posicionamiento en flexión."
+      ],
+      "correct": 2,
+      "keyRule": "↑ Pérdidas insensibles de agua en prematuro: Fototerapia, calor radiante y baja humedad ambiental",
+      "justification": "La piel fina y poco queratinizada del prematuro pierde agua fácilmente por evaporación; la fototerapia, las cunas de calor radiante y la baja humedad ambiental incrementan significativamente estas pérdidas insensibles.",
+      "distractors": [
+        "A, B y D reducen las pérdidas insensibles de agua y energía."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P18)",
+      "correctiveAction": "Identificar factores que aumentan las pérdidas insensibles hídricas en el prematuro."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "En el recién nacido prematuro, la coordinación eficaz entre succión, deglución y respiración suele alcanzarse aproximadamente:",
+      "options": [
+        "Entre las 24 y 26 semanas de gestación.",
+        "Entre las 28 y 30 semanas de gestación.",
+        "Entre las 32 y 34 semanas de gestación.",
+        "Después de las 40 semanas de edad corregida."
+      ],
+      "correct": 2,
+      "keyRule": "Coordinación succión–deglución–respiración = 32–34 semanas de gestación",
+      "justification": "Aunque el reflejo de succión aparece antes, la coordinación madura y segura entre succión, deglución y respiración suele alcanzarse entre las 32 y 34 semanas de edad gestacional.",
+      "distractors": [
+        "A y B son etapas de inmadurez neurológica en las que se requiere alimentación por sonda.",
+        "D es demasiado tardía respecto al hito fisiológico normal."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P19)",
+      "correctiveAction": "Memorizar hito madurativo de coordinación succión-deglución-respiración (32–34 sem)."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes cardiopatías se asocia con mayor frecuencia al hijo de madre diabética?:",
+      "options": [
+        "Tetralogía de Fallot.",
+        "Miocardiopatía hipertrófica neonatal.",
+        "Coartación de aorta crítica.",
+        "Atresia tricuspídea."
+      ],
+      "correct": 1,
+      "keyRule": "RNHM cardiopatía característica = Miocardiopatía hipertrófica septal transitoria (por hiperinsulinismo)",
+      "justification": "El hiperinsulinismo fetal en el hijo de madre diabética estimula el depósito de glucógeno y la hipertrofia miocárdica (especialmente del tabique interventricular), dando lugar a la miocardiopatía hipertrófica neonatal.",
+      "distractors": [
+        "A, C y D son cardiopatías estructurales congénitas no específicas del efecto trófico de la insulina."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P20)",
+      "correctiveAction": "Asociar hijo de madre diabética con miocardiopatía hipertrófica neonatal."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto a la termorregulación del recién nacido con CIR, señale la opción correcta:",
+      "options": [
+        "Presentan menor riesgo de hipotermia debido a la redistribución vascular fetal.",
+        "La hipotermia disminuye el consumo de glucosa y oxígeno.",
+        "El adecuado control térmico forma parte del abordaje metabólico integral.",
+        "El tejido adiposo subcutáneo suele estar aumentado."
+      ],
+      "correct": 2,
+      "keyRule": "Termorregulación CIR: Escaso panículo adiposo y grasa parda → alto riesgo de hipotermia, hipoxia e hipoglucemia",
+      "justification": "La estabilidad térmica está estrechamente ligada al control metabólico en el CIR: la hipotermia aumenta el consumo de glucosa y oxígeno agravando la hipoglucemia y la acidosis, por lo que el control térmico forma parte del abordaje metabólico integral.",
+      "distractors": [
+        "A y D son incorrectas porque tienen escaso tejido adiposo y mayor riesgo de hipotermia.",
+        "B es incorrecta porque la hipotermia incrementa drásticamente el consumo de glucosa y O₂."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P21)",
+      "correctiveAction": "Relacionar control térmico con prevención de hipoglucemia e hipoxia en el CIR."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Respecto a la hemorragia intraventricular del prematuro, señale la opción correcta:",
+      "options": [
+        "Se relaciona con la fragilidad vascular cerebral y la inestabilidad hemodinámica.",
+        "Es exclusiva de neonatos con malformaciones congénitas.",
+        "No guarda relación con fluctuaciones de la presión arterial.",
+        "La mínima manipulación no influye en su prevención."
+      ],
+      "correct": 0,
+      "keyRule": "HIV del prematuro: Matriz germinal frágil + fluctuaciones de PA/flujo cerebral → prevención con mínima manipulación y línea media",
+      "justification": "La hemorragia intraventricular (HIV) se debe a la fragilidad de los capilares de la matriz germinal subependimaria y a la inmadurez de la autorregulación del flujo cerebral ante fluctuaciones de la presión arterial e inestabilidad hemodinámica.",
+      "distractors": [
+        "B, C y D son incorrectas porque es típica de prematuros < 32 semanas sin malformaciones, depende directamente de las oscilaciones de PA y se previene con mínima manipulación."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P22)",
+      "correctiveAction": "Repasar fisiopatología y medidas de neuroprotección frente a la HIV."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes medidas forma parte de las estrategias de neuroprotección en el recién nacido con CIR?:",
+      "options": [
+        "Exposición lumínica intensa continua.",
+        "Manipulación frecuente para estimular la actividad neurológica.",
+        "Agrupación de cuidados y reducción de estímulos nocivos.",
+        "Interrupción periódica del sueño profundo."
+      ],
+      "correct": 2,
+      "keyRule": "Neuroprotección: Agrupar cuidados + respetar sueño profundo + reducir ruido y luz",
+      "justification": "La agrupación de cuidados, el respeto a los ciclos de sueño-vigilia y la reducción de estímulos nocivos (ruido y luz) disminuyen el gasto energético y favorecen la organización neurológica del neonato de riesgo.",
+      "distractors": [
+        "A, B y D generan estrés fisiológico, fluctuaciones hemodinámicas y desorganización neurológica."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P23)",
+      "correctiveAction": "Aplicar principios de neuroprotección y agrupación de cuidados."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto a la apnea de la prematuridad, señale la afirmación correcta:",
+      "options": [
+        "Se relaciona con inmadurez del centro respiratorio.",
+        "Es exclusiva de los prematuros extremos menores de 25 semanas.",
+        "Siempre requiere ventilación mecánica invasiva.",
+        "No suele asociarse a bradicardia ni desaturación."
+      ],
+      "correct": 0,
+      "keyRule": "Apnea de la prematuridad = Inmadurez del centro respiratorio (< 34 sem); tratamiento: cafeína + CPAP si precisa",
+      "justification": "La apnea de la prematuridad se debe a la inmadurez del centro respiratorio del tronco encefálico y de los quimiorreceptores, siendo frecuente en prematuros < 34 semanas y cursando típicamente con pausas > 20 s (o menores si asocian bradicardia o desaturación).",
+      "distractors": [
+        "B es incorrecta porque aparece hasta las 34 semanas.",
+        "C es incorrecta porque suele responder a estimulación, cafeína y CPAP.",
+        "D es incorrecta porque frecuentemente asocia bradicardia y desaturación."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P24)",
+      "correctiveAction": "Repasar definición, etiología y manejo de la apnea de la prematuridad."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes alteraciones electrolíticas puede aparecer en el recién nacido hijo de madre diabética?:",
+      "options": [
+        "Hipercalcemia secundaria a hiperparatiroidismo neonatal.",
+        "Hipocalcemia relacionada con inmadurez funcional paratiroidea.",
+        "Hiperpotasemia fisiológica persistente.",
+        "Hipernatremia como complicación más frecuente."
+      ],
+      "correct": 1,
+      "keyRule": "RNHM alteraciones metabólicas: Hipoglucemia + Hipocalcemia (inmadurez paratiroidea transitoria) + Hipomagnesemia",
+      "justification": "El recién nacido hijo de madre diabética presenta con frecuencia hipocalcemia precoz secundaria a un hipoparatiroidismo neonatal transitorio (inmadurez funcional paratiroidea y menor aporte de calcio tras el parto).",
+      "distractors": [
+        "A, C y D citan alteraciones opuestas o no características del hijo de madre diabética."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P25)",
+      "correctiveAction": "Recordar hipocalcemia e hipomagnesemia como alteraciones asociadas al RNHM."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes hallazgos constituye un signo de alarma en la hiperbilirrubinemia neonatal?:",
+      "options": [
+        "Bilirrubina conjugada > 20 % de la bilirrubina total.",
+        "Resolución completa antes de los 10 días.",
+        "Ictericia fisiológica a partir del tercer día.",
+        "Ictericia leve aislada en extremidades."
+      ],
+      "correct": 0,
+      "keyRule": "Alarma ictericia neonatal: Inicio < 24 h, ascenso > 5 mg/dL/día o Bilirrubina conjugada (directa) > 20 % BT (> 1–2 mg/dL)",
+      "justification": "Una bilirrubina conjugada (directa) superior al 20 % de la bilirrubina total indica colestasis y es siempre un signo de alarma de ictericia patológica que exige estudio urgente.",
+      "distractors": [
+        "B y C corresponden al curso normal de una ictericia fisiológica.",
+        "D es incoherente con la progresión cefalocaudal de Kramer."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P26)",
+      "correctiveAction": "Repasar criterios analíticos y clínicos de ictericia patológica."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto a la interpretación de la gasometría neonatal, señale la opción correcta:",
+      "options": [
+        "Un pH bajo con aumento de pCO₂ orienta a acidosis respiratoria.",
+        "La gasometría no aporta información sobre el equilibrio ácido-base.",
+        "La hipoxemia siempre se acompaña de alcalosis metabólica.",
+        "La acidosis metabólica se caracteriza exclusivamente por aumento de bicarbonato."
+      ],
+      "correct": 0,
+      "keyRule": "Gasometría: pH < 7,35 + ↑ PaCO₂ (> 45 mmHg) = Acidosis respiratoria",
+      "justification": "Un pH disminuido (< 7,35) acompañado de elevación de la pCO₂ (> 45 mmHg) indica retención de CO₂ por hipoventilación alveolar, orientando a acidosis respiratoria.",
+      "distractors": [
+        "B es incorrecta porque ese es precisamente su objetivo.",
+        "C es incorrecta porque la hipoxemia sostenida suele generar acidosis láctica (metabólica).",
+        "D es incorrecta porque la acidosis metabólica cursa con descenso de bicarbonato (< 20–22 mEq/L)."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P27)",
+      "correctiveAction": "Consolidar interpretación básica de gasometría neonatal (pH 7,35–7,45; PaCO₂ 35–45 mmHg)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de los siguientes parámetros constituye un indicador indirecto de perfusión renal en el recién nacido con CIR?:",
+      "options": [
+        "Saturación venosa central.",
+        "Diuresis.",
+        "Frecuencia respiratoria.",
+        "Perímetro cefálico."
+      ],
+      "correct": 1,
+      "keyRule": "Indicador clínico indirecto de perfusión renal y gasto cardíaco en neonato = Diuresis (normal ≥ 1 ml/kg/h)",
+      "justification": "La monitorización estricta de la diuresis y el balance hídrico es el indicador clínico indirecto fundamental de la perfusión renal en el neonato con CIR (oliguria < 1 ml/kg/h alerta de hipoperfusión o fallo renal).",
+      "distractors": [
+        "A evalúa extracción global de oxígeno; C y D no miden perfusión renal."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P28)",
+      "correctiveAction": "Recordar valores normales de diuresis neonatal y su vigilancia en el CIR."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Respecto a la \"hora de oro\" del prematuro, señale la afirmación correcta:",
+      "options": [
+        "Comprende las primeras 24 horas de vida extrauterina.",
+        "Su principal objetivo es limitar la manipulación familiar inicial.",
+        "La evidencia científica no ha demostrado impacto sobre la morbimortalidad.",
+        "La aplicación de protocolos específicos reduce complicaciones como hipotermia y hemorragia intraventricular."
+      ],
+      "correct": 3,
+      "keyRule": "Hora de oro = Primeros 60 minutos de vida → protocolos estandarizados ↓ hipotermia, HIV y morbimortalidad",
+      "justification": "La «hora de oro» comprende los primeros 60 minutos tras el nacimiento; la aplicación coordinada de protocolos específicos (termorregulación, soporte respiratorio, glucemia, accesos y prevención de infecciones) reduce la hipotermia, la HIV y la morbimortalidad.",
+      "distractors": [
+        "A es incorrecta porque comprende los primeros 60 minutos, no 24 horas.",
+        "B y C contradicen los objetivos e impacto demostrado de la hora de oro."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P29)",
+      "correctiveAction": "Repasar definición y objetivos prioritarios de la hora de oro neonatal."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes complicaciones puede asociarse a hiperglucemia mantenida en el prematuro?:",
+      "options": [
+        "Disminución del riesgo infeccioso.",
+        "Hiperviscosidad por policitemia secundaria.",
+        "Disminución de pérdidas urinarias de agua.",
+        "Deshidratación osmótica y aumento de morbimortalidad."
+      ],
+      "correct": 3,
+      "keyRule": "Hiperglucemia en prematuro → Glucosuria → Diuresis osmótica, deshidratación, riesgo HIV/infección y ↑ morbimortalidad",
+      "justification": "La hiperglucemia mantenida en el prematuro supera el umbral renal de reabsorción de glucosa, provocando glucosuria, diuresis osmótica, deshidratación hiperosmolar, mayor riesgo infeccioso y aumento de la morbimortalidad.",
+      "distractors": [
+        "A y C son incorrectas porque aumentan tanto el riesgo infeccioso como las pérdidas urinarias de agua.",
+        "B es propia de la hipoxia crónica/CIR, no de la hiperglucemia."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P30)",
+      "correctiveAction": "Comprender las consecuencias de la hiperglucemia en el prematuro."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes características fisiopatológicas es típica del CIR?:",
+      "options": [
+        "Redistribución del flujo sanguíneo hacia órganos no vitales.",
+        "Aumento de perfusión esplácnica y renal.",
+        "Centralización fetal con priorización de órganos vitales.",
+        "Incremento uniforme del crecimiento fetal."
+      ],
+      "correct": 2,
+      "keyRule": "Fisiopatología CIR: Centralización del flujo fetal (prioriza cerebro, corazón y suprarrenales; sacrifica intestino/riñón)",
+      "justification": "Ante la insuficiencia placentaria e hipoxia crónica, el feto con CIR desarrolla un fenómeno de centralización hemodinámica que prioriza el flujo sanguíneo hacia cerebro, corazón y glándulas suprarrenales en detrimento del territorio esplácnico y renal.",
+      "distractors": [
+        "A, B y D describen el comportamiento contrario al mecanismo adaptativo fetal en el CIR."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P31)",
+      "correctiveAction": "Diferenciar CIR simétrico vs. asimétrico y efecto de la centralización fetal."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "En relación con el control lumínico dentro de la UCIN, señale la afirmación correcta:",
+      "options": [
+        "Los cobertores de incubadora están contraindicados en prematuros extremos.",
+        "La exposición continua a luz intensa favorece la maduración neurológica.",
+        "Las transiciones progresivas entre luz y oscuridad favorecen el ritmo circadiano del neonato.",
+        "La SEN recomienda mantener una intensidad lumínica constante superior a 1.000 lux."
+      ],
+      "correct": 2,
+      "keyRule": "Control lumínico UCIN: Luz tenue (10–600 lux; < 25–30 lux en descanso) + transiciones progresivas luz/oscuridad",
+      "justification": "En la UCIN debe evitarse la luz intensa directa utilizando cobertores y una iluminación regulada (10–600 lux, < 25–30 lux en descanso) con transiciones progresivas entre luz y oscuridad para respetar los ciclos sueño-vigilia y favorecer el ritmo circadiano.",
+      "distractors": [
+        "A, B y D contradicen las recomendaciones ambientales de la SENeo y NIDCAP."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P32)",
+      "correctiveAction": "Recordar pautas de control lumínico y protección ocular en la UCIN."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de las siguientes complicaciones oftalmológicas se asocia especialmente a prematuros de muy bajo peso y menor edad gestacional?:",
+      "options": [
+        "Catarata congénita.",
+        "Glaucoma neonatal.",
+        "Desprendimiento congénito de retina.",
+        "Retinopatía del prematuro."
+      ],
+      "correct": 3,
+      "keyRule": "Complicación oftalmológica típica del prematuro MBPN (< 1.500 g / < 32 sem) = Retinopatía del prematuro (ROP)",
+      "justification": "La retinopatía del prematuro (ROP) es una alteración vasoproliferativa de la retina inmadura asociada a menor edad gestacional, muy bajo peso al nacer y fluctuaciones/exceso de oxigenoterapia.",
+      "distractors": [
+        "A, B y C no son la complicación vascular retiniana característica ligada a la prematuridad extrema y al oxígeno."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P33)",
+      "correctiveAction": "Repasar cribado oftalmológico y prevención de ROP (SpO₂ objetivo 90–94 %)."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "Respecto a la anemia del prematuro, señale la afirmación correcta:",
+      "options": [
+        "Se relaciona con menor producción de eritropoyetina y frecuentes extracciones sanguíneas.",
+        "Se debe principalmente a hemorragias obstétricas masivas.",
+        "Habitualmente cursa con policitemia sintomática.",
+        "La monitorización de hemoglobina carece de utilidad clínica."
+      ],
+      "correct": 0,
+      "keyRule": "Anemia del prematuro: ↓ Eritropoyetina + ↓ vida media hematíes + extracciones sanguíneas repetidas",
+      "justification": "La anemia del prematuro es multifactorial, destacando la baja respuesta de eritropoyetina ante la hipoxia, la menor vida media de los eritrocitos fetales, el rápido crecimiento y las pérdidas iatrogénicas por extracciones analíticas frecuentes.",
+      "distractors": [
+        "B, C y D son incorrectas porque no se debe a hemorragia obstétrica aguda, cursa con descenso de hemoglobina/hematocrito y requiere monitorización."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P34)",
+      "correctiveAction": "Identificar causas y medidas preventivas (micrométodos) frente a la anemia del prematuro."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de los siguientes signos puede sugerir síndrome de hiperviscosidad en un recién nacido con CIR?:",
+      "options": [
+        "Pletoría cutánea y dificultad para la alimentación.",
+        "Hipotonia aislada sin alteraciones circulatorias.",
+        "Disminución del hematocrito venoso.",
+        "Bradicardia fisiológica durante el sueño."
+      ],
+      "correct": 0,
+      "keyRule": "Policitemia / Hiperviscosidad (Hto > 65 %): Plétora rubicunda, dificultad alimentaria, letargia, temblores e hipoglucemia",
+      "justification": "El síndrome de hiperviscosidad secundario a policitemia (hematocrito venoso > 65 %) se manifiesta clínicamente con plétora cutánea (aspecto rubicundo), dificultad para la alimentación, letargia, irritabilidad, hipoglucemia y compromiso de la perfusión periférica.",
+      "distractors": [
+        "B, C y D son incorrectas porque cursa con aumento del hematocrito venoso y alteración circulatoria/metabólica."
+      ],
+      "source": "Test recién nacido bajo peso.pdf (P35)",
+      "correctiveAction": "Recordar umbral de policitemia (Hto venoso > 65 %) y su clínica característica."
+    }
+  ]
+}

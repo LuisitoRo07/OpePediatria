@@ -1,0 +1,1201 @@
+{
+  "metadata": {
+    "source": "Test valoración del estado nutricional.pdf (Parte 2: Preguntas 51 a 100)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 50
+  },
+  "questions": [
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "El factor intrínseco producido en las células parietales del estómago es necesario para la absorción de:",
+      "options": [
+        "Hierro.",
+        "Tiamina.",
+        "Cobalamina.",
+        "Fósforo."
+      ],
+      "correct": 2,
+      "keyRule": "Factor intrínseco (células parietales gástricas) → imprescindible para absorber vitamina B12 (cobalamina) en íleon terminal.",
+      "justification": "La vitamina B12 o cobalamina necesita unirse al factor intrínseco secretado por las células parietales del estómago para poder absorberse en el íleon terminal.",
+      "distractors": [
+        "A, B y D son incorrectas porque ni el hierro, ni la tiamina (B1), ni el fósforo dependen del factor intrínseco gástrico para su absorción."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P51)",
+      "correctiveAction": "Repasar la absorción de la vitamina B12 y el papel del factor intrínseco."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "Con qué nombre se conoce a la vitamina B9:",
+      "options": [
+        "Niacina.",
+        "Biotina.",
+        "Ácido fólico.",
+        "Riboflavina."
+      ],
+      "correct": 2,
+      "keyRule": "Vitamina B9 = Ácido fólico (B3 = Niacina; B2 = Riboflavina; B7/B8 = Biotina).",
+      "justification": "La vitamina B9 recibe el nombre de ácido fólico o folato, esencial en la síntesis de ácidos nucleicos y la eritropoyesis.",
+      "distractors": [
+        "A es incorrecta porque la niacina corresponde a la vitamina B3.",
+        "B y D son incorrectas porque la biotina es la B7/B8 y la riboflavina es la vitamina B2."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P52)",
+      "correctiveAction": "Repasar las equivalencias entre nomenclatura numérica y química de las vitaminas del grupo B."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "En qué paciente se debe optar por una sonda nasoyeyunal:",
+      "options": [
+        "Paciente despierto y alerta con reflujo gastroesofágico ausente.",
+        "Paciente despierto y alerta con gastroparesia y varios episodios previos de broncoaspiración.",
+        "Paciente despierto y alerta con previsión de un tratamiento de soporte nutricional prolongado.",
+        "Todos son criterios para la sonda nasoyeyunal como primera elección."
+      ],
+      "correct": 1,
+      "keyRule": "Sonda nasoyeyunal (postpilórica) → indicada en gastroparesia, reflujo grave o alto riesgo de broncoaspiración.",
+      "justification": "La alimentación postpilórica mediante sonda nasoyeyunal está indicada cuando existe gastroparesia, retención gástrica o episodios previos de broncoaspiración para reducir el riesgo de aspiración pulmonar.",
+      "distractors": [
+        "A y D son incorrectas porque sin reflujo ni gastroparesia la primera elección es la sonda nasogástrica.",
+        "C es incorrecta porque para soporte nutricional prolongado (> 4-6 semanas) se indica gastrostomía (PEG) o yeyunostomía."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P53)",
+      "correctiveAction": "Repasar las indicaciones de las vías de acceso en nutrición enteral (SNG, SNY, PEG)."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué hormona disminuye durante la inanición?:",
+      "options": [
+        "Insulina.",
+        "Glucagón.",
+        "Cortisol.",
+        "Hormona del crecimiento."
+      ],
+      "correct": 0,
+      "keyRule": "Inanición/ayuno → ↓ Insulina y ↑ hormonas contrarreguladoras (glucagón, cortisol, GH).",
+      "justification": "Durante la inanición o el ayuno prolongado disminuye la secreción de insulina (hormona anabólica) para favorecer la lipólisis y la cetogénesis, mientras aumentan las hormonas contrarreguladoras.",
+      "distractors": [
+        "B, C y D son incorrectas porque glucagón, cortisol y hormona del crecimiento son hormonas contrarreguladoras que aumentan durante el ayuno."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P54)",
+      "correctiveAction": "Repasar la respuesta hormonal adaptativa al ayuno y la inanición."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Según la guía NICE, ¿cuál es la categoría de riesgo de padecer síndrome de realimentación para un paciente con IMC menor de 16 kg/m²?:",
+      "options": [
+        "Bajo riesgo.",
+        "Riesgo moderado.",
+        "Alto riesgo.",
+        "Riesgo extremo."
+      ],
+      "correct": 2,
+      "keyRule": "Guía NICE (síndrome de realimentación): IMC < 16 kg/m² (criterio mayor único) = Alto riesgo.",
+      "justification": "Según los criterios de la guía NICE, un único criterio mayor —como un IMC < 16 kg/m², pérdida de peso involuntaria > 15 % en 3-6 meses o ayuno > 10 días— clasifica al paciente en alto riesgo de síndrome de realimentación.",
+      "distractors": [
+        "A y B son incorrectas porque el riesgo moderado o bajo corresponde a criterios menores (p. ej., IMC < 18,5 kg/m² si se cumplen dos criterios).",
+        "D es incorrecta porque la guía NICE no utiliza la categoría de riesgo extremo en este umbral."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P55)",
+      "correctiveAction": "Repasar los criterios mayores y menores de riesgo de síndrome de realimentación según NICE."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Difícil",
+      "question": "Señale cuál de las siguientes afirmaciones acerca del correcto mantenimiento de la sonda PEG es incorrecta:",
+      "options": [
+        "La piel de alrededor del estoma debe mantenerse limpia y seca, cubierta con apósito estéril.",
+        "En caso de enrojecimiento o secreción purulenta en el sitio de inserción se aplicará siempre antibiótico tópico.",
+        "La medicación se debe triturar directamente en la fórmula enteral para evitar obstrucciones de la sonda.",
+        "La sonda PEG se debe rotar para evitar adherencias una vez al día 180-360 grados."
+      ],
+      "correct": 3,
+      "keyRule": "Plantilla oficial: marca la opción 4 (rotación diaria 180-360°), aunque en práctica clínica tampoco debe aplicarse antibiótico tópico de rutina ni mezclar fármacos en la fórmula.",
+      "justification": "La plantilla oficial de respuestas del test señala la opción 4 como respuesta correcta. (Nota de estudio: en los cuidados de la PEG la rotación diaria 180-360° se realiza tras la cicatrización del trayecto, mientras que en el estoma reciente o en sondas yeyunales no se rota; asimismo, nunca se debe mezclar medicación triturada directamente con la fórmula enteral ni aplicar antibiótico tópico sistemáticamente sin valoración).",
+      "distractors": [
+        "A, B y C no figuran como la opción marcada en la plantilla oficial de este test (que asigna la 4)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P56)",
+      "correctiveAction": "Revisar los cuidados de mantenimiento de la sonda PEG y recordar la clave de la plantilla oficial."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué porcentaje del plato saludable de Harvard deben ocupar las frutas y verduras?:",
+      "options": [
+        "25 %.",
+        "50 %.",
+        "75 %.",
+        "30-35 %."
+      ],
+      "correct": 1,
+      "keyRule": "Plato saludable de Harvard: 50 % frutas y verduras + 25 % cereales integrales + 25 % proteínas saludables.",
+      "justification": "En el Plato para Comer Saludable de Harvard, la mitad del plato (50 %) debe estar ocupada por vegetales y frutas de distintos colores.",
+      "distractors": [
+        "A es incorrecta porque el 25 % corresponde a los cereales integrales o a las proteínas saludables.",
+        "C y D son incorrectas por no ajustarse a la distribución oficial del plato de Harvard."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P57)",
+      "correctiveAction": "Repasar las proporciones del Plato Saludable de Harvard."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué cantidad de carne se recomienda consumir por semana según la guía de recomendaciones dietéticas saludables y sostenibles de la AESAN?:",
+      "options": [
+        "1-3 raciones.",
+        "1-2 raciones.",
+        "0-3 raciones.",
+        "0-4 raciones."
+      ],
+      "correct": 2,
+      "keyRule": "Guía AESAN sostenible: carne = 0-3 raciones/semana (priorizando carne blanca y limitando la roja/procesada).",
+      "justification": "La guía de recomendaciones dietéticas saludables y sostenibles de la AESAN establece un consumo de 0 a 3 raciones de carne a la semana.",
+      "distractors": [
+        "A, B y D son incorrectas porque no reflejan el rango exacto (0-3 raciones semanales) fijado por la AESAN."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P58)",
+      "correctiveAction": "Memorizar las raciones semanales de la guía saludable y sostenible de la AESAN."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál es la cantidad máxima recomendada de huevos a la semana según la guía de recomendaciones dietéticas saludables y sostenibles de la AESAN?:",
+      "options": [
+        "2 huevos.",
+        "3 huevos.",
+        "4 huevos.",
+        "5 huevos."
+      ],
+      "correct": 2,
+      "keyRule": "Guía AESAN sostenible: máximo 4 huevos a la semana.",
+      "justification": "Según las recomendaciones dietéticas saludables y sostenibles de la AESAN, se recomienda consumir hasta un máximo de 4 huevos por semana.",
+      "distractors": [
+        "A, B y D son incorrectas porque no coinciden con el tope de 4 huevos semanales recogido en la guía de la AESAN."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P59)",
+      "correctiveAction": "Repasar la frecuencia recomendada de huevos, pescado y legumbres según la AESAN."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿A qué grupo de alimentos pertenecen las frutas en la rueda EDALNU?:",
+      "options": [
+        "Grupo 2.",
+        "Grupo 3.",
+        "Grupo 6.",
+        "Grupo 5."
+      ],
+      "correct": 2,
+      "keyRule": "Rueda EDALNU (7 grupos antiguos): Grupo 6 = Frutas (Grupo 5 = Verduras y hortalizas).",
+      "justification": "En la rueda de los alimentos del programa EDALNU (7 grupos), el grupo 6 corresponde a las frutas (alimentos reguladores).",
+      "distractors": [
+        "A es incorrecta porque el grupo 2 son carnes, pescados y huevos.",
+        "B es incorrecta porque el grupo 3 son patatas, legumbres y frutos secos.",
+        "D es incorrecta porque el grupo 5 son verduras y hortalizas."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P60)",
+      "correctiveAction": "Repasar los grupos de la rueda EDALNU."
+    },
+    {
+      "id": 61,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué parámetro de los siguientes se encuentra alterado en el síndrome de realimentación?:",
+      "options": [
+        "Hipernatremia.",
+        "Hipervitaminosis.",
+        "Hipofosfatemia.",
+        "Acidosis metabólica."
+      ],
+      "correct": 2,
+      "keyRule": "Síndrome de realimentación: tríada hidroelectrolítica clásica = Hipofosfatemia + Hipopotasemia + Hipomagnesemia (+ déficit de tiamina).",
+      "justification": "La hipofosfatemia severa es el hallazgo bioquímico más característico del síndrome de realimentación, junto con hipopotasemia e hipomagnesemia por paso intracelular de electrolitos mediado por insulina.",
+      "distractors": [
+        "A, B y D son incorrectas porque no caracterizan el patrón metabólico típico del síndrome de realimentación."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P61)",
+      "correctiveAction": "Repasar la fisiopatología y alteraciones analíticas del síndrome de realimentación."
+    },
+    {
+      "id": 62,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la principal causa de salmonelosis?:",
+      "options": [
+        "Pescado no eviscerado.",
+        "Agua contaminada.",
+        "Purés de verdura dejados a temperatura ambiente.",
+        "Carne de ave y huevos contaminados."
+      ],
+      "correct": 3,
+      "keyRule": "Salmonelosis → carne de ave y huevos crudos o poco cocinados contaminados.",
+      "justification": "La salmonelosis es una toxiinfección alimentaria causada por Salmonella spp., asociada principalmente al consumo de huevos crudos o poco cocinados (mayonesas) y carne de ave contaminada.",
+      "distractors": [
+        "A es incorrecta porque el pescado no eviscerado se asocia al anisakis.",
+        "B y C son incorrectas porque no constituyen el reservorio alimentario principal de Salmonella."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P62)",
+      "correctiveAction": "Repasar los principales agentes de toxiinfecciones alimentarias y sus vehículos."
+    },
+    {
+      "id": 63,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de alimentos se deben evitar en galactosemia?:",
+      "options": [
+        "Proteínas animales.",
+        "Alimentos ricos en fenilalanina.",
+        "Lácteos y derivados.",
+        "Alimentos ricos en gluten."
+      ],
+      "correct": 2,
+      "keyRule": "Galactosemia → evitar lactosa/galactosa (lácteos y derivados); usar fórmulas de soja.",
+      "justification": "La galactosemia es un error innato del metabolismo que impide metabolizar la galactosa, por lo que deben excluirse estrictamente la leche y todos los productos lácteos y derivados que contienen lactosa/galactosa.",
+      "distractors": [
+        "A es incorrecta porque no es un trastorno general de las proteínas animales.",
+        "B es incorrecta porque la restricción de fenilalanina corresponde a la fenilcetonuria.",
+        "D es incorrecta porque la exclusión de gluten corresponde a la enfermedad celíaca."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P63)",
+      "correctiveAction": "Diferenciar las restricciones dietéticas en galactosemia, fenilcetonuria y celiaquía."
+    },
+    {
+      "id": 64,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué es el MUST?:",
+      "options": [
+        "Método de cribado para desnutrición en ancianos.",
+        "Herramienta de valoración de desnutrición comunitaria.",
+        "Programa de soporte nutricional hospitalario.",
+        "Técnica de medición de bioimpedancia."
+      ],
+      "correct": 1,
+      "keyRule": "MUST (Malnutrition Universal Screening Tool) → herramienta universal de cribado de desnutrición en adultos a nivel comunitario/asistencial.",
+      "justification": "El MUST (Malnutrition Universal Screening Tool) es una herramienta de cribado diseñada inicialmente para detectar desnutrición en la comunidad (y aplicable en distintos ámbitos asistenciales en adultos).",
+      "distractors": [
+        "A es incorrecta porque el cribado específico de ancianos es el MNA.",
+        "C y D son incorrectas porque no es un programa hospitalario ni una técnica de bioimpedancia."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P64)",
+      "correctiveAction": "Diferenciar herramientas de cribado nutricional: MUST, MNA, NRS-2002, STRONGkids, STAMP y SCAN."
+    },
+    {
+      "id": 65,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué son los prebióticos?:",
+      "options": [
+        "Alimentos que contienen microorganismos vivos.",
+        "Alimentos que promueven el crecimiento de bacterias beneficiosas.",
+        "Alimentos que contienen fibra insoluble.",
+        "Alimentos modificados genéticamente."
+      ],
+      "correct": 1,
+      "keyRule": "Prebióticos = sustratos no digeribles que estimulan el crecimiento de bacterias beneficiosas; Probióticos = microorganismos vivos.",
+      "justification": "Los prebióticos son ingredientes alimentarios no digeribles (como ciertos oligosacáridos/fibra fermentable) que estimulan selectivamente el crecimiento y la actividad de bacterias beneficiosas de la microbiota intestinal.",
+      "distractors": [
+        "A es incorrecta porque la presencia de microorganismos vivos define a los probióticos.",
+        "C y D son incorrectas porque no definen el concepto de prebiótico."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P65)",
+      "correctiveAction": "Diferenciar prebióticos, probióticos y simbióticos."
+    },
+    {
+      "id": 66,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Llega al servicio de urgencias una persona con clínica de parálisis neuromuscular, párpados caídos, vómitos y dolor abdominal. Refiere haber comido hace pocas horas. Sospecharemos de:",
+      "options": [
+        "Listeriosis.",
+        "Brucelosis.",
+        "Botulismo.",
+        "Triquinosis."
+      ],
+      "correct": 2,
+      "keyRule": "Botulismo (Clostridium botulinum) → parálisis flácida descendente (ptosis palpebral, diplopía, disfagia) + clínica digestiva tras conservas.",
+      "justification": "La toxina botulínica bloquea la liberación de acetilcolina en la placa neuromuscular, provocando parálisis flácida simétrica descendente con afectación de pares craneales (ptosis palpebral) acompañada de síntomas digestivos iniciales.",
+      "distractors": [
+        "A, B y D son incorrectas porque listeriosis, brucelosis y triquinosis no producen este cuadro agudo característico de parálisis neuromuscular con ptosis."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P66)",
+      "correctiveAction": "Repasar la clínica característica del botulismo alimentario."
+    },
+    {
+      "id": 67,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes frutas está más frecuentemente implicada en reacciones cruzadas en pacientes con alergia al látex (síndrome látex-fruta)?:",
+      "options": [
+        "Manzana.",
+        "Plátano.",
+        "Uva.",
+        "Sandía."
+      ],
+      "correct": 1,
+      "keyRule": "Síndrome látex-fruta → plátano, aguacate, kiwi y castaña son los más frecuentemente implicados.",
+      "justification": "El plátano (junto con aguacate, kiwi y castaña) es una de las frutas más frecuentemente implicadas en la reactividad cruzada del síndrome látex-fruta por homología de proteínas (quitinasas).",
+      "distractors": [
+        "A, C y D son incorrectas porque su asociación con el síndrome látex-fruta es mucho menor o no característica frente al plátano."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P67)",
+      "correctiveAction": "Memorizar los alimentos asociados al síndrome látex-fruta."
+    },
+    {
+      "id": 68,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes mecanismos fisiopatológicos explica la mayoría de las reacciones alérgicas al huevo en la infancia?:",
+      "options": [
+        "Hipersensibilidad mediada por IgE frente a proteínas del huevo, principalmente ovomucoide y ovoalbúmina.",
+        "Reacción tóxica a contaminantes bacterianos presentes en el huevo.",
+        "Respuesta inmunitaria mediada por linfocitos T frente a lípidos del huevo.",
+        "Deficiencia enzimática para la digestión de proteínas del huevo."
+      ],
+      "correct": 0,
+      "keyRule": "Alergia al huevo en la infancia → hipersensibilidad IgE-mediada frente a proteínas de la clara (ovomucoide y ovoalbúmina).",
+      "justification": "La alergia al huevo en la infancia se produce mayoritariamente por una reacción de hipersensibilidad inmediata mediada por IgE frente a las proteínas de la clara, principalmente ovomucoide (termoestable) y ovoalbúmina.",
+      "distractors": [
+        "B y D son incorrectas porque una reacción tóxica o una deficiencia enzimática no constituyen alergia.",
+        "C es incorrecta porque los alérgenos son proteínas, no lípidos, y la mayoría de los cuadros son IgE-mediados."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P68)",
+      "correctiveAction": "Repasar los alérgenos principales del huevo (ovomucoide, ovoalbúmina) y su mecanismo inmunológico."
+    },
+    {
+      "id": 69,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la opción falsa acerca de las recomendaciones a una mujer en la etapa de la menopausia:",
+      "options": [
+        "Consumir alimentos ricos en estrógenos como la soja y derivados.",
+        "Asegurar una buena ingesta de calcio entre 500-800 gramos/día.",
+        "Implementar el consumo de grasas omega 3.",
+        "Realizar actividades de fortalecimiento muscular."
+      ],
+      "correct": 1,
+      "keyRule": "Menopausia → ingesta de calcio de ~1.000-1.200 mg/día (¡nunca 500-800 gramos/día!).",
+      "justification": "La opción B es falsa tanto por la cifra como por la unidad: en la menopausia se recomienda asegurar unos 1.000-1.200 mg/día de calcio (no 500-800 gramos/día).",
+      "distractors": [
+        "A, C y D son incorrectas como opción falsa porque los fitoestrógenos, los ácidos grasos omega 3 y el ejercicio de fuerza sí son recomendaciones adecuadas en la menopausia."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P69)",
+      "correctiveAction": "Vigilar siempre las unidades (mg vs g) y las cifras de requerimientos de calcio en las distintas etapas de la vida."
+    },
+    {
+      "id": 70,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué vitamina tiene una absorción disminuida si se consumen huevos crudos habitualmente?:",
+      "options": [
+        "Retinol.",
+        "Biotina.",
+        "Piridoxina.",
+        "Cobalamina."
+      ],
+      "correct": 1,
+      "keyRule": "Clara de huevo cruda (avidina) → bloquea la absorción intestinal de biotina (vitamina B7/B8).",
+      "justification": "La clara de huevo cruda contiene avidina, una glucoproteína que se une irreversiblemente a la biotina impidiendo su absorción intestinal; el cocinado desnaturaliza la avidina.",
+      "distractors": [
+        "A, C y D son incorrectas porque la avidina no bloquea la absorción de retinol (vitamina A), piridoxina (B6) ni cobalamina (B12)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P70)",
+      "correctiveAction": "Recordar la interacción avidina del huevo crudo – biotina."
+    },
+    {
+      "id": 71,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué alimento se puede consumir en enfermedad celiaca?:",
+      "options": [
+        "Centeno.",
+        "Cebada.",
+        "Arroz.",
+        "Trigo."
+      ],
+      "correct": 2,
+      "keyRule": "Celiaquía: cereales prohibidos = TACC (Trigo, Avena*, Cebada, Centeno); permitidos = arroz, maíz, mijo, quinoa.",
+      "justification": "El arroz (al igual que el maíz) no contiene gluten ni prolaminas tóxicas, por lo que es apto en la dieta sin gluten de la enfermedad celíaca.",
+      "distractors": [
+        "A, B y D son incorrectas porque el centeno, la cebada y el trigo contienen gluten y deben excluirse de por vida."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P71)",
+      "correctiveAction": "Repasar los cereales con y sin gluten en enfermedad celíaca."
+    },
+    {
+      "id": 72,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes condiciones supone una contraindicación absoluta para optar a la modalidad de nutrición enteral:",
+      "options": [
+        "Fístula intestinal.",
+        "Enteritis por radiación.",
+        "Obstrucción intestinal del aparato digestivo alto.",
+        "Peritonitis."
+      ],
+      "correct": 3,
+      "keyRule": "Contraindicación absoluta de nutrición enteral en el temario → peritonitis (abdomen agudo / íleo paralítico grave).",
+      "justification": "La peritonitis constituye una contraindicación absoluta para la nutrición enteral por compromiso grave de la viabilidad y motilidad intestinal.",
+      "distractors": [
+        "A y B son incorrectas porque pueden manejarse según localización o con accesos específicos/fórmulas adaptadas.",
+        "C es incorrecta porque la obstrucción alta puede permitir nutrición enteral distal mediante yeyunostomía/sonda postpilórica."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P72)",
+      "correctiveAction": "Diferenciar contraindicaciones absolutas y relativas de la nutrición enteral."
+    },
+    {
+      "id": 73,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "A la hora de iniciar un soporte de nutrición enteral se deben adoptar las siguientes medidas excepto:",
+      "options": [
+        "En administración continua, se debe comprobar el residuo gástrico conectando la sonda a bolsa cada 6-8 horas durante los primeros 2-3 días.",
+        "Se debe elevar el cabecero un mínimo de 30° durante la administración y hasta una hora después de haber finalizado.",
+        "Si se debe administrar medicación, nunca se administrará directamente en la sonda, se usarán preparados aptos para diluir en la formulación de la nutrición.",
+        "Si el preparado de nutrición enteral está abierto, se debe conservar en nevera un máximo de 24 horas."
+      ],
+      "correct": 2,
+      "keyRule": "Medicación por sonda enteral: NUNCA mezclar en la bolsa/formulación de la nutrición; se administra por separado lavando la sonda antes y después.",
+      "justification": "La afirmación C es falsa (la que debemos marcar): nunca se deben mezclar ni diluir fármacos dentro de la formulación o bolsa de nutrición enteral por riesgo de interacciones físico-químicas, obstrucción y alteración de la estabilidad; deben administrarse por la sonda de forma independiente tras lavar con agua.",
+      "distractors": [
+        "A, B y D son incorrectas como excepción porque describen medidas válidas de control de residuo, elevación del cabecero (≥ 30°) y conservación en frío (máximo 24 h)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P73)",
+      "correctiveAction": "Repasar las normas de administración de fármacos por sonda enteral."
+    },
+    {
+      "id": 74,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Con qué finalidad se aplica la fórmula de Holliday-Segar en nutrición parenteral?:",
+      "options": [
+        "El cálculo del gasto energético total en pacientes pediátricos, teniendo en cuenta el factor de agresión y el factor actividad.",
+        "El cálculo de las necesidades hídricas en pacientes pediátricos.",
+        "El cálculo de gasto energético basal en lactantes.",
+        "El cálculo de micro y macronutrientes en niños hospitalizados."
+      ],
+      "correct": 1,
+      "keyRule": "Fórmula de Holliday-Segar → cálculo de necesidades hídricas de mantenimiento en pediatría (100 / 50 / 20 ml/kg).",
+      "justification": "La fórmula de Holliday-Segar se emplea para estimar los requerimientos hídricos diarios de mantenimiento en pacientes pediátricos según su peso.",
+      "distractors": [
+        "A, C y D son incorrectas porque no calcula el gasto energético total ni basal ni el reparto de macro/micronutrientes."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P74)",
+      "correctiveAction": "Repasar la fórmula de Holliday-Segar y sus tramos de peso."
+    },
+    {
+      "id": 75,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de las siguientes sondas se ajusta a la descripción: \"sonda nasogástrica de una sola luz\":",
+      "options": [
+        "Miller-Abbott.",
+        "Salem.",
+        "Levin.",
+        "Andersen."
+      ],
+      "correct": 2,
+      "keyRule": "Sonda Levin = SNG de 1 sola luz; Sonda Salem = SNG de 2 luces (aspiración + toma de aire).",
+      "justification": "La sonda de Levin es una sonda nasogástrica clásica de una sola luz utilizada tanto para descompresión como para alimentación o lavado gástrico.",
+      "distractors": [
+        "A es incorrecta porque la sonda Miller-Abbott es una sonda intestinal larga de doble luz con balón.",
+        "B es incorrecta porque la sonda de Salem es nasogástrica pero de doble luz.",
+        "D es incorrecta porque no corresponde a la SNG estándar de una sola luz."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P75)",
+      "correctiveAction": "Diferenciar los tipos de sondas digestivas (Levin, Salem, Miller-Abbott, Sengstaken-Blakemore)."
+    },
+    {
+      "id": 76,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué nivel de actividad física moderada se establece como recomendación mínima diaria en población adulta (18 años-65 años)?:",
+      "options": [
+        "60 minutos al día de actividad preferentemente aeróbica moderada y vigorosa.",
+        "150 minutos de actividad física moderada o 75 minutos de actividad física intensa a la semana, o bien, una combinación equivalente.",
+        "150 minutos de actividad física moderada o 75 minutos de actividad física intensa al día, o bien, una combinación equivalente.",
+        "120 minutos de actividad física moderada o 60 minutos de actividad física intensa a la semana, preferentemente aeróbica."
+      ],
+      "correct": 1,
+      "keyRule": "OMS adultos (18-65 años): mínimo 150 min/semana moderada o 75 min/semana intensa (en niños/adolescentes 5-17 años: 60 min/día).",
+      "justification": "Las recomendaciones de la OMS y el Ministerio de Sanidad para adultos (18-64/65 años) establecen un mínimo semanal de 150 minutos de actividad aeróbica moderada o 75 minutos de actividad intensa (o combinación equivalente).",
+      "distractors": [
+        "A es incorrecta porque 60 minutos al día corresponde a niños y adolescentes (5-17 años).",
+        "C es incorrecta porque indica 'al día' en lugar de 'a la semana'.",
+        "D es incorrecta porque los tiempos mínimos son 150 y 75 minutos, no 120 y 60."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P76)",
+      "correctiveAction": "Repasar las recomendaciones de actividad física por grupos de edad."
+    },
+    {
+      "id": 77,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Bajo el lema Come Sano, Muévete y Cuida tu Planeta, se elaboró la guía de recomendaciones dietéticas y sostenibles de la AESAN. ¿Qué afirmación de las siguientes NO corresponde a una de las recomendaciones de dicha guía?:",
+      "options": [
+        "A la semana toma al menos 4 raciones de legumbres.",
+        "Usa aceite de oliva en todas las comidas.",
+        "Camina al menos entre 7.000 y 8.000 pasos al día.",
+        "A la semana consume hasta 3 huevos como máximo."
+      ],
+      "correct": 3,
+      "keyRule": "Guía AESAN 'Come Sano, Muévete y Cuida tu Planeta': hasta 4 huevos/semana (no 3), ≥ 4 legumbres/semana, aceite de oliva y 7.000-8.000 pasos/día.",
+      "justification": "La afirmación D no corresponde a la guía de la AESAN porque la recomendación oficial establece hasta 4 huevos a la semana como máximo, no 3.",
+      "distractors": [
+        "A, B y C son incorrectas como respuesta falsa porque sí forman parte literal de las recomendaciones de la guía AESAN."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P77)",
+      "correctiveAction": "Repasar todos los puntos clave de la guía 'Come Sano, Muévete y Cuida tu Planeta' de la AESAN."
+    },
+    {
+      "id": 78,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "La administración enteral en bolus está indicada cuando:",
+      "options": [
+        "El paciente tiene una tolerancia deteriorada a la nutrición continua.",
+        "La fórmula es hiperosmolar.",
+        "La administración es yeyunal.",
+        "El soporte domiciliario cuando la persona presenta un vaciado gástrico normal."
+      ],
+      "correct": 3,
+      "keyRule": "Administración enteral en bolus → requiere acceso gástrico + vaciado gástrico normal (ideal en soporte domiciliario).",
+      "justification": "La administración intermitente en bolus imita la ingesta fisiológica y está indicada especialmente en pacientes estables con soporte domiciliario que conservan un vaciado gástrico normal.",
+      "distractors": [
+        "A y B son incorrectas porque la intolerancia o las fórmulas hiperosmolares empeoran con bolus y requieren infusión continua.",
+        "C es incorrecta porque la vía yeyunal exige siempre administración continua (el yeyuno no tolera bolos)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P78)",
+      "correctiveAction": "Repasar las modalidades de infusión en nutrición enteral (continua, intermitente, bolus)."
+    },
+    {
+      "id": 79,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué recomendaría a un paciente que padece una patología que cursa con inflamación intestinal?:",
+      "options": [
+        "Tomar alimentos con fibra insoluble.",
+        "Tomar los líquidos fríos.",
+        "Implementar los alimentos astringentes.",
+        "Tomar alimentos pobres en grasa."
+      ],
+      "correct": 3,
+      "keyRule": "Patología con inflamación intestinal → dieta pobre en grasas (y evitar fibra insoluble y líquidos muy fríos).",
+      "justification": "En patologías con inflamación intestinal se recomienda una dieta pobre en grasas para facilitar la digestión, evitar la esteatorrea y disminuir el estímulo peristáltico.",
+      "distractors": [
+        "A y B son incorrectas porque la fibra insoluble y los líquidos fríos aumentan el peristaltismo y la irritación intestinal.",
+        "C es incorrecta porque el enfoque general en inflamación intestinal prioriza reducir grasas y residuos irritantes."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P79)",
+      "correctiveAction": "Repasar las pautas dietoterápicas en enfermedad inflamatoria intestinal."
+    },
+    {
+      "id": 80,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "El conjunto de procesos que incluye la ingesta, absorción y transformación de los alimentos, se denomina:",
+      "options": [
+        "Alimentación.",
+        "Nutrición.",
+        "Dietética.",
+        "Bromatología."
+      ],
+      "correct": 1,
+      "keyRule": "Alimentación = acto consciente/voluntario; Nutrición = conjunto de procesos fisiológicos involuntarios (digestión, absorción, metabolismo).",
+      "justification": "La nutrición es el conjunto de procesos fisiológicos involuntarios e inconscientes mediante los cuales el organismo digiere, absorbe, transforma y utiliza los nutrientes de los alimentos.",
+      "distractors": [
+        "A es incorrecta porque la alimentación es el acto consciente, voluntario y educable de proporcionar alimentos al cuerpo.",
+        "C y D son incorrectas porque la dietética estudia los regímenes terapéuticos y la bromatología la composición y propiedades de los alimentos."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P80)",
+      "correctiveAction": "Distinguir con precisión alimentación, nutrición, dietética y bromatología."
+    },
+    {
+      "id": 81,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "La calidad proteica de los cereales está limitada por el déficit de:",
+      "options": [
+        "Alanina.",
+        "Metionina.",
+        "Lisina.",
+        "Colágeno."
+      ],
+      "correct": 2,
+      "keyRule": "Aminoácido limitante: Cereales = déficit de LISINA; Legumbres = déficit de METIONINA (combinación = proteína completa).",
+      "justification": "Los cereales presentan un bajo valor biológico por ser deficitarios en el aminoácido esencial lisina (mientras que las legumbres son deficitarias en metionina).",
+      "distractors": [
+        "A es incorrecta porque la alanina no es un aminoácido esencial.",
+        "B es incorrecta porque la metionina es el aminoácido limitante de las legumbres.",
+        "D es incorrecta porque el colágeno es una proteína estructural, no un aminoácido."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P81)",
+      "correctiveAction": "Memorizar los aminoácidos limitantes de cereales (lisina) y legumbres (metionina)."
+    },
+    {
+      "id": 82,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿A qué temperatura y durante cuánto tiempo se debe congelar el pescado para destruir el anisakis?:",
+      "options": [
+        "Durante 24 horas para temperaturas entre -10 y -15 °C.",
+        "Durante 5 horas para temperaturas inferiores a -35 °C.",
+        "Durante 5 días para temperaturas de -20 °C.",
+        "Durante 24 horas para temperaturas de -20 °C."
+      ],
+      "correct": 2,
+      "keyRule": "Anisakis (AESAN en congelador doméstico a -20 °C): mínimo 5 días (en ámbito industrial -20 °C 24 h / -35 °C 15 h).",
+      "justification": "Según las recomendaciones de seguridad alimentaria para el consumidor doméstico (AESAN), el pescado que se vaya a consumir crudo o poco hecho debe congelarse a -20 °C o inferior durante al menos 5 días.",
+      "distractors": [
+        "A es incorrecta porque temperaturas entre -10 y -15 °C no garantizan la inactivación en 24 horas.",
+        "B y D son incorrectas porque en congeladores domésticos se exigen 5 días a -20 °C (los plazos cortos aplican a ultracongelación industrial)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P82)",
+      "correctiveAction": "Repasar las condiciones domésticas de congelación para prevenir anisakiasis."
+    },
+    {
+      "id": 83,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Respecto a los ancianos, señale la respuesta correcta:",
+      "options": [
+        "Es aconsejable que coman más proteínas animales que vegetales.",
+        "Deben comer verduras en puré para reducir las dificultades de digestión.",
+        "No deben comer a menudo porque deben controlar el peso.",
+        "Deben seguir una dieta baja en grasas saturadas, azúcares y proteínas animales."
+      ],
+      "correct": 0,
+      "keyRule": "Nutrición en el anciano (según temario): mayor proporción de proteínas de alto valor biológico (animales) por riesgo de sarcopenia.",
+      "justification": "En el anciano se recomienda asegurar un adecuado aporte de proteínas de alto valor biológico (animales) frente a vegetales para prevenir la pérdida de masa muscular y la sarcopenia.",
+      "distractors": [
+        "B es incorrecta porque no todos los ancianos requieren dieta triturada si mantienen buena masticación y deglución.",
+        "C es incorrecta porque se recomiendan tomas frecuentes y de menor volumen.",
+        "D es incorrecta porque restringir las proteínas animales favorece la desnutrición proteica."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P83)",
+      "correctiveAction": "Repasar las recomendaciones nutricionales en el adulto mayor."
+    },
+    {
+      "id": 84,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta correcta respecto a la fibra insoluble:",
+      "options": [
+        "La fermentación que tiene lugar en el colon produce la hidrolisis total de este tipo de fibra.",
+        "Produce un aumento en el peristaltismo intestinal.",
+        "Disminuye el volumen de las heces.",
+        "Aumentan el índice glucémico de los alimentos."
+      ],
+      "correct": 1,
+      "keyRule": "Fibra insoluble (celulosa, lignina) → capta agua, aumenta el volumen fecal y acelera el peristaltismo intestinal (combate estreñimiento).",
+      "justification": "La fibra insoluble apenas se fermenta en el colon; retiene agua en la luz intestinal, incrementa el volumen del bolo fecal y estimula el peristaltismo intestinal.",
+      "distractors": [
+        "A es incorrecta porque la fibra insoluble es escasamente fermentable.",
+        "C es incorrecta porque aumenta, no disminuye, el volumen fecal.",
+        "D es incorrecta porque la fibra reduce o enlentece la respuesta glucémica."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P84)",
+      "correctiveAction": "Diferenciar las propiedades fisiológicas de la fibra soluble e insoluble."
+    },
+    {
+      "id": 85,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "Señale la asociación incorrecta de los números de Atwater:",
+      "options": [
+        "1 gramo de proteínas aporta 4 kcal.",
+        "1 gramo de grasas aporta 7 kcal vacías.",
+        "1 gramo de alcohol aporta 7 kcal.",
+        "1 gramo de hidratos de carbono aporta 4 kcal."
+      ],
+      "correct": 1,
+      "keyRule": "Números de Atwater: HC = 4 kcal/g · Proteínas = 4 kcal/g · Grasas = 9 kcal/g · Alcohol = 7 kcal/g (calorías vacías).",
+      "justification": "La asociación B es incorrecta porque 1 gramo de grasas aporta 9 kcal (no 7 kcal vacías; las 7 kcal vacías corresponden al alcohol).",
+      "distractors": [
+        "A, C y D son incorrectas como opción falsa porque reflejan correctamente los valores energéticos de Atwater (4, 7 y 4 kcal/g respectivamente)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P85)",
+      "correctiveAction": "Memorizar los factores energéticos de Atwater para macronutrientes y alcohol."
+    },
+    {
+      "id": 86,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál no es un aminoácido esencial?:",
+      "options": [
+        "Triptófano.",
+        "Leucina.",
+        "Alanina.",
+        "Lisina."
+      ],
+      "correct": 2,
+      "keyRule": "Aminoácidos esenciales (9): histidina, isoleucina, leucina, lisina, metionina, fenilalanina, treonina, triptófano y valina. Alanina = NO esencial.",
+      "justification": "La alanina es un aminoácido no esencial porque el organismo puede sintetizarlo a partir del piruvato, a diferencia de triptófano, leucina y lisina.",
+      "distractors": [
+        "A, B y D son incorrectas porque triptófano, leucina y lisina son aminoácidos esenciales que deben aportarse en la dieta."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P86)",
+      "correctiveAction": "Repasar la lista de aminoácidos esenciales y no esenciales."
+    },
+    {
+      "id": 87,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "La leche es deficitaria en algunos de los siguientes nutrientes:",
+      "options": [
+        "Proteínas.",
+        "Hierro.",
+        "Calcio.",
+        "Vitaminas."
+      ],
+      "correct": 1,
+      "keyRule": "La leche de vaca es pobre en HIERRO (y vitamina C); rica en calcio y proteínas.",
+      "justification": "La leche es un alimento muy completo nutricionalmente, pero resulta claramente deficitaria en hierro (y vitamina C), por lo que su consumo excesivo en lactantes mayores favorece la ferropenia.",
+      "distractors": [
+        "A, C y D son incorrectas porque la leche aporta proteínas de alto valor biológico, calcio de elevada biodisponibilidad y diversas vitaminas (A, D, B2, B12)."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P87)",
+      "correctiveAction": "Recordar los déficits nutricionales característicos de la leche (hierro y vitamina C)."
+    },
+    {
+      "id": 88,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Qué alimentos suprimiría de la dieta de un paciente con insuficiencia renal crónica (IRC), para controlar el aporte de potasio?:",
+      "options": [
+        "Fruta en almíbar.",
+        "Cereales.",
+        "Azúcar y derivados.",
+        "Frutas y verduras frescas."
+      ],
+      "correct": 3,
+      "keyRule": "IRC con hiperpotasemia → limitar/suprimir frutas y verduras frescas crudas (o aplicar remojo y doble cocción).",
+      "justification": "Las frutas y verduras frescas son la principal fuente dietética de potasio; en la insuficiencia renal crónica se restringen o se someten a técnicas de remojo y doble cocción para reducir su contenido en potasio (las frutas en almíbar desechando el jugo tienen menos potasio).",
+      "distractors": [
+        "A es incorrecta porque la fruta en almíbar (sin el líquido) pierde gran parte del potasio hidrosoluble.",
+        "B y C son incorrectas porque cereales refinados y azúcares tienen bajo contenido en potasio."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P88)",
+      "correctiveAction": "Repasar el manejo dietético del potasio en la insuficiencia renal crónica."
+    },
+    {
+      "id": 89,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Las recomendaciones nutricionales en el síndrome de Dumping son (señale la CORRECTA):",
+      "options": [
+        "Debe prescindirse de los azúcares refinados: azúcar, miel, almíbar. Así se evitará un aumento brusco de la osmolaridad en intestino delgado.",
+        "Se recomiendan comidas frecuentes y copiosas.",
+        "Se debe ingerir líquidos con las comidas. La toma de líquidos es muy importante para la adecuada hidratación de estos pacientes.",
+        "Se mantendrá el cabecero elevado a 30° hasta 1 hora después de comer."
+      ],
+      "correct": 0,
+      "keyRule": "Síndrome de Dumping → evitar azúcares simples/refinados, hacer tomas frecuentes y POCO copiosas, líquidos FUERA de las comidas y reposar tumbado tras comer.",
+      "justification": "En el síndrome de Dumping se deben suprimir los azúcares refinados (alta osmolaridad que atrae líquido al lumen intestinal), realizar tomas frecuentes de pequeño volumen, evitar líquidos durante las comidas y recomendar decúbito tras la ingesta.",
+      "distractors": [
+        "B es incorrecta porque las comidas deben ser frecuentes pero de escaso volumen, nunca copiosas.",
+        "C es incorrecta porque los líquidos deben tomarse fuera de las comidas (30-60 min antes o después).",
+        "D es incorrecta porque en el Dumping se recomienda tumbarse tras comer para enlentecer el vaciamiento gástrico."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P89)",
+      "correctiveAction": "Repasar las medidas dietéticas del síndrome de Dumping."
+    },
+    {
+      "id": 90,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Con relación a la alimentación en el lactante la OMS recomienda:",
+      "options": [
+        "Lactancia materna exclusiva hasta el año de vida.",
+        "Iniciar la alimentación complementaria a partir de la semana 10 de vida.",
+        "No retrasar la alimentación complementaria a después de las 26 semanas de vida.",
+        "Evitar el consumo de verduras de hoja verde por su alto contenido en nitratos."
+      ],
+      "correct": 2,
+      "keyRule": "OMS/ESPGHAN: lactancia materna exclusiva hasta los 6 meses; alimentación complementaria no antes de las 17 semanas ni después de las 26 semanas.",
+      "justification": "La OMS y las sociedades pediátricas recomiendan lactancia materna exclusiva los primeros 6 meses y no retrasar el inicio de la alimentación complementaria más allá de las 26 semanas de vida.",
+      "distractors": [
+        "A es incorrecta porque la lactancia materna exclusiva se recomienda hasta los 6 meses (no hasta el año).",
+        "B es incorrecta porque nunca debe iniciarse antes de las 17 semanas.",
+        "D es incorrecta como recomendación general de la OMS porque la restricción específica de espinacas/acelgas/borraja en < 1-3 años es una pauta específica de agencias como la AESAN."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P90)",
+      "correctiveAction": "Repasar las ventanas temporales de lactancia exclusiva y alimentación complementaria (17-26 semanas)."
+    },
+    {
+      "id": 91,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "Se denomina modulo nutricional:",
+      "options": [
+        "A la fórmula de nutrición enteral compuesta por proteínas hidrolizadas y lípidos de cadena media.",
+        "Al conjunto de fórmulas que componen un preparado de nutrición polimérico.",
+        "A los preparados constituidos por un solo nutriente.",
+        "A los preparados constituidos por todos los macronutrientes y micronutrientes que necesita un paciente."
+      ],
+      "correct": 2,
+      "keyRule": "Módulo nutricional = preparado constituido por un único nutriente para suplementar la dieta o una fórmula.",
+      "justification": "Los módulos nutricionales son preparados constituidos por un solo nutriente (proteínas, hidratos de carbono, lípidos o fibra) que se añaden para enriquecer o adaptar dietas o fórmulas incompletas.",
+      "distractors": [
+        "A describe una fórmula oligomérica/peptídica con MCT.",
+        "B y D describen fórmulas completas poliméricas."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P91)",
+      "correctiveAction": "Diferenciar fórmulas completas (poliméricas, oligoméricas, elementales), especiales y módulos nutricionales."
+    },
+    {
+      "id": 92,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes alimentos se considera libre de purinas?:",
+      "options": [
+        "Chocolate.",
+        "Alcohol.",
+        "Mariscos.",
+        "Embutidos grasos."
+      ],
+      "correct": 0,
+      "keyRule": "Dieta baja en purinas (hiperuricemia/gota): chocolate (metilxantinas, no ácido úrico) libre de purinas; evitar vísceras, mariscos, pescados azules, alcohol y embutidos.",
+      "justification": "El chocolate contiene metilxantinas pero no genera ácido úrico al metabolizarse, por lo que se clasifica entre los alimentos libres de purinas, a diferencia de mariscos, embutidos grasos o alcohol.",
+      "distractors": [
+        "B es incorrecta porque el alcohol favorece la hiperuricemia (disminuye su excreción renal).",
+        "C y D son incorrectas porque mariscos y embutidos grasos tienen contenido alto o moderado en purinas."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P92)",
+      "correctiveAction": "Repasar la clasificación de alimentos según su contenido en purinas."
+    },
+    {
+      "id": 93,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "Señale la afirmación correcta acerca de las recomendaciones nutricionales en pacientes con dislipemia:",
+      "options": [
+        "La dieta se enfoca a disminuir el HDL y el colesterol total.",
+        "Se debe aumentar el consumo de grasas vegetales parcialmente hidrogenadas como sustituto de las grasas de origen animal.",
+        "Es beneficioso asegurar el consumo de 20-30 gramos de fibra/día.",
+        "Consumir un 10-15 % de grasa, 50 % de hidratos y 35-40 % de proteínas."
+      ],
+      "correct": 2,
+      "keyRule": "Dislipemia → asegurar 20-30 g/día de fibra (especialmente soluble), reducir grasas saturadas y evitar grasas trans.",
+      "justification": "En pacientes con dislipemia se recomienda asegurar un aporte de 20-30 gramos diarios de fibra (especialmente fibra soluble, que reduce la absorción de colesterol y sales biliares).",
+      "distractors": [
+        "A es incorrecta porque se busca reducir el LDL y el colesterol total, manteniendo o elevando el HDL.",
+        "B es incorrecta porque las grasas parcialmente hidrogenadas son grasas trans que elevan el LDL.",
+        "D es incorrecta porque esa distribución de macronutrientes es desequilibrada e hiperproteica."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P93)",
+      "correctiveAction": "Repasar las recomendaciones dietéticas en dislipemias."
+    },
+    {
+      "id": 94,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de ácido graso se relaciona con un efecto antiinflamatorio?:",
+      "options": [
+        "Omega 6.",
+        "Saturados.",
+        "Vegetales parcialmente hidrogenados.",
+        "Omega 3."
+      ],
+      "correct": 3,
+      "keyRule": "Ácidos grasos Omega 3 (EPA, DHA, alfa-linolénico) → efecto antiinflamatorio y cardioprotector.",
+      "justification": "Los ácidos grasos poliinsaturados omega 3 (EPA, DHA y ácido alfa-linolénico) son precursores de eicosanoides con efecto antiinflamatorio y cardioprotector.",
+      "distractors": [
+        "A es incorrecta porque los omega 6 tienen un perfil predominantemente proinflamatorio en exceso frente a los omega 3.",
+        "B y C son incorrectas porque las grasas saturadas y trans tienen efecto proinflamatorio y aterogénico."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P94)",
+      "correctiveAction": "Repasar las funciones de los ácidos grasos omega 3 y omega 6."
+    },
+    {
+      "id": 95,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué vitamina NO está presente en el huevo?:",
+      "options": [
+        "Vitamina A.",
+        "Vitamina B12.",
+        "Vitamina C.",
+        "Vitamina D."
+      ],
+      "correct": 2,
+      "keyRule": "El huevo contiene vitaminas liposolubles (A, D, E, K) y del grupo B (B2, B12, biotina), pero NO contiene vitamina C.",
+      "justification": "El huevo es rico en vitaminas A, D y B12 (concentradas en la yema), pero carece de vitamina C (ácido ascórbico), propia de frutas y verduras.",
+      "distractors": [
+        "A, B y D son incorrectas porque el huevo sí contiene vitaminas A, B12 y D."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P95)",
+      "correctiveAction": "Repasar el perfil vitamínico de los principales grupos de alimentos (huevo, leche, carnes)."
+    },
+    {
+      "id": 96,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Media",
+      "question": "¿Cuál es la función principal del zinc?:",
+      "options": [
+        "Metabolismo del calcio.",
+        "Prevención de caries.",
+        "Maduración sexual y sistema inmune.",
+        "Producción de glóbulos rojos."
+      ],
+      "correct": 2,
+      "keyRule": "Zinc (oligoelemento) → crecimiento, maduración sexual, inmunidad y cicatrización.",
+      "justification": "El zinc es un oligoelemento esencial que participa en múltiples reacciones enzimáticas, siendo fundamental para el crecimiento, la maduración sexual, la respuesta inmunitaria y la cicatrización.",
+      "distractors": [
+        "A corresponde principalmente a la vitamina D y el fósforo/PTH.",
+        "B corresponde al flúor.",
+        "D corresponde principalmente al hierro, vitamina B12 y ácido fólico."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P96)",
+      "correctiveAction": "Repasar las funciones y déficits de los principales oligoelementos (hierro, zinc, yodo, flúor)."
+    },
+    {
+      "id": 97,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué define un alimento funcional?:",
+      "options": [
+        "Sólo aporta energía.",
+        "Aporta nutrientes esenciales exclusivamente.",
+        "Tiene siempre efecto probiótico.",
+        "Tiene efectos beneficiosos adicionales para la salud."
+      ],
+      "correct": 3,
+      "keyRule": "Alimento funcional = además de su valor nutricional básico, aporta efectos beneficiosos adicionales sobre la salud o reduce el riesgo de enfermedad.",
+      "justification": "Un alimento funcional es aquel que, más allá de sus propiedades nutricionales básicas, contiene componentes biológicamente activos que proporcionan un beneficio adicional para la salud o reducen el riesgo de enfermedades.",
+      "distractors": [
+        "A y B son incorrectas porque no se limita al aporte energético o nutricional básico.",
+        "C es incorrecta porque un alimento funcional no tiene por qué ser necesariamente probiótico."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P97)",
+      "correctiveAction": "Repasar la definición de alimento funcional y su diferencia con nutracéutico o probiótico."
+    },
+    {
+      "id": 98,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la proporción recomendada de hidratos de carbono en una dieta equilibrada?:",
+      "options": [
+        "25-30 %.",
+        "30-40 %.",
+        "55-60 %.",
+        "15-30 %."
+      ],
+      "correct": 2,
+      "keyRule": "Dieta equilibrada: Hidratos de carbono 55-60 % · Lípidos 30-35 % · Proteínas 10-15 %.",
+      "justification": "En una dieta equilibrada, los hidratos de carbono deben aportar en torno al 55-60 % del valor calórico total (con azúcares libres < 10 %).",
+      "distractors": [
+        "A y B son incorrectas porque el 25-35 % corresponde al aporte lipídico recomendado.",
+        "D es incorrecta porque el 10-15 % corresponde al aporte proteico recomendado."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P98)",
+      "correctiveAction": "Memorizar los porcentajes calóricos de macronutrientes en una dieta equilibrada."
+    },
+    {
+      "id": 99,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Qué población es especialmente vulnerable a las toxiinfecciones por Listeria monocytogenes?:",
+      "options": [
+        "Deportistas de alto rendimiento.",
+        "Embarazadas.",
+        "Niños mayores de 12 años.",
+        "Personas con alergias alimentarias."
+      ],
+      "correct": 1,
+      "keyRule": "Listeria monocytogenes → especial gravedad en embarazadas (riesgo de aborto, parto prematuro o listeriosis neonatal), neonatos e inmunodeprimidos.",
+      "justification": "Las mujeres embarazadas presentan un riesgo muy elevado de infección grave por Listeria monocytogenes, pudiendo transmitirse vía transplacentaria al feto y causar aborto, muerte fetal o sepsis neonatal.",
+      "distractors": [
+        "A, C y D son incorrectas porque no constituyen los grupos de riesgo clásico de listeriosis grave."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P99)",
+      "correctiveAction": "Repasar los grupos vulnerables y alimentos de riesgo en listeriosis."
+    },
+    {
+      "id": 100,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 23,
+      "topicName": "23. Nutrición",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes alimentos está permitido en una dieta baja en purinas?:",
+      "options": [
+        "Vísceras.",
+        "Huevos.",
+        "Sardinas.",
+        "Caldo de carne."
+      ],
+      "correct": 1,
+      "keyRule": "Dieta baja en purinas: huevos, lácteos, cereales y frutas permitidos; prohibidos vísceras, pescado azul (sardinas), mariscos y caldos de carne.",
+      "justification": "Los huevos (al igual que la leche y derivados) tienen un contenido prácticamente nulo en purinas, por lo que están permitidos en dietas bajas en purinas para hiperuricemia o gota.",
+      "distractors": [
+        "A, C y D son incorrectas porque vísceras, sardinas (pescado azul) y caldos de carne tienen un contenido muy elevado en purinas."
+      ],
+      "source": "Test valoración del estado nutricional.pdf (P100)",
+      "correctiveAction": "Repasar los alimentos permitidos y prohibidos en la dieta controlada en purinas."
+    }
+  ]
+}
