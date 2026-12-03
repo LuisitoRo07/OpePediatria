@@ -1,0 +1,320 @@
+{
+  "metadata": {
+    "source": "Test problemas respiratorios.pdf (Parte 2 disponible: Preguntas 37 a 47, 59 y 60; faltan 31 a 36, 48 a 58 y plantilla de respuestas por páginas 4, 6 y 8 no indexadas)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 13
+  },
+  "questions": [
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Mario es un paciente de 8 años con asma, diagnosticado y tratado desde hace 4 años. Cuando en su seguimiento se utiliza el Childhood Asthma Control Test (c-ACT), es cierto que:",
+      "options": [
+        "Permite conocer el control de la enfermedad en niños de entre 2 y 13 años.",
+        "Es un test de valoración subjetiva aplicado obligatoriamente por el profesional sanitario y cumplimentado por éste.",
+        "Consta de 10 preguntas sencillas valoradas de 0 a 3.",
+        "Una puntuación de 18 indica que el asma está mal controlado."
+      ],
+      "correct": 3,
+      "keyRule": "c-ACT: niños de 4-11 años | 7 preguntas (4 niño + 3 padres/cuidadores) | Mal control si puntuación < 20.",
+      "justification": "El Childhood Asthma Control Test (c-ACT) considera que existe un mal control del asma cuando la puntuación obtenida es inferior a 20 puntos, por lo que una puntuación de 18 indica asma mal controlado.",
+      "distractors": [
+        "A es incorrecta porque el c-ACT es apto para niños de 4 a 11 años (no de 2 a 13 años).",
+        "B es incorrecta porque consta de preguntas para el niño y para los padres/cuidadores, no lo cumplimenta obligatoriamente el profesional sanitario.",
+        "C es incorrecta porque el c-ACT consta de 7 preguntas (4 para el niño y 3 para los padres/cuidadores), no de 10."
+      ],
+      "source": "Test problemas respiratorios.pdf (P37)",
+      "correctiveAction": "Repasar las edades, número de ítems y puntos de corte de los cuestionarios de control del asma (CAN y c-ACT)."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta respecto al manejo de los nebulizadores tipo Jet empleados en Atención Primaria para la administración de medicación por vía inhalatoria en caso de urgencia:",
+      "options": [
+        "El aumento del flujo de gas provocará que el tamaño de las partículas del fármaco sea mayor.",
+        "Los antibióticos se pueden nebulizar al mismo flujo que otras medicaciones.",
+        "Habitualmente son de débito constante, pero podríamos encontrarnos dispositivos que solo funcionan durante la inspiración, o con liberación dosimétrica según el flujo inspiratorio del paciente.",
+        "El flujo empleado para la mayor parte de fármacos inhalados es de 4-6 litros por minuto."
+      ],
+      "correct": 2,
+      "keyRule": "Nebulizadores Jet: convencionales (débito constante), con válvula inspiratoria o dosimétricos | Flujo general 6-8 L/min (antibióticos ≥ 8 L/min).",
+      "justification": "Según su tecnología, los nebulizadores neumáticos o de chorro (Jet) pueden ser convencionales o de flujo constante, con válvula inspiratoria (activos durante la inspiración) o dosimétricos (adaptan la liberación al flujo inspiratorio del paciente).",
+      "distractors": [
+        "A es incorrecta porque el aumento del flujo produce partículas más pequeñas (mayor depósito pulmonar) y menor tiempo de nebulización.",
+        "B es incorrecta porque para antibióticos se recomiendan modelos de alto flujo (≥ 8 L/min), superior al habitual.",
+        "D es incorrecta porque el flujo habitual para la mayoría de fármacos nebulizados es de 6-8 L/min, no de 4-6 L/min."
+      ],
+      "source": "Test problemas respiratorios.pdf (P38)",
+      "correctiveAction": "Repasar los tipos de nebulizadores (Jet, malla, ultrasónicos) y los flujos recomendados en aerosolterapia."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "No forma parte de los dispositivos de aporte de oxígeno considerados de alto flujo:",
+      "options": [
+        "Mascarilla con reservorio.",
+        "Máscara Venturi.",
+        "Nebulizador de pared.",
+        "Gafas nasales de alto flujo."
+      ],
+      "correct": 0,
+      "keyRule": "Bajo flujo: gafas nasales, mascarilla simple, mascarilla con reservorio y tienda facial | Alto flujo: Venturi, OAF/CNAF y nebulizador de pared.",
+      "justification": "La mascarilla con reservorio es un dispositivo de bajo flujo (rendimiento variable), ya que aunque alcanza concentraciones elevadas de oxígeno, no permite precisar con exactitud la FiO2 administrada.",
+      "distractors": [
+        "B, C y D son incorrectas porque la máscara Venturi, el nebulizador de pared y las gafas nasales de alto flujo sí son dispositivos de alto flujo (rendimiento fijo)."
+      ],
+      "source": "Test problemas respiratorios.pdf (P39)",
+      "correctiveAction": "Diferenciar los dispositivos de oxigenoterapia de bajo flujo frente a los de alto flujo."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "No forma parte de los dispositivos de aporte de oxígeno considerados de bajo flujo:",
+      "options": [
+        "Mascarilla con reservorio.",
+        "Máscara simple.",
+        "Nebulizador de pared.",
+        "Gafas nasales."
+      ],
+      "correct": 2,
+      "keyRule": "Nebulizador de pared = dispositivo de alto flujo (rendimiento fijo) mediante tubo en T en pacientes intubados o traqueotomizados.",
+      "justification": "El nebulizador de pared se clasifica dentro de los sistemas de alto flujo (rendimiento fijo), utilizándose con frecuencia para administrar oxígeno humedecido a pacientes intubados o traqueotomizados a través de un tubo en T.",
+      "distractors": [
+        "A, B y D son incorrectas porque la mascarilla con reservorio, la máscara simple y las gafas nasales sí forman parte de los dispositivos de bajo flujo."
+      ],
+      "source": "Test problemas respiratorios.pdf (P40)",
+      "correctiveAction": "Repasar la clasificación de dispositivos de oxigenoterapia de bajo y alto flujo en el tema de Problemas Respiratorios."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes no se incluye dentro de los factores de riesgo para el desarrollo del asma?:",
+      "options": [
+        "Bajo peso al nacer (< 1.500 gramos).",
+        "Obesidad.",
+        "Contaminación ambiental.",
+        "Tratamiento farmacológico con inhibidores de la bomba de protones."
+      ],
+      "correct": 3,
+      "keyRule": "Factores de riesgo de asma (tabla): obesidad, bajo peso al nacer (< 1.500 g), contaminación ambiental; en farmacológicos figuran antiácidos, antibióticos, paracetamol y THS.",
+      "justification": "En la clasificación de factores de riesgo para el desarrollo del asma del temario figuran el bajo peso al nacer (< 1.500 g), la obesidad y la contaminación ambiental, mientras que en el apartado farmacológico se recogen antibióticos, paracetamol, antiácidos y terapia hormonal sustitutiva, no los inhibidores de la bomba de protones.",
+      "distractors": [
+        "A, B y C son incorrectas porque el bajo peso al nacer (< 1.500 gramos), la obesidad y la contaminación ambiental sí están incluidos como factores de riesgo para el desarrollo del asma."
+      ],
+      "source": "Test problemas respiratorios.pdf (P41)",
+      "correctiveAction": "Repasar la tabla de factores de riesgo para el desarrollo del asma (huésped, prenatales/perinatales, ambientales y farmacológicos)."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál es la principal causa de infección respiratoria de vías bajas en niños?:",
+      "options": [
+        "Virus respiratorio sincitial.",
+        "Haemophilus influenzae.",
+        "Adenovirus.",
+        "Parvovirus."
+      ],
+      "correct": 0,
+      "keyRule": "VRS = principal agente etiológico de infección respiratoria de vías bajas en niños (70-80 % de bronquiolitis y causa más frecuente de neumonía en lactantes).",
+      "justification": "El virus respiratorio sincitial (VRS) es el agente etiológico más frecuente de las infecciones respiratorias de vías bajas en la infancia, causando el 70-80 % de las bronquiolitis y siendo también el patógeno más habitual de neumonía en lactantes y menores de 5 años.",
+      "distractors": [
+        "B, C y D son incorrectas porque no constituyen el agente etiológico principal global de infección respiratoria de vías bajas en pediatría (el adenovirus es un agente secundario y H. influenzae o parvovirus no son los principales)."
+      ],
+      "source": "Test problemas respiratorios.pdf (P42)",
+      "correctiveAction": "Repasar la etiología de la bronquiolitis aguda y la neumonía pediátrica por grupos de edad."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Para corregir el déficit de surfactante en los niños prematuros afectados por la enfermedad de la membrana hialina, se debe administrar surfactante de forma exógena utilizando la vía:",
+      "options": [
+        "Endovenosa.",
+        "Subcutánea.",
+        "Intramuscular.",
+        "Endotraqueal."
+      ],
+      "correct": 3,
+      "keyRule": "Surfactante exógeno en EMH/SDR = vía endotraqueal (técnica MIST/LISA o INSURE) a 100-200 mg/kg/dosis.",
+      "justification": "El surfactante exógeno debe administrarse directamente por vía endotraqueal en la tráquea (mediante técnica mínimamente invasiva MIST/LISA o mediante intubación con técnica INSURE) para tapizar la superficie alveolar y evitar el colapso.",
+      "distractors": [
+        "A, B y C son incorrectas porque el surfactante no tiene efecto ni se administra por vía parenteral sistémica (endovenosa, subcutánea o intramuscular)."
+      ],
+      "source": "Test problemas respiratorios.pdf (P43)",
+      "correctiveAction": "Repasar el tratamiento del síndrome de dificultad respiratoria tipo I (enfermedad de la membrana hialina) y las técnicas LISA/INSURE."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones es correcta respecto a la laringitis aguda en la infancia?:",
+      "options": [
+        "La etiología bacteriana es la causa más frecuente y suele asociarse a fiebre alta y evolución brusca.",
+        "El agente etiológico más habitual es el virus parainfluenza tipo 1 y la enfermedad suele tener un inicio gradual con síntomas catarrales previos.",
+        "La laringitis espasmódica se caracteriza por fiebre elevada y progresión lenta de los síntomas.",
+        "El diagnóstico de certeza requiere siempre la realización de una radiografía de cuello y cultivo de secreciones."
+      ],
+      "correct": 1,
+      "keyRule": "Laringitis aguda (crup): etiología vírica (Parainfluenza tipo 1 el más común), inicio gradual con cuadro catarral previo; diagnóstico clínico (escala de Westley).",
+      "justification": "La laringitis aguda en la infancia es mayoritariamente vírica, siendo el virus parainfluenza tipo 1 el agente causal más frecuente, con un inicio gradual precedido de síntomas catarrales y progresión en 12-48 horas.",
+      "distractors": [
+        "A es incorrecta porque la etiología bacteriana es muy poco frecuente (la causa habitual es vírica) y el inicio brusco con fiebre alta orienta más a epiglotitis.",
+        "C es incorrecta porque la laringitis espasmódica tiene inicio y cese brusco nocturno y no suele acompañarse de fiebre.",
+        "D es incorrecta porque el diagnóstico de la laringitis aguda es fundamentalmente clínico."
+      ],
+      "source": "Test problemas respiratorios.pdf (P44)",
+      "correctiveAction": "Repasar las diferencias clínicas entre laringitis aguda vírica, laringitis espasmódica y epiglotitis aguda."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuáles son los parámetros clínicos evaluados por la escala de Westley para determinar la gravedad de la laringitis aguda en pediatría?:",
+      "options": [
+        "Estridor, retracciones costales, ventilación, cianosis y nivel de conciencia.",
+        "Tos, fiebre, frecuencia respiratoria, saturación de oxígeno y tiraje.",
+        "Estridor, frecuencia cardíaca, saturación de oxígeno, retracciones y coloración de piel.",
+        "Tos perruna, afonía, estridor, frecuencia respiratoria y pulso."
+      ],
+      "correct": 0,
+      "keyRule": "Escala de Westley (laringitis): Estridor + Retracciones/tiraje + Ventilación/entrada de aire + Cianosis + Nivel de consciencia (leve ≤ 3, mod 4-5, grave ≥ 6).",
+      "justification": "La escala de Westley evalúa cinco parámetros clínicos: estridor inspiratorio, retracciones/tiraje, ventilación/entrada de aire, cianosis y nivel de consciencia.",
+      "distractors": [
+        "B, C y D son incorrectas porque incluyen variables que no forman parte de la escala de Westley (como fiebre, saturación de oxígeno, frecuencia cardíaca, pulso o afonía)."
+      ],
+      "source": "Test problemas respiratorios.pdf (P45)",
+      "correctiveAction": "Memorizar los 5 ítems de la escala de Westley y compararla con la escala de Taussing."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes escalas clínicas se utiliza habitualmente para valorar la gravedad de la bronquiolitis aguda en pediatría y qué parámetros evalúa?:",
+      "options": [
+        "Escala de Westley: evalúa estridor, retracciones, ventilación, cianosis y nivel de conciencia.",
+        "Escala de Wood-Downes-Ferrés: evalúa frecuencia cardíaca, frecuencia respiratoria, sibilancias, uso de musculatura accesoria, cianosis y entrada de aire.",
+        "Escala de Apgar: evalúa frecuencia cardíaca, tono muscular, color y respiración.",
+        "Escala de Glasgow: evalúa apertura ocular, respuesta verbal y motora."
+      ],
+      "correct": 1,
+      "keyRule": "Wood-Downes-Ferrés (bronquiolitis/asma): FR, FC, sibilancias, musculatura accesoria-tiraje, cianosis y entrada de aire (NO incluye SatO2).",
+      "justification": "La escala de Wood-Downes modificada por Ferrés se emplea para valorar la gravedad de la bronquiolitis aguda (y crisis asmática) mediante 6 parámetros: frecuencia respiratoria, frecuencia cardíaca, sibilancias, musculatura accesoria/tiraje, cianosis y entrada de aire.",
+      "distractors": [
+        "A es incorrecta porque la escala de Westley se utiliza en la laringitis aguda, no en la bronquiolitis.",
+        "C es incorrecta porque la escala de Apgar valora la adaptación neonatal al nacimiento (y consta de 5 parámetros, incluyendo irritabilidad refleja).",
+        "D es incorrecta porque la escala de Glasgow valora el nivel de conciencia neurológico."
+      ],
+      "source": "Test problemas respiratorios.pdf (P46)",
+      "correctiveAction": "Repasar las escalas de gravedad de la bronquiolitis aguda (Tal modificada, Sant Joan de Déu y Wood-Downes-Ferrés)."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál es el principal mecanismo fisiopatológico responsable de la obstrucción bronquiolar en la bronquiolitis aguda?:",
+      "options": [
+        "Edema de la pared bronquiolar, necrosis epitelial y acumulación de moco.",
+        "Broncoespasmo aislado.",
+        "Hiperplasia de células caliciformes sin inflamación.",
+        "Fibrosis pulmonar precoz."
+      ],
+      "correct": 0,
+      "keyRule": "Fisiopatología de la bronquiolitis aguda = edema de la pared bronquiolar + necrosis epitelial + tapones de moco/detritus → atrapamiento aéreo.",
+      "justification": "En la bronquiolitis aguda, la obstrucción de la pequeña vía aérea se produce fundamentalmente por edema de la pared bronquiolar, necrosis del epitelio respiratorio y acumulación de moco, lo que aumenta la resistencia al flujo aéreo y genera atrapamiento.",
+      "distractors": [
+        "B es incorrecta porque no se debe a un broncoespasmo aislado (motivo por el cual los broncodilatadores no se recomiendan de forma rutinaria).",
+        "C y D son incorrectas porque sí existe inflamación aguda y no se produce fibrosis pulmonar precoz."
+      ],
+      "source": "Test problemas respiratorios.pdf (P47)",
+      "correctiveAction": "Repasar la fisiopatología de la bronquiolitis aguda y por qué no están indicados los broncodilatadores de rutina."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "La espirometría es la prueba de función pulmonar que permite la medición de los volúmenes y flujos pulmonares manejados por el paciente, muy útil para el diagnóstico y seguimiento de diferentes patologías pulmonares. ¿Cuál de las siguientes afirmaciones no es cierta?:",
+      "options": [
+        "Generalmente se realizan a partir de los 5-6 años, cuando los niños pueden colaborar y responder correctamente a las maniobras.",
+        "Se deben realizar un mínimo de 3 maniobras separadas 1 minuto, no debiendo superarse en ningún caso el número de 8 intentos.",
+        "El patrón oro para establecer la gravedad del asma es el FEV₁.",
+        "Los volúmenes corrientes manejados por el paciente pediátrico oscilan entre 6-8 ml/kg."
+      ],
+      "correct": 2,
+      "keyRule": "En pediatría, la relación FEV₁/CVF se correlaciona mejor con la gravedad del asma que el FEV₁ aislado (muchos niños mantienen FEV₁ normal incluso en casos graves).",
+      "justification": "En población pediátrica, el cociente FEV1/CVF se correlaciona mejor con la gravedad del asma que el FEV1 aislado, ya que muchos niños pueden presentar un FEV1 dentro de la normalidad incluso en formas graves.",
+      "distractors": [
+        "A es verdadera: la espirometría convencional suele realizarse a partir de los 5-6 años cuando el niño colabora.",
+        "B es verdadera: se realizan un mínimo de 3 maniobras separadas 1 minuto sin superar nunca los 8 intentos.",
+        "D es verdadera: el volumen corriente o tidal en pediatría es de 6-8 ml/kg."
+      ],
+      "source": "Test problemas respiratorios.pdf (P59)",
+      "correctiveAction": "Repasar la interpretación de la espirometría pediátrica (FEV1/CVF vs FEV1, maniobras y volúmenes)."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "En relación con los valores y gráficos normales de una espirometría forzada en pediatría es incorrecto:",
+      "options": [
+        "Valores ≥ 75-80 % del valor teórico del FEV₁/CVF.",
+        "La curva de flujo/volumen tiene un ascenso lento, sin tocar el eje de abscisas.",
+        "Valores ≥ al 80 % del valor teórico del FEV₁.",
+        "La curva volumen/tiempo muestra un ascenso brusco, sin escalones."
+      ],
+      "correct": 1,
+      "keyRule": "Curva flujo/volumen normal = ascenso muy rápido hasta el pico (PEF) y descenso en línea casi recta hasta tocar el eje de abscisas (CVF).",
+      "justification": "En condiciones normales, la curva flujo/volumen presenta un ascenso muy rápido (casi paralelo al eje de ordenadas) hasta alcanzar el pico máximo, y desciende en línea casi recta hasta tocar el eje de abscisas en el punto que indica la CVF.",
+      "distractors": [
+        "A, C y D son afirmaciones correctas sobre los valores normales (FEV1/CVF ≥ 75-80 %, FEV1 ≥ 80 %) y la morfología normal de la curva volumen/tiempo (ascenso brusco y sin escalones)."
+      ],
+      "source": "Test problemas respiratorios.pdf (P60)",
+      "correctiveAction": "Repasar las curvas flujo/volumen y volumen/tiempo normales y los valores de referencia de la espirometría forzada en pediatría."
+    }
+  ]
+}

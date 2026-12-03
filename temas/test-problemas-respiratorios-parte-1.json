@@ -1,0 +1,462 @@
+{
+  "metadata": {
+    "source": "Test problemas respiratorios.pdf (Parte 1 disponible: Preguntas 12 a 30; faltan 1 a 11 por página 2 no indexada)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 19
+  },
+  "questions": [
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Uno de los apartados dentro de la exploración física del paciente respiratorio es la valoración del patrón respiratorio. Si observamos un patrón en el que existe una respiración con frecuencia y profundidad aumentada, mantenida en el tiempo, en la que el paciente hiperventila, estaremos ante una respiración:",
+      "options": [
+        "Atáxica.",
+        "De Cheyne-Stoke.",
+        "De Kussmaul.",
+        "Eupnea en estados de ansiedad."
+      ],
+      "correct": 2,
+      "keyRule": "Kussmaul ('hambre de aire') = frecuencia y profundidad aumentadas mantenidas (hiperventilación), típica de acidosis metabólica / cetoacidosis diabética.",
+      "justification": "La respiración de Kussmaul (o de Kussmaul Kien) presenta una frecuencia y profundidad aumentada (hiperventilación) y mantenidas en el tiempo; es característica de las acidosis metabólicas como la cetoacidosis diabética para compensar expulsando CO2.",
+      "distractors": [
+        "A es incorrecta porque la respiración atáxica muestra respiraciones y pausas completamente irregulares asociadas a lesión bulbar.",
+        "B es incorrecta porque la respiración de Cheyne-Stokes alterna ciclos crecientes y decrecientes de profundidad intercalados con periodos de apnea.",
+        "D es incorrecta porque la eupnea es la respiración normal en frecuencia y profundidad."
+      ],
+      "source": "Test problemas respiratorios.pdf (P12)",
+      "correctiveAction": "Repasar los patrones respiratorios (eupnea, Cheyne-Stokes, Biot/atáxica y Kussmaul) en el tema de Problemas Respiratorios."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "En la inspección de un paciente pediátrico de 4 años, al realizar la valoración de la frecuencia respiratoria (FR), esperamos encontrar si el paciente está eupneico:",
+      "options": [
+        "Una FR de entre 30-60 rpm.",
+        "Una FR de entre 12-16 rpm.",
+        "Una FR de entre 22-34 rpm.",
+        "Una FR de entre 18-30 rpm."
+      ],
+      "correct": 2,
+      "keyRule": "FR normal (eupnea): RN-3m 30-60 | 3m-2a 24-40 | Preescolar (3-6a) 22-34 | Escolar (6-12a) 18-30 | Adolescente 12-16 rpm.",
+      "justification": "Un paciente de 4 años se encuentra en edad preescolar (3-6 años), rango en el que la frecuencia respiratoria normal (eupnea) se sitúa entre 22 y 34 respiraciones por minuto.",
+      "distractors": [
+        "A corresponde a recién nacidos de 0 a 3 meses (30-60 rpm).",
+        "B corresponde a adolescentes de 12 a 18 años (12-16 rpm).",
+        "D corresponde a escolares de 6 a 12 años (18-30 rpm)."
+      ],
+      "source": "Test problemas respiratorios.pdf (P13)",
+      "correctiveAction": "Memorizar la tabla de frecuencias respiratorias normales por grupo de edad pediátrica."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "La suspensión en la ingesta antes de la realización de una espirometría forzada debería llevarse a cabo:",
+      "options": [
+        "En las 2 horas anteriores a la prueba.",
+        "En las 4 horas anteriores a la prueba.",
+        "En las 8 horas anteriores a la prueba.",
+        "Solo se deben evitar comidas copiosas."
+      ],
+      "correct": 1,
+      "keyRule": "Espirometría: evitar comidas copiosas, cafeína o teína hasta 4 horas antes.",
+      "justification": "En la preparación previa a la espirometría se indica evitar comidas copiosas y el consumo de cafeína o teína hasta 4 horas antes de la prueba.",
+      "distractors": [
+        "A y C indican intervalos de tiempo (2 h y 8 h) que no corresponden a la pauta de 4 horas previa a la espirometría.",
+        "D es incorrecta porque también debe evitarse el consumo de cafeína o teína dentro de esas 4 horas previas."
+      ],
+      "source": "Test problemas respiratorios.pdf (P14)",
+      "correctiveAction": "Repasar los requisitos de preparación previa del paciente para la espirometría."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "La suspensión recomendada para la administración de inhaladores de formoterol en un paciente que va a realizarse una espirometría forzada será de:",
+      "options": [
+        "Admisible 12 horas, recomendable hasta 24 horas.",
+        "Admisible 6 horas, recomendable hasta 12 horas.",
+        "Admisible 12 horas, recomendable hasta 36 horas.",
+        "Admisible 24 horas, recomendable hasta 36 horas."
+      ],
+      "correct": 0,
+      "keyRule": "Suspensión pre-espirometría: SABA 4-6 h | SAMA 6-12 h | LABA (formoterol/salmeterol) admisible 12 h, recomendable 24 h | Ultra-LABA 24-36 h | LAMA 36-48 h.",
+      "justification": "El formoterol es un broncodilatador agonista beta-2 de acción larga (LABA). Para la espirometría se establece una suspensión admisible de 12 horas y recomendable de 24 horas.",
+      "distractors": [
+        "B corresponde al intervalo de SAMA (bromuro de ipratropio: admisible 6 h, recomendable 12 h).",
+        "C y D corresponden a tiempos más prolongados propios de ultra-LABA (24-36 h) o LAMA (36-48 h)."
+      ],
+      "source": "Test problemas respiratorios.pdf (P15)",
+      "correctiveAction": "Repasar los tiempos de suspensión de broncodilatadores previos a una espirometría."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Fácil",
+      "question": "Indique cuál de los siguientes parámetros no es medido en una espirometría simple:",
+      "options": [
+        "Volumen de reserva inspiratoria.",
+        "Volumen tidal.",
+        "Volumen residual.",
+        "Capacidad vital."
+      ],
+      "correct": 2,
+      "keyRule": "El Volumen Residual (VR) NO se mide con espirometría; requiere pletismografía corporal o dilución de gases.",
+      "justification": "El volumen residual (VR) es el aire que queda en los pulmones tras una espiración máxima; al no poder movilizarse, no puede medirse mediante espirometría y requiere pletismografía corporal o dilución de gases inertes.",
+      "distractors": [
+        "A, B y D son incorrectas porque el VRI, el volumen corriente o tidal (VT) y la capacidad vital (CV = VRI + VRE + VT) sí se miden en la espirometría simple."
+      ],
+      "source": "Test problemas respiratorios.pdf (P16)",
+      "correctiveAction": "Diferenciar los volúmenes y capacidades medibles por espirometría frente a los que requieren pletismografía."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "El flujo espiratorio máximo (FEM) también conocido como PEF (pico de flujo espiratorio) es un parámetro especialmente útil para:",
+      "options": [
+        "Establecer nivel de gravedad en asma y crisis asmáticas.",
+        "Establecer la necesidad de realizar espirometría simple o espirometría forzada.",
+        "Decidir el tratamiento broncodilatador alternativo.",
+        "Comprobar la existencia de atrapamiento aéreo en caso de enfisema pulmonar."
+      ],
+      "correct": 0,
+      "keyRule": "FEM / PEF = pico máximo antes de expulsar el 15 % de la CVF; útil en diagnóstico de asma y crisis asmáticas como predictor de gravedad.",
+      "justification": "El flujo espiratorio máximo (FEM o PEF) es el pico máximo de flujo en una espiración forzada y resulta un marcador especialmente útil en el diagnóstico de asma y crisis asmáticas como predictor de gravedad.",
+      "distractors": [
+        "B, C y D son incorrectas porque el PEF no determina si hacer espirometría simple/forzada, no selecciona por sí solo un broncodilatador alternativo ni mide directamente el atrapamiento aéreo."
+      ],
+      "source": "Test problemas respiratorios.pdf (P17)",
+      "correctiveAction": "Repasar la utilidad clínica de los parámetros de la espirometría forzada (CVF, FEV1, FEM/PEF y FEF25-75)."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Una situación donde se observa que durante la inspiración existen retracciones intercostales al mismo tiempo que el abdomen se expande, lo que refleja que la entrada del aire depende exclusivamente del esfuerzo del diafragma, indica que estamos ante:",
+      "options": [
+        "Un paciente que tiene tiraje intercostal pero no indica claudicación.",
+        "Un paciente con respiración paradójica.",
+        "Un paciente con la vía aérea posiblemente obstruida.",
+        "Un paciente que está movilizando volúmenes elevados."
+      ],
+      "correct": 1,
+      "keyRule": "Respiración paradójica = retracciones intercostales + expansión abdominal en inspiración (entrada de aire solo por diafragma; riesgo de claudicación).",
+      "justification": "La respiración paradójica se caracteriza por retracciones intercostales durante la inspiración mientras el abdomen se expande, indicando que la entrada de aire depende únicamente del diafragma y que, al movilizar volúmenes escasos, el paciente puede claudicar en poco tiempo.",
+      "distractors": [
+        "A es incorrecta porque la respiración paradójica sí indica fatiga y riesgo inminente de claudicación respiratoria.",
+        "C y D son incorrectas porque no describen este patrón específico ni implica volúmenes elevados (al contrario, moviliza volúmenes muy escasos)."
+      ],
+      "source": "Test problemas respiratorios.pdf (P18)",
+      "correctiveAction": "Repasar la semiología de la dificultad respiratoria y el significado clínico de la respiración paradójica."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Para considerar aceptable una curva de espirometría forzada el inicio de la espiración debe iniciarse:",
+      "options": [
+        "Antes de 1-2 segundos tras la inspiración máxima.",
+        "Antes de 2-3 segundos tras la inspiración máxima.",
+        "Antes de 3-4 segundos tras la inspiración máxima.",
+        "Antes de 4-5 segundos tras la inspiración máxima."
+      ],
+      "correct": 0,
+      "keyRule": "Procedimiento de espirometría forzada: inspiración máxima con pausa previa < 1-2 segundos antes de la espiración explosiva.",
+      "justification": "En el procedimiento de la espirometría forzada, tras la inspiración máxima la pausa previa al inicio de la espiración explosiva debe ser menor de 1-2 segundos.",
+      "distractors": [
+        "B, C y D son incorrectas porque pausas superiores a 2 segundos tras la inspiración máxima invalidan el inicio de la maniobra forzada."
+      ],
+      "source": "Test problemas respiratorios.pdf (P19)",
+      "correctiveAction": "Repasar los pasos del procedimiento y los criterios de aceptabilidad de la espirometría."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Un capnógrafo que está colocado entre el TET del paciente y el circuito del ventilador, se considera:",
+      "options": [
+        "Un sensor de flujo medio.",
+        "Un sensor de flujo principal.",
+        "Un sensor de flujo lateral.",
+        "Un sensor de flujo paralelo."
+      ],
+      "correct": 1,
+      "keyRule": "Capnógrafo entre TET y circuito = sensor de flujo principal (mainstream, aumenta espacio muerto); conectado por línea de muestreo al monitor = flujo lateral.",
+      "justification": "Los sensores de flujo principal de vía aérea se colocan directamente en la vía aérea, entre el tubo endotraqueal (TET) y el circuito del ventilador, lo que aumenta el espacio muerto.",
+      "distractors": [
+        "C es incorrecta porque el sensor de flujo lateral está integrado en el monitor y conectado a la vía aérea mediante una línea de muestreo.",
+        "A y D son incorrectas porque no existen sensores de flujo medio o paralelo en la clasificación de capnógrafos."
+      ],
+      "source": "Test problemas respiratorios.pdf (P20)",
+      "correctiveAction": "Diferenciar los sensores de capnografía de flujo principal y de flujo lateral."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Qué fase del capnograma coincide con el valor máximo de CO₂ exhalado?:",
+      "options": [
+        "Fase II.",
+        "Fase IV.",
+        "Fase III.",
+        "Fase V."
+      ],
+      "correct": 2,
+      "keyRule": "Capnograma: Fase I (basal) | Fase II (ascenso) | Fase III (meseta alveolar, final = EtCO2 máximo) | Fase IV (descenso inspiratorio).",
+      "justification": "El valor máximo de CO2 exhalado (End-tidal CO2 o EtCO2) coincide con el final de la espiración, que corresponde a la fase III o meseta del capnograma.",
+      "distractors": [
+        "A es incorrecta porque la fase II corresponde a la pendiente ascendente al inicio de la eliminación de CO2.",
+        "B es incorrecta porque la fase IV es la caída brusca de la línea que corresponde a la inspiración.",
+        "D es incorrecta porque el capnograma normal consta de 4 fases (I a IV), no existe fase V."
+      ],
+      "source": "Test problemas respiratorios.pdf (P21)",
+      "correctiveAction": "Repasar las 4 fases de la curva normal de capnografía."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Fácil",
+      "question": "La educación del niño con asma es uno de los aspectos clave de su tratamiento. Respecto a esto, no es cierto que:",
+      "options": [
+        "La educación debe dirigirse principalmente a la familia durante la primera infancia y, a partir de los 8-9 años, centrarse sobre todo en el niño para fomentar su autonomía.",
+        "La educación del niño con asma es más efectiva cuando está acompañada de planes de acción personalizados por escrito.",
+        "La educación en asma se debe desarrollar de manera única en el ámbito de atención primaria.",
+        "La educación debe incluir información sobre síntomas, factores desencadenantes, técnica inhalatoria, autocontrol y estilo de vida, entre otros."
+      ],
+      "correct": 2,
+      "keyRule": "Educación en asma: debe desarrollarse en TODOS los ámbitos asistenciales donde sea atendido, con plan de acción por escrito.",
+      "justification": "La educación del niño y su familia debe desarrollarse en todos los ámbitos donde sea atendido (Atención Primaria, urgencias, hospital, escuela), no únicamente en Atención Primaria.",
+      "distractors": [
+        "A, B y D son afirmaciones ciertas según el manejo educativo del asma infantil."
+      ],
+      "source": "Test problemas respiratorios.pdf (P22)",
+      "correctiveAction": "Repasar los principios de educación terapéutica y planes de acción en asma infantil."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe correctamente el funcionamiento del electrodo de Severinghaus?:",
+      "options": [
+        "Es un sensor que mide directamente la presión parcial de oxígeno (PO₂) en sangre.",
+        "Se utiliza para medir la presión parcial de CO₂ (PCO₂) mediante la detección de cambios de pH inducidos por el CO₂ en una solución acuosa con bicarbonato sódico.",
+        "Es un electrodo que mide la concentración de sodio en el plasma sanguíneo.",
+        "Funciona exclusivamente para medir la temperatura corporal."
+      ],
+      "correct": 1,
+      "keyRule": "Electrodo de Severinghaus (capnometría transcutánea) = mide PCO2 detectando cambios de pH en solución acuosa con bicarbonato sódico.",
+      "justification": "En la capnometría transcutánea se emplea el electrodo de Severinghaus, sensible al pH, que detecta los cambios de pH inducidos por el CO2 en una solución acuosa con bicarbonato sódico para evaluar la presión parcial de CO2 en los tejidos subyacentes.",
+      "distractors": [
+        "A, C y D son incorrectas porque el electrodo de Severinghaus no mide PO2, sodio ni temperatura corporal de forma exclusiva."
+      ],
+      "source": "Test problemas respiratorios.pdf (P23)",
+      "correctiveAction": "Repasar el fundamento técnico de la capnometría transcutánea."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la medición del CO₂ al final de la espiración es correcta?:",
+      "options": [
+        "El capnograma normal muestra valores elevados de CO₂ al inicio de la espiración y una caída progresiva durante la inspiración.",
+        "Solo se utiliza en pacientes intubados.",
+        "Los valores normales de EtCO₂ son de 25-35 mmHg y no reflejan la PaCO₂ real.",
+        "Permite la monitorización continua y no invasiva de la ventilación."
+      ],
+      "correct": 3,
+      "keyRule": "EtCO2 = monitorización continua y no invasiva de la ventilación (intubados y no intubados); normal 35-45 mmHg.",
+      "justification": "La medición del CO2 al final de la espiración (EtCO2) constituye una monitorización continua y no invasiva de la ventilación tanto en pacientes intubados como no intubados.",
+      "distractors": [
+        "A es incorrecta porque al inicio de la espiración la concentración de CO2 es cero (fase I basal) y va subiendo hasta alcanzar el máximo al final de la espiración.",
+        "B es incorrecta porque también se utiliza en pacientes no intubados.",
+        "C es incorrecta porque los valores normales de EtCO2 son de 35-45 mmHg y reflejan la PaCO2 en condiciones normales."
+      ],
+      "source": "Test problemas respiratorios.pdf (P24)",
+      "correctiveAction": "Repasar los valores normales y aplicaciones de la capnografía."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Fácil",
+      "question": "Respecto a la monitorización de CO₂ transcutáneo, no es cierto que:",
+      "options": [
+        "Es un método invasivo de monitorización del CO₂.",
+        "Evalúa la PaCO₂ en los tejidos subyacentes a través de la piel con un electrodo de Severinghaus.",
+        "Puede hacer diferencias entre los valores de CO₂ transcutáneos y arteriales, aunque en general tiene una buena correlación.",
+        "Una baja perfusión tisular puede alterar las lecturas transcutáneas."
+      ],
+      "correct": 0,
+      "keyRule": "Capnometría transcutánea (tcCO2) = método NO invasivo; tcCO2 suele ser ~5 mmHg menor que la arterial.",
+      "justification": "La capnometría transcutánea es un método de monitorización no invasivo y dinámico del CO2 (por lo que afirmar que es invasivo es falso).",
+      "distractors": [
+        "B, C y D son afirmaciones ciertas: utiliza el electrodo de Severinghaus, existe una ligera diferencia (~5 mmHg menos que la arterial) con buena correlación general, y la baja perfusión tisular, fiebre o mal contacto alteran la lectura."
+      ],
+      "source": "Test problemas respiratorios.pdf (P25)",
+      "correctiveAction": "Repasar las características y limitaciones de la capnometría transcutánea."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Ante un paciente conectado a ventilación mecánica invasiva, debemos tener en cuenta que:",
+      "options": [
+        "No se produce ningún cambio a nivel hemodinámico en el paciente.",
+        "En la espiración, el ventilador ejerce una presión negativa sobre el pulmón del paciente.",
+        "La espiración es pasiva.",
+        "Debemos aspirar secreciones cada 3 horas, seis como máximo."
+      ],
+      "correct": 2,
+      "keyRule": "En VMI, la inspiración se produce por presión positiva externa y la espiración es pasiva (por retracción elástica).",
+      "justification": "En la ventilación mecánica invasiva convencional se introduce gas mediante presión positiva en la inspiración, mientras que la espiración es un proceso pasivo debido a la elasticidad pulmonar.",
+      "distractors": [
+        "A es incorrecta porque la presión positiva intratorácica sí puede generar alteraciones hemodinámicas.",
+        "B es incorrecta porque el ventilador no ejerce presión negativa en la espiración (se mantiene la PEEP).",
+        "D es incorrecta porque la aspiración de secreciones no se realiza de forma rutinaria a horario fijo sino según necesidad clínica."
+      ],
+      "source": "Test problemas respiratorios.pdf (P26)",
+      "correctiveAction": "Repasar la fisiología básica de la ventilación mecánica invasiva."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Fácil",
+      "question": "En la modalidad ventilatoria NAVA-VNI, el sensor o trigger es:",
+      "options": [
+        "De flujo.",
+        "De presión.",
+        "Neural.",
+        "De volumen."
+      ],
+      "correct": 2,
+      "keyRule": "NAVA = Ventilación Asistida Ajustada Neuralmente → trigger neural (actividad eléctrica diafragmática, Edi).",
+      "justification": "La ventilación NAVA (Ventilación Asistida Ajustada Neuralmente) utiliza como trigger la actividad eléctrica diafragmática (Edi), que capta directamente el impulso respiratorio neural del centro respiratorio a través del nervio frénico.",
+      "distractors": [
+        "A, B y D son triggers convencionales neumáticos o de volumen, pero no el específico de la modalidad NAVA."
+      ],
+      "source": "Test problemas respiratorios.pdf (P27)",
+      "correctiveAction": "Repasar las terapias especiales de ventilación mecánica (NAVA, VAFO, Heliox)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Para calcular la distancia correcta a introducir del catéter Edi por la boca, seguiremos la regla:",
+      "options": [
+        "Medir la distancia boca-oreja-apófisis xifoides (MEX).",
+        "Medir la distancia nariz-oreja-distancia media entre apófisis xifoides y ombligo (NEMU).",
+        "Medir la distancia de nariz-oreja-apófisis xifoides (NEX).",
+        "Medir la distancia desde la nariz o boca hasta el reborde superior de la última costilla (NEC)."
+      ],
+      "correct": 2,
+      "keyRule": "Catéter Edi (NAVA): medir siempre la distancia NEX (Nariz-Oreja-apófisis Xifoides), tanto si la inserción es oral como nasal.",
+      "justification": "Para colocar el catéter Edi (sonda esofágica con electrodos a la altura del diafragma), se mide la distancia NEX (Nariz-Oreja-apófisis Xifoides), independientemente de que la inserción sea orogástrica o nasogástrica.",
+      "distractors": [
+        "A, B y D proponen mediciones alternativas (MEX, NEMU, NEC) que no son las empleadas en la colocación del catéter Edi."
+      ],
+      "source": "Test problemas respiratorios.pdf (P28)",
+      "correctiveAction": "Recordar la regla NEX para la colocación del catéter Edi en ventilación NAVA."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Ante un niño de 4 años con una crisis asmática sin sibilancias y con un movimiento máximo del esternocleidomastoideo, en el apartado de sibilancias según el Pulmonary Socore, tendrá una puntuación de:",
+      "options": [
+        "0.",
+        "1.",
+        "2.",
+        "3."
+      ],
+      "correct": 3,
+      "keyRule": "Pulmonary Score: si NO hay sibilancias (tórax silente) pero la actividad del esternocleidomastoideo está aumentada → puntuar sibilancias con 3.",
+      "justification": "Según la nota aclaratoria del Pulmonary Score (PS), si no se auscultan sibilancias y la actividad del esternocleidomastoideo está aumentada, el apartado de sibilancias debe puntuarse con un 3 (por obstrucción grave con hipoventilación).",
+      "distractors": [
+        "A, B y C son incorrectas porque puntuar con 0, 1 o 2 subestimaría una crisis asmática grave con tórax silente."
+      ],
+      "source": "Test problemas respiratorios.pdf (P29)",
+      "correctiveAction": "Repasar la regla de puntuación especial del Pulmonary Score cuando hay ausencia de sibilancias con tiraje."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 7,
+      "topicName": "7. Patología respiratoria",
+      "difficulty": "Media",
+      "question": "Con el objetivo de valorar la dificultad de ventilación de un paciente con mascarilla fácil y bolsa autoinflable, existe una herramienta que puede ser de ayuda, se trata de:",
+      "options": [
+        "Escala COPUR.",
+        "Regla SMILE.",
+        "Escala de Han.",
+        "Clasificación de Cormack-Lehane."
+      ],
+      "correct": 2,
+      "keyRule": "Escala de Han (grados 0-IV) = valora dificultad/facilidad de ventilación con mascarilla facial; grados III-IV indican riesgo de vía aérea difícil.",
+      "justification": "La escala de Han se basa en la dificultad o facilidad para ventilar a un paciente con mascarilla facial (grados I-II ventilación fácil/posible; grados III-IV dificultad significativa o imposible).",
+      "distractors": [
+        "A y B son incorrectas porque la escala COPUR y la regla SMILE predicen dificultad de intubación endotraqueal en pediatría.",
+        "D es incorrecta porque Cormack-Lehane clasifica la visualización de cuerdas vocales mediante laringoscopia directa."
+      ],
+      "source": "Test problemas respiratorios.pdf (P30)",
+      "correctiveAction": "Diferenciar las escalas de valoración de ventilación difícil (Han) frente a intubación difícil (Mallampati, Cormack-Lehane, COPUR, SMILE)."
+    }
+  ]
+}
