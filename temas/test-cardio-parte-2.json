@@ -1,0 +1,722 @@
+{
+  "metadata": {
+    "source": "Test cardio.pdf (Parte 2: Preguntas 31 a 60)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Sobre las manifestaciones de endocarditis bacteriana subaguda, ¿cuál de los siguientes pares lesión-característica es correcto?:",
+      "options": [
+        "Lesiones de Janeway: nódulos dolorosos en pulpejos de dedos.",
+        "Nódulos de Osler: máculas hemorrágicas indoloras en palmas.",
+        "Manchas de Roth: exudados algodonosos sin hemorragia asociada.",
+        "Lesiones de Janeway: máculas/nódulos eritematosos hemorrágicos, indoloros, en palmas y plantas."
+      ],
+      "correct": 3,
+      "keyRule": "Janeway = indoloros en palmas/plantas; Osler = nódulos dolorosos en pulpejos; Roth = hemorragias retinianas con centro pálido.",
+      "justification": "Las lesiones de Janeway son máculas o nódulos eritematosos hemorrágicos e indoloros localizados en palmas y plantas, típicos de endocarditis infecciosa.",
+      "distractors": [
+        "A y B invierten las características de los nódulos de Osler (dolorosos, en pulpejos) y las lesiones de Janeway (indoloras).",
+        "C es falsa porque las manchas de Roth son hemorragias retinianas con centro pálido."
+      ],
+      "source": "Test cardio.pdf (P31)",
+      "correctiveAction": "Diferenciar los signos periféricos clásicos de la endocarditis infecciosa (Osler, Janeway y Roth)."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿En qué pacientes se recomienda la profilaxis antibiótica de endocarditis infecciosa?:",
+      "options": [
+        "En pacientes con cardiopatías de máximo riesgo en procedimientos dentales con manipulación de mucosa.",
+        "En todos los pacientes con fiebre que vayan a someterse a un procedimiento.",
+        "En todos los niños con soplo funcional.",
+        "En cualquier paciente con caries dental."
+      ],
+      "correct": 0,
+      "keyRule": "Profilaxis antibiótica de EI: solo en cardiopatías de alto/máximo riesgo + procedimientos dentales invasivos (manipulación gingival/mucosa).",
+      "justification": "Las guías actuales restringen la profilaxis antibiótica de endocarditis infecciosa a pacientes con cardiopatías de máximo riesgo (prótesis valvulares, EI previa, ciertas cardiopatías congénitas cianóticas o reparadas con material protésico) ante procedimientos dentales que manipulen encía, región periapical o mucosa oral.",
+      "distractors": [
+        "B, C y D son falsas porque no se indica profilaxis antibiótica universal en fiebre, soplos inocentes o caries sin cardiopatía de alto riesgo y procedimiento invasivo."
+      ],
+      "source": "Test cardio.pdf (P32)",
+      "correctiveAction": "Revisar las indicaciones actuales de profilaxis antibiótica frente a endocarditis infecciosa."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "Según la guía clínica publicada por la Asociación Española de Pediatría para la prevención de endocarditis infecciosa (EI) en pediatría, ¿cuál es la medida más importante de prevención primaria de EI?:",
+      "options": [
+        "Profilaxis antibiótica universal.",
+        "Higiene bucodental estricta.",
+        "Vacunación anual antigripal.",
+        "Evitar deporte de contacto."
+      ],
+      "correct": 1,
+      "keyRule": "Prevención primaria más importante de EI = higiene bucodental estricta y revisiones odontológicas periódicas.",
+      "justification": "La medida más eficaz e importante de prevención primaria de la endocarditis infecciosa es mantener una higiene bucodental estricta y revisiones dentales regulares para reducir las bacteriemias cotidianas de origen oral.",
+      "distractors": [
+        "A es falsa porque la profilaxis antibiótica no es universal.",
+        "C y D no constituyen la medida principal de prevención primaria de EI."
+      ],
+      "source": "Test cardio.pdf (P33)",
+      "correctiveAction": "Recordar el papel prioritario de la higiene bucodental en la prevención de la endocarditis infecciosa."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la etiología más frecuente de miocarditis en el paciente pediátrico?:",
+      "options": [
+        "Autoinmune.",
+        "Tóxica.",
+        "Paraneoplásica.",
+        "Infecciosa, principalmente viral."
+      ],
+      "correct": 3,
+      "keyRule": "Miocarditis pediátrica: etiología más frecuente = infecciosa, principalmente viral (enterovirus, adenovirus, parvovirus B19...).",
+      "justification": "En el paciente pediátrico, la causa más frecuente de miocarditis es la infecciosa, predominantemente de origen viral.",
+      "distractors": [
+        "A, B y C son etiologías mucho menos frecuentes en la edad pediátrica."
+      ],
+      "source": "Test cardio.pdf (P34)",
+      "correctiveAction": "Repasar la etiología de la miocarditis en pediatría."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿Cuál se considera, globalmente, la causa más frecuente de miocarditis?:",
+      "options": [
+        "Enfermedad de Chagas.",
+        "VIH.",
+        "Toxoplasma gondii.",
+        "Virus influenza."
+      ],
+      "correct": 0,
+      "keyRule": "Causa más frecuente de miocarditis a nivel global/mundial = Enfermedad de Chagas (Trypanosoma cruzi).",
+      "justification": "A nivel global (mundial), la miocardiopatía chagásica producida por Trypanosoma cruzi (enfermedad de Chagas) se considera la causa más frecuente de miocarditis, especialmente por su elevada prevalencia en áreas endémicas.",
+      "distractors": [
+        "B, C y D pueden producir miocarditis, pero no representan la causa global más frecuente."
+      ],
+      "source": "Test cardio.pdf (P35)",
+      "correctiveAction": "Distinguir la etiología más frecuente en pediatría en nuestro medio (viral) frente a la causa global mundial (Chagas)."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Según la fisiopatología de la miocarditis infecciosa (MI), puede afirmarse que:",
+      "options": [
+        "El desenlace clínico se resuelve siempre en semanas por rápida regeneración miocárdica.",
+        "Las tres fases fisiopatológicas se completan siempre en menos de un mes.",
+        "La evolución puede extenderse meses o años desde la invasión inicial de los miocitos.",
+        "No existe correlación entre fases fisiopatológicas y evolución clínica."
+      ],
+      "correct": 2,
+      "keyRule": "Miocarditis infecciosa: 3 fases (infección viral, respuesta inmune, remodelado/fibrosis) que pueden prolongarse meses o años.",
+      "justification": "La miocarditis infecciosa evoluciona en tres fases (lesión directa inicial, respuesta inflamatoria/autoinmune y remodelado ventricular/miocardiopatía dilatada) cuya progresión puede extenderse durante meses o años.",
+      "distractors": [
+        "A y B son falsas porque no siempre se resuelve en semanas ni completa las tres fases en menos de un mes.",
+        "D es falsa porque sí existe correlación fisiopatológica con la evolución clínica."
+      ],
+      "source": "Test cardio.pdf (P36)",
+      "correctiveAction": "Repasar las tres fases fisiopatológicas de la miocarditis infecciosa y su cronología."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿En qué grupos de edad se describen los picos de incidencia de miocarditis?:",
+      "options": [
+        "RN y > 18 años.",
+        "< 2 años y adolescentes (13-18 años).",
+        "2-5 años y > 65 años.",
+        "6-12 años y > 40 años."
+      ],
+      "correct": 1,
+      "keyRule": "Picos de incidencia de miocarditis pediátrica: distribución bimodal (< 2 años y adolescentes 13-18 años).",
+      "justification": "La incidencia de miocarditis en la edad pediátrica presenta una distribución bimodal con dos picos principales: en menores de 2 años (lactantes) y en adolescentes de 13 a 18 años.",
+      "distractors": [
+        "A, C y D no corresponden a los grupos etarios pediátricos de mayor incidencia descritos."
+      ],
+      "source": "Test cardio.pdf (P37)",
+      "correctiveAction": "Recordar los dos picos etarios de incidencia de la miocarditis en pediatría."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "En relación con la miocarditis en el paciente pediátrico, ¿cuál de las siguientes manifestaciones clínicas es más característica en neonatos y lactantes?:",
+      "options": [
+        "Dolor precordial intenso y shock cardiogénico.",
+        "Edema agudo de pulmón como síntoma inicial, pudiendo estar acompañado de hemoptisis.",
+        "Signos de insuficiencia cardiaca, arritmias y dolor precordial.",
+        "Fiebre, irritabilidad, sudoración y palidez."
+      ],
+      "correct": 3,
+      "keyRule": "Miocarditis en neonatos/lactantes = síntomas inespecíficos (fiebre, irritabilidad, sudoración, palidez, rechazo de tomas).",
+      "justification": "En neonatos y lactantes, la miocarditis suele manifestarse inicialmente con clínica inespecífica como fiebre, irritabilidad, sudoración, palidez y rechazo de las tomas, a diferencia de niños mayores y adolescentes que expresan dolor precordial o palpitaciones.",
+      "distractors": [
+        "A y C corresponden más a niños mayores o adolescentes capaces de referir dolor precordial.",
+        "B no es la forma de presentación inicial más característica en lactantes."
+      ],
+      "source": "Test cardio.pdf (P38)",
+      "correctiveAction": "Diferenciar la presentación clínica de la miocarditis según la edad (lactante vs. adolescente)."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la miocardiopatía hipertrófica en adolescentes es correcta?:",
+      "options": [
+        "Es una cardiopatía no hereditaria, por lo que no se recomienda cribado familiar.",
+        "No se asocia a muerte súbita en deportistas, por lo que no es necesario restringir el ejercicio.",
+        "Es una cardiopatía familiar que puede causar insuficiencia cardiaca y muerte súbita en jóvenes deportistas, por lo que se recomienda cribado familiar y evitar ejercicio intenso.",
+        "El tratamiento se limita a antiinflamatorios y no requiere dispositivos como DAI."
+      ],
+      "correct": 2,
+      "keyRule": "Miocardiopatía hipertrófica: cardiopatía familiar (AD) + causa principal de muerte súbita en jóvenes deportistas → cribado familiar y evitar ejercicio intenso.",
+      "justification": "La miocardiopatía hipertrófica es una enfermedad genética familiar que puede provocar insuficiencia cardiaca, arritmias y muerte súbita en adolescentes y jóvenes deportistas; exige cribado familiar y restricción del ejercicio físico intenso.",
+      "distractors": [
+        "A y B son falsas porque sí es hereditaria y sí se asocia a muerte súbita.",
+        "D es falsa porque los antiinflamatorios no son su base terapéutica y en pacientes de alto riesgo está indicado el DAI."
+      ],
+      "source": "Test cardio.pdf (P39)",
+      "correctiveAction": "Repasar el manejo, cribado y prevención de muerte súbita en la miocardiopatía hipertrófica."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En un niño con pericarditis aguda vírica, ¿cuál de las siguientes combinaciones es más característica?:",
+      "options": [
+        "Dolor torácico opresivo que no varía con la postura; etiología bacteriana en la mayoría de los casos.",
+        "Dolor retroesternal que aumenta en decúbito y con la inspiración, mejora al inclinarse hacia adelante, con fiebre baja.",
+        "Dolor torácico únicamente con el esfuerzo, sin fiebre ni síntomas generales; causa principal autoinmune.",
+        "Ausencia de dolor y fiebre, predominio de síncope y palpitaciones; causa principal neoplásica."
+      ],
+      "correct": 1,
+      "keyRule": "Pericarditis aguda vírica: dolor pleurítico retroesternal que empeora en decúbito/inspiración y mejora al inclinarse hacia delante (plegaria mahometana).",
+      "justification": "El dolor pericárdico típico es retroesternal o precordial, de características pleuríticas (empeora con la inspiración profunda y el decúbito supino) y alivia al sentarse e inclinarse hacia delante, acompañándose habitualmente de febrícula o fiebre baja en las formas víricas.",
+      "distractors": [
+        "A describe dolor isquémico y etiología bacteriana errónea.",
+        "C y D describen cuadros atípicos y causas no mayoritarias en pediatría."
+      ],
+      "source": "Test cardio.pdf (P40)",
+      "correctiveAction": "Recordar las características semiológicas del dolor pericárdico."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la causa más frecuente de valvulopatía en la edad pediátrica?:",
+      "options": [
+        "Malformaciones congénitas valvulares.",
+        "Fiebre reumática.",
+        "Enfermedad degenerativa de las válvulas.",
+        "Endocarditis infecciosa."
+      ],
+      "correct": 0,
+      "keyRule": "Causa más frecuente de valvulopatía en pediatría = malformaciones congénitas valvulares.",
+      "justification": "En la población pediátrica, la mayoría de las valvulopatías son secundarias a malformaciones congénitas valvulares (como válvula aórtica bicúspide o estenosis pulmonar congénita), a diferencia del adulto donde predominan las causas degenerativas.",
+      "distractors": [
+        "B (fiebre reumática) es causa importante en países en desarrollo pero no la más frecuente en nuestro medio.",
+        "C (degenerativa) es propia del adulto mayor y D es menos frecuente que las congénitas."
+      ],
+      "source": "Test cardio.pdf (P41)",
+      "correctiveAction": "Repasar la etiología de las valvulopatías en la infancia."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones describe mejor el roce pericárdico?:",
+      "options": [
+        "Soplo sistólico de eyección en foco aórtico, que aumenta con la espiración profunda.",
+        "Soplo holosistólico irradiado a la axila, típico de insuficiencia mitral.",
+        "Frote pericárdico: ruido áspero, de roce, variable, que puede oírse en sístole y diástole, producido por el roce de las hojas pericárdicas inflamadas.",
+        "Soplo continuo en \"máquina de vapor\", propio del ductus arterioso persistente."
+      ],
+      "correct": 2,
+      "keyRule": "Roce pericárdico = ruido áspero, superficial, variable, audible en sístole y diástole por fricción de hojas pericárdicas inflamadas.",
+      "justification": "El roce pericárdico es un sonido áspero, de fricción, característico de la pericarditis aguda, producido por el rozamiento de las hojas visceral y parietal del pericardio inflamadas, que puede auscultarse tanto en sístole como en diástole.",
+      "distractors": [
+        "A describe una estenosis aórtica; B describe una insuficiencia mitral; D describe el soplo continuo de Gibson del DAP."
+      ],
+      "source": "Test cardio.pdf (P42)",
+      "correctiveAction": "Diferenciar los principales soplos cardiacos del roce pericárdico."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "Sobre los soplos inocentes en la infancia, señale la opción correcta:",
+      "options": [
+        "Son habitualmente diastólicos y se asocian con frecuencia a cianosis y retraso ponderoestatural.",
+        "Son soplos en un corazón estructuralmente normal, típicamente sistólicos, sin repercusión clínica ni necesidad de tratamiento ni restricciones.",
+        "Se asocian siempre a cardiopatía estructural y precisan vigilancia instrumental periódica.",
+        "La radiografía de tórax y el ECG son el \"gold standard\" para confirmar que un soplo es inocente."
+      ],
+      "correct": 1,
+      "keyRule": "Soplo inocente: corazón normal + típicamente sistólico + asintomático + sin tratamiento ni restricción física.",
+      "justification": "Los soplos inocentes o funcionales se auscultan en corazones estructuralmente sanos, suelen ser sistólicos suaves, varían con la postura o frecuencia cardiaca, no producen repercusión clínica ni requieren tratamiento ni limitación deportiva.",
+      "distractors": [
+        "A es falsa porque los soplos diastólicos y la cianosis sugieren patología orgánica.",
+        "C es falsa porque no hay cardiopatía estructural.",
+        "D es falsa porque el diagnóstico es clínico (y si hay duda, la prueba de elección es el ecocardiograma, no Rx/ECG)."
+      ],
+      "source": "Test cardio.pdf (P43)",
+      "correctiveAction": "Repasar las características clínicas que distinguen un soplo inocente de un soplo patológico."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "Señale la opción que corresponde con la enfermedad de Kawasaki:",
+      "options": [
+        "Es una vasculitis crónica, de curso prolongado, típica del adolescente.",
+        "Es una vasculitis sistémica aguda, autolimitada, que predomina en lactantes y niños pequeños (< 5 años), y es la principal causa de cardiopatía adquirida en países desarrollados.",
+        "Es la vasculitis más frecuente en la infancia, por delante de la púrpura de Schönlein Henoch.",
+        "No se asocia a complicaciones coronarias, la evolución suele ser buena con corrección de los parámetros inflamatorios."
+      ],
+      "correct": 1,
+      "keyRule": "Kawasaki: vasculitis aguda autolimitada en < 5 años; principal causa de cardiopatía adquirida en países desarrollados (aneurismas coronarios).",
+      "justification": "La enfermedad de Kawasaki es una vasculitis sistémica aguda de vasos de pequeño y mediano calibre que afecta principalmente a menores de 5 años y constituye la primera causa de cardiopatía adquirida infantil en países desarrollados debido al riesgo de aneurismas coronarios.",
+      "distractors": [
+        "A es falsa porque es aguda y afecta a < 5 años.",
+        "C es falsa porque la vasculitis más frecuente en la infancia es la púrpura de Schönlein-Henoch.",
+        "D es falsa porque su complicación más grave son precisamente los aneurismas de arterias coronarias."
+      ],
+      "source": "Test cardio.pdf (P44)",
+      "correctiveAction": "Repasar la epidemiología y complicaciones coronarias de la enfermedad de Kawasaki."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "En relación con el tratamiento de la enfermedad de Kawasaki y el calendario vacunal, ¿cuál de las siguientes afirmaciones es correcta?:",
+      "options": [
+        "Tras la administración de inmunoglobulina intravenosa (IGIV) pueden administrarse vacunas vivas atenuadas sin restricciones de tiempo.",
+        "La IGIV puede interferir con la respuesta a vacunas vivas, por lo que se recomienda retrasar la administración de triple vírica y varicela varios meses tras el tratamiento.",
+        "El uso de ácido acetilsalicílico (AAS) contraindica la vacunación antigripal por riesgo de síndrome de Reye.",
+        "La enfermera no tiene un papel relevante más allá de administrar IGIV y AAS."
+      ],
+      "correct": 1,
+      "keyRule": "Kawasaki + IGIV: retrasar vacunas vivas atenuadas (triple vírica y varicela) varios meses (habitualmente 11 meses tras dosis altas de IGIV).",
+      "justification": "Los anticuerpos transferidos con la inmunoglobulina intravenosa (IGIV) neutralizan los virus vacunales atenuados e impiden la inmunogenicidad de vacunas vivas como la triple vírica y la varicela, por lo que debe posponerse su administración varios meses.",
+      "distractors": [
+        "A es falsa por la interferencia inmunológica descrita.",
+        "C es falsa porque el tratamiento crónico con AAS es precisamente una indicación de vacunación antigripal (de hecho, la infección gripal natural + AAS aumenta el riesgo de síndrome de Reye).",
+        "D es falsa porque el seguimiento enfermero incluye monitorización, educación familiar y adecuación del calendario vacunal."
+      ],
+      "source": "Test cardio.pdf (P45)",
+      "correctiveAction": "Recordar los intervalos entre administración de IGIV y vacunas vivas atenuadas."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes definiciones es correcta en relación con la presión arterial en pediatría?:",
+      "options": [
+        "La presión arterial media (PAM) es irrelevante en niños y se utiliza solo en adultos críticos.",
+        "La presión del pulso es la suma de PAS y PAD.",
+        "La HTA se define como PAS y PAD ≥ percentil 90 para edad, sexo y talla.",
+        "La PAM se calcula como 1/3 de la PAS + 2/3 de la PAD y es clave para valorar la perfusión de órganos vitales."
+      ],
+      "correct": 3,
+      "keyRule": "PAM = (1/3 PAS + 2/3 PAD) = PAD + 1/3(PAS - PAD); refleja la perfusión de órganos vitales.",
+      "justification": "La presión arterial media (PAM) se estima mediante la fórmula 1/3 PAS + 2/3 PAD y constituye un indicador esencial de la perfusión tisular y de órganos vitales también en pediatría.",
+      "distractors": [
+        "A es falsa porque la PAM es fundamental en el paciente pediátrico crítico.",
+        "B es falsa porque la presión de pulso es la diferencia (PAS - PAD), no la suma.",
+        "C es falsa porque el percentil 90-95 corresponde a presión arterial elevada; la HTA se define como ≥ percentil 95."
+      ],
+      "source": "Test cardio.pdf (P46)",
+      "correctiveAction": "Repasar la fórmula de la PAM, la presión del pulso y los percentiles de HTA pediátrica."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En relación con la hipertensión arterial (HTA) en la edad pediátrica, señale la opción verdadera:",
+      "options": [
+        "La mayoría de los casos de HTA en la infancia son primarios o esenciales, independientemente de la edad.",
+        "En pediatría, la HTA secundaria (de causa renal, cardiovascular o endocrina) es la forma más frecuente, aunque la HTA esencial aumenta en adolescentes postpuberales con sobrepeso o antecedentes familiares.",
+        "La HTA es excepcional en niños y, cuando aparece, suele deberse casi siempre a errores en la técnica de medida o a falta de adaptación a los parámetros actuales.",
+        "Las causas pulmonares apenas se relacionan con HTA en la infancia."
+      ],
+      "correct": 1,
+      "keyRule": "HTA pediátrica: predomina la secundaria (renal, vascular, endocrina), aunque en adolescentes con sobrepeso crece la esencial.",
+      "justification": "A diferencia de los adultos, en la edad pediátrica la hipertensión arterial secundaria (especialmente de origen parenquimatoso renal o renovascular, cardiovascular o endocrino) es la forma predominante, si bien la HTA esencial cobra mayor peso en adolescentes postpuberales con obesidad/sobrepeso o historia familiar.",
+      "distractors": [
+        "A es falsa porque en niños pequeños predomina la HTA secundaria.",
+        "C y D son falsas (p. ej., displasia broncopulmonar puede asociarse a HTA, y la HTA infantil es una entidad clínica real que requiere cribado)."
+      ],
+      "source": "Test cardio.pdf (P47)",
+      "correctiveAction": "Repasar las diferencias etiológicas de la HTA según la edad pediátrica."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En relación con el tratamiento de la hipertensión arterial (HTA) en la edad pediátrica, señale la opción que más se ajusta a las recomendaciones actuales:",
+      "options": [
+        "Se considera que todos los niños con cifras de HTA deben iniciar tratamiento farmacológico desde el diagnóstico, por el riesgo de repercusiones a largo plazo.",
+        "Los agonistas alfa 2 centrales constituyen la base del tratamiento de la HTA en pediatría, indicándose de forma preferente en la mayoría de los casos.",
+        "El tratamiento de la HTA en niños se basa en medidas no farmacológicas de estilo de vida, reservando el tratamiento farmacológico para casos seleccionados.",
+        "Las medidas higiénico dietéticas han visto limitada su utilidad en el paciente prepuberal, siendo este un grupo de pacientes candidato a tratamiento farmacológico."
+      ],
+      "correct": 2,
+      "keyRule": "Tratamiento inicial HTA pediátrica = medidas no farmacológicas (dieta DASH, ejercicio, control ponderal); fármacos solo en casos seleccionados.",
+      "justification": "Las guías actuales establecen como pilar inicial del tratamiento de la HTA pediátrica las modificaciones del estilo de vida (alimentación saludable baja en sodio, actividad física y control del peso), reservando la terapia farmacológica para HTA sintomática, secundaria, estadio 2 persistente, daño de órgano diana o fracaso de medidas no farmacológicas.",
+      "distractors": [
+        "A y D son falsas porque no todos los niños requieren fármacos de entrada y las medidas dietéticas son útiles en todas las edades.",
+        "B es falsa porque los fármacos de primera línea cuando se precisan son IECA, ARA-II, calcioantagonistas o tiazidas, no alfa-2 agonistas centrales."
+      ],
+      "source": "Test cardio.pdf (P48)",
+      "correctiveAction": "Repasar el escalonamiento terapéutico de la HTA en pediatría."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En relación con la hipotensión ortostática y el síncope en la edad pediátrica, señale la opción correcta:",
+      "options": [
+        "El síncope vasovagal/neurocardiogénico y la hipotensión ortostática por deshidratación o bipedestación prolongada, son las causas más habituales de síncope en niños y adolescentes.",
+        "La causa más frecuente de síncope en niños es una cardiopatía estructural severa.",
+        "La hipotensión ortostática se define como una caída de la PAS ≥ 40 mmHg dentro de los 10 minutos tras la bipedestación.",
+        "El síncope durante el ejercicio sin pródromos suele ser benigno y no requiere estudio cardiológico."
+      ],
+      "correct": 0,
+      "keyRule": "Síncope pediátrico más frecuente = vasovagal / neurocardiogénico e hipotensión ortostática.",
+      "justification": "La inmensa mayoría de los síncopes en niños y adolescentes son benignos y de origen vasovagal (neurocardiogénico) o por hipotensión ortostática secundaria a bipedestación prolongada o deshidratación.",
+      "distractors": [
+        "B es falsa porque las cardiopatías estructurales son poco frecuentes aunque graves.",
+        "C es falsa porque la hipotensión ortostática se define por caída de PAS ≥ 20 mmHg o PAD ≥ 10 mmHg en los primeros 3 minutos.",
+        "D es falsa porque el síncope de esfuerzo o sin pródromos es un signo de alarma que obliga a estudio cardiológico."
+      ],
+      "source": "Test cardio.pdf (P49)",
+      "correctiveAction": "Diferenciar los datos de alarma cardiogénica en el síncope pediátrico frente al síncope vasovagal."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "Señale la opción que más se ajusta a la clínica de la insuficiencia cardiaca (IC) en el paciente pediátrico:",
+      "options": [
+        "Los edemas periféricos y la ortopnea son hallazgos tempranos que pueden ayudar al diagnóstico inicial.",
+        "En adolescentes con IC predominan la sudoración con la toma y el fracaso de medro, mientras que la disnea de esfuerzo es excepcional relacionado con su capacidad aeróbica.",
+        "En lactantes y preescolares son típicos la dificultad para la alimentación, la fatiga precoz con las tomas, la taquipnea, la sudoración durante la toma, el fracaso de medro y la irritabilidad.",
+        "Los síntomas y signos de IC en la infancia no varían según el grupo de edad y son superponibles a los del adulto desde el inicio."
+      ],
+      "correct": 2,
+      "keyRule": "Clínica IC en lactantes = fatiga y sudoración con las tomas + taquipnea + escasa ganancia ponderal (fracaso de medro) + irritabilidad.",
+      "justification": "En lactantes y niños pequeños la insuficiencia cardiaca se manifiesta principalmente durante la alimentación (que equivale a su esfuerzo físico): dificultad para succionar, fatiga precoz, sudoración profusa, taquipnea, irritabilidad y fallo de medro.",
+      "distractors": [
+        "A es falsa porque los edemas periféricos son signos más tardíos o propios de niños mayores/adultos.",
+        "B y D son falsas porque la clínica varía notablemente según la edad (en adolescentes predomina la intolerancia al ejercicio y disnea de esfuerzo)."
+      ],
+      "source": "Test cardio.pdf (P50)",
+      "correctiveAction": "Repasar las manifestaciones clínicas específicas de la IC en el lactante."
+    },
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Señale la opción correcta respecto a la insuficiencia cardiaca en pediatría según las recomendaciones de la ISHLT 2025:",
+      "options": [
+        "La clasificación funcional NYHA se utiliza en todos los niños con IC.",
+        "La IC pediátrica se considera un síndrome propio y se estratifica con la escala de Ross en menores de 6 años y con NYHA en mayores de 6 años.",
+        "El tratamiento estándar de la IC pediátrica en las guías ISHLT se limita a diuréticos y digoxina.",
+        "Las guías ISHLT 2025 no consideran la IC pediátrica como entidad específica, sino como una extrapolación de la IC del adulto."
+      ],
+      "correct": 1,
+      "keyRule": "ISHLT 2025 IC pediátrica: síndrome propio → Escala de Ross (< 6 años) y NYHA (≥ 6 años).",
+      "justification": "Las guías ISHLT 2025 reconocen la insuficiencia cardiaca pediátrica como un síndrome específico y utilizan la clasificación funcional de Ross para menores de 6 años (adaptada a la alimentación y signos en lactantes/preescolares) y la escala NYHA para mayores de 6 años.",
+      "distractors": [
+        "A y D son falsas porque NYHA no es aplicable a lactantes/menores de 6 años y la IC pediátrica tiene entidad propia.",
+        "C es falsa porque el abordaje farmacológico incluye IECA/ARA-II, betabloqueantes, ARM, etc., además de diuréticos."
+      ],
+      "source": "Test cardio.pdf (P51)",
+      "correctiveAction": "Recordar los puntos clave de las guías ISHLT 2025 en IC pediátrica (Ross vs. NYHA)."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "La definición hemodinámica de hipertensión pulmonar a partir de los 3 meses de vida se basa en:",
+      "options": [
+        "Presión sistólica en arteria pulmonar ≥ 35 mmHg.",
+        "Resistencia vascular pulmonar > 2 UW.",
+        "Gradiente VD–arteria pulmonar ≥ 20 mmHg.",
+        "Presión media en la arteria pulmonar (PAPm) > 20 mmHg en reposo."
+      ],
+      "correct": 3,
+      "keyRule": "Definición hemodinámica actualizada de HTP (≥ 3 meses de vida) = PAPm > 20 mmHg en reposo.",
+      "justification": "De acuerdo con la definición hemodinámica actual, la hipertensión pulmonar a partir de los 3 meses de vida se define por una presión arterial pulmonar media (PAPm) > 20 mmHg en reposo medida mediante cateterismo cardiaco derecho.",
+      "distractors": [
+        "A, B y C no constituyen por sí solas el criterio definitorio básico actualizado de PAPm > 20 mmHg (el umbral de RVP > 2 UW define el componente precapilar junto con PAPm > 20 y PCP ≤ 15)."
+      ],
+      "source": "Test cardio.pdf (P52)",
+      "correctiveAction": "Memorizar el umbral hemodinámico actualizado de hipertensión pulmonar (PAPm > 20 mmHg)."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En cuidados intensivos, un tratamiento inhalado utilizado en HTP es:",
+      "options": [
+        "Oxígeno hiperbárico.",
+        "Óxido nítrico inhalado.",
+        "Helio-oxígeno.",
+        "Aire ambiente humidificado."
+      ],
+      "correct": 1,
+      "keyRule": "HTP en UCI = óxido nítrico inhalado (ONi) como vasodilatador pulmonar selectivo.",
+      "justification": "El óxido nítrico inhalado (ONi) actúa como vasodilatador pulmonar selectivo que reduce la presión arterial pulmonar y las resistencias vasculares pulmonares sin producir hipotensión sistémica.",
+      "distractors": [
+        "A, C y D no son tratamientos vasodilatadores pulmonares inhalados específicos para la hipertensión pulmonar."
+      ],
+      "source": "Test cardio.pdf (P53)",
+      "correctiveAction": "Repasar el mecanismo y uso del óxido nítrico inhalado en la HTP."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Las cardiopatías familiares se caracterizan, desde el punto de vista genético, porque:",
+      "options": [
+        "Son mayoritariamente autosómicas recesivas ligadas al sexo.",
+        "Se transmiten casi siempre de forma mitocondrial.",
+        "En su mayoría son autosómicas dominantes con un 50 % de riesgo en la descendencia.",
+        "Solo afectan a varones por herencia ligada al cromosoma Y."
+      ],
+      "correct": 2,
+      "keyRule": "Cardiopatías familiares: herencia mayoritariamente autosómica dominante (50 % de transmisión a la descendencia).",
+      "justification": "La mayoría de las cardiopatías familiares (miocardiopatías, canalopatías y aortopatías hereditarias) siguen un patrón de herencia autosómica dominante, lo que implica un 50 % de probabilidad de transmisión a cada hijo o hija.",
+      "distractors": [
+        "A, B y D son incorrectas respecto al patrón de herencia predominante."
+      ],
+      "source": "Test cardio.pdf (P54)",
+      "correctiveAction": "Recordar la genética básica de las cardiopatías familiares."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Las cardiopatías familiares se agrupan principalmente en:",
+      "options": [
+        "Valvulopatías, coronariopatías y canalopatías.",
+        "Miocardiopatías, canalopatías, aortopatías y otros síndromes.",
+        "Aortopatías, cardiopatías congénitas simples y arritmias nodales.",
+        "Enfermedad reumática, cardiopatía isquémica y miocarditis."
+      ],
+      "correct": 1,
+      "keyRule": "Cardiopatías familiares = Miocardiopatías + Canalopatías + Aortopatías + otros síndromes.",
+      "justification": "Los grandes grupos de cardiopatías familiares comprenden las miocardiopatías (hipertrófica, dilatada, arritmogénica, etc.), las canalopatías (QT largo, Brugada, etc.), las aortopatías (Marfan, Loeys-Dietz, etc.) y otros síndromes hereditarios asociados.",
+      "distractors": [
+        "A, C y D mezclan patologías adquiridas o no clasificadas como grupos principales de cardiopatías familiares."
+      ],
+      "source": "Test cardio.pdf (P55)",
+      "correctiveAction": "Repasar la clasificación de los grandes grupos de cardiopatías familiares."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "El síndrome de Brugada es:",
+      "options": [
+        "Canalopatía hereditaria con riesgo de muerte súbita por fibrilación ventricular en varones jóvenes, típica en sueño/reposo, con patrón de ST elevado en derivaciones derechas.",
+        "Miocardiopatía infiltrativa con depósito de proteínas.",
+        "Miocardiopatía restrictiva asociada a tóxicos.",
+        "Una aortopatía asociada a dilatación de raíz aórtica."
+      ],
+      "correct": 0,
+      "keyRule": "Síndrome de Brugada = canalopatía de canales de sodio (SCN5A) → elevación ST en V1-V3 → FV/muerte súbita en reposo/sueño.",
+      "justification": "El síndrome de Brugada es una canalopatía cardiaca hereditaria que predispone a arritmias ventriculares malignas (fibrilación ventricular) y muerte súbita, frecuentemente durante el sueño o reposo, caracterizada por elevación del segmento ST en precordiales derechas (V1-V3).",
+      "distractors": [
+        "B describe entidades como la amiloidosis cardiaca; C y D describen otras patologías miocárdicas o aórticas distintas."
+      ],
+      "source": "Test cardio.pdf (P56)",
+      "correctiveAction": "Repasar las características electrocardiográficas y clínicas del síndrome de Brugada."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "Entre las recomendaciones generales de manejo de cardiopatías familiares no se incluye:",
+      "options": [
+        "Realización de árbol genealógico de hasta 3 generaciones.",
+        "Evitar sistemáticamente cualquier estudio genético para no generar ansiedad.",
+        "Diagnóstico precoz en afectados y familiares.",
+        "Educación a familias sobre cribado, signos de alarma y restricciones deportivas."
+      ],
+      "correct": 1,
+      "keyRule": "Cardiopatías familiares: el estudio genético y el cribado en cascada son pilares esenciales (NO se evitan).",
+      "justification": "El estudio genético y el cribado familiar en cascada constituyen herramientas fundamentales en el manejo de las cardiopatías familiares para identificar portadores en riesgo e instaurar medidas preventivas precoces.",
+      "distractors": [
+        "A, C y D sí forman parte de las recomendaciones generales en unidades de cardiopatías familiares."
+      ],
+      "source": "Test cardio.pdf (P57)",
+      "correctiveAction": "Revisar los principios de asesoramiento genético y cribado en cardiopatías familiares."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En pediatría, la arritmia sinusal respiratoria:",
+      "options": [
+        "Siempre se considera patológica y requiere estudio ampliado.",
+        "Indica casi siempre una canalopatía.",
+        "Se manifiesta por acortamiento del RR en espiración.",
+        "Es frecuente y fisiológica: la FC aumenta con la inspiración y disminuye con la espiración."
+      ],
+      "correct": 3,
+      "keyRule": "Arritmia sinusal respiratoria en niños = fisiológica: ↑ FC en inspiración (acorta RR) y ↓ FC en espiración (alarga RR).",
+      "justification": "La arritmia sinusal respiratoria es un hallazgo muy frecuente y completamente fisiológico en niños y adolescentes debido a la modulación vagal respiratoria: la frecuencia cardiaca aumenta durante la inspiración y disminuye durante la espiración.",
+      "distractors": [
+        "A y B son falsas porque es una variante fisiológica normal.",
+        "C es falsa porque en espiración el intervalo RR se alarga (disminuye la FC)."
+      ],
+      "source": "Test cardio.pdf (P58)",
+      "correctiveAction": "Recordar la fisiología de la arritmia sinusal respiratoria en el ECG pediátrico."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En el papel de ECG estándar (25 mm/s), cada cuadro pequeño horizontal (1 mm) equivale a:",
+      "options": [
+        "0,02 s.",
+        "0,04 s.",
+        "0,10 s.",
+        "0,20 s."
+      ],
+      "correct": 1,
+      "keyRule": "Papel ECG a 25 mm/s: 1 mm (cuadrito) = 0,04 s (40 ms); 5 mm (cuadro grande) = 0,20 s.",
+      "justification": "A la velocidad estándar de registro del electrocardiograma de 25 mm/s, cada milímetro horizontal (un cuadro pequeño) equivale a 0,04 segundos (40 milisegundos), y un cuadro grande de 5 mm equivale a 0,20 segundos.",
+      "distractors": [
+        "A (0,02 s) correspondería a 50 mm/s; D (0,20 s) corresponde a un cuadro grande de 5 mm."
+      ],
+      "source": "Test cardio.pdf (P59)",
+      "correctiveAction": "Repasar la calibración estándar de tiempo y voltaje del papel del ECG."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En la dextrocardia, un punto crítico para la interpretación seriada de ECG es:",
+      "options": [
+        "No registrar nunca la colocación de electrodos.",
+        "Anotar siempre cómo se han colocado los electrodos la primera vez y usar el mismo esquema en registros sucesivos.",
+        "Invertir siempre solo las derivaciones de miembros inferiores.",
+        "Mantener V3-V6 en hemitórax izquierdo, aunque el corazón esté a la derecha."
+      ],
+      "correct": 1,
+      "keyRule": "ECG en dextrocardia: documentar siempre la colocación utilizada y mantener el mismo esquema en ECG seriados para poder compararlos.",
+      "justification": "Para poder comparar correctamente registros electrocardiográficos seriados en un paciente con dextrocardia es imprescindible documentar si se realizó colocación estándar o invertida (precordiales derechas y miembros invertidos) y reproducir exactamente el mismo montaje en controles sucesivos.",
+      "distractors": [
+        "A, C y D impiden una comparación fiable o generan trazados no interpretables respecto a la posición anatómica cardiaca."
+      ],
+      "source": "Test cardio.pdf (P60)",
+      "correctiveAction": "Repasar la técnica de realización del ECG en dextrocardia."
+    }
+  ]
+}

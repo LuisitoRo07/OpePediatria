@@ -1,0 +1,722 @@
+{
+  "metadata": {
+    "source": "Test cardio.pdf (Parte 1: Preguntas 1 a 30)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes estructuras no se localiza en el mediastino del lactante?:",
+      "options": [
+        "Timo y venas braquiocefálicas.",
+        "Esófago torácico y aorta descendente.",
+        "Corazón, pericardio y bifurcación traqueal.",
+        "Lóbulo superior derecho pulmonar y pleura costal."
+      ],
+      "correct": 3,
+      "keyRule": "Mediastino = cavidad entre ambos pulmones (no incluye pulmones ni pleura costal).",
+      "justification": "El mediastino es la cavidad torácica situada entre ambos pulmones; contiene el corazón, pericardio, grandes vasos, tráquea, esófago, conducto torácico y timo, pero los pulmones y la pleura costal no forman parte de él.",
+      "distractors": [
+        "A, B y C son estructuras anatómicas localizadas dentro del mediastino."
+      ],
+      "source": "Test cardio.pdf (P1)",
+      "correctiveAction": "Repasar los límites anatómicos y contenido del mediastino pediátrico."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En comparación con el adulto, ¿qué característica del corazón pediátrico es correcta?:",
+      "options": [
+        "El corazón ocupa proporcionalmente menor espacio en el tórax.",
+        "La frecuencia cardiaca basal es mayor.",
+        "El ventrículo izquierdo es relativamente más grueso que en el adulto.",
+        "El gasto cardiaco se mantiene principalmente ajustando el volumen sistólico."
+      ],
+      "correct": 1,
+      "keyRule": "Corazón pediátrico: FC basal mayor; gasto cardiaco depende principalmente de la FC.",
+      "justification": "En el paciente pediátrico el miocardio es inmaduro con menor capacidad para aumentar el volumen sistólico, por lo que la frecuencia cardiaca basal es mayor y el gasto cardiaco se mantiene fundamentalmente ajustando la frecuencia cardiaca.",
+      "distractors": [
+        "A es falsa porque en lactantes ocupa proporcionalmente más espacio torácico.",
+        "C es falsa porque en el RN existe predominio ventricular derecho relativo.",
+        "D es falsa porque el gasto cardiaco pediátrico depende principalmente de la FC."
+      ],
+      "source": "Test cardio.pdf (P2)",
+      "correctiveAction": "Repasar las diferencias anatomofisiológicas del corazón pediátrico frente al adulto."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Qué afirmación describe mejor la posición del corazón en el tórax de un lactante?:",
+      "options": [
+        "Su ápex se localiza típicamente en el segundo espacio intercostal.",
+        "Es más vertical y ocupa menos espacio torácico que en el adulto.",
+        "Es más horizontal y ocupa proporcionalmente más espacio torácico.",
+        "Se encuentra completamente a la derecha del esternón."
+      ],
+      "correct": 2,
+      "keyRule": "Corazón del lactante: posición más horizontal y ocupa proporcionalmente más espacio torácico.",
+      "justification": "En el recién nacido y el lactante el corazón ocupa proporcionalmente más espacio dentro del tórax, tiene una disposición más horizontal y su ápex se sitúa algo más alto y medial (4.º espacio intercostal) antes de descender al 5.º espacio intercostal en el escolar.",
+      "distractors": [
+        "A es falsa porque el ápex no está en el 2.º espacio intercostal.",
+        "B es falsa porque es más horizontal y ocupa más espacio proporcional.",
+        "D es falsa porque normalmente está desplazado hacia el hemitórax izquierdo."
+      ],
+      "source": "Test cardio.pdf (P3)",
+      "correctiveAction": "Repasar la anatomía y proyección torácica del corazón según la edad."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Respecto a la dextrocardia y el situs inversus, señale la opción correcta:",
+      "options": [
+        "La dextrocardia aislada implica que el corazón está en el hemitórax derecho y todos los órganos toracoabdominales se disponen en imagen en espejo.",
+        "El situs inversus totalis se caracteriza por la inversión especular de vísceras torácicas y abdominales, incluyendo dextrocardia y desplazamiento del hígado al hemitórax izquierdo.",
+        "En la dextrocardia con situs solitus, el corazón se sitúa en el hemitórax derecho y el estómago, bazo e hígado, se encuentran también en el lado opuesto al habitual.",
+        "En el situs inversus únicamente se invierte la posición del corazón, mientras que el resto de las vísceras abdominales mantienen su localización normal."
+      ],
+      "correct": 1,
+      "keyRule": "Situs inversus totalis = inversión especular completa de vísceras torácicas y abdominales + dextrocardia.",
+      "justification": "El situs inversus totalis consiste en la disposición en imagen en espejo de todas las vísceras torácicas y abdominales (dextrocardia e inversión de órganos impares como hígado, estómago y bazo).",
+      "distractors": [
+        "A y D confunden la dextrocardia aislada (situs solitus) con el situs inversus.",
+        "C es falsa porque en el situs solitus las vísceras abdominales mantienen su localización normal."
+      ],
+      "source": "Test cardio.pdf (P4)",
+      "correctiveAction": "Diferenciar dextrocardia con situs solitus de situs inversus totalis."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "En un niño, ¿qué válvula cardíaca se ubica anatómicamente más anterior y cercana al esternón?:",
+      "options": [
+        "Válvula tricúspide.",
+        "Válvula pulmonar.",
+        "Válvula mitral.",
+        "Válvula aórtica."
+      ],
+      "correct": 1,
+      "keyRule": "Válvula pulmonar = válvula cardíaca más anterior y cercana al esternón.",
+      "justification": "Anatómicamente, la válvula pulmonar ocupa la posición más anterior y superior en la base cardiaca, próxima al esternón, por delante de la válvula aórtica y de las válvulas auriculoventriculares.",
+      "distractors": [
+        "A, C y D se sitúan en planos anatómicos más posteriores respecto a la válvula pulmonar."
+      ],
+      "source": "Test cardio.pdf (P5)",
+      "correctiveAction": "Repasar la disposición anatómica de las cuatro válvulas cardíacas."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En un lactante, ¿qué foco auscultatorio se utiliza para valorar mejor los ruidos de la válvula mitral?:",
+      "options": [
+        "Ápex cardiaco, generalmente en quinto espacio intercostal en la línea medio clavicular.",
+        "Segundo espacio intercostal izquierdo, junto al esternón.",
+        "Borde esternal inferior derecho.",
+        "Segundo espacio intercostal derecho, lateralizado al esternón."
+      ],
+      "correct": 0,
+      "keyRule": "Foco mitral = ápex cardiaco (5.º EIC izquierdo en línea medioclavicular).",
+      "justification": "El foco mitral se ausculta en el ápex cardiaco, en el quinto espacio intercostal izquierdo a nivel de la línea medioclavicular.",
+      "distractors": [
+        "B corresponde al foco pulmonar.",
+        "C corresponde al foco tricuspídeo.",
+        "D corresponde al foco aórtico."
+      ],
+      "source": "Test cardio.pdf (P6)",
+      "correctiveAction": "Repasar la localización de los cuatro focos auscultatorios cardíacos."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "No es una cardiopatía congénita catalogada como simple:",
+      "options": [
+        "Conducto arterioso persistente.",
+        "Comunicación interauricular e interventricular.",
+        "Estenosis de la válvula pulmonar.",
+        "Coartación de aorta."
+      ],
+      "correct": 3,
+      "keyRule": "Coartación de aorta no se cataloga aquí como cardiopatía simple (a diferencia de DAP, CIA/CIV y EP aisladas).",
+      "justification": "Según la clasificación recogida en el temario, el DAP, la CIA/CIV aisladas y la estenosis pulmonar leve se engloban entre las cardiopatías simples, mientras que la coartación de aorta se clasifica fuera de este grupo.",
+      "distractors": [
+        "A, B y C sí están catalogadas como cardiopatías congénitas simples en el temario."
+      ],
+      "source": "Test cardio.pdf (P7)",
+      "correctiveAction": "Repasar la clasificación de las cardiopatías congénitas en simples y complejas."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes grupos representa, en conjunto, las cardiopatías congénitas más frecuentes en la población pediátrica?:",
+      "options": [
+        "Cardiopatías con cortocircuito izquierda-derecha (CIV, CIA y ductus arterioso persistente).",
+        "Cardiopatías con obstrucción al tracto de salida (estenosis aórtica, estenosis pulmonar y coartación de aorta).",
+        "Cardiopatías cianógenas (tetralogía de Fallot, transposición de grandes arterias y ventrículo único).",
+        "Cardiomiopatías e insuficiencias valvulares primarias."
+      ],
+      "correct": 0,
+      "keyRule": "Cardiopatías congénitas más frecuentes = cortocircuito izquierda-derecha (CIV la más frecuente).",
+      "justification": "Las cardiopatías congénitas acianóticas con cortocircuito izquierda-derecha (CIV, CIA y DAP) constituyen el grupo más frecuente en la infancia, siendo la CIV la cardiopatía congénita más prevalente.",
+      "distractors": [
+        "B, C y D presentan una incidencia global menor que las de cortocircuito izquierda-derecha."
+      ],
+      "source": "Test cardio.pdf (P8)",
+      "correctiveAction": "Repasar la epidemiología y frecuencia de los grupos de cardiopatías congénitas."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la cardiopatía congénita cianógena más frecuente en la edad pediátrica?:",
+      "options": [
+        "Tetralogía de Fallot.",
+        "Transposición completa de grandes arterias.",
+        "Tronco arterioso común.",
+        "Atresia tricuspídea."
+      ],
+      "correct": 0,
+      "keyRule": "Cianógena más frecuente en pediatría = Tetralogía de Fallot (TGV es la más frecuente en el RN).",
+      "justification": "La tetralogía de Fallot es la cardiopatía congénita cianógena más frecuente en el conjunto de la edad pediátrica (mientras que la transposición de grandes arterias es la más frecuente en el periodo neonatal inmediato).",
+      "distractors": [
+        "B, C y D tienen menor prevalencia global en la infancia."
+      ],
+      "source": "Test cardio.pdf (P9)",
+      "correctiveAction": "Distinguir entre la cianógena más frecuente en el RN (TGV) y en pediatría (Fallot)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes anomalías no se corresponde con la tetralogía de Fallot?:",
+      "options": [
+        "Acabalgamiento aórtico.",
+        "Hipertrofia ventricular izquierda.",
+        "Comunicación interventricular.",
+        "Estenosis pulmonar."
+      ],
+      "correct": 1,
+      "keyRule": "Tetralogía de Fallot = CIV + Estenosis pulmonar + Acabalgamiento aórtico + Hipertrofia ventricular DERECHA.",
+      "justification": "La tetralogía de Fallot incluye comunicación interventricular, estenosis pulmonar, acabalgamiento de la aorta e hipertrofia ventricular derecha (no izquierda).",
+      "distractors": [
+        "A, C y D sí forman parte de los cuatro componentes clásicos de la tetralogía de Fallot."
+      ],
+      "source": "Test cardio.pdf (P10)",
+      "correctiveAction": "Memorizar los cuatro defectos anatómicos de la tetralogía de Fallot."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "Un lactante con tetralogía de Fallot presenta de forma súbita irritabilidad, taquipnea profunda y cianosis intensa tras el llanto. ¿Cuál es la medida inicial más importante en el manejo agudo de esta crisis hipóxica?:",
+      "options": [
+        "Administrar un diurético intravenoso para disminuir la congestión pulmonar.",
+        "Iniciar inmediatamente masaje cardíaco externo.",
+        "Colocarlo en posición genupectoral (en cuclillas) y administrar oxígeno.",
+        "Suspender la alimentación oral y observar en sala de espera 30 minutos."
+      ],
+      "correct": 2,
+      "keyRule": "Crisis hipóxica (Fallot) → Posición genupectoral (aumenta RVS y ↓ shunt D-I) + O2 + morfina/propranolol.",
+      "justification": "La posición genupectoral (rodillas al pecho) aumenta las resistencias vasculares sistémicas, reduce el cortocircuito derecha-izquierda y mejora el flujo pulmonar, debiendo acompañarse de oxigenoterapia.",
+      "distractors": [
+        "A es falsa porque no hay congestión pulmonar sino hipoperfusión pulmonar.",
+        "B y D son inadecuadas ante una crisis hipóxica con pulso."
+      ],
+      "source": "Test cardio.pdf (P11)",
+      "correctiveAction": "Repasar el manejo inmediato de las crisis hipoxémicas en la tetralogía de Fallot."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones describe mejor una característica típica de la comunicación interventricular (CIV) y sus posibles consecuencias en la salud del paciente?:",
+      "options": [
+        "Se cierra espontáneamente sin necesidad de intervención médica.",
+        "Puede causar la mezcla de sangre oxigenada y desoxigenada, lo que lleva a una sobrecarga del ventrículo derecho y puede resultar en insuficiencia cardíaca si no se trata adecuadamente.",
+        "No afecta significativamente la función cardíaca y no requiere seguimiento médico.",
+        "Solo se presenta en adultos y no en niños."
+      ],
+      "correct": 1,
+      "keyRule": "CIV significativa → shunt I-D → hiperaflujo pulmonar y sobrecarga → insuficiencia cardíaca.",
+      "justification": "En la CIV la sangre pasa del ventrículo izquierdo al derecho generando sobrecarga de volumen, hiperaflujo pulmonar y riesgo de insuficiencia cardíaca si el defecto es moderado o grande y no se trata.",
+      "distractors": [
+        "A solo ocurre en CIV pequeñas musculares, no en todas.",
+        "C y D son falsas."
+      ],
+      "source": "Test cardio.pdf (P12)",
+      "correctiveAction": "Repasar la fisiopatología y evolución clínica de la CIV."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes intervenciones es fundamental para estabilizar a un recién nacido con transposición de grandes vasos (TGV) antes de la corrección quirúrgica definitiva?:",
+      "options": [
+        "Administración de oxígeno a alto flujo para mejorar la saturación de oxígeno.",
+        "Uso de prostaglandina E1 (PGE1) para mantener el conducto arterioso abierto y permitir la mezcla de sangre oxigenada y desoxigenada.",
+        "Intubación endotraqueal inmediata para asegurar la vía aérea y proporcionar ventilación mecánica.",
+        "Realización de una ecocardiografía transesofágica para confirmar el diagnóstico y planificar la cirugía."
+      ],
+      "correct": 1,
+      "keyRule": "TGV en RN → PGE1 para mantener el ductus abierto y permitir mezcla sanguínea (junto con Rashkind si precisa).",
+      "justification": "En la TGV las circulaciones sistémica y pulmonar funcionan en paralelo, por lo que es vital mantener permeable el ductus arterioso mediante perfusión de PGE1 para garantizar la mezcla sanguínea hasta la cirugía.",
+      "distractors": [
+        "A no resuelve la falta de mezcla entre ambas circulaciones.",
+        "C y D no constituyen la medida farmacológica estabilizadora fundamental inicial."
+      ],
+      "source": "Test cardio.pdf (P13)",
+      "correctiveAction": "Repasar el manejo inicial del recién nacido con transposición de grandes arterias."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿De qué cardiopatía son características las acropaquias?:",
+      "options": [
+        "Transposición de grandes vasos.",
+        "Comunicación interventricular.",
+        "Coartación de aorta.",
+        "Tetralogía de Fallot."
+      ],
+      "correct": 3,
+      "keyRule": "Acropaquias (dedos en palillo de tambor) = hipoxemia crónica → Tetralogía de Fallot.",
+      "justification": "Las acropaquias son un signo clásico de hipoxemia crónica mantenida en la infancia, característico de los niños con tetralogía de Fallot.",
+      "distractors": [
+        "A suele corregirse en periodo neonatal antes de desarrollar acropaquias crónicas.",
+        "B y C son cardiopatías acianóticas."
+      ],
+      "source": "Test cardio.pdf (P14)",
+      "correctiveAction": "Asociar acropaquias con cardiopatías cianóticas de evolución crónica."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes condiciones cardíacas en niños es una patología no cianosante?:",
+      "options": [
+        "Tetralogía de Fallot.",
+        "Coartación de la aorta.",
+        "Atresia tricúspide.",
+        "Transposición de grandes arterias."
+      ],
+      "correct": 1,
+      "keyRule": "Coartación de aorta = cardiopatía obstructiva NO cianosante.",
+      "justification": "La coartación de aorta es una cardiopatía congénita acianótica por obstrucción al flujo sistémico, mientras que las otras tres opciones son cardiopatías cianóticas.",
+      "distractors": [
+        "A, C y D son cardiopatías congénitas cianógenas."
+      ],
+      "source": "Test cardio.pdf (P15)",
+      "correctiveAction": "Repasar la clasificación de cardiopatías congénitas en cianosantes y no cianosantes."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿Qué caracteriza a las cardiopatías univentriculares?:",
+      "options": [
+        "Dos ventrículos funcionales, uno sistémico y otro pulmonar.",
+        "Un solo ventrículo funcional que soporta circulación sistémica y pulmonar.",
+        "Ausencia de ventrículo izquierdo con ventrículo derecho normal.",
+        "Ventrículo derecho funcional y ventrículo izquierdo atrésico."
+      ],
+      "correct": 1,
+      "keyRule": "Cardiopatía univentricular = un único ventrículo funcional mantiene ambas circulaciones.",
+      "justification": "En las cardiopatías univentriculares existe un único ventrículo funcionalmente útil encargado de impulsar la sangre hacia la circulación sistémica y la pulmonar (como en el síndrome del corazón izquierdo hipoplásico o la atresia tricúspide).",
+      "distractors": [
+        "A describe un corazón biventricular normal.",
+        "C y D describen solo ejemplos parciales o incompletos, no la definición general."
+      ],
+      "source": "Test cardio.pdf (P16)",
+      "correctiveAction": "Repasar el concepto y fisiopatología de la circulación univentricular."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es considerada la técnica estándar para el diagnóstico y seguimiento de las cardiopatías congénitas?:",
+      "options": [
+        "RMN.",
+        "Angio-TAC.",
+        "Ecocardiografía.",
+        "Fluoroscopia y cateterismo."
+      ],
+      "correct": 2,
+      "keyRule": "Gold standard diagnóstico y seguimiento en cardiopatías congénitas = Ecocardiografía.",
+      "justification": "La ecocardiografía transtorácica (con Doppler) es la técnica de elección no invasiva para el diagnóstico anatómico, valoración hemodinámica y seguimiento de las cardiopatías congénitas.",
+      "distractors": [
+        "A, B y D son pruebas complementarias o intervencionistas para casos seleccionados."
+      ],
+      "source": "Test cardio.pdf (P17)",
+      "correctiveAction": "Repasar las pruebas diagnósticas en cardiología pediátrica."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En el síndrome de Down, ¿cuál es la cardiopatía congénita más típica que debe sospecharse en un recién nacido con soplo y dificultad para ganar peso?:",
+      "options": [
+        "Canal auriculoventricular completo.",
+        "Comunicación interventricular aislada.",
+        "Coartación de aorta.",
+        "Persistencia del conducto arterioso."
+      ],
+      "correct": 0,
+      "keyRule": "Síndrome de Down → Canal auriculoventricular completo (defecto de cojinetes endocárdicos).",
+      "justification": "La cardiopatía congénita más característica asociada a la trisomía 21 (síndrome de Down) es el canal auriculoventricular completo.",
+      "distractors": [
+        "B, C y D pueden aparecer, pero el canal AV completo es la asociación más típica."
+      ],
+      "source": "Test cardio.pdf (P18)",
+      "correctiveAction": "Repasar las asociaciones entre cromosomopatías y cardiopatías (Down → canal AV; Turner → coartación aorta)."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En una adolescente con síndrome de Turner, ¿qué hallazgo cardiaco es más característico y debe buscarse de forma sistemática en el ecocardiograma?:",
+      "options": [
+        "Anomalía de Ebstein.",
+        "Comunicación interauricular tipo ostium secundum.",
+        "Canal auriculoventricular.",
+        "Coartación de aorta."
+      ],
+      "correct": 3,
+      "keyRule": "Síndrome de Turner (45,X) → Coartación de aorta (y válvula aórtica bicúspide).",
+      "justification": "Las pacientes con síndrome de Turner presentan con elevada frecuencia anomalías del corazón izquierdo, siendo la coartación de aorta (junto con la válvula aórtica bicúspide) el hallazgo más característico.",
+      "distractors": [
+        "A, B y C no son características típicas del síndrome de Turner."
+      ],
+      "source": "Test cardio.pdf (P19)",
+      "correctiveAction": "Repasar las cardiopatías asociadas a síndromes genéticos (Turner, Down, DiGeorge, Williams)."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En el neonato con cardiopatía congénita ductus-dependiente, la principal finalidad de la infusión de prostaglandina E1 es:",
+      "options": [
+        "Disminuir la poscarga del ventrículo izquierdo.",
+        "Mantener la permeabilidad del ductus arterioso.",
+        "Aumentar la contractilidad miocárdica.",
+        "Reducir la presión pulmonar en la hipertensión pulmonar persistente del recién nacido aislada."
+      ],
+      "correct": 1,
+      "keyRule": "PGE1 (alprostadil) = vasodilatador ductal para mantener permeable el ductus arterioso.",
+      "justification": "La prostaglandina E1 actúa relajando el músculo liso del conducto arterioso para evitar su cierre fisiológico y asegurar el flujo pulmonar o sistémico en cardiopatías ductus-dependientes.",
+      "distractors": [
+        "A, C y D no corresponden a la indicación principal de la PGE1 en cardiopatías ductus-dependientes."
+      ],
+      "source": "Test cardio.pdf (P20)",
+      "correctiveAction": "Repasar el mecanismo y cuidados de enfermería en la perfusión de PGE1."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre las prostaglandinas y su infusión en el paciente cardiópata:",
+      "options": [
+        "Son siempre necesarias en la coartación de aorta, ya que es una patología ductus dependiente.",
+        "Se administran en un bolo inicial seguido de bolos de mantenimiento posteriores.",
+        "Los efectos adversos más frecuentes son la fiebre y la irritabilidad.",
+        "Las más utilizadas en cardiopatías congénitas son las prostagrandilas PGE2."
+      ],
+      "correct": 2,
+      "keyRule": "PGE1: perfusión intravenosa continua; efectos adversos frecuentes: apnea, fiebre, irritabilidad, hipotensión.",
+      "justification": "Durante la infusión continua de PGE1, entre los efectos secundarios más frecuentes se encuentran la fiebre, la irritabilidad, la vasodilatación cutánea, la hipotensión y las pausas de apnea.",
+      "distractors": [
+        "A es falsa porque solo se usan en formas críticas neonatales ductus-dependientes.",
+        "B es falsa porque se administran en perfusión continua, no en bolos.",
+        "D es falsa porque la utilizada es la PGE1, no la PGE2."
+      ],
+      "source": "Test cardio.pdf (P21)",
+      "correctiveAction": "Repasar la forma de administración y efectos secundarios de la PGE1."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿Cuál es el objetivo fundamental de la cirugía de Norwood y cuándo se realiza?:",
+      "options": [
+        "Cerrar el ductus arterioso. Se lleva a cabo entre los 4-5 días de vida.",
+        "Crear una neo-aorta que salga del ventrículo único. Se realiza en periodo neonatal.",
+        "Conectar la vena cava superior a la arteria pulmonar. Se realiza a los meses de vida.",
+        "Desconectar la vena cava inferior del corazón. Se interviene a los 3-5 años."
+      ],
+      "correct": 1,
+      "keyRule": "Norwood (neonatal) = neo-aorta; Glenn (meses) = VCS a AP; Fontan (3-5 años) = VCI a AP.",
+      "justification": "La cirugía de Norwood es el primer estadio paliativo en el síndrome del corazón izquierdo hipoplásico; se realiza en el periodo neonatal para reconstruir una neo-aorta desde el ventrículo derecho único.",
+      "distractors": [
+        "A describe el cierre del DAP.",
+        "C describe la cirugía de Glenn.",
+        "D describe la cirugía de Fontan."
+      ],
+      "source": "Test cardio.pdf (P22)",
+      "correctiveAction": "Diferenciar los tres tiempos quirúrgicos paliativos del corazón univentricular (Norwood, Glenn, Fontan)."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "El banding o cerclaje pulmonar se realiza principalmente para:",
+      "options": [
+        "Aumentar el flujo pulmonar ante hipoperfusión.",
+        "Eliminar totalmente el flujo hacia la arteria pulmonar.",
+        "Corregir defectos valvulares pulmonares.",
+        "Prevenir la hipertensión pulmonar reduciendo el exceso de flujo a los pulmones."
+      ],
+      "correct": 3,
+      "keyRule": "Banding pulmonar = estrechamiento quirúrgico de la arteria pulmonar para proteger frente al hiperaflujo e HTP.",
+      "justification": "El cerclaje o banding de la arteria pulmonar es un procedimiento paliativo que reduce el diámetro arterial para limitar el exceso de flujo sanguíneo pulmonar y prevenir el desarrollo de hipertensión pulmonar irreversible.",
+      "distractors": [
+        "A es falsa porque reduce el flujo pulmonar, no lo aumenta.",
+        "B y C son falsas."
+      ],
+      "source": "Test cardio.pdf (P23)",
+      "correctiveAction": "Repasar la indicación del banding pulmonar en cardiopatías con hiperaflujo."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿En qué consiste el procedimiento de Rashkind?:",
+      "options": [
+        "Ampliación del foramen oval mediante catéter con balón (atrioseptostomía).",
+        "Colocación de una banda en la arteria pulmonar.",
+        "Conexión de vena cava superior y arteria pulmonar.",
+        "Creación de una neo-aorta."
+      ],
+      "correct": 0,
+      "keyRule": "Rashkind = atrioseptostomía con balón para ampliar el foramen oval y mejorar la mezcla auricular.",
+      "justification": "La atrioseptostomía de Rashkind consiste en introducir un catéter con balón a través del foramen oval y rasgar/ampliar el tabique interauricular para favorecer la mezcla de sangre oxigenada y desoxigenada (típico en TGV).",
+      "distractors": [
+        "B corresponde al banding pulmonar.",
+        "C corresponde al procedimiento de Glenn.",
+        "D corresponde a la cirugía de Norwood."
+      ],
+      "source": "Test cardio.pdf (P24)",
+      "correctiveAction": "Repasar los procedimientos intervencionistas y paliativos en cardiopatías congénitas."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "El procedimiento de Jatene se utiliza como corrección de:",
+      "options": [
+        "Atresia tricúspidea.",
+        "Tetralogía de Fallot.",
+        "Transposición de grandes arterias.",
+        "Coartación de aorta."
+      ],
+      "correct": 2,
+      "keyRule": "Switch arterial de Jatene = cirugía correctora anatómica de la Transposición de Grandes Arterias.",
+      "justification": "La cirugía de switch arterial o procedimiento de Jatene es la técnica correctora definitiva de elección para la transposición de grandes arterias, intercambiando aorta y arteria pulmonar junto con el reimplante coronario.",
+      "distractors": [
+        "A, B y D tienen otras técnicas quirúrgicas específicas."
+      ],
+      "source": "Test cardio.pdf (P25)",
+      "correctiveAction": "Asociar Jatene con transposición de grandes arterias."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "En relación con el tratamiento del ductus arterioso persistente (DAP), señale la opción correcta:",
+      "options": [
+        "El paracetamol es el fármaco de elección para el cierre del DAP en lactantes mayores y niños.",
+        "En el RN pretérmino con DAP hemodinámicamente significativo pueden utilizarse ibuprofeno, indometacina y paracetamol como tratamiento médico.",
+        "El paracetamol está indicado exclusivamente para el cierre del DAP en el lactante mayor y no en el RN pretérmino.",
+        "En el niño mayor con DAP el tratamiento de elección sigue siendo el paracetamol, reservando el cateterismo solo para fracasos farmacológicos."
+      ],
+      "correct": 1,
+      "keyRule": "DAP en RN pretérmino: cierre farmacológico (ibuprofeno, indometacina, paracetamol); en niños mayores: cierre percutáneo/quirúrgico.",
+      "justification": "En el recién nacido pretérmino con DAP hemodinámicamente significativo se emplean inhibidores de la síntesis de prostaglandinas (ibuprofeno, indometacina) o paracetamol; en lactantes mayores y niños el tratamiento de elección es el cierre por cateterismo o cirugía.",
+      "distractors": [
+        "A, C y D atribuyen erróneamente el cierre farmacológico con paracetamol al niño mayor o lo excluyen del pretérmino."
+      ],
+      "source": "Test cardio.pdf (P26)",
+      "correctiveAction": "Repasar el manejo terapéutico del DAP según la edad gestacional y cronológica."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la causa más frecuente de insuficiencia cardiaca en el paciente pediátrico?:",
+      "options": [
+        "Las cardiopatías secundarias.",
+        "Las miocarditis.",
+        "Las cardiopatías congénitas.",
+        "Los tratamientos oncológicos endovenosos."
+      ],
+      "correct": 2,
+      "keyRule": "Causa más frecuente de insuficiencia cardiaca en pediatría = Cardiopatías congénitas.",
+      "justification": "A diferencia del adulto (donde predomina la cardiopatía isquémica), en la edad pediátrica la causa más frecuente de insuficiencia cardiaca son las cardiopatías congénitas estructurales.",
+      "distractors": [
+        "A, B y D son causas menos frecuentes en el global de la población pediátrica."
+      ],
+      "source": "Test cardio.pdf (P27)",
+      "correctiveAction": "Repasar la etiología de la insuficiencia cardiaca pediátrica."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En pediatría, la mayoría de las endocarditis infecciosas se dan en:",
+      "options": [
+        "Niños sin factores de riesgo.",
+        "Recién nacidos con algún antecedente o factor de riesgo infeccioso.",
+        "Adolescentes deportistas.",
+        "Niños con cardiopatía congénita o portadores de catéter venoso central."
+      ],
+      "correct": 3,
+      "keyRule": "Endocarditis infecciosa pediátrica: predomina en cardiopatía congénita y portadores de CVC.",
+      "justification": "La mayoría de los casos de endocarditis infecciosa en pediatría ocurren en pacientes con cardiopatías congénitas subyacentes o en portadores de catéteres venosos centrales.",
+      "distractors": [
+        "A, B y C no representan los grupos donde se concentra la mayoría de casos."
+      ],
+      "source": "Test cardio.pdf (P28)",
+      "correctiveAction": "Repasar los factores de riesgo de endocarditis infecciosa en pediatría."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Señale cuál es el germen más frecuente vinculado a la endocarditis en niños con cardiopatía congénita:",
+      "options": [
+        "Staphylococcus aureus.",
+        "Estafilococos coagulasa negativos.",
+        "Streptococcus grupo viridans.",
+        "Enterococcus faecalis."
+      ],
+      "correct": 2,
+      "keyRule": "Endocarditis en cardiopatía congénita = Streptococcus grupo viridans (S. aureus en CVC/piel).",
+      "justification": "En niños con cardiopatía congénita, el agente etiológico más frecuente de endocarditis infecciosa (especialmente de curso subagudo tras manipulación oral) es Streptococcus del grupo viridans.",
+      "distractors": [
+        "A y B se asocian sobre todo a endocarditis aguda o relacionada con catéteres venosos centrales.",
+        "D es menos frecuente."
+      ],
+      "source": "Test cardio.pdf (P29)",
+      "correctiveAction": "Diferenciar la etiología de la endocarditis según el factor de riesgo (cardiopatía congénita vs CVC)."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "En el marco de los criterios de Duke modificados, se indica que, respecto al hemocultivo, es fundamental:",
+      "options": [
+        "Obtener el hemocultivo coincidiendo con el pico febril.",
+        "Priorizar siempre la extracción desde el CVC para aumentar el rendimiento.",
+        "Realizar hemocultivo solo si hay lesiones de Janeway u Osler.",
+        "Obtener 3 hemocultivos seriados de sangre periférica sin retrasar la toma esperando el pico febril."
+      ],
+      "correct": 3,
+      "keyRule": "Criterios de Duke: 3 hemocultivos seriados de sangre periférica sin esperar al pico febril.",
+      "justification": "La bacteriemia en la endocarditis infecciosa es continua, por lo que no se debe retrasar la extracción esperando el pico febril; se deben obtener 3 hemocultivos seriados de sangre periférica antes de iniciar antibioterapia.",
+      "distractors": [
+        "A es falsa porque la bacteriemia es continua.",
+        "B es falsa porque deben obtenerse de sangre periférica para evitar contaminación del CVC.",
+        "C es falsa porque las lesiones periféricas pueden estar ausentes."
+      ],
+      "source": "Test cardio.pdf (P30)",
+      "correctiveAction": "Repasar los criterios de Duke modificados y la técnica de extracción de hemocultivos en endocarditis."
+    }
+  ]
+}

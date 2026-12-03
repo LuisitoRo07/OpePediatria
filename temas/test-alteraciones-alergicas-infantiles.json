@@ -1,0 +1,1188 @@
+{
+  "metadata": {
+    "source": "Test alteraciones alérgicas infantiles.pdf",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la marcha atópica es correcta?:",
+      "options": [
+        "Se entiende como la progresión típica y secuencias de las enfermedades alérgicas en la infancia.",
+        "Es habitual el inicio de entidades como el asma alérgica.",
+        "Se entiende como la capacidad de una persona a formar anticuerpos de clase IgE.",
+        "Se produce la liberación de mediadores inflamatorios como la histamina, responsable de toda la sintomatología alérgica."
+      ],
+      "correct": 0,
+      "keyRule": "Marcha atópica = progresión secuencial típica (dermatitis atópica → asma, rinitis, alergias alimentarias).",
+      "justification": "La marcha alérgica o marcha atópica describe la progresión típica y secuencial de las enfermedades alérgicas en la infancia, comenzando habitualmente por dermatitis atópica seguida de asma, rinitis y alergias alimentarias.",
+      "distractors": [
+        "B es incorrecta porque suele iniciarse por dermatitis atópica, no por asma.",
+        "C define la atopía, no la marcha atópica.",
+        "D describe la fase efectora mediada por IgE, no el concepto de marcha atópica."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P1)",
+      "correctiveAction": "Diferenciar los conceptos de atopía, sensibilización, alergia y marcha atópica."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "En términos de patología alérgica, es fundamental la distinción entre sensibilización alérgica y alergia. En relación con esto, no es cierto que:",
+      "options": [
+        "En exposiciones sucesivas al alérgeno al que un individuo se ha sensibilizado, se produce la liberación de mediadores inflamatorios tras la unión del alérgeno con las Inmunoglobulinas E.",
+        "Un individuo sensibilizado produce IgE específicos contra un alérgeno, sin sintomatología alérgica.",
+        "Si la exposición al alérgeno no produce sintomatología alérgica, se trata de una alergia.",
+        "Pueden darse sensibilizaciones cruzadas cuando la misma IgE se une a varios alérgenos con características comunes."
+      ],
+      "correct": 2,
+      "keyRule": "Sensibilización = IgE positiva SIN síntomas; Alergia = IgE positiva + SÍNTOMAS tras exposición.",
+      "justification": "Cuando existe producción de IgE específica frente a un alérgeno pero la exposición no produce síntomas clínicos, se habla de sensibilización (periodo de latencia), no de alergia.",
+      "distractors": [
+        "A, B y D son afirmaciones ciertas sobre la fase efectora, la sensibilización asintomática y la reactividad cruzada."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P2)",
+      "correctiveAction": "Repasar la diferencia entre sensibilización alérgica y alergia clínica."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Existen diferentes tipos de alergia en función del mecanismo inmunológico involucrado. Teniendo en cuenta esta diferenciación, ¿cuál de las siguientes afirmaciones corresponde a una alergia mediada por células?:",
+      "options": [
+        "Su diagnóstico se basa en la realización de pruebas como el prick test.",
+        "El inicio de síntomas es retardado.",
+        "Uno de los mediadores inflamatorios encargados de la sintomatología es la histamina.",
+        "El mecanismo inmunológico consiste en la unión de IgE a los mastocitos y basófilos."
+      ],
+      "correct": 1,
+      "keyRule": "Alergia mediada por células (Tipo IV / no IgE) → linfocitos T + citoquinas + inicio RETARDADO (2 h a días).",
+      "justification": "Las alergias no mediadas por IgE (mediadas por células o linfocitos T, tipo IV) liberan citoquinas proinflamatorias y presentan un inicio de síntomas retardado, desde 2 horas hasta varios días tras la exposición.",
+      "distractors": [
+        "A, C y D corresponden a las alergias mediadas por IgE (hipersensibilidad tipo I)."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P3)",
+      "correctiveAction": "Comparar el cuadro de alergias mediadas por IgE (Tipo I) vs. mediadas por células (Tipo IV)."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Las reacciones de hipersensibilidad se dividen en cuatro tipos principales según el mecanismo inmunológico que las produce. Esta clasificación se corresponde con:",
+      "options": [
+        "La clasificación de Young.",
+        "La clasificación de Hanifin y Rajka.",
+        "La clasificación de Gell y Coombs.",
+        "La clasificación de SCORAD."
+      ],
+      "correct": 2,
+      "keyRule": "Gell y Coombs = 4 tipos de reacciones de hipersensibilidad (I, II, III y IV).",
+      "justification": "La clasificación de Gell y Coombs divide las reacciones de hipersensibilidad en cuatro tipos principales (I a IV) según el mecanismo inmunológico y el tipo de respuesta inmunitaria implicada.",
+      "distractors": [
+        "B y D corresponden al diagnóstico y gravedad de la dermatitis atópica; A no corresponde a esta clasificación."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P4)",
+      "correctiveAction": "Repasar la clasificación de Gell y Coombs de las reacciones de hipersensibilidad."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Las reacciones de hipersensibilidad se clasifican en cuatro grupos diferentes. Señale la relación que no es correcta entre las siguientes:",
+      "options": [
+        "Tipo IV o tardía.",
+        "Tipo III o citotóxica.",
+        "Tipo I o inmediata.",
+        "Tipo III o de inmunocomplejos."
+      ],
+      "correct": 1,
+      "keyRule": "Gell y Coombs: I inmediata, II citotóxica, III inmunocomplejos, IV tardía.",
+      "justification": "En la clasificación de Gell y Coombs, la reacción citotóxica (mediada por anticuerpos IgG o IgM frente a antígenos de superficie celular) es la Tipo II, mientras que la Tipo III es la mediada por inmunocomplejos.",
+      "distractors": [
+        "A, C y D emparejan correctamente cada tipo de hipersensibilidad con su denominación."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P5)",
+      "correctiveAction": "Memorizar los cuatro tipos de Gell y Coombs y sus mecanismos."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones no se relaciona con la reactividad cruzada?:",
+      "options": [
+        "Una persona puede reaccionar a una sustancia a la que no haya estado expuesta si esta tiene características estructurales comunes a la sustancia a la que es alérgico.",
+        "Los ácaros suelen producir reactividad cruzada con el marisco.",
+        "Los animales domésticos no suelen producir reactividad cruzada entre ellos.",
+        "Ocurre cuando la misma IgE se une a varios alérgenos que cuentan con una estructura muy similar o común."
+      ],
+      "correct": 2,
+      "keyRule": "Los mamíferos (animales domésticos) tienen ALTA reactividad cruzada entre ellos; los ácaros cruzan con el marisco.",
+      "justification": "Los mamíferos presentan una alta reactividad cruzada entre ellos (siendo la alergia al gato la más común), por lo que afirmar que no suelen producir reactividad cruzada es falso.",
+      "distractors": [
+        "A, B y D describen correctamente el concepto de reactividad cruzada y la relación clásica ácaros-marisco."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P6)",
+      "correctiveAction": "Repasar la sensibilización cruzada en aeroalérgenos (ácaros-marisco y epitelios de mamíferos)."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes factores no se asocia con un mayor riesgo de asma persistente en la infancia?:",
+      "options": [
+        "Exposición a marisco durante la infancia temprana.",
+        "Presencia de rinitis y eczema.",
+        "Presencia de asma los progenitores.",
+        "Sensibilización a aeroalergenos."
+      ],
+      "correct": 0,
+      "keyRule": "Factores de riesgo de asma persistente: asma en progenitores, eczema, sensibilización a aeroalérgenos y rinitis.",
+      "justification": "Los factores de riesgo identificados para asma persistente en la infancia son la presencia de asma en los progenitores, eczema, sensibilización a aeroalérgenos y rinitis; no la exposición temprana a marisco.",
+      "distractors": [
+        "B, C y D sí son factores de riesgo reconocidos de asma persistente infantil."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P7)",
+      "correctiveAction": "Repasar los factores de riesgo de asma persistente en la infancia."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "El saludo alérgico es un signo típico de los pacientes con:",
+      "options": [
+        "Conjuntivitis alérgica.",
+        "Asma alérgica.",
+        "Rinitis alérgica.",
+        "Dermatitis."
+      ],
+      "correct": 2,
+      "keyRule": "Saludo alérgico + pliegue nasal = signos característicos de rinitis alérgica.",
+      "justification": "Los niños con rinitis alérgica realizan con frecuencia el saludo alérgico (frotamiento hacia arriba de la nariz con la palma abierta o el dedo índice extendido) para aliviar el prurito, pudiendo originar el pliegue nasal.",
+      "distractors": [
+        "A, B y D no se caracterizan por el saludo alérgico."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P8)",
+      "correctiveAction": "Repasar los signos clínicos característicos de la rinitis alérgica pediátrica."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Un eccema mal delimitado acompañado de prurito se describe como la lesión típica en la dermatitis atópica. ¿Cuál de las siguientes afirmaciones no es cierta respecto a esta entidad?:",
+      "options": [
+        "Es considerada una enfermedad crónica de la piel que cursa con brotes.",
+        "En los lactantes la distribución típica se da en las manos y pies.",
+        "Los niños con dermatitis son más propensos a sufrir complicaciones como infecciones bacterianas de la piel.",
+        "En los niños de 2 a 12 años, las flexuras de las extremidades son la localización más habitual."
+      ],
+      "correct": 1,
+      "keyRule": "Dermatitis atópica: Lactante (mejillas, frente, mentón, cuero cabelludo y extensión; NO pañal) | Niño (flexuras) | Adolescente (cara, flexuras, cuello, manos y pies).",
+      "justification": "En el lactante (0-2 años), la dermatitis atópica se localiza habitualmente en mejillas, frente, mentón, cuero cabelludo y zonas de extensión de extremidades (respetando el área del pañal). La afectación de manos y pies es típica del adolescente.",
+      "distractors": [
+        "A, C y D son afirmaciones verdaderas sobre la dermatitis atópica infantil."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P9)",
+      "correctiveAction": "Repasar la distribución típica por edades de la dermatitis atópica."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Se han descrito criterios diagnósticos para la dermatitis atópica en la infancia. Respecto a los criterios de Hanifin y Rakja, es cierto que:",
+      "options": [
+        "Se describen 3 criterios mayores.",
+        "Uno de los criterios menores es la presencia de prurito.",
+        "Para su diagnóstico deben cumplirse 3 o más criterios mayores y 3 o más criterios menores.",
+        "El signo de Dennie-Morgan no se describe como uno de los criterios menores."
+      ],
+      "correct": 2,
+      "keyRule": "Hanifin y Rajka: 4 criterios mayores y 23 menores → diagnóstico si ≥ 3 mayores y ≥ 3 menores.",
+      "justification": "Para el diagnóstico de dermatitis atópica según los criterios de Hanifin y Rajka deben cumplirse 3 o más criterios mayores (de 4 existentes) y 3 o más criterios menores (de 23).",
+      "distractors": [
+        "A es falsa porque hay 4 criterios mayores (prurito, morfología/distribución típicas, carácter crónico/recidivante e historia familiar/personal de atopia).",
+        "B es falsa porque el prurito es un criterio mayor.",
+        "D es falsa porque el pliegue infraorbitario de Dennie-Morgan sí es un criterio menor."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P10)",
+      "correctiveAction": "Repasar los criterios mayores y menores de Hanifin y Rajka."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "El Scoring Atopic Dermatitis sirve para valorar la gravedad de la dermatitis atópica. No tiene en cuenta:",
+      "options": [
+        "La intensidad de las lesiones.",
+        "La extensión del área afectada.",
+        "La referencia paterna de rascado.",
+        "Los síntomas subjetivos como prurito en los últimos 3 días."
+      ],
+      "correct": 2,
+      "keyRule": "SCORAD = Extensión (A, 20%) + Intensidad (B, 60%) + Síntomas últimos 3 días (C, 20%: prurito y pérdida de sueño).",
+      "justification": "El índice SCORAD evalúa tres parámetros: extensión del área afectada (20 %), intensidad de 6 tipos de lesiones (60 %) y síntomas subjetivos en los últimos 3 días (prurito y pérdida de sueño, 20 %). La referencia paterna de rascado pertenece a los criterios diagnósticos del UK Working Party.",
+      "distractors": [
+        "A, B y D son los tres parámetros reales que integran la fórmula del SCORAD (A/5 + 7×B/2 + C)."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P11)",
+      "correctiveAction": "Diferenciar los parámetros del índice SCORAD frente a los criterios de Reino Unido (UK Working Party)."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "El índice SCORAD evalúa y establece los grados de gravedad de la dermatitis atópica. Señale la respuesta falsa:",
+      "options": [
+        "Valora 3 parámetros, dándoles una puntuación concreta.",
+        "Una puntuación de 10 indica una dermatitis leve.",
+        "Una puntuación de 57 indica una dermatitis moderada.",
+        "La extensión del área afectada se expresa en porcentaje de superficie corporal afectada, a través de la regla de los 9."
+      ],
+      "correct": 2,
+      "keyRule": "SCORAD: Leve (0-25) | Moderado (25-50) | Grave (> 50).",
+      "justification": "En el índice SCORAD, una puntuación superior a 50 indica dermatitis atópica grave (leve: 0-25; moderado: 25-50), por lo que 57 corresponde a grave y no a moderada.",
+      "distractors": [
+        "A, B y D son afirmaciones correctas sobre el cálculo e interpretación del índice SCORAD."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P12)",
+      "correctiveAction": "Memorizar los puntos de corte del índice SCORAD (25 y 50)."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "El tratamiento adecuado de la dermatitis atópica es fundamental para prevenir las exacerbaciones y reducir los síntomas. ¿Cuál no es considerado un tratamiento adecuado de esta patología?:",
+      "options": [
+        "Restricción de la exposición solar.",
+        "Uso de emolientes hidratantes sin urea.",
+        "Baños cortos con agua templada.",
+        "Aplicación de corticoides tópicos u orales."
+      ],
+      "correct": 0,
+      "keyRule": "Dermatitis atópica: NO hay restricción específica de exposición solar (puede incluso mejorar la barrera epidérmica).",
+      "justification": "En la dermatitis atópica no existen restricciones específicas sobre la exposición al sol, ya que incluso puede ayudar a mejorar la barrera epidérmica.",
+      "distractors": [
+        "B, C y D forman parte de las medidas recomendadas (emolientes inicialmente sin urea, baños cortos templados sin frotar y corticoides tópicos o, si no hay control, orales)."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P13)",
+      "correctiveAction": "Repasar las recomendaciones generales de cuidado de la piel en la dermatitis atópica."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Una Unidad de la Punta del Dedo o Finger Tip Unit, es la medida utilizada y recomendada para la aplicación de corticoides tópicos. Indique la respuesta incorrecta:",
+      "options": [
+        "Una UPD o FTP equivale a 0,5 gramos de producto.",
+        "Corresponde a la cantidad de corticoide en crema que cabe en la yema de un dedo adulto (desde la punta del dedo hasta la primera articulación).",
+        "Se trata de la cantidad de corticoides a utilizar calculada según la zona afectada y la edad del niño.",
+        "Para la cara y el cuello del lactante, serán necesarios 4 FTU."
+      ],
+      "correct": 3,
+      "keyRule": "1 FTU (UPD) = 0,5 g de crema (punta del dedo adulto hasta la 1.ª articulación); 4 FTU para cara/cuello de lactante es excesivo.",
+      "justification": "Una FTU equivale aproximadamente a 0,5 gramos de crema y se ajusta según la edad y la zona afectada; para la cara y el cuello de un lactante no son necesarias 4 FTU (2 gramos), sino una dosis mucho menor (alrededor de 1 FTU).",
+      "distractors": [
+        "A, B y C definen con exactitud la Unidad de la Punta del Dedo (FTU/UPD)."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P14)",
+      "correctiveAction": "Repasar el concepto y equivalencia en gramos de la Unidad de la Punta del Dedo (FTU)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "En relación con la dermatitis de contacto, como enfermera pediátrica puede indicar que todo lo siguiente es incorrecto excepto:",
+      "options": [
+        "Se trata de una reacción de hipersensibilidad tipo I.",
+        "Las lesiones no se acompañan de prurito.",
+        "El patrón de oro para su diagnóstico son las pruebas cutáneas o del parche.",
+        "La sensibilización y reacción se produce de manera inmediata tras el contacto."
+      ],
+      "correct": 2,
+      "keyRule": "Dermatitis de contacto = Tipo IV (retardada) + prurito + Gold standard: pruebas epicutáneas / parche.",
+      "justification": "La única afirmación correcta («incorrecto excepto») es que las pruebas epicutáneas o del parche constituyen el patrón oro diagnóstico en la dermatitis de contacto alérgica.",
+      "distractors": [
+        "A es falsa porque es hipersensibilidad retardada tipo IV.",
+        "B es falsa porque cursa con prurito.",
+        "D es falsa porque la sensibilización requiere tiempo prolongado y la reacción es tardía."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P15)",
+      "correctiveAction": "Repasar la fisiopatología y diagnóstico de la dermatitis de contacto."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la urticaria y el angioedema es correcta?:",
+      "options": [
+        "La urticaria se caracteriza por lesiones fijas y persistentes durante más de 24 horas.",
+        "Nunca se presentan juntos en el mismo paciente.",
+        "El angioedema afecta a capas más profundas de la piel y puede acompañar a la urticaria o presentarse de forma aislada.",
+        "El síntoma principal de ambos es el prurito intenso."
+      ],
+      "correct": 2,
+      "keyRule": "Urticaria = habones evanescentes pruriginosos; Angioedema = capas profundas/mucosas, más común el DOLOR, puede ir con o sin urticaria.",
+      "justification": "El angioedema afecta a las capas más profundas de la piel y a las mucosas (siendo el edema laríngeo su manifestación más grave), y puede aparecer acompañando a la urticaria o de forma aislada.",
+      "distractors": [
+        "A es falsa porque las lesiones de urticaria son evanescentes.",
+        "B es falsa porque pueden coexistir frecuentemente.",
+        "D es falsa porque en el angioedema predomina el dolor más que el prurito."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P16)",
+      "correctiveAction": "Diferenciar las características clínicas de la urticaria y el angioedema."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre la respuesta alérgica a la picadura de un himenóptero:",
+      "options": [
+        "Existe un tratamiento con inmunoterapia con veneno.",
+        "Normalmente son respuestas mediadas por células, con liberación de citoquinas.",
+        "Ante las reacciones locales se puede aplicar calor local, antihistamínicos y analgésicos.",
+        "Las pruebas intraepidérmicas no pueden detectar la alergia a himenópteros."
+      ],
+      "correct": 0,
+      "keyRule": "Alergia a himenópteros: mediada por IgE; diagnóstico por prick test/laboratorio; reacciones locales → frío local; sistémicas → adrenalina + inmunoterapia con veneno.",
+      "justification": "En casos de reacciones sistémicas por picadura de himenópteros (abejas, avispas), existe un tratamiento específico eficaz: la inmunoterapia con veneno.",
+      "distractors": [
+        "B es falsa porque las respuestas sistémicas están mediadas por IgE.",
+        "C es falsa porque en reacciones locales se aplica frío local, no calor.",
+        "D es falsa porque el diagnóstico se apoya en pruebas intraepidérmicas (prick test) y laboratorio."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P17)",
+      "correctiveAction": "Repasar el manejo y diagnóstico de la alergia a veneno de himenópteros."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "En relación con las pruebas diagnósticas en patología alérgica, se debe tener en cuenta todo lo siguiente excepto:",
+      "options": [
+        "Las pruebas in vivo se realizan sobre el paciente y las in vitro en laboratorio.",
+        "En las pruebas cutáneas con alérgeno, es indispensable utilizar un control positivo con histamina y un control negativo con SSF u otro disolvente.",
+        "Las pruebas in vivo definitivas o patrón de oro son las pruebas epicutáneas o del parche.",
+        "Las pruebas serológicas y las cutáneas no predicen la gravedad de la reacción, e indican únicamente que el individuo está sensibilizado."
+      ],
+      "correct": 2,
+      "keyRule": "Patrón de oro diagnóstico en alergología = Pruebas de Exposición Controlada (PEC); el parche es gold standard solo en dermatitis de contacto.",
+      "justification": "Las pruebas definitivas y patrón de oro en el diagnóstico de las patologías alérgicas son las pruebas de exposición controlada (PEC), no las pruebas epicutáneas o del parche (que son el gold standard únicamente para la dermatitis de contacto).",
+      "distractors": [
+        "A, B y D son afirmaciones ciertas sobre las pruebas diagnósticas alergológicas."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P18)",
+      "correctiveAction": "Distinguir el papel de las PEC como patrón de oro general frente al Patch Test en dermatitis de contacto."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Difícil",
+      "question": "Lo esperable al realizar una prueba cutánea con alérgeno es:",
+      "options": [
+        "Que el control positivo con histamina sea positivo.",
+        "Que el control positivo produzca un habón de aproximadamente 1 mm para considerar que está correctamente hecha.",
+        "Que el control negativo sea positivo, lo que indicaría que no existe dermografismo.",
+        "Que la reacción se produzca de forma paulatina, alcanzando su punto máximo a los 10-20 minutos."
+      ],
+      "correct": 0,
+      "keyRule": "Prick test interpretable: control positivo (histamina) POSITIVO (~3 mm en niños) + control negativo (SSF) NEGATIVO; reacción rápida (máx. 10-20 min).",
+      "justification": "Para que una prueba cutánea con alérgeno sea interpretable, el control positivo con histamina debe ser positivo (habón de ~3 mm en niños) y el control negativo con SSF debe ser negativo.",
+      "distractors": [
+        "B es falsa porque el habón del control positivo debe ser de ~3 mm, no de 1 mm.",
+        "C es falsa porque el control negativo debe ser negativo (si es positivo sugiere dermografismo).",
+        "D es falsa porque la reacción se produce de forma rápida, no paulatina."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P19)",
+      "correctiveAction": "Repasar la interpretación de los controles positivo y negativo y los tiempos del prick test."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "La suspensión de diversos fármacos es fundamental para evitar posibles falsos negativos en las pruebas cutáneas con alérgeno. Respecto a esta suspensión, es cierto que:",
+      "options": [
+        "Se deben suspender los corticoides tópicos en la zona de realización de la prueba al menos 7 días antes de la prueba.",
+        "La suspensión de antihistamínicos debe hacerse 21 días antes de la prueba.",
+        "Pueden tomarse medicamentos que contengan antihistamínicos si este no es el principio activo predominante.",
+        "La toma de antihistamínicos puede afectar al control positivo, afectando a la fiabilidad e interpretación correcta de los resultados."
+      ],
+      "correct": 3,
+      "keyRule": "Antihistamínicos (incluidos anticatarrales como Frenadol®) → suspender 7 días antes porque bloquean la histamina del control positivo.",
+      "justification": "Los antihistamínicos bloquean la acción de la histamina aplicada en el control positivo, pudiendo anular su reacción y afectar a la fiabilidad e interpretación de la prueba.",
+      "distractors": [
+        "A es imprecisa frente a la recomendación general del texto de suspender corticoides tópicos entre 7 y 21 días antes (ciclos prolongados).",
+        "B es falsa porque los antihistamínicos se suspenden 7 días antes, no 21.",
+        "C es falsa porque compuestos anticatarrales que contienen antihistamínicos también deben suspenderse al menos 7 días antes."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P20)",
+      "correctiveAction": "Repasar los plazos de suspensión previa de antihistamínicos y corticoides tópicos antes del prick test."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Respecto a la técnica de punción intraepidérmica no es correcto afirmar que:",
+      "options": [
+        "La batería básica incluye un control positivo, un control negativo y los alérgenos más frecuentes, que pueden variar en función del centro y la sospecha clínica concreta.",
+        "Consiste en la inyección de extracto alergénico diluido en la dermis del antebrazo.",
+        "Se considera correctamente hecha si el control positivo ha producido un habón de 3 mm.",
+        "Con la regla milimetrada o papulímetro se ha de medir únicamente el habón y no el eritema circundante a este."
+      ],
+      "correct": 1,
+      "keyRule": "Punción intraepidérmica (Prick) = EPIDERMIS (sin llegar a dermis) con lanceta de 1 mm | Intradérmica = DERMIS (aguja 26G).",
+      "justification": "La punción intraepidérmica (prick test) inocula una cantidad mínima en la epidermis (sin llegar a la dermis) mediante lanceta de 1 mm. La inyección en la dermis del antebrazo corresponde a la técnica intradérmica.",
+      "distractors": [
+        "A, C y D describen correctamente el procedimiento y lectura del prick test."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P21)",
+      "correctiveAction": "Diferenciar la técnica intraepidérmica (prick test) de la técnica intradérmica."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "El prick test es una de las pruebas más repetidas ya que es sencilla de realizar, cuenta con un buen perfil de seguridad y tiene escasas contraindicaciones. En relación con esta prueba, no es cierto que:",
+      "options": [
+        "Se realizan en la superficie del antebrazo, sin producir sangrado.",
+        "Una variante es el prick by prick, realizado fundamentalmente con alimentos.",
+        "Un brote grave de dermatitis atópica no se considera una contraindicación para su realización.",
+        "No existe ningún límite inferior de edad para su realización."
+      ],
+      "correct": 2,
+      "keyRule": "Prick test: sin límite inferior de edad; contraindicado en brote grave de dermatitis en la zona de prueba o fuera de brotes agudos.",
+      "justification": "Un brote grave de dermatitis atópica que afecte a las zonas de realización de la prueba sí constituye una contraindicación relativa para realizar el prick test.",
+      "distractors": [
+        "A, B y D son afirmaciones ciertas sobre la técnica del prick test."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P22)",
+      "correctiveAction": "Repasar las contraindicaciones relativas y variantes del prick test."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Las pruebas epicutáneas o del parche son consideradas el gold standard en el diagnóstico de dermatitis de contacto alérgicas. Señale la respuesta incorrecta:",
+      "options": [
+        "Los supuestos alérgenos se mantienen en contacto con la piel durante 48 horas, cuando se realiza la primera lectura.",
+        "Se considera una prueba positiva cuando aparece una reacción eccematosa en la zona de aplicación y su periferia.",
+        "El porcentaje de vaselina que aparece en la batería estándar recomendada por la GEIDAC, indica la concentración del alérgeno diluido en vaselina.",
+        "El alérgeno \"Bálsamo del Perú (25 % vaselina)\", indica que de cada 100 gramos, 25 gramos son de vaselina."
+      ],
+      "correct": 3,
+      "keyRule": "Patch test: «25 % vaselina» = 25 g de alérgeno (sustancia activa) por cada 100 g de preparado en vaselina.",
+      "justification": "El porcentaje indicado en los alérgenos de la batería estándar (p. ej., 25 % vaselina) expresa la concentración de la sustancia alergénica diluida en vaselina como vehículo (25 gramos son de Bálsamo del Perú, no de vaselina).",
+      "distractors": [
+        "A, B y C son afirmaciones correctas sobre las pruebas epicutáneas (lectura a las 48 h y segunda a las 72-96 h)."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P23)",
+      "correctiveAction": "Repasar el protocolo de lectura e interpretación de concentraciones en las pruebas del parche (GEIDAC)."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Las siguientes pruebas son realizadas para el diagnóstico de patología alérgica. No se considera una prueba diagnóstica in vivo:",
+      "options": [
+        "La prueba de provocación nasal.",
+        "La determinación de la fracción exhalada de óxido nítrico (FENO).",
+        "La determinación de anticuerpos Ig G 4.",
+        "La técnica intradérmica."
+      ],
+      "correct": 2,
+      "keyRule": "In vivo (sobre el paciente): cutáneas, PEC, espirometría, FENO | In vitro (en sangre): IgE específica, IgG4, eosinofilia, liberación de histamina.",
+      "justification": "La determinación de anticuerpos IgG4 (junto con la IgE específica sérica, eosinofilia, test de liberación de histamina y test de activación de basófilos) es una prueba in vitro realizada en laboratorio sobre muestra sanguínea.",
+      "distractors": [
+        "A, B y D son pruebas diagnósticas in vivo realizadas directamente sobre el paciente."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P24)",
+      "correctiveAction": "Clasificar correctamente las pruebas diagnósticas in vivo e in vitro en alergología."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones es incorrecta en relación con las pruebas de exposición controlada?:",
+      "options": [
+        "Las pruebas de provocación bronquial consisten en la administración de un fármaco o de un alérgeno concreto de manera controlada y una monitorización posterior de la respuesta bronquial con espirometría.",
+        "Deben realizarse en un entorno seguro y por personal cualificado.",
+        "Sólo pueden hacerse pruebas de exposición controlada a nivel bronquial.",
+        "La administración de metacolina se utiliza para la realización de pruebas a nivel bronquial."
+      ],
+      "correct": 2,
+      "keyRule": "Tipos de PEC: oral, bronquial, conjuntival, nasal, parenteral y repicadura.",
+      "justification": "Existen múltiples tipos de pruebas de exposición controlada (PEC): oral, bronquial, conjuntival, nasal, parenteral y repicadura; por lo tanto, no se limitan al nivel bronquial.",
+      "distractors": [
+        "A, B y D son afirmaciones ciertas sobre las pruebas de exposición controlada."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P25)",
+      "correctiveAction": "Repasar las modalidades de pruebas de exposición controlada (PEC)."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "El asma alérgica es una patología crónica que sufre exacerbaciones. Entre las pruebas diagnósticas más utilizadas y sus características no se encuentra:",
+      "options": [
+        "Se puede realizar una determinación de la fracción exhalada de óxido nítrico, ya que su presencia indica inflamación de las vías respiratorias.",
+        "Las medidas de flujo espiratorio forzado son útiles para diagnosticar y valorar la adherencia al tratamiento.",
+        "La determinación de la fracción exhalada de óxido nítrico indica también la función pulmonar del paciente.",
+        "El prick test también puede utilizarse como prueba diagnóstica ante un niño con sospecha de asma alérgica."
+      ],
+      "correct": 2,
+      "keyRule": "FENO = marcador de inflamación eosinofílica/alérgica de vías aéreas (NO indica la función pulmonar).",
+      "justification": "La fracción exhalada de óxido nítrico (FENO) es un marcador no invasivo de inflamación eosinofílica alérgica, pero no indica la función pulmonar del paciente (la cual se valora mediante espirometría).",
+      "distractors": [
+        "A, B y D describen utilidades reales de FENO, espirometría y prick test en el asma alérgica."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P26)",
+      "correctiveAction": "Repasar qué mide la FENO frente a la espirometría en el asma alérgica."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "El tratamiento de las patologías alérgicas en la infancia se fundamenta en todo lo siguiente excepto:",
+      "options": [
+        "Medidas de evitación alergénica.",
+        "Farmacoterapia únicamente con antihistamínicos.",
+        "Inmunoterapia.",
+        "Eliminación y reducción de las exposiciones al alérgeno."
+      ],
+      "correct": 1,
+      "keyRule": "Tríada terapéutica: evitación alergénica + farmacoterapia (AH1, glucocorticoides, simpaticomiméticos, biológicos...) + inmunoterapia.",
+      "justification": "La farmacoterapia de las enfermedades alérgicas comprende tres grandes grupos (antihistamínicos, glucocorticoides y simpaticomiméticos), además de antileucotrienos, anticolinérgicos, inmunomoduladores y terapias biológicas; no se limita a antihistamínicos.",
+      "distractors": [
+        "A, C y D forman parte de los pilares básicos del tratamiento antialérgico."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P27)",
+      "correctiveAction": "Repasar la tríada básica del tratamiento en patología alérgica."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "¿Cuál es el objetivo de la prevención primaria en enfermedades alérgicas?:",
+      "options": [
+        "Evitar la aparición de síntomas en niños ya sensibilizados.",
+        "Impedir la sensibilización alérgica en sujetos de alto riesgo antes de la aparición de síntomas.",
+        "Tratar los síntomas alérgicos una vez que se han manifestado.",
+        "Eliminar completamente los alérgenos del entorno en todos los niños."
+      ],
+      "correct": 1,
+      "keyRule": "Prevención primaria = impedir SENSIBILIZACIÓN antes de síntomas | Secundaria = evitar enfermedad en ya sensibilizados | Terciaria = interrumpir progresión en sintomáticos.",
+      "justification": "La prevención primaria actúa durante el embarazo, periodo neonatal y primeros meses de vida con el objetivo de impedir la sensibilización alérgica en sujetos de alto riesgo antes de que aparezcan síntomas.",
+      "distractors": [
+        "A corresponde a la prevención secundaria.",
+        "C corresponde a la prevención terciaria.",
+        "D no es el objetivo definido de la prevención primaria."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P28)",
+      "correctiveAction": "Diferenciar los objetivos de prevención primaria, secundaria y terciaria en alergia."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes no es considerado un factor de riesgo para desarrollar enfermedades alérgicas en la infancia?:",
+      "options": [
+        "Nacimiento por cesárea.",
+        "Lactancia materna corta.",
+        "Exposición a antibióticos en el primer año de vida.",
+        "Niños sin antecedentes de atopia."
+      ],
+      "correct": 3,
+      "keyRule": "Alto riesgo alérgico: antecedentes familiares de atopia/alergia, cesárea, lactancia materna corta, antibióticos en 1.er año y exposición repetida a látex.",
+      "justification": "Los sujetos de alto riesgo son los niños con antecedentes familiares de atopia y alergia (uno o ambos progenitores/hermanos), nacimiento por cesárea, lactancia materna corta y antibióticos en el primer año; la ausencia de antecedentes de atopia no es un factor de riesgo.",
+      "distractors": [
+        "A, B y C figuran como factores perinatales/ambientales de riesgo de alergia futura."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P29)",
+      "correctiveAction": "Repasar la tabla de sujetos de alto riesgo de padecer enfermedades alérgicas."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Existen multitud de recomendaciones que tienen como objetivo disminuir la exposición a ácaros en el dormitorio. ¿Cuál es la correcta?:",
+      "options": [
+        "Mantener peluches y estanterías para evitar polvo acumulado.",
+        "Utilizar fundas anti-ácaros para colchón y almohadas con poros finos.",
+        "No lavar la ropa de cama para evitar irritación.",
+        "Evitar ventilar el dormitorio para mantener la temperatura."
+      ],
+      "correct": 1,
+      "keyRule": "Evitación de ácaros: fundas anti-ácaros de poros finos, lavado a 60 °C cada 1-2 semanas, evitar peluches/moquetas, humedad < 50-60 %.",
+      "justification": "Para reducir la exposición a ácaros en el dormitorio se recomienda utilizar fundas anti-ácaros de poros finos para colchón y almohadas, evitar peluches y estanterías, lavar la ropa de cama a 60 °C y ventilar diariamente.",
+      "distractors": [
+        "A, C y D son medidas contraproducentes que favorecen la acumulación de ácaros y humedad."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P30)",
+      "correctiveAction": "Repasar las medidas de evitación ambiental frente a ácaros del polvo."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Cuando hablamos de prevención secundaria en patología alérgica, una estrategia adecuada sería:",
+      "options": [
+        "Eliminar completamente todos los alérgenos del ambiente, incluso si el niño no está sensibilizado.",
+        "Evitar la aparición de la enfermedad alérgica en niños ya sensibilizados mediante control de factores de riesgo y diagnóstico precoz.",
+        "No realizar ninguna medida hasta que aparezcan síntomas.",
+        "Administrar inmunoterapia sin diagnóstico previo."
+      ],
+      "correct": 1,
+      "keyRule": "Prevención secundaria = evitar aparición de enfermedad en niños YA sensibilizados (control de riesgos + diagnóstico precoz).",
+      "justification": "La prevención secundaria busca evitar el desarrollo de la enfermedad alérgica en niños que ya presentan sensibilización, mediante el control de factores de riesgo y el diagnóstico precoz.",
+      "distractors": [
+        "A, C y D no corresponden a estrategias de prevención secundaria."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P31)",
+      "correctiveAction": "Repasar la definición de prevención secundaria en patología alérgica."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Respecto a las medidas recomendadas para disminuir la exposición a pólenes, ¿cuál de las siguientes recomendaciones es la correcta?:",
+      "options": [
+        "Salir al campo en días secos y ventosos para acostumbrarse al polen.",
+        "Mantener cerradas puertas y ventanas en casa durante la temporada de polinización.",
+        "Secar la ropa al aire libre para eliminar el polen.",
+        "Evitar el uso de filtros antipolen en el coche."
+      ],
+      "correct": 1,
+      "keyRule": "Evitación de pólenes: puertas y ventanas cerradas, filtros HEPA/antipolen, evitar secar ropa fuera y evitar días secos/ventosos.",
+      "justification": "Durante la época de polinización se recomienda mantener cerradas puertas y ventanas en casa, ventilar brevemente a primera hora, usar filtros antipolen en el coche y evitar secar la ropa en el exterior.",
+      "distractors": [
+        "A, C y D aumentan la exposición al polen."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P32)",
+      "correctiveAction": "Repasar las medidas de evitación ambiental frente a pólenes."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es considerada la medida más efectiva para evitar los alérgenos de mascotas?:",
+      "options": [
+        "Mantener al animal dentro de la casa y limpiar solo una vez al mes.",
+        "Retirar al animal del hogar y limpiar exhaustivamente las áreas.",
+        "Usar filtros de aire para eliminar alérgenos de las superficies.",
+        "Lavar al gato una vez al mes para reducir alérgenos."
+      ],
+      "correct": 1,
+      "keyRule": "Mascotas: la medida más efectiva es retirar al animal del hogar + limpieza exhaustiva (el lavado de gatos no reduce significativamente los alérgenos).",
+      "justification": "La medida ideal y más efectiva frente a aeroalérgenos de mascotas es mantener al animal fuera del hogar y limpiar exhaustivamente el área.",
+      "distractors": [
+        "A es insuficiente; C es falsa porque los filtros de aire solo reducen alérgenos en el aire, no en superficies; D es falsa porque lavar al gato no reduce de forma significativa los alérgenos."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P33)",
+      "correctiveAction": "Repasar las medidas de evitación de aeroalérgenos de mascotas."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Los antihistamínicos son uno de los pilares del tratamiento farmacológico de las patologías alérgicas. Respecto a su uso y acción, no es cierto que:",
+      "options": [
+        "Los antihistamínicos H1 de segunda generación producen menos somnolencia que los de primera generación.",
+        "Los antihistamínicos de primera generación atraviesan la barrera hematoencefálica y pueden causar efectos sobre el sistema nervioso central.",
+        "Los antihistamínicos H1 actúan bloqueando los receptores H2 implicados en las reacciones alérgicas.",
+        "Los antihistamínicos H1 de segunda generación como cetirizina y desloratadina están indicados en niños a partir de los 6 meses."
+      ],
+      "correct": 2,
+      "keyRule": "Antihistamínicos H1 (AH1) bloquean receptores H1 (no H2); los de 2.ª generación (cetirizina, desloratadina, levocetirizina) tienen mínimos efectos en SNC y se usan desde los 6 meses.",
+      "justification": "Los receptores implicados en las reacciones alérgicas son los receptores H1, por lo que los antihistamínicos H1 inhiben la acción de la histamina bloqueando los receptores H1, no los H2.",
+      "distractors": [
+        "A, B y D son afirmaciones ciertas sobre los antihistamínicos H1 de primera y segunda generación."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P34)",
+      "correctiveAction": "Repasar la farmacología de los antihistamínicos H1 en pediatría."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Es bien conocida la acción antiinflamatoria e inmunosupresora de los glucocorticoides. En relación con su uso en patología alérgica, es correcto:",
+      "options": [
+        "El efecto de los glucocorticoides es inmediato, alcanzando su máximo en minutos tras la administración.",
+        "Los corticoides tópicos deben aplicarse en capa gruesa y ocluirse para mejorar su absorción, especialmente en pliegues.",
+        "Los corticoides inhalados son de uso habitual en el asma y requieren enjuague bucal posterior para evitar candidiasis oral.",
+        "Los corticoides sistémicos pueden suspenderse bruscamente, independientemente de la duración del tratamiento."
+      ],
+      "correct": 2,
+      "keyRule": "Corticoides inhalados (budesonida, fluticasona) → enjuague bucal posterior para prevenir candidiasis oral; efecto NO inmediato.",
+      "justification": "Los glucocorticoides inhalados (como budesonida y fluticasona) son de uso habitual en el asma y requieren enjuague bucal posterior tras su administración para evitar lesiones como la candidiasis oral.",
+      "distractors": [
+        "A es falsa porque su efecto no es inmediato (demora horas, máximo en días o semanas).",
+        "B es falsa porque los corticoides tópicos se aplican en capa fina y evitando ocluir.",
+        "D es falsa porque si el tratamiento dura más de 5-7 días debe reducirse progresivamente para evitar supresión suprarrenal."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P35)",
+      "correctiveAction": "Repasar las pautas de administración segura de glucocorticoides sistémicos, inhalados y tópicos."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Respecto a los efectos adversos de los glucocorticoides, señale la opción incorrecta:",
+      "options": [
+        "El uso prolongado de glucocorticoides puede favorecer la aparición de osteoporosis y fracturas patológicas.",
+        "La administración tópica puede producir atrofia cutánea, estrías y retraso en la cicatrización.",
+        "La administración inhalada o nasal puede causar candidiasis oral, disfonía o sangrado nasal.",
+        "Los glucocorticoides carecen de efectos sobre el crecimiento y el metabolismo óseo en población pediátrica."
+      ],
+      "correct": 3,
+      "keyRule": "Corticoides en pediatría: pueden afectar el crecimiento lineal por alteración de la mineralización ósea.",
+      "justification": "En el paciente pediátrico, los glucocorticoides sí pueden afectar al crecimiento lineal debido a la alteración de la mineralización ósea, además de producir cambios de comportamiento, irritabilidad y alteraciones del sueño.",
+      "distractors": [
+        "A, B y C describen efectos adversos reales sistémicos y locales de los glucocorticoides."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P36)",
+      "correctiveAction": "Repasar los efectos adversos específicos de los glucocorticoides en el niño."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Existen diversos fármacos que actúan sobre receptores adrenérgicos que tienen indicación en los procesos alérgicos. Los fármacos que tienen su efecto sobre los receptores α1 adrenérgicos:",
+      "options": [
+        "Provocan relajación del músculo liso bronquial.",
+        "Provocan vasoconstricción y aumento de la tensión arterial.",
+        "Provocan un aumento de la contractilidad.",
+        "Provocan hipotensión."
+      ],
+      "correct": 1,
+      "keyRule": "Receptores adrenérgicos: α1 (vasoconstricción y ↑ TA) | β1 (↑ contractilidad y ↑ FC) | β2 (relajación músculo bronquial).",
+      "justification": "La estimulación de los receptores α1 adrenérgicos produce vasoconstricción periférica y aumento de la tensión arterial.",
+      "distractors": [
+        "A corresponde a los receptores β2.",
+        "C corresponde a los receptores β1.",
+        "D es lo opuesto a la acción α1."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P37)",
+      "correctiveAction": "Repasar las acciones fisiológicas de los receptores adrenérgicos α1, β1 y β2."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Respecto al uso de adrenalina en el tratamiento de la anafilaxia, se puede afirmar que:",
+      "options": [
+        "La vía de elección para la administración de adrenalina es la intravenosa.",
+        "La dosis intramuscular recomendada en niños es 0,01 mg/kg, con un máximo de 0,5 mg, administrada en la cara anterolateral del tercio medio del muslo.",
+        "La adrenalina no tiene efecto sobre la broncoconstricción ni el edema de glotis.",
+        "Las jeringas precargadas para adrenalina tienen dosis variables que no dependen del peso o edad del paciente."
+      ],
+      "correct": 1,
+      "keyRule": "Adrenalina en anafilaxia: vía IM en cara anterolateral del muslo; 0,01 mg/kg (máx. 0,5 mg) cada 5-15 min.",
+      "justification": "La vía de elección en la anafilaxia es la intramuscular en la cara anterolateral del tercio medio del muslo, a dosis de 0,01 mg/kg (0,01 ml/kg de solución 1:1.000) con un máximo de 0,5 mg cada 5-15 minutos.",
+      "distractors": [
+        "A es falsa porque la vía IV solo se reserva para hipotensión muy grave o PCR refractaria.",
+        "C es falsa porque revierte tanto el edema de glotis como la broncoconstricción.",
+        "D es falsa porque los autoinyectores tienen dosis fijas según sea pediátrico (0,15 mg) o adulto (0,30 o 0,5 mg)."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P38)",
+      "correctiveAction": "Memorizar dosis, vía y lugar de punción de la adrenalina en anafilaxia."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Difícil",
+      "question": "La adrenalina intramuscular es el tratamiento de primera elección en la anafilaxia. Indique la respuesta incorrecta:",
+      "options": [
+        "Se puede usar también en las crisis asmáticas graves.",
+        "La dosis para nebulización es: 0,5 ml/kg de adrenalina 1:1.000, máximo 5 ml, con flujos 8-10 l/min.",
+        "Las dosis en las jeringas precargadas son fijas, siendo de 0,15 mg de adrenalina para el paciente pediátrico.",
+        "La administración endovenosa sólo está indicada en pacientes con hipotensión muy grave o que están en parada cardiorrespiratoria refractaria tras administración de volumen y varias inyecciones de adrenalina intramuscular."
+      ],
+      "correct": 1,
+      "keyRule": "Adrenalina nebulizada: 0,5 ml/kg (1:1.000), máx. 5 ml, con flujos de 4-6 l/min (NO 8-10 l/min).",
+      "justification": "La dosis de adrenalina para nebulización es de 0,5 ml/kg de adrenalina 1:1.000 (máximo 5 ml) administrada con flujos de 4-6 l/min, no de 8-10 l/min.",
+      "distractors": [
+        "A, C y D son afirmaciones correctas según el temario de alteraciones alérgicas."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P39)",
+      "correctiveAction": "Repasar los parámetros exactos de la adrenalina nebulizada (dosis y flujo en l/min)."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Los fármacos β2-agonistas tienen un uso frecuente en la patología alérgica. Respecto a su uso, indicación y efectos, es cierto que:",
+      "options": [
+        "Los β2-agonistas de acción corta como el salbutamol solo se administran por vía oral en pediatría.",
+        "Los β2-agonistas de acción larga, como salmeterol y formoterol, se utilizan habitualmente solos para el control del asma.",
+        "Los efectos secundarios más comunes del salbutamol incluyen taquicardia, temblor y nerviosismo.",
+        "La terbutalina tiene un mecanismo de acción diferente al salbutamol y no produce broncodilatación."
+      ],
+      "correct": 2,
+      "keyRule": "Salbutamol (SABA) → efectos secundarios frecuentes: taquicardia, temblor, nerviosismo y alteraciones del sueño.",
+      "justification": "Los efectos adversos más frecuentes del salbutamol son taquicardia, temblor, nerviosismo y alteraciones del sueño.",
+      "distractors": [
+        "A es falsa porque se administra principalmente inhalado o nebulizado (vía oral/parenteral en desuso).",
+        "B es falsa porque los LABA (salmeterol, formoterol) se utilizan junto con corticoides inhalados.",
+        "D es falsa porque la terbutalina es también un β2-agonista de acción corta broncodilatador."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P40)",
+      "correctiveAction": "Repasar las características y efectos adversos de los β2-agonistas."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la principal indicación de la inmunoterapia específica con alérgenos?:",
+      "options": [
+        "Enfermedades mediadas por hipersensibilidad tipo IV.",
+        "Enfermedades alérgicas mediadas por IgE.",
+        "Todas las enfermedades autoinmunes.",
+        "Cualquier tipo de dermatitis."
+      ],
+      "correct": 1,
+      "keyRule": "Inmunoterapia específica con alérgenos → indicada en enfermedades mediadas por IgE (NO en Tipo IV).",
+      "justification": "La inmunoterapia específica con alérgenos está indicada en enfermedades en las que se ha demostrado un mecanismo alérgico mediado por IgE (rinitis, conjuntivitis y asma alérgica), no estando indicada en las reacciones tipo IV.",
+      "distractors": [
+        "A, C y D no son indicaciones de la inmunoterapia específica con alérgenos."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P41)",
+      "correctiveAction": "Repasar las indicaciones de la inmunoterapia específica con alérgenos."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "La inmunoterapia específica con alérgenos tiene unas características entre las que no se encuentra:",
+      "options": [
+        "Es el único tratamiento que puede modificar la historia natural de la sensibilización alérgica.",
+        "Solo se administra por vía oral.",
+        "Se administra a niños a partir de los 5 años.",
+        "Pueden causar anafilaxia."
+      ],
+      "correct": 1,
+      "keyRule": "Inmunoterapia específica: vías subcutánea (mensual, en centro sanitario) o sublingual (diaria, en domicilio).",
+      "justification": "La inmunoterapia específica puede administrarse por vía subcutánea (generalmente mensual en centro sanitario) o por vía sublingual (habitualmente diaria en domicilio), no únicamente por vía oral.",
+      "distractors": [
+        "A, C y D son características reales de la inmunoterapia específica con alérgenos."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P42)",
+      "correctiveAction": "Repasar las vías de administración y características de la inmunoterapia específica."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes no es considerada una recomendación correcta antes de administrar una dosis de inmunoterapia específica con alérgenos?:",
+      "options": [
+        "No administrar si existe un proceso infeccioso febril.",
+        "No administrar si el paciente está tomando β-bloqueantes.",
+        "Administrar durante un brote alérgico.",
+        "Evitar ejercicio físico intenso antes y después de la administración."
+      ],
+      "correct": 2,
+      "keyRule": "NO administrar inmunoterapia durante brote alérgico, proceso febril, toma de β-bloqueantes o ejercicio/ducha caliente 3-4 h antes/después.",
+      "justification": "No debe administrarse una dosis de inmunoterapia específica si existe un brote alérgico en el momento de la administración (por ejemplo, una reagudización asmática).",
+      "distractors": [
+        "A, B y D son recomendaciones correctas de seguridad previas a la administración de inmunoterapia."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P43)",
+      "correctiveAction": "Repasar las precauciones y contraindicaciones temporales de la inmunoterapia específica."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Respecto al mecanismo de acción y uso de omalizumab y mepolizumab en enfermedades alérgicas, ¿cuál de las siguientes afirmaciones es correcta?:",
+      "options": [
+        "Omalizumab se une a los receptores de IgE en mastocitos para bloquear su activación.",
+        "Omalizumab se une a la IgE libre, impidiendo su unión a los receptores de alta afinidad en mastocitos y basófilos.",
+        "Omalizumab está indicado para todas las formas de asma, independientemente de su mecanismo.",
+        "Mepolizumab se administra exclusivamente por vía intravenosa."
+      ],
+      "correct": 1,
+      "keyRule": "Omalizumab (Xolair®) se une a la IgE libre → impide su unión a receptores de alta afinidad; Mepolizumab (Nucala®) es vía SC.",
+      "justification": "Omalizumab es un anticuerpo monoclonal que se une a la IgE libre circulante, previniendo su unión al receptor de alta afinidad en mastocitos y basófilos y reduciendo la IgE libre disponible.",
+      "distractors": [
+        "A es falsa porque se une a la IgE libre, no directamente a los receptores celulares.",
+        "C es falsa porque solo se indica en asma alérgica grave persistente mediada por IgE.",
+        "D es falsa porque mepolizumab se administra por vía subcutánea."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P44)",
+      "correctiveAction": "Repasar el mecanismo de acción y vía de administración de omalizumab y mepolizumab."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "El Ministerio de Sanidad recoge las indicaciones para el tratamiento con Omalizumab en el paciente pediátrico, entre las que no se encuentra:",
+      "options": [
+        "Niños a partir de 6 años con asma alérgica grave persistente.",
+        "Con test cutáneo positivo o reactividad in vitro.",
+        "Función pulmonar aumentada.",
+        "Con síntomas frecuentes por la noche y múltiples exacerbaciones graves."
+      ],
+      "correct": 2,
+      "keyRule": "Omalizumab en pediatría: ≥ 6 años, asma alérgica grave persistente, test/in vitro positivo y función pulmonar REDUCIDA (FEV1 < 80 % en > 12 años).",
+      "justification": "Las indicaciones del Ministerio de Sanidad para omalizumab en asma pediátrica exigen función pulmonar reducida (FEV1 < 80 % en mayores de 12 años), no aumentada.",
+      "distractors": [
+        "A, B y D forman parte de los criterios oficiales de indicación de omalizumab en pediatría."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P45)",
+      "correctiveAction": "Repasar los criterios de indicación de omalizumab en asma pediátrica y urticaria crónica espontánea."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Respecto al uso de mepolizumab como terapia biológica en el tratamiento de patología alérgica, no es cierto:",
+      "options": [
+        "Está indicado para el tratamiento del asma grave eosinofílico.",
+        "Se puede administrar por vía subcutánea o sublingual.",
+        "Normalmente se administra la dosis cada 4 semanas.",
+        "Está aprobado para uso en niños mayores de 6 años."
+      ],
+      "correct": 1,
+      "keyRule": "Mepolizumab (Nucala®): asma grave eosinofílico en ≥ 6 años, vía SUBCUTÁNEA cada 4 semanas (NO sublingual).",
+      "justification": "Mepolizumab se administra únicamente por vía subcutánea (muslo, abdomen o deltoides) cada 4 semanas; no existe administración sublingual.",
+      "distractors": [
+        "A, C y D son afirmaciones correctas sobre mepolizumab."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P46)",
+      "correctiveAction": "Repasar las características de mepolizumab (Nucala®)."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "La administración de cantidades gradualmente crecientes de un extracto alergénico a un individuo alérgico para mejorar la sintomatología causada por la exposición posterior al alérgeno causante es la definición de:",
+      "options": [
+        "Terapias biológicas.",
+        "Inmunoterapia específica con alérgeno.",
+        "Test de eosinofilia.",
+        "Rinomanometría."
+      ],
+      "correct": 1,
+      "keyRule": "Definición OMS de inmunoterapia específica con alérgeno = cantidades gradualmente crecientes del extracto alergénico.",
+      "justification": "Esta es la definición literal de la OMS para la inmunoterapia específica con alérgeno, orientada a inducir tolerancia inmunológica frente al alérgeno causante.",
+      "distractors": [
+        "A, C y D corresponden a anticuerpos monoclonales o pruebas diagnósticas."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P47)",
+      "correctiveAction": "Repasar la definición de inmunoterapia específica con alérgeno según la OMS."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones es correcta respecto a los medicamentos mencionados?:",
+      "options": [
+        "El montelukast, un antileucotrieno, se administra habitualmente por vía inhalada para el asma y la rinitis alérgica.",
+        "El bromuro de ipratropio es un anticolinérgico que se puede administrar por vía inhalada en mayores de 6 años y produce efecto broncodilatador y antisecretor.",
+        "El tacrolimus tópico puede administrarse junto con corticoides tópicos en la misma zona para potenciar su efecto en dermatitis atópica.",
+        "El mecanismo de acción del tacrolimus consiste en la estimulación de los linfocitos T y otras células inflamatorias."
+      ],
+      "correct": 1,
+      "keyRule": "Montelukast = vía oral | Bromuro de ipratropio = anticolinérgico inhalado (> 6 años, broncodilatador y antisecretor) | Tacrolimus = inhibe linfocitos T (no coadministrar en la misma zona con corticoides tópicos).",
+      "justification": "El bromuro de ipratropio es el principal representante de los anticolinérgicos, produce un efecto broncodilatador y antisecretor y se administra por vía inhalada en mayores de 6 años.",
+      "distractors": [
+        "A es falsa porque montelukast se administra por vía oral.",
+        "C es falsa porque no se recomienda coadministrar tacrolimus con corticoides tópicos en la misma zona.",
+        "D es falsa porque tacrolimus inhibe los linfocitos T y las citoquinas proinflamatorias."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P48)",
+      "correctiveAction": "Repasar antileucotrienos, anticolinérgicos e inmunomoduladores tópicos."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Media",
+      "question": "Alguna de las medidas recogidas para la evitación o la disminución de la exposición a pólenes son todas las siguientes excepto:",
+      "options": [
+        "Usar filtros HEPA en el domicilio.",
+        "Utilizar gafas de sol y/o mascarilla quirúrgica para boca y nariz en días de alto nivel de polen.",
+        "La SEAIC informa de los niveles ambientales de polen, clasificados en niveles bajos, medios o altos según el tipo de polen.",
+        "Se recomienda evitar las salidas al exterior en horas vespertinas."
+      ],
+      "correct": 1,
+      "keyRule": "Pólenes en días complicados → gafas de sol o mascarilla FFP2 (NO mascarilla quirúrgica).",
+      "justification": "Para disminuir la exposición a pólenes en los días más complicados se recomienda utilizar gafas de sol o mascarilla FFP2 para boca y nariz, no mascarilla quirúrgica.",
+      "distractors": [
+        "A, C y D son recomendaciones reales recogidas en las medidas frente a pólenes."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P49)",
+      "correctiveAction": "Repasar el tipo de mascarilla recomendada (FFP2) y las medidas frente a pólenes."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 8,
+      "topicName": "8. Alergias",
+      "difficulty": "Fácil",
+      "question": "Sobre el signo de Dennie-Morgan no es cierto que:",
+      "options": [
+        "Son pliegues o arrugas debajo del párpado superior.",
+        "Signo típico de la dermatitis atópica.",
+        "Es uno de los criterios menores para el diagnóstico dentro de los criterios de Hanifin y Rajka.",
+        "Es uno de los criterios que aparece como hallazgo dentro de la historia clínica de los definidos por el grupo de trabajo de Reino Unido."
+      ],
+      "correct": 0,
+      "keyRule": "Signo de Dennie-Morgan = pliegues o arrugas debajo del párpado INFERIOR (criterio menor de Hanifin y Rajka y hallazgo en UK Working Party).",
+      "justification": "El signo de Dennie-Morgan consiste en pliegues o arrugas debajo del párpado inferior (pliegue infraorbitario), no del párpado superior.",
+      "distractors": [
+        "B, C y D son afirmaciones ciertas sobre el signo de Dennie-Morgan en la dermatitis atópica."
+      ],
+      "source": "Test alteraciones alérgicas infantiles.pdf (P50)",
+      "correctiveAction": "Recordar la localización exacta del pliegue de Dennie-Morgan (párpado inferior)."
+    }
+  ]
+}
