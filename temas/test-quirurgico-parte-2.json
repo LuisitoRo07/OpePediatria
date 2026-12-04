@@ -1,0 +1,1192 @@
+{
+  "metadata": {
+    "source": "Test quirúrgico.pdf (Parte 2: Preguntas 51 a 100)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 50
+  },
+  "questions": [
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "El uso de una hidrofibra de hidrocoloide con un film de poliuretano para la cura de una herida quirúrgica recibe el nombre de:",
+      "options": [
+        "Técnica Mölndal.",
+        "Cura en ambiente húmedo.",
+        "Técnica de presión negativa.",
+        "Técnica Jubilee."
+      ],
+      "correct": 0,
+      "keyRule": "Técnica Mölndal = Hidrofibra de hidrocoloide + film de poliuretano (hasta 7 días sin levantar si limpio).",
+      "justification": "La técnica Mölndal consiste en aplicar en el propio quirófano, tras el cierre por primera intención, un apósito de hidrofibra de hidrocoloide cubierto con un film de poliuretano, permitiendo mantenerlo hasta 7 días si está seco y sin signos de infección.",
+      "distractors": [
+        "B es un concepto general de cicatrización.",
+        "C emplea dispositivos de vacío/succión.",
+        "D modifica Mölndal usando hidrocoloide extrafino como apósito secundario en lugar del film de poliuretano."
+      ],
+      "source": "Test quirúrgico.pdf (P51)",
+      "correctiveAction": "Diferenciar la Técnica Mölndal (film de poliuretano) de la Técnica Jubilee (hidrocoloide extrafino)."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "La comunicación accidental entre dos segmentos del intestino recibe el nombre de:",
+      "options": [
+        "Enterocutánea.",
+        "Enteroatmosférica.",
+        "Enteroentérica.",
+        "Enterovesical."
+      ],
+      "correct": 2,
+      "keyRule": "Fístula enteroentérica = comunicación entre dos asas o segmentos intestinales.",
+      "justification": "Una fístula enteroentérica es la comunicación anómala entre dos segmentos del intestino.",
+      "distractors": [
+        "A comunica el intestino con la piel.",
+        "B comunica el intestino abierto directamente con el exterior (sin trayecto subcutáneo).",
+        "D comunica el intestino con la vejiga urinaria."
+      ],
+      "source": "Test quirúrgico.pdf (P52)",
+      "correctiveAction": "Repasar la nomenclatura anatómica de las fístulas digestivas postoperatorias."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál de las siguientes es un criterio de exclusión para la realización de una cirugía mediante CMA en pediatría?:",
+      "options": [
+        "Lactante de 8 meses de edad, ex prematuro nacido a las 35 semanas de gestación, sin patología respiratoria activa, programado para orquidopexia.",
+        "Paciente de 4 años diagnosticado de Síndrome de Apnea Obstructiva del Sueño (SAOS) leve, que va a ser sometido a una adenoidectomía simple.",
+        "Niño de 6 años con obesidad grado I (IMC en el percentil 96) y asma extrínseca leve bien controlada, programado para herniorrafia inguinal.",
+        "Lactante de 5 meses de edad, nacido a término (40 semanas de gestación), programado para la corrección quirúrgica de una hernia umbilical no complicada."
+      ],
+      "correct": 0,
+      "keyRule": "Exclusión CMA pediátrica: Ex prematuros < 1 año (o < 60 semanas EGC) por riesgo de apnea postoperatoria.",
+      "justification": "Según los criterios de inclusión/exclusión de CMA pediátrica, los niños menores de 6 meses o ex prematuros de menos de 1 año están excluidos por el riesgo elevado de apnea postoperatoria (aunque no presenten patología respiratoria activa).",
+      "distractors": [
+        "B, C y D corresponden a pacientes estables con patología leve o edad adecuada para CMA (el lactante a término de 5 meses no es ex prematuro y se acerca al límite, mientras que el ex prematuro < 1 año es criterio expreso de exclusión en el temario)."
+      ],
+      "source": "Test quirúrgico.pdf (P53)",
+      "correctiveAction": "Memorizar los límites de edad en CMA pediátrica: < 6 meses (término) y < 1 año (ex prematuros)."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil-Media",
+      "question": "¿Según la última evidencia científica, cuál es el tiempo adecuado de ayunas en población pediátrica?",
+      "options": [
+        "6 horas para leche materna fortificada.",
+        "8 horas para cualquier tipo de sólido.",
+        "6 horas para leche artificial en menores de 6 meses.",
+        "Una hora para líquidos claros."
+      ],
+      "correct": 3,
+      "keyRule": "Ayuno preoperatorio pediátrico actual: 1 h líquidos claros | 3-4 h leche materna | 4-6 h fórmula/sólidos.",
+      "justification": "Las guías actuales de ayuno preoperatorio pediátrico recomiendan reducir el ayuno de líquidos claros a 1 hora antes de la inducción anestésica para evitar deshidratación, hipoglucemia y malestar.",
+      "distractors": [
+        "A, B y C establecen tiempos excesivos o erróneos según las recomendaciones actuales (sólidos ligeros 6 h; fórmula en < 6 meses 4 h; leche materna 3-4 h)."
+      ],
+      "source": "Test quirúrgico.pdf (P54)",
+      "correctiveAction": "Repasar la regla 1-3/4-6 del ayuno preoperatorio pediátrico."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál es la puntuación mínima requerida en el Test de Aldrete modificado para considerar el alta segura del paciente?:",
+      "options": [
+        "9 puntos en escala de 10.",
+        "12 puntos en escala de 15.",
+        "18 puntos en escala de 20.",
+        "10 puntos en escala de 12."
+      ],
+      "correct": 2,
+      "keyRule": "Test de Aldrete modificado para CMA: 10 ítems (máx 20 pts) → Alta segura con ≥ 18 puntos.",
+      "justification": "En el Test de Aldrete modificado para Cirugía Mayor Ambulatoria (CMA), se añaden 5 ítems a los 5 clásicos sumando un total de 10 ítems (máximo 20 puntos), requiriéndose una puntuación igual o superior a 18 para el alta domiciliaria.",
+      "distractors": [
+        "A corresponde al Aldrete clásico/modificado de URPA para pasar a planta (≥ 9/10), no al de CMA de 20 puntos.",
+        "B y D son escalas inexistentes."
+      ],
+      "source": "Test quirúrgico.pdf (P55)",
+      "correctiveAction": "Distinguir Aldrete URPA (≥ 9/10) de Aldrete modificado para CMA (≥ 18/20)."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "No es un ítem para tener en cuenta en el test de Aldrete modificado para CMA:",
+      "options": [
+        "Circulación.",
+        "Estado de la herida.",
+        "Dolor.",
+        "Ayuno o alimentación."
+      ],
+      "correct": 1,
+      "keyRule": "Aldrete CMA (10 ítems): Actividad, respiración, circulación, consciencia, SatO₂ + apósito, dolor, deambulación, alimentación, micción.",
+      "justification": "Los 5 ítems añadidos en el Aldrete modificado para CMA son: apósito quirúrgico (no 'estado de la herida' directamente), dolor, deambulación, alimentación (ayuno/ingesta) y micción, además de los 5 clásicos (actividad, respiración, circulación, consciencia y SatO₂).",
+      "distractors": [
+        "A, C y D sí forman parte literal de los 10 ítems del Test de Aldrete modificado para CMA."
+      ],
+      "source": "Test quirúrgico.pdf (P56)",
+      "correctiveAction": "Memorizar los 10 ítems exactos del Test de Aldrete modificado para CMA."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Según el Proyecto Infección Quirúrgica Zero (IQZ), ¿cuál de las siguientes combinaciones recoge las cinco medidas preventivas fundamentales recomendadas para reducir la incidencia de infección del sitio quirúrgico (ISQ) en hospitales españoles?:",
+      "options": [
+        "Antisepsia cutánea con clorhexidina alcohólica al 2 %, tratamiento adecuado del vello corporal, profilaxis antibiótica adecuada, control de la normotermia perioperatoria y control de la glucemia perioperatoria.",
+        "Profilaxis antibiótica prolongada, rasurado previo del vello, uso de povidona yodada, administración de heparina profiláctica y aislamiento respiratorio.",
+        "Antisepsia cutánea con suero fisiológico, retirada sistemática de drenajes a las 24 horas, administración de antibióticos postoperatorios, normotermia solo en pacientes pediátricos y control de la presión arterial.",
+        "Uso de doble guante, cambio de instrumental antes del cierre, restricción de visitas en el quirófano, profilaxis antibiótica oral y administración de corticoides perioperatorios."
+      ],
+      "correct": 0,
+      "keyRule": "5 medidas IQZ: 3 obligatorias (clorhexidina alcohólica 2 %, vello, profilaxis ATB) + 2 opcionales (normotermia, normoglucemia).",
+      "justification": "El Proyecto Infección Quirúrgica Zero (IQZ) se basa en 5 medidas principales (3 obligatorias: profilaxis antibiótica, antisepsia con clorhexidina alcohólica al 2 % y eliminación adecuada del vello; y 2 opcionales: normotermia y normoglucemia perioperatorias), más una 6.ª medida opcional/condicionada (suturas con antiséptico).",
+      "distractors": [
+        "B incluye rasurado y povidona yodada (contrarios al IQZ).",
+        "C y D proponen medidas ajenas al bundle IQZ."
+      ],
+      "source": "Test quirúrgico.pdf (P57)",
+      "correctiveAction": "Memorizar las 3 medidas obligatorias y las 2 opcionales del Proyecto IQZ."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Según el protocolo de normoglucemia perioperatoria del Proyecto IQZ, ¿cuál de las siguientes acciones es obligatoria para pacientes diabéticos sometidos a cirugía?:",
+      "options": [
+        "Mantener glucemia < 120 mg/dl durante todo el perioperatorio usando infusión continua de insulina.",
+        "Administrar metformina hasta 2 horas antes de la cirugía para garantizar control glucémico.",
+        "Controlar glucemia antes, durante y después de la cirugía manteniéndola < 180 mg/dl, con insulina preparada en el quirófano.",
+        "Suspender todos los antidiabéticos orales 72 horas antes de la intervención y sustituirlos por insulina NPH."
+      ],
+      "correct": 2,
+      "keyRule": "Normoglucemia IQZ: Glucemia < 150 mg/dl preoperatoria y < 180 mg/dl durante la intervención.",
+      "justification": "El protocolo IQZ recomienda monitorizar la glucemia antes, durante y después de la cirugía, manteniendo cifras < 150 mg/dl previo a la intervención y < 180 mg/dl durante la misma mediante algoritmos de insulina.",
+      "distractors": [
+        "A fija un umbral demasiado bajo (< 120 mg/dl) con alto riesgo de hipoglucemia.",
+        "B y D contienen pautas farmacológicas inadecuadas."
+      ],
+      "source": "Test quirúrgico.pdf (P58)",
+      "correctiveAction": "Recordar los límites de glucemia del Proyecto IQZ (< 150 pre y < 180 intraoperatoria)."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil-Media",
+      "question": "Según el protocolo del Proyecto Infección Quirúrgica Zero (IQZ), ¿cuál de las siguientes afirmaciones describe correctamente la estrategia recomendada para la eliminación del vello en pacientes quirúrgicos?:",
+      "options": [
+        "El vello debe eliminarse siempre, preferiblemente mediante rasurado con cuchilla la noche anterior a la intervención.",
+        "Solo debe eliminarse el vello si es estrictamente necesario, utilizando cortadora eléctrica el mismo día de la cirugía, evitando el rasurado, y delimitándolo a la región de incisión.",
+        "La depilación con crema es el método de elección y puede realizarse hasta 24 horas antes de la intervención.",
+        "El vello debe eliminarse en toda la extremidad o región anatómica, independientemente del área quirúrgica, para reducir el riesgo de infección."
+      ],
+      "correct": 1,
+      "keyRule": "Vello en IQZ: No eliminar de rutina; si es necesario, cortadora eléctrica el mismo día (< 12-16 h) sin rasurar.",
+      "justification": "En IQZ no se recomienda retirar el vello de forma sistemática; si es necesario, se limita a la zona de incisión, el mismo día (< 12-16 h antes) y con maquinilla eléctrica (o crema depilatoria), evitando el rasurado con cuchilla por las microlesiones que favorecen la infección.",
+      "distractors": [
+        "A usa cuchilla la noche anterior (aumenta la ISQ).",
+        "C y D generalizan la depilación o amplían indebidamente la zona."
+      ],
+      "source": "Test quirúrgico.pdf (P59)",
+      "correctiveAction": "Repasar la técnica y el momento de eliminación del vello en el Proyecto IQZ."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media-Alta",
+      "question": "¿Cuál es el estatus actual del uso de suturas impregnadas en clorhexidina (SIA) como medida preventiva de infección quirúrgica?:",
+      "options": [
+        "Es una medida obligatoria del bundle IQZ para todas las cirugías desde 2023.",
+        "Está contraindicada por riesgo de alergia y dehiscencia de heridas.",
+        "Reemplaza a la profilaxis antibiótica en cirugías limpias.",
+        "Se recomienda como sexta medida preventiva en fase piloto, con uso restringido y condicional, sin contabilizar en el bundle principal."
+      ],
+      "correct": 3,
+      "keyRule": "Suturas impregnadas en antiséptico (SIA) en IQZ 2023 = 6.ª medida opcional y condicionada en fase piloto.",
+      "justification": "La actualización 2023 de IQZ incorporó el uso de suturas impregnadas en antiséptico como sexta medida de carácter opcional y condicionado en fase piloto (sin formar parte del bundle obligatorio de 5 medidas). (Nota: el enunciado menciona 'clorhexidina', aunque el texto teórico cita triclosán).",
+      "distractors": [
+        "A la considera erróneamente obligatoria.",
+        "B y C son afirmaciones falsas."
+      ],
+      "source": "Test quirúrgico.pdf (P60)",
+      "correctiveAction": "Recordar el carácter opcional y condicionado (fase piloto) de la 6.ª medida IQZ."
+    },
+    {
+      "id": 61,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Respecto a la Lista de Verificación de Seguridad Quirúrgica de la OMS (Checklist OMS), ¿cuál de las siguientes afirmaciones es correcta?:",
+      "options": [
+        "La lista se estructura en tres fases: \"sign-in\" (antes de la inducción anestésica), \"time-out\" (antes de la incisión cutánea) y \"sign-out\" (antes de que el paciente abandone el quirófano), e incluye la comprobación de identidad, administración de profilaxis antibiótica, recuento de instrumental y anticipación de eventos críticos.",
+        "Solo debe aplicarse en cirugías mayores y en hospitales de alto nivel tecnológico, ya que no ha demostrado eficacia en centros de menor complejidad.",
+        "Su objetivo principal es la reducción del tiempo quirúrgico y la optimización de recursos materiales, sin impacto demostrado en la morbilidad y mortalidad.",
+        "La cumplimentación de la lista es responsabilidad exclusiva del cirujano principal, sin participación del resto del equipo."
+      ],
+      "correct": 0,
+      "keyRule": "Checklist OMS (22 ítems): Sign-in (7) + Time-out (10) + Sign-out (5), coordinado por enfermera circulante.",
+      "justification": "El Checklist quirúrgico de la OMS consta de 3 fases (Sign-in antes de inducción, Time-out antes de incisión y Sign-out antes de salir de quirófano) para verificar identidad, profilaxis, recuento de material y eventos críticos, reduciendo morbimortalidad.",
+      "distractors": [
+        "B restringe erróneamente su uso.",
+        "C niega su impacto demostrado en la reducción de morbimortalidad.",
+        "D excluye al equipo (la responsable suele ser la enfermera circulante)."
+      ],
+      "source": "Test quirúrgico.pdf (P61)",
+      "correctiveAction": "Repasar las 3 fases y los 22 ítems del Checklist quirúrgico de la OMS."
+    },
+    {
+      "id": 62,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "No es un ítem para valorar en el sign-in de la cirugía:",
+      "options": [
+        "Confirmar ayunas preoperatoria.",
+        "Valorar el riesgo de sangrado.",
+        "Verificación de la profilaxis antibiótica.",
+        "Confirmación de la identidad."
+      ],
+      "correct": 2,
+      "keyRule": "Sign-in (antes de inducción): Identidad, marcado, seguridad anestésica, pulsioxímetro, alergias, vía aérea/ayunas, riesgo sangrado > 500 ml.",
+      "justification": "La verificación de la administración de profilaxis antibiótica en los últimos 60 minutos corresponde a la segunda fase (Time-out, antes de la incisión cutánea), no al Sign-in.",
+      "distractors": [
+        "A, B y D sí pertenecen a los 7 ítems del Sign-in (antes de la inducción anestésica)."
+      ],
+      "source": "Test quirúrgico.pdf (P62)",
+      "correctiveAction": "Distinguir los ítems del Sign-in frente a los del Time-out (profilaxis antibiótica)."
+    },
+    {
+      "id": 63,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el principio fundamental de las precauciones estándar en la atención sanitaria?:",
+      "options": [
+        "Consideran que la sangre y todos los fluidos corporales, secreciones y excreciones (excepto el sudor) de cualquier paciente son potencialmente infecciosos.",
+        "Se centran en el uso de guantes para cualquier contacto con el paciente.",
+        "Requieren que todos los pacientes sean colocados en habitaciones individuales o aislamiento de cohortes.",
+        "Se aplican únicamente a pacientes con infecciones confirmadas."
+      ],
+      "correct": 0,
+      "keyRule": "Precauciones estándar: Aplicar a TODOS los pacientes; sangre y fluidos (excepto sudor) son potencialmente infecciosos.",
+      "justification": "Las precauciones estándar se aplican en el cuidado de todos los pacientes con independencia de su diagnóstico, asumiendo que la sangre y todos los fluidos, secreciones y excreciones (salvo el sudor) son potencialmente infecciosos.",
+      "distractors": [
+        "B promueve el uso inadecuado de guantes.",
+        "C y D confunden precauciones estándar con aislamientos basados en la transmisión."
+      ],
+      "source": "Test quirúrgico.pdf (P63)",
+      "correctiveAction": "Recordar los componentes y ámbito universal de las precauciones estándar."
+    },
+    {
+      "id": 64,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿En qué situación es obligatorio realizar la higiene de manos con agua y jabón en lugar de con una solución hidroalcohólica?:",
+      "options": [
+        "Después de quitarse los guantes tras la exploración de un paciente sin patología infecciosa conocida.",
+        "Al entrar en la habitación de cualquier paciente hospitalizado.",
+        "Cuando las manos están visiblemente sucias o después del contacto con un paciente con Clostridium difficile.",
+        "Antes de preparar la medicación para un paciente."
+      ],
+      "correct": 2,
+      "keyRule": "Agua y jabón obligatorio: Manos visiblemente sucias, ir al baño o patógenos esporulados (C. difficile) / Norovirus.",
+      "justification": "La solución hidroalcohólica no destruye esporas (Clostridium difficile) ni norovirus y pierde eficacia con suciedad visible, por lo que en esos casos es obligatorio lavar con agua y jabón.",
+      "distractors": [
+        "A, B y D son indicaciones habituales de fricción con solución hidroalcohólica sobre manos limpias."
+      ],
+      "source": "Test quirúrgico.pdf (P64)",
+      "correctiveAction": "Diferenciar indicaciones de agua y jabón vs. solución hidroalcohólica."
+    },
+    {
+      "id": 65,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Para un paciente en aislamiento por gotas (por ejemplo, por gripe o meningitis meningocócica), ¿cuál es el EPI esencial que debe usar el personal al entrar en la habitación?:",
+      "options": [
+        "Solo guantes y bata.",
+        "Mascarilla de alta eficiencia (N95 o FFP2/FFP3).",
+        "Mascarilla quirúrgica.",
+        "No se requiere ningún EPI si se mantiene a más de 2 metros de distancia."
+      ],
+      "correct": 2,
+      "keyRule": "Aislamiento por gotas (> 100 µm) = Mascarilla quirúrgica (+ bata/guantes si contacto estrecho).",
+      "justification": "En el aislamiento por gotas es esencial el uso de mascarilla quirúrgica para la atención directa (a menos de 1-2 metros del paciente).",
+      "distractors": [
+        "A omite la mascarilla quirúrgica.",
+        "B corresponde al aislamiento aéreo por aerosoles.",
+        "D desatiende el protocolo de entrada a la habitación."
+      ],
+      "source": "Test quirúrgico.pdf (P65)",
+      "correctiveAction": "Diferenciar mascarilla quirúrgica (gotas) de FFP2/FFP3 (aéreo)."
+    },
+    {
+      "id": 66,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Qué característica es fundamental en la habitación de un paciente en aislamiento por transmisión aérea?:",
+      "options": [
+        "La puerta de la habitación debe permanecer siempre abierta para una mejor ventilación.",
+        "Debe tener un sistema de ventilación con presión de aire negativa.",
+        "Debe tener presión de aire positiva con respecto al pasillo.",
+        "Debe contar con un contenedor dentro de la habitación para la retirada de todo el EPI."
+      ],
+      "correct": 1,
+      "keyRule": "Aislamiento aéreo = Habitación individual con PRESIÓN NEGATIVA (6-12 recambios/h + filtro HEPA) y puerta cerrada.",
+      "justification": "La habitación de aislamiento aéreo debe disponer de presión negativa (6-12 recambios de aire/hora con filtrado de alta eficacia) y puerta cerrada para evitar la salida de aerosoles al pasillo.",
+      "distractors": [
+        "A rompe el aislamiento.",
+        "C corresponde al aislamiento protector o inverso (inmunodeprimidos).",
+        "D es falso porque la mascarilla FFP2/FFP3 se retira fuera de la habitación."
+      ],
+      "source": "Test quirúrgico.pdf (P66)",
+      "correctiveAction": "Distinguir presión negativa (aéreo) de presión positiva (inverso/protector)."
+    },
+    {
+      "id": 67,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Un paciente con una herida infectada por Staphylococcus aureus resistente a la meticilina (SARM) requiere precauciones de:",
+      "options": [
+        "Aislamiento por gotas.",
+        "Aislamiento de contacto.",
+        "Aislamiento protector o inverso.",
+        "Aislamiento aéreo."
+      ],
+      "correct": 1,
+      "keyRule": "SARM / BLEE / C. difficile / VRS (contacto) = Aislamiento de contacto (guantes + bata).",
+      "justification": "El SARM se transmite por contacto directo o indirecto (manos/fómites), por lo que requiere precauciones de aislamiento de contacto (bata y guantes desechables, material clínico individual).",
+      "distractors": [
+        "A, C y D no corresponden al mecanismo de transmisión del SARM."
+      ],
+      "source": "Test quirúrgico.pdf (P67)",
+      "correctiveAction": "Repasar los microorganismos indicadores de aislamiento de contacto."
+    },
+    {
+      "id": 68,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál es la secuencia correcta para la COLOCACIÓN de un equipo de protección individual completo?:",
+      "options": [
+        "Bata, gafas, guantes y mascarilla.",
+        "Mascarilla, bata, guantes y gafas.",
+        "Bata, mascarilla, gafas/protector facial y guantes.",
+        "Guantes, gafas, mascarilla y bata."
+      ],
+      "correct": 2,
+      "keyRule": "Colocación EPI (tras higiene de manos): 1.º Bata → 2.º Mascarilla → 3.º Protección ocular → 4.º Guantes.",
+      "justification": "La secuencia estándar recomendada de colocación del EPI (previa higiene de manos) es: bata, mascarilla, protección ocular (gafas o pantalla) y finalmente los guantes por encima del puño de la bata.",
+      "distractors": [
+        "A, B y D alteran el orden lógico de barrera y colocación de guantes."
+      ],
+      "source": "Test quirúrgico.pdf (P68)",
+      "correctiveAction": "Memorizar el orden de colocación y retirada del EPI."
+    },
+    {
+      "id": 69,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál es la secuencia más segura y comúnmente recomendada para la retirada del EPI?:",
+      "options": [
+        "Guantes, mascarilla, bata y gafas.",
+        "Bata, mascarilla, gafas y guantes.",
+        "Gafas, mascarilla, guantes y bata.",
+        "Guantes, gafas/protector facial, bata y mascarilla."
+      ],
+      "correct": 3,
+      "keyRule": "Retirada EPI: Guantes (o bata+guantes en 1 paso) → Gafas/protector facial → Bata → Mascarilla + Higiene de manos.",
+      "justification": "La retirada comienza por los elementos más contaminados (guantes), continuando con protección ocular/bata y dejando la mascarilla para el final (fuera de la zona de exposición), intercalando higiene de manos.",
+      "distractors": [
+        "A, B y C retiran la mascarilla antes de completar la retirada del resto del equipo."
+      ],
+      "source": "Test quirúrgico.pdf (P69)",
+      "correctiveAction": "Recordar que los guantes se retiran primero y la mascarilla al final."
+    },
+    {
+      "id": 70,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuándo está indicado el uso de protección ocular (gafas o pantalla facial)?:",
+      "options": [
+        "En todo contacto con cualquier paciente con infección con transmisión por aerosoles.",
+        "Solamente durante procedimientos quirúrgicos mayores especialmente de ortopedia y traumatología.",
+        "Solo si el paciente tiene una infección transmitida por aire y vamos a realizar una maniobra de riesgo de generar aerosoles.",
+        "Durante procedimientos que puedan generar salpicaduras o nebulización de sangre, fluidos corporales, secreciones o excreciones."
+      ],
+      "correct": 3,
+      "keyRule": "Protección ocular = Siempre que exista riesgo de salpicaduras o nebulización de sangre o fluidos.",
+      "justification": "La protección ocular está indicada dentro de las precauciones estándar ante cualquier procedimiento con riesgo de derrame, salpicadura o aerosolización de sangre, fluidos corporales, secreciones o excreciones.",
+      "distractors": [
+        "A, B y C restringen indebidamente la indicación a escenarios específicos."
+      ],
+      "source": "Test quirúrgico.pdf (P70)",
+      "correctiveAction": "Repasar las indicaciones de protección ocular dentro de las precauciones estándar."
+    },
+    {
+      "id": 71,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el tiempo mínimo recomendado para frotar las manos con una solución hidroalcohólica para que sea efectiva?:",
+      "options": [
+        "30-60 segundos, o hasta que el producto se haya secado completamente.",
+        "20-30 segundos, o hasta que el producto se haya secado completamente.",
+        "15 segundos.",
+        "Depende de las recomendaciones del fabricante."
+      ],
+      "correct": 1,
+      "keyRule": "Higiene de manos con PBA (solución hidroalcohólica) = 20–30 segundos (hasta secado completo).",
+      "justification": "El proceso de higiene de manos mediante fricción con productos de base alcohólica (PBA) tiene una duración de 20 a 30 segundos, hasta que las manos queden secas.",
+      "distractors": [
+        "A corresponde a la duración del lavado con agua y jabón (40-60 s).",
+        "C es inferior al estándar OMS (aunque 15 s sea el mínimo de fricción en algún protocolo, la duración global del proceso OMS es 20-30 s)."
+      ],
+      "source": "Test quirúrgico.pdf (P71)",
+      "correctiveAction": "Memorizar tiempos OMS: 20-30 s (PBA) vs 40-60 s (agua y jabón)."
+    },
+    {
+      "id": 72,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre los diferentes tipos de lavados de manos:",
+      "options": [
+        "La higiene quirúrgica de manos se lleva a cabo con jabón antiséptico durante al menos 60 segundos.",
+        "El lavado antiséptico con solución hidroalcohólica tiene una duración de 40-60 segundos.",
+        "El lavado higiénico de manos se lleva a cabo con agua y jabón durante 40-60 segundos.",
+        "El lavado quirúrgico con agua y jabón antiséptico tendrá una duración máxima de 5 minutos."
+      ],
+      "correct": 1,
+      "keyRule": "Fricción antiséptica con solución hidroalcohólica = 20–30 segundos (NO 40–60 s).",
+      "justification": "La opción B es incorrecta porque la higiene/antisepsia de manos por fricción con solución hidroalcohólica dura 20-30 segundos (40-60 s es la duración del lavado con agua y jabón).",
+      "distractors": [
+        "A, C y D recogen duraciones válidas del cuadro de lavado de manos (quirúrgico con jabón: 1 a 5 min; higiénico: 40-60 s)."
+      ],
+      "source": "Test quirúrgico.pdf (P72)",
+      "correctiveAction": "Repasar la tabla comparativa de tipos de lavado de manos y duraciones."
+    },
+    {
+      "id": 73,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Según la clasificación de Spaulding, ¿qué nivel de procesamiento requiere un artroscopio flexible que contacta con membranas mucosas intactas?:",
+      "options": [
+        "Desinfección de alto nivel (DAN).",
+        "Desinfección de bajo nivel.",
+        "Esterilización.",
+        "Limpieza exhaustiva con agua y jabón."
+      ],
+      "correct": 0,
+      "keyRule": "Spaulding: Crítico (Esterilización) | Semicrítico (mucosas intactas → DAN) | No crítico (piel sana → Nivel medio/bajo).",
+      "justification": "Según la clasificación de Spaulding, los instrumentos que contactan con membranas mucosas intactas o piel no íntegra son material semicrítico y requieren como mínimo Desinfección de Alto Nivel (DAN).",
+      "distractors": [
+        "B y D son insuficientes para material en contacto con mucosas.",
+        "C corresponde al material crítico (penetra en tejidos estériles o torrente sanguíneo)."
+      ],
+      "source": "Test quirúrgico.pdf (P73)",
+      "correctiveAction": "Dominar la clasificación de Spaulding (Crítico, Semicrítico, No crítico)."
+    },
+    {
+      "id": 74,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la principal diferencia entre la desinfección de alto nivel (DAN) y la esterilización?:",
+      "options": [
+        "La DAN utiliza solo agentes químicos, mientras que la esterilización utiliza solo métodos físicos.",
+        "La DAN es solo para superficies y la esterilización es para instrumentos quirúrgicos.",
+        "La DAN elimina todos los microorganismos, incluidas las esporas bacterianas, mientras que la esterilización no.",
+        "La esterilización garantiza la eliminación completa de todas las formas de vida microbiana, incluyendo esporas, mientras que la DAN no garantiza la eliminación de todas las esporas bacterianas."
+      ],
+      "correct": 3,
+      "keyRule": "Esterilización = Destrucción COMPLETA incluyendo TODAS las esporas | DAN = No garantiza eliminar todas las esporas.",
+      "justification": "La esterilización destruye completamente todas las formas de vida microbiana (incluidas las esporas bacterianas), mientras que la DAN destruye microorganismos vegetativos, virus, hongos y micobacterias pero no garantiza la eliminación total de esporas.",
+      "distractors": [
+        "A es falsa (existen esterilizantes químicos como ETO o gas plasma).",
+        "B es falsa (la DAN se usa en endoscopios semicríticos).",
+        "C invierte ambos conceptos."
+      ],
+      "source": "Test quirúrgico.pdf (P74)",
+      "correctiveAction": "Diferenciar claramente los conceptos de esterilización, DAN y antisepsia."
+    },
+    {
+      "id": 75,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil-Media",
+      "question": "¿Qué método de esterilización es el más adecuado para materiales termosensibles y termolábiles, pero requiere un largo tiempo de aireación debido a su toxicidad residual?:",
+      "options": [
+        "Plasma de peróxido de hidrógeno.",
+        "Autoclave (calor húmedo).",
+        "Óxido de etileno (ETO).",
+        "Calor seco."
+      ],
+      "correct": 2,
+      "keyRule": "Óxido de etileno (ETO) = Baja temperatura (termosensibles) + alta toxicidad → Requiere larga aireación (12 h).",
+      "justification": "El óxido de etileno esteriliza a baja temperatura (55-60 °C) materiales termosensibles con gran penetrabilidad en lúmenes, pero es mutagénico, cancerígeno y muy tóxico, exigiendo unas 12 horas de aireación.",
+      "distractors": [
+        "A es de baja temperatura pero no es tóxico ni requiere aireación.",
+        "B y D emplean altas temperaturas incompatibles con material termosensible."
+      ],
+      "source": "Test quirúrgico.pdf (P75)",
+      "correctiveAction": "Comparar los métodos de esterilización a baja temperatura (ETO vs. gas plasma)."
+    },
+    {
+      "id": 76,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el indicador más fiable para asegurar la efectividad de un ciclo de esterilización por vapor (autoclave)?:",
+      "options": [
+        "Indicadores biológicos (esporas de Geobacillus stearothermophilus).",
+        "Indicadores químicos (cintas o tiras que cambian de color).",
+        "Parámetros físicos del equipo (temperatura, presión, tiempo).",
+        "Inspección visual del empaque estéril."
+      ],
+      "correct": 0,
+      "keyRule": "Control biológico = Único que garantiza destrucción real de microorganismos (Vapor: G. stearothermophilus | ETO: B. atrophaeus).",
+      "justification": "Los controles biológicos son los únicos que aseguran la destrucción efectiva de los microorganismos; en autoclave de vapor se utilizan esporas no patógenas de Geobacillus stearothermophilus.",
+      "distractors": [
+        "B y C solo verifican condiciones físicas o exposición química, pero no confirman la muerte microbiana.",
+        "D solo comprueba integridad externa."
+      ],
+      "source": "Test quirúrgico.pdf (P76)",
+      "correctiveAction": "Memorizar los indicadores biológicos de vapor (G. stearothermophilus) y ETO (B. atrophaeus)."
+    },
+    {
+      "id": 77,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál es la concentración recomendada de hipoclorito sódico (lejía) para la desinfección de rutina de superficies no críticas en un entorno hospitalario, después de una limpieza previa?:",
+      "options": [
+        "0,5 % (5.000 ppm).",
+        "0,01 % (100 ppm).",
+        "1 % (10.000 ppm).",
+        "0,1 % (10.00 ppm)."
+      ],
+      "correct": 3,
+      "keyRule": "Hipoclorito sódico superficies rutinarias = 0,1 % (1.000 ppm) [en derrames biológicos = 0,5 % / 5.000 ppm].",
+      "justification": "Para la desinfección rutinaria de superficies no críticas tras limpieza previa se recomienda hipoclorito sódico al 0,1 % (1.000 ppm; en el texto del test figura la errata tipográfica '10.00 ppm').",
+      "distractors": [
+        "A (0,5 %) se reserva para desinfección de alto nivel o derrames de sangre/fluidos.",
+        "B y C están fuera del rango estándar de rutina."
+      ],
+      "source": "Test quirúrgico.pdf (P77)",
+      "correctiveAction": "Recordar las diluciones de hipoclorito sódico: 0,1 % (1.000 ppm) rutina vs. 0,5 % (5.000 ppm) derrames."
+    },
+    {
+      "id": 78,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de desinfectante NO es esporicida en su uso habitual y, por lo tanto, no se considera un agente de esterilización o desinfección de alto nivel para esporas?:",
+      "options": [
+        "Ácido peracético.",
+        "Glutaraldehído.",
+        "Peróxido de hidrógeno (soluciones concentradas).",
+        "Alcohol etílico al 70 %."
+      ],
+      "correct": 3,
+      "keyRule": "Alcohol 70 % = Desinfectante de nivel INTERMEDIO (NO esporicida).",
+      "justification": "El alcohol etílico al 70 % es un desinfectante de nivel intermedio efectivo frente a bacterias vegetativas, hongos y virus, pero carece de actividad esporicida.",
+      "distractors": [
+        "A, B y C son agentes de desinfección de alto nivel / esterilizantes químicos con capacidad esporicida."
+      ],
+      "source": "Test quirúrgico.pdf (P78)",
+      "correctiveAction": "Clasificar los desinfectantes según su nivel (alto, intermedio y bajo)."
+    },
+    {
+      "id": 79,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes no se considera un \"factor crítico\" para una esterilización efectiva por vapor (autoclave)?:",
+      "options": [
+        "Tiempo de exposición.",
+        "Presión del vapor.",
+        "Color del empaque estéril.",
+        "Temperatura alcanzada."
+      ],
+      "correct": 2,
+      "keyRule": "Control físico del autoclave = Presión, Tiempo y Temperatura.",
+      "justification": "Los parámetros físicos críticos que garantizan la esterilización por vapor en autoclave son la presión, la temperatura alcanzada y el tiempo de exposición, no el color del empaque.",
+      "distractors": [
+        "A, B y D son los tres parámetros físicos fundamentales del ciclo de autoclave."
+      ],
+      "source": "Test quirúrgico.pdf (P79)",
+      "correctiveAction": "Repasar los controles físicos, químicos y biológicos de la esterilización."
+    },
+    {
+      "id": 80,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil-Media",
+      "question": "¿Cuál de los siguientes desinfectantes químicos de alto nivel tiene la ventaja de ser rápido y compatible con una amplia gama de materiales, pero es muy irritante y requiere ventilación adecuada?:",
+      "options": [
+        "Clorhexidina.",
+        "Alcohol isopropílico.",
+        "Compuestos de amonio cuaternario.",
+        "Glutaraldehído."
+      ],
+      "correct": 3,
+      "keyRule": "Glutaraldehído 2 % = DAN (20 min), compatible con endoscopios, pero emite vapores tóxicos/irritantes.",
+      "justification": "El glutaraldehído al 2 % es un desinfectante de alto nivel (20 min) compatible con instrumental termosensible, cuya manipulación desprende vapores tóxicos e irritantes que exigen ventilación y EPI específico.",
+      "distractors": [
+        "A es un antiséptico.",
+        "B es desinfectante de nivel medio.",
+        "C es desinfectante de bajo nivel."
+      ],
+      "source": "Test quirúrgico.pdf (P80)",
+      "correctiveAction": "Repasar las características y precauciones de los desinfectantes de alto nivel."
+    },
+    {
+      "id": 81,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Respecto al uso de la clorhexidina como antiséptico en el entorno hospitalario, ¿cuál de las siguientes afirmaciones es INCORRECTA?:",
+      "options": [
+        "Su actividad antimicrobiana se ve significativamente reducida en presencia de sangre o pus, requiriendo limpieza previa exhaustiva.",
+        "Ofrece un efecto antimicrobiano residual significativo en la piel, lo que la hace útil para la preparación preoperatoria.",
+        "Es el antiséptico de elección para la higiene de manos quirúrgica en personas con alergia conocida a los yodóforos.",
+        "No es efectiva contra las esporas bacterianas ni contra el virus del papiloma humano (VPH)."
+      ],
+      "correct": 0,
+      "keyRule": "Clorhexidina: Sigue siendo activa en presencia de sangre/jabón/materia orgánica (aunque algo reducida) + gran efecto residual.",
+      "justification": "La clorhexidina mantiene su actividad en presencia de jabón, sangre, proteínas y materia orgánica (a diferencia de la povidona yodada que se inactiva mucho más), aunque su eficacia pueda disminuir algo si hay restos abundantes.",
+      "distractors": [
+        "B, C y D son afirmaciones ciertas sobre el efecto residual, uso alternativo en alergia al yodo y ausencia de actividad esporicida/VPH."
+      ],
+      "source": "Test quirúrgico.pdf (P81)",
+      "correctiveAction": "Comparar propiedades de clorhexidina frente a povidona yodada ante materia orgánica."
+    },
+    {
+      "id": 82,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Un paciente requiere una punción lumbar. El equipo de enfermería debe elegir un antiséptico para la preparación de la piel en el sitio de la punción. Considerando la evidencia actual y las guías clínicas, ¿cuál sería la opción más recomendada y por qué?:",
+      "options": [
+        "Alcohol al 70 %, por su rápida acción bactericida y su baja irritabilidad.",
+        "Tintura de yodo, por su potente acción desinfectante contra esporas.",
+        "Povidona yodada acuosa, debido a su amplio espectro y bajo coste.",
+        "Clorhexidina alcohólica (por ejemplo, al 2 % con alcohol isopropílico al 70 %), por su acción rápida, amplio espectro y efecto residual prolongado."
+      ],
+      "correct": 3,
+      "keyRule": "Antisepsia cutánea de elección (punción/catéter/cirugía) = Clorhexidina alcohólica al 2 % (dejar secar).",
+      "justification": "La clorhexidina alcohólica al 2 % combina la rapidez del alcohol con el amplio espectro y prolongado efecto residual de la clorhexidina, siendo el antiséptico de elección (dejando secar completamente antes de la punción neuroaxial por neurotoxicidad si entra en contacto directo con meninges).",
+      "distractors": [
+        "A carece de efecto residual prolongado.",
+        "B y C presentan menor efecto residual y riesgo tiroideo/irritación."
+      ],
+      "source": "Test quirúrgico.pdf (P82)",
+      "correctiveAction": "Recordar la elección de clorhexidina alcohólica al 2 % y el tiempo de secado."
+    },
+    {
+      "id": 83,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Dentro de las medidas del \"Paquete de Prevención de Neumonía Zero\" para la Neumonía Asociada a Ventilación Mecánica (NAVM), la elevación de la cabecera del paciente intubado es un pilar fundamental. ¿Cuál es la angulación mínima y constante recomendada, y cuál es el principal mecanismo por el cual previene la NAVM?:",
+      "options": [
+        "30-45 grados; minimiza la aspiración de secreciones gastroesofágicas y orofaríngeas.",
+        "30-45 grados; disminuye la presión de la vía aérea en el ventilador.",
+        "45-60 grados; facilita la movilización precoz del paciente.",
+        "15-20 grados; reduce la aspiración de secreciones orofaríngeas."
+      ],
+      "correct": 0,
+      "keyRule": "Neumonía Zero: Cabecero elevado 30–45° → Minimiza microaspiración gastroesofágica y orofaríngea.",
+      "justification": "Mantener la cabecera de la cama elevada entre 30 y 45 grados (salvo contraindicación) reduce el reflujo gastroesofágico y la aspiración de secreciones orofaríngeas hacia la vía aérea.",
+      "distractors": [
+        "B atribuye un mecanismo falso.",
+        "C y D indican angulaciones fuera del rango recomendado."
+      ],
+      "source": "Test quirúrgico.pdf (P83)",
+      "correctiveAction": "Memorizar las medidas obligatorias del Proyecto Neumonía Zero."
+    },
+    {
+      "id": 84,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "La interrupción diaria de la sedación y la valoración de la disposición para la extubación son componentes esenciales del Proyecto Neumonía Zero. ¿Cuál es el principal beneficio clínico directo de estas medidas en relación con la prevención de la NAVM?:",
+      "options": [
+        "Prevenir la aparición de úlceras por presión relacionadas con la inmovilidad.",
+        "Facilitar la administración de nutrición enteral a flujo continuo.",
+        "Reducir la incidencia de diarrea asociada a Clostridioides difficile.",
+        "Disminuir los días de ventilación mecánica y, por ende, el tiempo de exposición al riesgo de NAVM."
+      ],
+      "correct": 3,
+      "keyRule": "Destete/interrupción diaria de sedación → ↓ Días de ventilación mecánica → ↓ Riesgo de NAVM.",
+      "justification": "Las pruebas diarias de respiración espontánea y protocolos de mínima sedación acortan la duración de la ventilación mecánica invasiva, reduciendo directamente el tiempo de exposición al tubo endotraqueal y el riesgo de NAVM.",
+      "distractors": [
+        "A, B y C no son el beneficio clínico directo sobre la prevención de la NAVM."
+      ],
+      "source": "Test quirúrgico.pdf (P84)",
+      "correctiveAction": "Relacionar el destete precoz con la reducción de días de intubación en Neumonía Zero."
+    },
+    {
+      "id": 85,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "En el contexto de la higiene bucal con clorhexidina, medida clave en el Proyecto Neumonía Zero, ¿cuál es la concentración y la frecuencia de aplicación estándar recomendada para pacientes intubados, y por qué es importante mantener una concentración precisa?:",
+      "options": [
+        "0,2 % cada 24 horas; el efecto residual prolongado permite menor frecuencia.",
+        "0,05 % cada 12 horas; una concentración menor no sería efectiva contra biofilms.",
+        "0,12 % cada 8 horas; concentraciones más altas pueden irritar la mucosa y no ofrecen mayor beneficio.",
+        "1 % cada 6 horas; maximiza la eliminación de patógenos respiratorios."
+      ],
+      "correct": 2,
+      "keyRule": "Higiene bucal Neumonía Zero = Clorhexidina 0,12–0,20 % cada 6–8 horas (previo control neumotaponamiento > 20 cmH₂O).",
+      "justification": "El Proyecto Neumonía Zero protocoliza la higiene bucal con clorhexidina al 0,12-0,20 % cada 6-8 horas (evitando concentraciones excesivas que irritan la mucosa oral sin aportar mayor eficacia).",
+      "distractors": [
+        "A, B y D emplean intervalos o concentraciones incorrectas."
+      ],
+      "source": "Test quirúrgico.pdf (P85)",
+      "correctiveAction": "Memorizar concentración (0,12-0,20 %) y frecuencia (6-8 h) de higiene bucal en Neumonía Zero."
+    },
+    {
+      "id": 86,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál es el rango de presión óptimo y qué consecuencia tiene una presión INSUFICIENTE en relación con la NAVM?:",
+      "options": [
+        "20-30 cmH₂O; riesgo de microaspiración de secreciones subglóticas.",
+        "30-40 cmH₂O; mayor riesgo de atelectasias pulmonares.",
+        "15-25 cmH₂O; facilita la progresión del tubo en la vía aérea.",
+        "10-15 cmH₂O; riesgo de isquemia de la tráquea."
+      ],
+      "correct": 0,
+      "keyRule": "Neumotaponamiento: 20–30 cmH₂O (< 20 = microaspiraciones | > 30 = isquemia mucosa traqueal).",
+      "justification": "La presión del neumotaponamiento debe mantenerse entre 20 y 30 cmH₂O; por debajo de 20 cmH₂O aumenta el riesgo de microaspiración de secreciones subglóticas, y por encima de 30 cmH₂O riesgo de isquemia/lesión traqueal.",
+      "distractors": [
+        "B y D reflejan rangos erróneos o consecuencias invertidas.",
+        "C incluye presiones insuficientes (< 20 cmH₂O)."
+      ],
+      "source": "Test quirúrgico.pdf (P86)",
+      "correctiveAction": "Recordar el rango de seguridad del neumotaponamiento (20-30 cmH₂O)."
+    },
+    {
+      "id": 87,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media-Alta",
+      "question": "En el contexto del Proyecto Neumonía Zero, ¿cuál de las siguientes intervenciones ha demostrado el mayor impacto en la reducción de la mortalidad asociada a la neumonía relacionada con ventilación mecánica (NVM) y debe aplicarse de forma completa en pacientes con función digestiva conservada?:",
+      "options": [
+        "Higiene bucal con clorhexidina al 0,12-0,2 % cada 6-8 horas.",
+        "Descontaminación selectiva digestiva completa.",
+        "Control continuo de la presión del neumotaponamiento.",
+        "Uso de tubos traqueales con aspiración subglótica."
+      ],
+      "correct": 1,
+      "keyRule": "Descontaminación selectiva digestiva (DSD) = Medida de Neumonía Zero con mayor impacto demostrado en ↓ mortalidad.",
+      "justification": "Según el protocolo Neumonía Zero, la descontaminación selectiva digestiva completa (antimicrobianos tópicos no absorbibles + antibiótico sistémico si VMI > 48 h) es la medida con mayor evidencia en la prevención de la NAVM y la única que ha demostrado impacto en la disminución de la mortalidad.",
+      "distractors": [
+        "A, C y D previenen la NAVM pero no han demostrado de forma aislada el mismo impacto en mortalidad que la DSD completa."
+      ],
+      "source": "Test quirúrgico.pdf (P87)",
+      "correctiveAction": "Identificar la descontaminación selectiva digestiva como medida con impacto en mortalidad en Neumonía Zero."
+    },
+    {
+      "id": 88,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Según la actualización 2022 del Proyecto Bacteriemia Zero, ¿cuál de las siguientes medidas se incorporó como OPCIONAL para reducir las bacteriemias relacionadas con catéter (BRC) en UCI con tasas persistentemente elevadas, especialmente durante la pandemia COVID-19?:",
+      "options": [
+        "Uso de catéteres impregnados con antimicrobianos.",
+        "Desinfección de la piel con solución alcohólica de clorhexidina al 0,5-2 %.",
+        "Retirada sistemática de catéteres venosos centrales a las 72 horas.",
+        "Cambio diario de apósitos transparentes."
+      ],
+      "correct": 0,
+      "keyRule": "Bacteriemia Zero opcionales (alto riesgo): Catéteres/apósitos impregnados, tapones antisépticos, higiene clorhexidina, ecografía.",
+      "justification": "En pacientes/UCI de alto riesgo con tasas elevadas de bacteriemia, Bacteriemia Zero contempla como medida opcional el uso de catéteres impregnados con antimicrobianos (junto a apósitos con clorhexidina, tapones antisépticos e higiene corporal con clorhexidina).",
+      "distractors": [
+        "B es una medida obligatoria de inserción, no opcional.",
+        "C y D están expresamente desaconsejadas (no retirar catéteres de forma rutinaria sin sospecha ni cambiar apósitos diariamente)."
+      ],
+      "source": "Test quirúrgico.pdf (P88)",
+      "correctiveAction": "Distinguir medidas obligatorias vs. opcionales y medidas a NO hacer en Bacteriemia Zero."
+    },
+    {
+      "id": 89,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media-Alta",
+      "question": "Según los resultados 2024 del Proyecto ITU-Zero presentados en el Ministerio de Sanidad, ¿cuál es la principal razón por la que no se alcanzó el objetivo de densidad de incidencia de ≤ 2,7 episodios de infección urinaria asociada a sonda (ITU-SU) por 1.000 días de dispositivo, a pesar de la reducción respecto a años anteriores?:",
+      "options": [
+        "Baja adherencia al paquete STOP ITU-SU en más del 30 % de las UCI participantes.",
+        "Ineficacia de la formación clínica en prevención de ITU-SU.",
+        "Ausencia de actualización del protocolo durante la pandemia.",
+        "Elevada ratio de utilización de sonda uretral que supera las recomendaciones."
+      ],
+      "correct": 3,
+      "keyRule": "ITU-Zero 2024: No se alcanzó densidad ≤ 2,7 por elevada ratio de utilización de sonda uretral.",
+      "justification": "En la evaluación del Proyecto ITU-Zero se observó que la elevada ratio de utilización (RU) de sonda uretral por encima de las recomendaciones mantenía una exposición excesiva que impidió alcanzar el objetivo nacional de ≤ 2,7 episodios/1.000 días de dispositivo.",
+      "distractors": [
+        "A, B y C no reflejan la causa principal señalada en los resultados del Ministerio de Sanidad."
+      ],
+      "source": "Test quirúrgico.pdf (P89)",
+      "correctiveAction": "Repasar los objetivos e indicadores de resultado del Proyecto ITU-Zero 2024."
+    },
+    {
+      "id": 90,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Qué componente del paquete STOP ITU-SU ha demostrado ser crítico para reducir la densidad de incidencia de ITU-SU en las UCI?:",
+      "options": [
+        "Uso sistemático de sistemas de drenaje cerrado con válvula antirreflujo.",
+        "Higiene perineal con clorhexidina al 0,1 % cada 12 horas.",
+        "Revisión diaria obligatoria de la indicación de sonda uretral durante la ronda multidisciplinar.",
+        "Cultivo urinario mensual en pacientes con sonda permanente."
+      ],
+      "correct": 2,
+      "keyRule": "Medida crítica STOP ITU-SU = Revisión diaria de la necesidad de sonda uretral y retirada precoz.",
+      "justification": "La revisión diaria de la indicación de la sonda uretral durante la ronda clínica para retirarla en cuanto deje de ser imprescindible es la medida crítica para acortar los días de sondaje y reducir la ITU-SU.",
+      "distractors": [
+        "A es necesaria pero menos determinante sobre los días de exposición.",
+        "B y D no son medidas recomendadas de rutina."
+      ],
+      "source": "Test quirúrgico.pdf (P90)",
+      "correctiveAction": "Recordar la revisión diaria de indicación y retirada precoz como clave de ITU-Zero."
+    },
+    {
+      "id": 91,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Según el módulo de formación ITU-Zero, ¿qué intervención está explícitamente prohibida en el mantenimiento de sondas uretrales?:",
+      "options": [
+        "Higiene perineal con clorhexidina al 0,1 %.",
+        "Irrigación sistemática de la sonda con soluciones antisépticas.",
+        "Utilización de sistemas de drenaje con válvula antirreflujo.",
+        "Fijación de la sonda al muslo para evitar tracciones."
+      ],
+      "correct": 1,
+      "keyRule": "ITU-Zero PROHIBIDO: Irrigación/lavados sistemáticos de la sonda con antisépticos o antibióticos.",
+      "justification": "La irrigación vesical rutinaria con antisépticos o antibióticos está contraindicada/prohibida porque rompe el sistema cerrado y favorece la infección y resistencias.",
+      "distractors": [
+        "C y D son medidas recomendadas de mantenimiento; A tampoco figura como la intervención prohibida clásica frente a los lavados."
+      ],
+      "source": "Test quirúrgico.pdf (P91)",
+      "correctiveAction": "Repasar las medidas de 'NO hacer' en el mantenimiento del sondaje vesical."
+    },
+    {
+      "id": 92,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Según las recomendaciones del protocolo Infección Urinaria Zero para la prevención de la infección del tracto urinario asociada a catéter (ITUC), ¿cuál de las siguientes medidas es INCORRECTA?:",
+      "options": [
+        "Realizar higiene de manos con agua y jabón o solución hidroalcohólica antes y después de cualquier manipulación del sistema de drenaje urinario.",
+        "Sustituir de forma rutinaria el catéter urinario cada 10 días para prevenir la colonización bacteriana.",
+        "Mantener el sistema de drenaje urinario cerrado y estéril en todo momento, evitando desconexiones innecesarias.",
+        "Asegurar que la bolsa colectora de orina se mantenga siempre por debajo del nivel de la vejiga para prevenir el reflujo."
+      ],
+      "correct": 1,
+      "keyRule": "NO cambiar la sonda vesical de forma rutinaria a intervalos fijos (solo por indicación clínica/obstrucción).",
+      "justification": "La opción B es incorrecta porque no se debe sustituir el catéter urinario de forma rutinaria cada cierto número fijo de días; solo se cambia ante obstrucción, rotura o infección que lo justifique.",
+      "distractors": [
+        "A, C y D son medidas correctas y obligatorias en el manejo del sondaje vesical."
+      ],
+      "source": "Test quirúrgico.pdf (P92)",
+      "correctiveAction": "Recordar que los recambios rutinarios fijos de catéteres (venosos o vesicales) están desaconsejados."
+    },
+    {
+      "id": 93,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Respecto a las recomendaciones del Proyecto Neumonía Zero para la prevención de la Neumonía Asociada a Ventilación Mecánica (NAVM), ¿cuál de las siguientes afirmaciones es INCORRECTA?:",
+      "options": [
+        "La sedación profunda y continua es una estrategia fundamental para garantizar la sincronía con el ventilador y prevenir la NAVM.",
+        "La elevación de la cabecera del paciente entre 30 y 45 grados es una medida clave, salvo contraindicación médica.",
+        "La higiene bucal con clorhexidina es una intervención recomendada para reducir la carga bacteriana orofaríngea.",
+        "La extubación programada y la reintubación temprana en caso de fallo respiratorio son preferibles a la extubación prolongada."
+      ],
+      "correct": 0,
+      "keyRule": "Neumonía Zero: Evitar sedación profunda continua → Minimizar dosis y duración de sedantes.",
+      "justification": "La opción A es incorrecta porque el Proyecto Neumonía Zero recomienda minimizar la dosis y duración de los fármacos sedantes y aplicar protocolos de destete seguro, evitando la sedación profunda continua que prolonga la ventilación mecánica.",
+      "distractors": [
+        "B, C y D reflejan recomendaciones válidas del paquete Neumonía Zero."
+      ],
+      "source": "Test quirúrgico.pdf (P93)",
+      "correctiveAction": "Repasar las recomendaciones sobre sedación y destete en Neumonía Zero."
+    },
+    {
+      "id": 94,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "En el contexto de Cirugía de Vía Rápida (ERAS), ¿qué medida del Proyecto ITU-Zero tiene mayor impacto en la reducción de ITU-SU en prostatectomías radicales?:",
+      "options": [
+        "Irrigación vesical con soluciones antibióticas.",
+        "Uso de sondas de plata tras 72 horas.",
+        "Retirada de sonda a las 24 horas postoperatorias.",
+        "Cultivos urinarios seriados."
+      ],
+      "correct": 2,
+      "keyRule": "ERAS / ITU-Zero: Retirada precoz de sonda vesical (24 h postoperatorias cuando es factible).",
+      "justification": "Dentro de los protocolos de recuperación intensificada (ERAS) y el Proyecto ITU-Zero, la retirada precoz del catéter urinario (a las 24 horas postoperatorias cuando el procedimiento lo permite) es la medida con mayor impacto para prevenir la ITU-SU.",
+      "distractors": [
+        "A y D no previenen la ITU-SU; B no es medida prioritaria frente a la retirada precoz."
+      ],
+      "source": "Test quirúrgico.pdf (P94)",
+      "correctiveAction": "Asociar protocolos ERAS con la retirada precoz de dispositivos invasivos (sonda vesical)."
+    },
+    {
+      "id": 95,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Según la actualización 2022 del Proyecto Bacteriemia Zero, ¿cuál de las siguientes medidas es OBLIGATORIA durante la inserción de un catéter venoso central (CVC) y cuenta con evidencia categoría IA?:",
+      "options": [
+        "Uso de apósitos impregnados con clorhexidina.",
+        "Preparación cutánea con solución alcohólica de clorhexidina al 0,5-2 %.",
+        "Higiene corporal diaria con solución de clorhexidina al 2 %.",
+        "Utilización de catéteres impregnados con antimicrobianos."
+      ],
+      "correct": 1,
+      "keyRule": "Bacteriemia Zero obligatoria (IA): Antisepsia de piel con clorhexidina alcohólica 0,5–2 % (preferible 2 %).",
+      "justification": "La preparación cutánea con solución alcohólica de clorhexidina (0,5-2 %, preferentemente al 2 %, dejando secar al menos 30 s) es una medida de obligado cumplimiento (categoría IA) en Bacteriemia Zero.",
+      "distractors": [
+        "A, C y D son medidas opcionales reservadas a unidades o pacientes de alto riesgo."
+      ],
+      "source": "Test quirúrgico.pdf (P95)",
+      "correctiveAction": "Memorizar las medidas obligatorias frente a las opcionales del Proyecto Bacteriemia Zero."
+    },
+    {
+      "id": 96,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "En el manejo post-inserción de un CVC, ¿cuál de estas acciones está explícitamente prohibida por el paquete obligatorio del Proyecto Bacteriemia Zero?:",
+      "options": [
+        "Uso de antibióticos tópicos en pomada para proteger el punto de inserción.",
+        "Cambio diario del apósito transparente si está suelto o sucio.",
+        "Revisión diaria de la necesidad del catéter durante la ronda multidisciplinar.",
+        "Desinfección de conectores con solución antiséptica antes de su acceso."
+      ],
+      "correct": 0,
+      "keyRule": "Bacteriemia Zero 'Medidas a NO realizar': NO usar pomadas antibióticas ni antisépticas en el punto de inserción.",
+      "justification": "El Proyecto Bacteriemia Zero prohíbe expresamente aplicar antibióticos o antisépticos en pomadas sobre el punto de inserción del catéter por el riesgo de infecciones fúngicas y resistencias antimicrobianas.",
+      "distractors": [
+        "B (si está sucio/suelto), C y D son medidas recomendadas en el mantenimiento del CVC."
+      ],
+      "source": "Test quirúrgico.pdf (P96)",
+      "correctiveAction": "Repasar el listado 'Medidas a NO realizar' en Bacteriemia Zero."
+    },
+    {
+      "id": 97,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes intervenciones es fundamental en los Proyectos Zero para la prevención de Infecciones relacionadas con la atención sanitaria en unidades de cuidados intensivos?:",
+      "options": [
+        "Uso rutinario de antibióticos profilácticos en todos los pacientes ingresados.",
+        "Implementación de paquetes de medidas (bundles) basados en la evidencia para la inserción y mantenimiento de dispositivos invasivos.",
+        "Restricción del acceso de familiares a las unidades de cuidados intensivos.",
+        "Realización de cultivos microbiológicos diarios a todos los pacientes."
+      ],
+      "correct": 1,
+      "keyRule": "Proyectos Zero = Sistema de Bundles (paquetes de medidas sencillas basadas en evidencia, ley del todo o nada).",
+      "justification": "Todos los Proyectos Zero se basan en la aplicación simultánea y conjunta de un paquete de medidas (bundle) basadas en la evidencia para la inserción y mantenimiento de dispositivos invasivos.",
+      "distractors": [
+        "A y D fomentan resistencias y sobrecostes sin indicación.",
+        "C es contraria a la humanización y cuidados centrados en la familia."
+      ],
+      "source": "Test quirúrgico.pdf (P97)",
+      "correctiveAction": "Comprender la metodología bundle ('todo o nada') de los Proyectos Zero."
+    },
+    {
+      "id": 98,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál es el objetivo principal de la actualización del proyecto ITU Zero del 2024?:",
+      "options": [
+        "Reducir la ratio de utilización (RU) de sonda uretral, expresado como días de sondaje respecto al total de las estancias a 0,7 o menos.",
+        "Reducir la media del sistema nacional de salud de la densidad de incidencia de la infección del tracto urinario asociada a la sonda uretral (ITU-SU) por 1.000 días de dispositivo a 2,7 episodios o menos.",
+        "Reducción de los antimicrobianos utilizados en el tratamiento de las ITU-SU respecto al total de los utilizados para tratar infecciones asociadas a dispositivos a lo largo del periodo del estudio.",
+        "Consolidar los equipos de trabajo entre los responsables de las comunidades autónomas y los referentes de los \"Proyectos Zero\" en las diferentes Unidades."
+      ],
+      "correct": 1,
+      "keyRule": "Objetivo principal ITU-Zero = Densidad de incidencia de ITU-SU ≤ 2,7 episodios / 1.000 días de dispositivo.",
+      "justification": "El objetivo principal de densidad de incidencia fijado en el Proyecto ITU-Zero es reducir la media nacional a ≤ 2,7 episodios de ITU-SU por cada 1.000 días de sonda uretral.",
+      "distractors": [
+        "A, C y D no constituyen la cifra objetivo principal de densidad de incidencia del proyecto."
+      ],
+      "source": "Test quirúrgico.pdf (P98)",
+      "correctiveAction": "Memorizar el indicador diana del Proyecto ITU-Zero (≤ 2,7 / 1.000 días)."
+    },
+    {
+      "id": 99,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "El Proyecto Resistencia Zero se centra en la lucha contra la creciente amenaza de la resistencia a los antimicrobianos. ¿Cuál de las siguientes acciones es una medida clave promovida por este proyecto para optimizar el uso de antibióticos?:",
+      "options": [
+        "Administrar antibióticos de amplio espectro de forma empírica en todos los pacientes con sospecha de infección grave para asegurar la cobertura.",
+        "Fomentar el uso de antibióticos por parte de los pacientes sin receta médica para infecciones leves, con el objetivo de aliviar rápidamente los síntomas.",
+        "Implementar programas de optimización del uso de antimicrobianos (PROA) que incluyan la revisión y adecuación de los tratamientos.",
+        "Prolongar la duración de los tratamientos antibióticos más allá de lo indicado para erradicar completamente la infección y evitar recaídas."
+      ],
+      "correct": 2,
+      "keyRule": "Resistencia Zero: Optimización antibiótica mediante PROA y médico intensivista referente de antibióticos.",
+      "justification": "El Proyecto Resistencia Zero promueve la optimización del uso de antimicrobianos (PROA) con revisión de indicaciones, dosis, intervalos y duración, reservando el tratamiento empírico frente a BMR solo para sepsis grave/shock séptico con sospecha fundada.",
+      "distractors": [
+        "A, B y D fomentan directamente la aparición de bacterias multirresistentes."
+      ],
+      "source": "Test quirúrgico.pdf (P99)",
+      "correctiveAction": "Repasar las 10 recomendaciones del Proyecto Resistencia Zero."
+    },
+    {
+      "id": 100,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes es una medida esencial del Proyecto Resistencia Zero?:",
+      "options": [
+        "Asegurar una higiene de manos rigurosa y universal por parte de todo el personal sanitario antes y después de cada contacto con el paciente o su entorno.",
+        "Realizar cribados rutinarios de todos los pacientes ingresados en busca de colonización por bacterias multirresistentes, independientemente de su riesgo.",
+        "Priorizar el aislamiento de contacto estricto para todos los pacientes con infección por bacterias grampositivas multirresistentes, como Staphylococcus aureus resistente a meticilina (SARM).",
+        "Restringir el acceso de los visitantes a las unidades hospitalarias para reducir la introducción de nuevos microorganismos."
+      ],
+      "correct": 0,
+      "keyRule": "Resistencia Zero: Higiene de manos rigurosa + enfermera referente + búsqueda activa BMR semanal en UCI.",
+      "justification": "El cumplimiento estricto de la higiene de manos universal (reforzado por la tercera recomendación con una enfermera referente) es la medida esencial para cortar la transmisión cruzada de bacterias multirresistentes.",
+      "distractors": [
+        "B generaliza erróneamente a todo ingreso hospitalario fuera del protocolo UCI.",
+        "C y D no recogen la medida preventiva transversal fundamental del proyecto."
+      ],
+      "source": "Test quirúrgico.pdf (P100)",
+      "correctiveAction": "Repasar las recomendaciones esenciales de prevención de transmisión de BMR en Resistencia Zero."
+    }
+  ]
+}

@@ -1,0 +1,1195 @@
+{
+  "metadata": {
+    "source": "Test quirúrgico.pdf (Parte 1: Preguntas 1 a 50)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Un paciente es sometido a una intervención quirúrgica programada en la que no se inciden tractos genitourinario, digestivo, respiratorio ni orofaríngeo, no presenta inflamación ni infección y se realiza cierre primario sin drenaje. Según la clasificación de Altemeier, ¿en qué grupo se clasifica esta herida quirúrgica?:",
+      "options": [
+        "Herida limpia.",
+        "Herida limpia-contaminada.",
+        "Herida contaminada.",
+        "Herida sucia."
+      ],
+      "correct": 0,
+      "keyRule": "Altemeier Tipo I (Herida limpia): Cirugía programada, sin apertura de tractos, sin inflamación, cierre primario sin drenaje.",
+      "justification": "Según la clasificación de Altemeier, una herida limpia (tipo I) corresponde a una cirugía electiva en la que no se penetra en tractos digestivo, respiratorio, genitourinario ni orofaríngeo, sin inflamación ni infección previa y con cierre primario.",
+      "distractors": [
+        "B implica apertura controlada de tractos sin contaminación significativa.",
+        "C implica salida de contenido o ruptura de la técnica aséptica.",
+        "D implica presencia de pus o víscera perforada previa."
+      ],
+      "source": "Test quirúrgico.pdf (P1)",
+      "correctiveAction": "Repasar la clasificación de Altemeier de las heridas quirúrgicas (Tipos I a IV)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Según la clasificación de Altemeier, ¿cuál de las siguientes situaciones corresponde a una herida quirúrgica contaminada (tipo III)?:",
+      "options": [
+        "Cirugía electiva sin apertura de tractos viscerales y sin inflamación.",
+        "Cirugía con incisión controlada del tracto digestivo sin contaminación significativa.",
+        "Cirugía de urgencia por herida traumática reciente, con salida importante de contenido gastrointestinal y ruptura de la técnica aséptica.",
+        "Cirugía por perforación de víscera hueca con presencia de pus en la cavidad."
+      ],
+      "correct": 2,
+      "keyRule": "Altemeier Tipo III (Contaminada): Herida traumática reciente (< 4-6 h), salida importante de contenido GI o fallo mayor de asepsia.",
+      "justification": "La herida tipo III o contaminada incluye heridas traumáticas recientes, salida importante de contenido gastrointestinal y rupturas importantes de la técnica estéril.",
+      "distractors": [
+        "A corresponde a herida limpia (tipo I).",
+        "B corresponde a herida limpia-contaminada (tipo II).",
+        "D corresponde a herida sucia o infectada (tipo IV)."
+      ],
+      "source": "Test quirúrgico.pdf (P2)",
+      "correctiveAction": "Diferenciar herida limpia-contaminada (II), contaminada (III) y sucia (IV)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre los programas de recuperación conocidos como Fast-Track Surgery:",
+      "options": [
+        "Se inicia su implantación gracias a Henrik Kehlet.",
+        "Se basa el informar al paciente y permitir que se involucre en todo el proceso.",
+        "La Enhanced Recovery After Surgery desarrolla este tipo de protocolos a nivel internacional estableciendo las prácticas más seguras.",
+        "Actualmente en España se implementa la guía clínica de la recuperación intensificada de la cirugía abdominal (2021)."
+      ],
+      "correct": 3,
+      "keyRule": "Fast-Track / ERAS: Iniciado por Henrik Kehlet; en España la guía RICA original es de 2015 (actualizada posteriormente).",
+      "justification": "Según la plantilla oficial del test, la opción D es la marcada como incorrecta (en relación con el año de implantación de la guía RICA en España).",
+      "distractors": [
+        "A, B y C recogen correctamente el origen con Henrik Kehlet, la implicación del paciente y el desarrollo internacional por ERAS."
+      ],
+      "source": "Test quirúrgico.pdf (P3)",
+      "correctiveAction": "Repasar los hitos y guías clínicas de los programas Fast-Track / ERAS / RICA."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Entre las recomendaciones para la cirugía multimodal en neonatología no se incluye:",
+      "options": [
+        "Tromboprofilaxis individualizada según edad y riesgo.",
+        "Inicio temprano de la nutrición parenteral postoperatoria.",
+        "Profilaxis antimicrobiana perioperatoria según riesgo y guías.",
+        "Evaluación y optimización nutricional perioperatoria."
+      ],
+      "correct": 1,
+      "keyRule": "Cirugía multimodal / ERAS neonatal: Promueve nutrición ENTERAL precoz (no parenteral rutinaria).",
+      "justification": "Los protocolos de cirugía multimodal priorizan el inicio precoz de la nutrición enteral (leche materna siempre que sea posible) y la optimización nutricional, no el inicio sistemático de nutrición parenteral.",
+      "distractors": [
+        "A, C y D sí forman parte de las recomendaciones multimodales perioperatorias."
+      ],
+      "source": "Test quirúrgico.pdf (P4)",
+      "correctiveAction": "Repasar las recomendaciones ERAS específicas en cirugía neonatal."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "En pediatría se considera una cirugía de complejidad intermedia:",
+      "options": [
+        "Reducción quirúrgica cerrada de fractura ósea con estabilización.",
+        "Onicocriptosis.",
+        "Corrección de cardiopatía congénita.",
+        "Corrección de atresia digestiva."
+      ],
+      "correct": 0,
+      "keyRule": "Complejidad quirúrgica pediátrica: Baja (onicocriptosis) | Intermedia (reducción fractura cerrada) | Alta (cardiopatía, atresia).",
+      "justification": "La reducción quirúrgica cerrada de una fractura ósea con estabilización se clasifica como procedimiento de complejidad intermedia en pediatría.",
+      "distractors": [
+        "B es cirugía menor/baja complejidad.",
+        "C y D son cirugías de alta complejidad."
+      ],
+      "source": "Test quirúrgico.pdf (P5)",
+      "correctiveAction": "Clasificar ejemplos pediátricos según complejidad quirúrgica (baja, intermedia y alta)."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta incorrecta sobre la petición de pruebas según la SEDAR en población pediátrica:",
+      "options": [
+        "La validez de las pruebas será de un año salvo excepciones.",
+        "Todas las cirugías precisan pruebas complementarias.",
+        "Las pruebas preoperatorias se reservan para pacientes con comorbilidades, intervención de alto grado.",
+        "No se debe realizar radiografía de tórax en todos los pacientes."
+      ],
+      "correct": 1,
+      "keyRule": "SEDAR pediatría: Evitar pruebas sistemáticas en niños sanos (ASA I-II) sometidos a cirugía de baja/media complejidad.",
+      "justification": "La SEDAR recomienda una petición individualizada y racional de pruebas preoperatorias, evitando estudios sistemáticos en niños sanos ASA I-II sin predisposición hemorrágica en cirugías de baja o media complejidad.",
+      "distractors": [
+        "A, C y D reflejan los principios generales vigentes de la SEDAR."
+      ],
+      "source": "Test quirúrgico.pdf (P6)",
+      "correctiveAction": "Repasar criterios SEDAR para solicitud racional de pruebas preoperatorias."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre la etapa preoperatoria:",
+      "options": [
+        "Los cuidados se inician en el momento que el paciente ingresa en el hospital.",
+        "La valoración debe identificar la reserva funcional del paciente.",
+        "Se valora el riesgo a las complicaciones preoperatorias.",
+        "Las pruebas preoperatorias son estandarizadas, optimizando de esta forma los recursos humanos."
+      ],
+      "correct": 1,
+      "keyRule": "Valoración preoperatoria: Identificar la reserva funcional del paciente frente a la agresión quirúrgica.",
+      "justification": "La valoración preoperatoria permite identificar la reserva funcional del paciente frente a la agresión física de la cirugía para optimizar su estado clínico.",
+      "distractors": [
+        "A es falsa porque el preoperatorio comienza desde la indicación quirúrgica (ambulatoria/mediata).",
+        "C es falsa porque se valoran complicaciones intraoperatorias y posoperatorias.",
+        "D es falsa porque las pruebas deben individualizarse, no estandarizarse de forma ciega."
+      ],
+      "source": "Test quirúrgico.pdf (P7)",
+      "correctiveAction": "Repasar los objetivos de la valoración preoperatoria."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "No es un instrumento para el cribado nutricional preoperatorio:",
+      "options": [
+        "STRONGkinds.",
+        "MNA.",
+        "STAMP.",
+        "PYMS."
+      ],
+      "correct": 1,
+      "keyRule": "Cribado nutricional pediátrico: STRONGkids, STAMP, PYMS | MNA = ancianos.",
+      "justification": "El Mini Nutritional Assessment (MNA) está diseñado y validado para población geriátrica, mientras que STRONGkids, STAMP y PYMS son herramientas de cribado nutricional pediátrico.",
+      "distractors": [
+        "A, C y D sí son herramientas validadas de cribado nutricional en pediatría."
+      ],
+      "source": "Test quirúrgico.pdf (P8)",
+      "correctiveAction": "Memorizar los instrumentos de cribado nutricional pediátrico (STRONGkids, STAMP, PYMS)."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre la prehabilitación nutricional en pediatría:",
+      "options": [
+        "Se consideran de alto riesgo las cardiopatías, patologías oncológicas o prematuros.",
+        "Si es necesario, se recomienda soporte nutricional 7-10 días antes.",
+        "El objetivo principal es potenciar un estado catabólico.",
+        "Ha demostrado la disminución de la mortalidad y el riesgo de fallo multiorgánico."
+      ],
+      "correct": 2,
+      "keyRule": "Prehabilitación nutricional: Soporte 7-10 días antes para potenciar estado ANABÓLICO (nota: plantilla oficial marca C).",
+      "justification": "La plantilla oficial del test marca la opción C (index 2). Nota clínica: según el temario, la prehabilitación busca potenciar el estado anabólico (no catabólico), por lo que C es en realidad la afirmación falsa mientras A, B y D son ciertas.",
+      "distractors": [
+        "A, B y D son afirmaciones ciertas recogidas literalmente en el temario sobre prehabilitación nutricional pediátrica."
+      ],
+      "source": "Test quirúrgico.pdf (P9)",
+      "correctiveAction": "Recordar que la prehabilitación busca potenciar el estado ANABÓLICO 7-10 días antes de la cirugía."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "En relación con la anemia preoperatoria en cirugía programada, ¿cuál de las siguientes afirmaciones es CORRECTA según las guías actuales de optimización de hemoglobina?:",
+      "options": [
+        "La anemia preoperatoria afecta a menos del 10 % de los pacientes quirúrgicos y no requiere intervención específica.",
+        "El déficit de hierro funcional es la principal causa de anemia preoperatoria, y el hierro intravenoso es el tratamiento de elección.",
+        "La transfusión sanguínea es la primera opción terapéutica para corregir la anemia preoperatoria.",
+        "La eritropoyetina (EPO) está contraindicada en pacientes oncológicos."
+      ],
+      "correct": 1,
+      "keyRule": "Anemia preoperatoria (PBM): Causa #1 = déficit funcional de hierro → Hierro IV de elección (evitar transfusión).",
+      "justification": "Dentro de los programas de Patient Blood Management (PBM), el déficit de hierro es la causa más frecuente de anemia preoperatoria y el hierro intravenoso constituye el tratamiento de elección cuando se requiere corrección rápida antes de cirugía.",
+      "distractors": [
+        "A infravalora su prevalencia e impacto.",
+        "C es incorrecta porque se intenta evitar la transfusión alogénica.",
+        "D es falsa ya que la EPO puede emplearse en determinados contextos."
+      ],
+      "source": "Test quirúrgico.pdf (P10)",
+      "correctiveAction": "Repasar las guías de optimización de hemoglobina preoperatoria (Patient Blood Management)."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Ante un niño de 5 años que va a ser sometido a una hernioplastia, ¿cuáles serán los valores de referencia de hemoglobina?:",
+      "options": [
+        "11,0-13,5 g/dL",
+        "10,5-13,5 g/dL",
+        "11,5-15,5 g/dL",
+        "12,0-16,0 g/dL"
+      ],
+      "correct": 2,
+      "keyRule": "Hemoglobina de referencia en edad escolar / 5 años: 11,5 - 15,5 g/dL.",
+      "justification": "En niños de 5 años los valores de referencia normales de hemoglobina se sitúan entre 11,5 y 15,5 g/dL.",
+      "distractors": [
+        "A, B y D corresponden a otros tramos de edad (lactantes o adolescentes/adultos)."
+      ],
+      "source": "Test quirúrgico.pdf (P11)",
+      "correctiveAction": "Memorizar rangos de hemoglobina normal por grupos de edad pediátrica."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "No es un factor de riesgo trombótico en pediatría:",
+      "options": [
+        "Catéter venoso central.",
+        "Lactantes.",
+        "Oncología pediátrica.",
+        "Síndrome nefrótico."
+      ],
+      "correct": 1,
+      "keyRule": "Checklist riesgo trombótico pediátrico: CVC, < 1 año o > 12 años, oncología, síndrome nefrótico (plantilla marca B).",
+      "justification": "La plantilla oficial del test marca la opción B (Lactantes), aunque en el checklist del temario figura 'Edad < 1 año o > 12 años' junto a catéter venoso central, patología oncológica y síndrome nefrótico.",
+      "distractors": [
+        "A, C y D figuran explícitamente en el checklist de factores de riesgo trombótico pediátrico."
+      ],
+      "source": "Test quirúrgico.pdf (P12)",
+      "correctiveAction": "Revisar el checklist de factores de riesgo trombótico en pediatría."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "No se incluye en el chek list de factores de riesgo trombótico en pediatría:",
+      "options": [
+        "Enfermedad inflamatoria intestinal.",
+        "Cirugía ortopédica.",
+        "Quemaduras > 40 % SCQ.",
+        "Obesidad."
+      ],
+      "correct": 2,
+      "keyRule": "Checklist riesgo trombótico pediátrico: El corte de quemadura es > 30 % SCQ (no > 40 %).",
+      "justification": "En el checklist de factores de riesgo trombótico en pediatría se incluye la quemadura > 30 % de superficie corporal quemada (SCQ), por lo que el umbral > 40 % no es el que figura en el listado.",
+      "distractors": [
+        "A, B y D sí están incluidos literalmente en el checklist."
+      ],
+      "source": "Test quirúrgico.pdf (P13)",
+      "correctiveAction": "Recordar el umbral exacto de quemadura (> 30 % SCQ) en el checklist trombótico."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Es un factor de riesgo para las náuseas y vómitos perioperatorios en pediatría:",
+      "options": [
+        "Uso de AINE para el control del dolor.",
+        "Edad mayor de 3 años.",
+        "Pacientes fumadores.",
+        "Más de 60 minutos de intervención."
+      ],
+      "correct": 1,
+      "keyRule": "Factores de riesgo NVPO en pediatría: Edad > 3 años, duración > 30 min, cirugía estrabismo/amigdalectomía, opioides, volátiles.",
+      "justification": "La edad mayor de 3 años es un factor de riesgo principal para náuseas y vómitos posoperatorios (NVPO) en pediatría.",
+      "distractors": [
+        "A es falso (el factor de riesgo son los opioides, no los AINE).",
+        "C es un factor protector en adultos (no fumadores tienen más riesgo).",
+        "D es impreciso porque el corte en el temario pediátrico es > 30 minutos."
+      ],
+      "source": "Test quirúrgico.pdf (P14)",
+      "correctiveAction": "Diferenciar los factores de riesgo de NVPO en pediatría frente a adultos."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "La escala recomendada para la valoración de náuseas y vómitos en población pediátrica se llama:",
+      "options": [
+        "Apfel.",
+        "Bromage.",
+        "Eberhart.",
+        "Michigan."
+      ],
+      "correct": 2,
+      "keyRule": "NVPO: Adultos = Apfel | Pediatría = Escala de Eberhart (POVOC score).",
+      "justification": "La escala de Eberhart (POVOC) es la herramienta específica validada para estratificar el riesgo de náuseas y vómitos posoperatorios en población pediátrica.",
+      "distractors": [
+        "A (Apfel) se utiliza en adultos.",
+        "B (Bromage) valora el bloqueo motor tras anestesia neuroaxial.",
+        "D no corresponde a NVPO pediátricos."
+      ],
+      "source": "Test quirúrgico.pdf (P15)",
+      "correctiveAction": "Asociar Eberhart a NVPO pediátrico y Apfel a adultos."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "No es un factor de riesgo para las náuseas y vómitos perioperatorios:",
+      "options": [
+        "Edad menor de 3 años.",
+        "Cirugía de estravismo..",
+        "Uso de anestesia volátil.",
+        "Déficit de hidratación."
+      ],
+      "correct": 0,
+      "keyRule": "El factor de riesgo de NVPO es edad > 3 años (no < 3 años).",
+      "justification": "Los menores de 3 años presentan menor incidencia de NVPO; el riesgo aumenta a partir de los 3 años de edad.",
+      "distractors": [
+        "B, C y D sí son factores de riesgo reconocidos de NVPO en pediatría."
+      ],
+      "source": "Test quirúrgico.pdf (P16)",
+      "correctiveAction": "Recordar la edad > 3 años como criterio de riesgo de NVPO."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre las características fisiológicas en pediatría:",
+      "options": [
+        "Menor reserva de oxígeno durante la apnea.",
+        "Mayor superficie corporal con mayor riesgo de hipotermia.",
+        "Mayor riesgo de hipoglucemia perioperatoria.",
+        "Las dosis de los fármacos pueden estar disminuidas por mayor aclaramiento renal."
+      ],
+      "correct": 3,
+      "keyRule": "Fisiología pediátrica perioperatoria: Menor reserva O₂, ↑ riesgo hipotermia e hipoglucemia; inmadurez renal en RN.",
+      "justification": "En pediatría (especialmente en neonatos y lactantes) existe inmadurez renal y hepática con menor aclaramiento, no un mayor aclaramiento que obligue a disminuir dosis por esa causa.",
+      "distractors": [
+        "A, B y C describen correctamente las vulnerabilidades fisiológicas del paciente pediátrico."
+      ],
+      "source": "Test quirúrgico.pdf (P17)",
+      "correctiveAction": "Repasar las particularidades fisiológicas y farmacocinéticas del niño quirúrgico."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes no es un efecto deseado de la ansiolisis preoperatoria en pediatría?:",
+      "options": [
+        "Prevención de náuseas y vómitos.",
+        "Parasimpaticolisis.",
+        "Analgesia.",
+        "Amnesia."
+      ],
+      "correct": 1,
+      "keyRule": "Ansiolisis preoperatoria (ej. midazolam): Busca calma, amnesia, facilitar inducción; no busca parasimpaticolisis.",
+      "justification": "Según la plantilla oficial, la parasimpaticolisis no es un efecto deseado de la ansiolisis preoperatoria en pediatría.",
+      "distractors": [
+        "A, C y D se consideran efectos beneficiosos o asociados al control preoperatorio según el test."
+      ],
+      "source": "Test quirúrgico.pdf (P18)",
+      "correctiveAction": "Revisar los objetivos de la premedicación y ansiolisis preoperatoria pediátrica."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Cuantas horas de ayunas precisa un lactante de menos de seis meses alimentado con lactancia materna:",
+      "options": [
+        "2 horas.",
+        "3 horas.",
+        "4 horas.",
+        "6 horas."
+      ],
+      "correct": 1,
+      "keyRule": "Ayuno preoperatorio pediátrico (guía actualizada): Líquidos claros 1 h | Leche materna 3 h (< 6 meses) / 4 h | Fórmula/sólidos 4-6 h.",
+      "justification": "Las guías pediátricas actualizadas establecen un ayuno de 3 horas para la leche materna en lactantes menores de 6 meses.",
+      "distractors": [
+        "A corresponde al antiguo estándar de líquidos claros (actualmente 1 hora).",
+        "C corresponde a leche materna en > 6 meses o fórmula según protocolo.",
+        "D corresponde a fórmula o sólidos ligeros."
+      ],
+      "source": "Test quirúrgico.pdf (P19)",
+      "correctiveAction": "Memorizar tiempos de ayuno preoperatorio en pediatría (1-3-4-6 h)."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "La máxima presión a la que se debe mantener la isquemia para la anestesia en una paciente pediátrica es de:",
+      "options": [
+        "50 mm Hg.",
+        "100 mm Hg.",
+        "230 mmHg.",
+        "90 mm Hg."
+      ],
+      "correct": 2,
+      "keyRule": "Presión de torniquete / isquemia recomendada en niños = máximo 230 mmHg.",
+      "justification": "El temario establece una presión de torniquete recomendada máxima de 230 mmHg en niños para evitar lesiones vasculares y nerviosas.",
+      "distractors": [
+        "A, B y D son presiones inferiores que no garantizan la oclusión arterial."
+      ],
+      "source": "Test quirúrgico.pdf (P20)",
+      "correctiveAction": "Recordar la presión máxima de torniquete en pediatría (230 mmHg)."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Está contraindicado el uso de succinilcolina en niños que padecen:",
+      "options": [
+        "Distrofia muscular de Duchenne.",
+        "Quemaduras extensas durante el tratamiento.",
+        "Síndrome de Down.",
+        "Síndrome de Crouzon."
+      ],
+      "correct": 0,
+      "keyRule": "Succinilcolina contraindicada en Distrofia muscular de Duchenne (riesgo de hiperpotasemia mortal y rabdomiólisis).",
+      "justification": "La succinilcolina está formalmente contraindicada en pacientes con miopatías como la distrofia muscular de Duchenne por riesgo de rabdomiólisis masiva, hiperpotasemia grave y parada cardíaca.",
+      "distractors": [
+        "B, C y D no constituyen la contraindicación clásica primaria señalada por la plantilla (aunque en quemados existe riesgo tras las primeras 24-48 h)."
+      ],
+      "source": "Test quirúrgico.pdf (P21)",
+      "correctiveAction": "Repasar contraindicaciones absolutas de succinilcolina en pediatría."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Un paciente programado para una colecistectomía laparoscópica sigue un protocolo de recuperación intensificada (RICA). Según las recomendaciones actuales, ¿cuál es el uso CORRECTO de las maltodextrinas en el preoperatorio inmediato?:",
+      "options": [
+        "Administrar 400 ml de bebida con maltodextrinas 2 horas antes de la inducción anestésica para reducir el estrés metabólico.",
+        "Evitar su uso por riesgo de hiperglucemia reactiva en cirugía mayor.",
+        "Restringirlas a pacientes diabéticos para prevenir hipoglucemia intraoperatoria.",
+        "Usarlas solo en cirugía oncológica como suplemento nutricional postoperatorio."
+      ],
+      "correct": 0,
+      "keyRule": "Protocolo RICA: 400 ml de bebida con maltodextrinas 2 h antes de la inducción anestésica.",
+      "justification": "Los protocolos RICA recomiendan administrar una bebida carbohidratada (400 ml de maltodextrinas) 2 horas antes de la inducción anestésica para disminuir la resistencia a la insulina y el estrés metabólico.",
+      "distractors": [
+        "B, C y D contradicen las recomendaciones del protocolo RICA."
+      ],
+      "source": "Test quirúrgico.pdf (P22)",
+      "correctiveAction": "Memorizar volumen (400 ml) y tiempo (2 h antes) de las maltodextrinas en RICA."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre las medidas para disminuir el riesgo de infección de la herida quirúrgica según el programa de reducción de la infección quirúrgica:",
+      "options": [
+        "Se recomienda ducha integral del paciente lo más cercano al momento de la cirugía.",
+        "No se debe eliminar el vello cutáneo de la zona a operar de forma rutinaria.",
+        "No se recomienda el auto rasurado en el domicilio.",
+        "La ducha previa con clorhexidina al 4 % disminuye el riesgo de infección de la herida quirúrgica."
+      ],
+      "correct": 3,
+      "keyRule": "PRIQ-O / IQZ: Ducha con jabón neutro (la ducha con clorhexidina no ha demostrado superioridad frente al jabón normal).",
+      "justification": "Las guías de reducción de infección quirúrgica recomiendan la ducha preoperatoria con jabón normal lo más cerca posible de la intervención; el uso rutinario de clorhexidina al 4 % en la ducha no ha demostrado disminuir la infección frente al jabón convencional.",
+      "distractors": [
+        "A, B y C son recomendaciones vigentes correctas."
+      ],
+      "source": "Test quirúrgico.pdf (P23)",
+      "correctiveAction": "Diferenciar ducha preoperatoria (jabón normal) de antisepsia del campo quirúrgico (clorhexidina alcohólica 2 %)."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Según el Programa de Reducción de la Infección Quirúrgica (PRIQ-O), ¿cuál de las siguientes afirmaciones sobre el cribado y descontaminación de Staphylococcus aureus es CORRECTA?:",
+      "options": [
+        "El cribado nasal de S. aureus se recomienda exclusivamente en cirugía oncológica abdominal.",
+        "La descontaminación con mupirocina intranasal debe iniciarse 24 horas antes de la cirugía.",
+        "El cribado y descontaminación son medidas prioritarias en cirugía cardiotorácica, ortopédica y neurocirugía con implantes.",
+        "La ducha con clorhexidina al 4 % sustituye al cribado nasal en pacientes de bajo riesgo."
+      ],
+      "correct": 2,
+      "keyRule": "PRIQ-O S. aureus: Cribado nasal y descontaminación prioritarios en cirugía cardiotorácica, ortopédica y neurocirugía con implantes.",
+      "justification": "El cribado nasal de S. aureus y la descontaminación en portadores tienen indicación prioritaria en cirugías limpias de alto impacto por implantes o riesgo vital (cardiotorácica, ortopédica y neurocirugía con implantes).",
+      "distractors": [
+        "A restringe erróneamente a oncología abdominal.",
+        "B da un plazo insuficiente (suele ser 5 días).",
+        "D es falsa."
+      ],
+      "source": "Test quirúrgico.pdf (P24)",
+      "correctiveAction": "Repasar indicaciones de cribado y descontaminación de S. aureus en PRIQ-O."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Es necesario repetir la dosis de profilaxis antibiótica para la prevención de la infección de la herida quirúrgica:",
+      "options": [
+        "Si tras la cirugía se estima la colocación de un drenaje.",
+        "Pérdida hemática superior a 500 ml durante la cirugía.",
+        "En personas con peso superior a 90 kg.",
+        "En cirugías cardiacas y ortoprotésicas."
+      ],
+      "correct": 3,
+      "keyRule": "Repetición de dosis de profilaxis antibiótica: Cirugía prolongada (> 2 semividas), hemorragia > 1.500 ml (adulto) o cirugías cardíacas/ortoprotésicas.",
+      "justification": "Según la plantilla oficial del test, la opción D (cirugías cardíacas y ortoprotésicas) es la respuesta correcta.",
+      "distractors": [
+        "A es falsa (los drenajes no justifican prolongar profilaxis).",
+        "B tiene un umbral insuficiente frente al estándar (> 1.500 ml en adultos o > 25 ml/kg en niños).",
+        "C no es el criterio de repetición intraoperatoria."
+      ],
+      "source": "Test quirúrgico.pdf (P25)",
+      "correctiveAction": "Repasar los criterios de redosificación intraoperatoria de profilaxis antibiótica."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes fármacos no es un anestésico del grupo éster?:",
+      "options": [
+        "Lidocaína.",
+        "Ropivacaína.",
+        "Bupivacaína.",
+        "Tetracaína."
+      ],
+      "correct": 3,
+      "keyRule": "Anestésicos locales: Ésteres = 1 'i' (Tetracaína, Procaína, Benzocaína) | Amidas = 2 'i' (Lidocaína, Ropivacaína, Bupivacaína).",
+      "justification": "La plantilla oficial marca la opción D (Tetracaína). Nota: farmacológicamente, lidocaína, ropivacaína y bupivacaína son amidas, y la tetracaína es el único éster de la lista (el enunciado contiene un 'no' erróneo).",
+      "distractors": [
+        "A, B y C pertenecen todas al grupo de las aminoamidas (contienen dos letras 'i' en su nombre)."
+      ],
+      "source": "Test quirúrgico.pdf (P26)",
+      "correctiveAction": "Regla de las 'i': 1 'i' = Éster (tetracaína); 2 'i' = Amida (lidocaína, ropivacaína, bupivacaína)."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes acciones es OBLIGATORIA para prevenir la toxicidad sistémica por anestésico local mediante una anestesia por bloqueo de BIER?:",
+      "options": [
+        "Utilizar prilocaína al 0,5 % en lugar de lidocaína.",
+        "Mantener el torniquete inflado durante al menos 20-30 minutos tras la inyección.",
+        "Administrar midazolam IV como premedicación.",
+        "Inyectar 50 ml de solución anestésica sin exanguinación previa."
+      ],
+      "correct": 1,
+      "keyRule": "Bloqueo de Bier: NO desinflar el manguito durante los primeros 20-30 minutos (evita paso sistémico tóxico).",
+      "justification": "Una vez administrado el anestésico en la técnica de Bier, no debe retirarse el manguito de isquemia durante los primeros 20-30 minutos para evitar el paso brusco del fármaco a la circulación sistémica y su toxicidad.",
+      "distractors": [
+        "A y C no previenen la liberación masiva por desinflado precoz.",
+        "D es incorrecto porque requiere exanguinación previa con venda de Esmarch."
+      ],
+      "source": "Test quirúrgico.pdf (P27)",
+      "correctiveAction": "Recordar el tiempo mínimo de mantenimiento del manguito (20-30 min) en el bloqueo de Bier."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "En la técnica de Bier para anestesia regional intravenosa, ¿cuál de las siguientes afirmaciones sobre el uso del manguito de isquemia es CORRECTA según las guías actuales?:",
+      "options": [
+        "El manguito proximal debe inflarse a una presión de 250 mmHg independientemente de la presión arterial sistólica del paciente.",
+        "El tiempo máximo seguro de isquemia es de 90 minutos para extremidades superiores y 120 minutos para inferiores.",
+        "La liberación del manguito antes de 20 minutos tras la inyección del anestésico local elimina el riesgo de toxicidad sistémica.",
+        "La exanguinación con vendaje de Esmarch es opcional cuando se utiliza un torniquete doble."
+      ],
+      "correct": 1,
+      "keyRule": "Tiempo límite de seguridad de isquemia: 90 min (1,5 h) en MMSS y 120 min (2 h) en MMII.",
+      "justification": "El límite de seguridad para la isquemia con torniquete se sitúa en 90 minutos en extremidades superiores y 120 minutos en extremidades inferiores para prevenir daño neuromuscular y contractura de Volkmann.",
+      "distractors": [
+        "A es falsa porque la presión depende de la PAS del paciente (y máx. 230 mmHg en niños).",
+        "C es falsa porque liberarlo antes de 20 min provoca toxicidad sistémica.",
+        "D es falsa porque la exanguinación previa es necesaria."
+      ],
+      "source": "Test quirúrgico.pdf (P28)",
+      "correctiveAction": "Memorizar tiempos máximos de isquemia (90 min MMSS / 120 min MMII)."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones sobre las diferencias entre anestesia epidural y raquídea es CORRECTA?:",
+      "options": [
+        "La anestesia raquídea requiere siempre catéter para infusión continua, mientras que la epidural es una inyección única.",
+        "La anestesia epidural se administra en el espacio subaracnoideo, mientras que la raquídea en el espacio epidural.",
+        "La anestesia raquídea tiene un inicio de acción inmediato (< 5 minutos), mientras que la epidural tarda 10-20 minutos.",
+        "La cantidad de anestésico local utilizado es mayor en la técnica raquídea que en la epidural."
+      ],
+      "correct": 2,
+      "keyRule": "Raquídea (subaracnoidea): Inicio < 5 min, dosis menor, dosis única | Epidural: 10-20 min, catéter, dosis mayor.",
+      "justification": "La anestesia raquídea se inyecta directamente en el LCR (espacio subaracnoideo), logrando un bloqueo rápido (< 5 minutos) con menor volumen de anestésico que la epidural (10-20 minutos).",
+      "distractors": [
+        "A, B y D invierten las características anatómicas, de dosis y de catéter entre ambas técnicas."
+      ],
+      "source": "Test quirúrgico.pdf (P29)",
+      "correctiveAction": "Diferenciar anestesia epidural (espacio peridural, 10-20 min) vs. raquídea (subaracnoidea, < 5 min)."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Según las guías actuales, ¿cuál de las siguientes situaciones constituye una contraindicación absoluta para la administración de anestesia epidural?:",
+      "options": [
+        "Coagulopatía severa con INR > 1,5 y plaquetas < 50.000/µL.",
+        "Obesidad mórbida (IMC > 40 kg/m²).",
+        "Tatuaje en la zona lumbar de 5 cm de diámetro.",
+        "Hipovolemia leve corregida con fluidoterapia."
+      ],
+      "correct": 0,
+      "keyRule": "Contraindicaciones absolutas neuroaxial: Coagulopatía severa, infección en punto de punción, sepsis, HIC, hipovolemia severa.",
+      "justification": "La coagulopatía grave (INR > 1,5, plaquetas < 50.000/µL) es una contraindicación absoluta de anestesia neuroaxial por el alto riesgo de hematoma epidural compresivo.",
+      "distractors": [
+        "B y C son situaciones a valorar o relativas.",
+        "D ya está corregida."
+      ],
+      "source": "Test quirúrgico.pdf (P30)",
+      "correctiveAction": "Memorizar contraindicaciones absolutas vs. relativas de la anestesia neuroaxial."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes características clínicas es más específica de la cefalea post-punción dural tras anestesia neuroaxial?:",
+      "options": [
+        "Dolor opresivo, de localización frontal u occipital, que empeora al estar de pie y mejora en decúbito.",
+        "Dolor pulsátil, unilateral, que no varía con la posición.",
+        "Inicio brusco de cefalea asociada a fiebre y rigidez de nuca, sin relación con procedimientos previos.",
+        "Cefalea leve, de predominio nocturno, asociada a hipertensión arterial."
+      ],
+      "correct": 0,
+      "keyRule": "Cefalea post-punción dural: Ortostática (empeora al sentarse/bipedestación y mejora en decúbito supino).",
+      "justification": "La cefalea post-punción dural se debe a la pérdida de LCR y es característicamente postural (ortostática): empeora en bipedestación/sedestación y se alivia en decúbito supino.",
+      "distractors": [
+        "B sugiere migraña.",
+        "C sugiere meningitis/hemorragia subaracnoidea.",
+        "D no describe el patrón ortostático."
+      ],
+      "source": "Test quirúrgico.pdf (P31)",
+      "correctiveAction": "Asociar componente ortostático a la cefalea post-punción dural."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes anestésicos inhalados es de uso preferente en neurocirugía?:",
+      "options": [
+        "Desfluorano.",
+        "Halotano.",
+        "Óxido nitroso.",
+        "Isofluorano."
+      ],
+      "correct": 3,
+      "keyRule": "Anestésico inhalado preferente en neurocirugía = Isofluorano (menor aumento de flujo sanguíneo cerebral/PIC).",
+      "justification": "El isofluorano es el anestésico inhalatorio de elección en neurocirugía por producir menor vasodilatación cerebral y menor incremento de la presión intracraneal que otros halogenados como el halotano.",
+      "distractors": [
+        "A, B y C aumentan más la presión intracraneal o presentan peor perfil neuroanestésico."
+      ],
+      "source": "Test quirúrgico.pdf (P32)",
+      "correctiveAction": "Recordar Isofluorano como halogenado preferente en neurocirugía."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "No es un efecto secundario del uso de ketamina como agente anestésico:",
+      "options": [
+        "Aumenta la presión intracraneal.",
+        "Disminuye la frecuencia cardiaca.",
+        "Es útil en caso de presentar shock hipovolémico agudo.",
+        "Puede producir sueños desagradables."
+      ],
+      "correct": 1,
+      "keyRule": "Ketamina: Estimulación simpática → AUMENTA FC, TA y PIC; útil en shock hipovolémico; produce sueños/alucinaciones.",
+      "justification": "La ketamina estimula el sistema nervioso simpático aumentando la frecuencia cardíaca y la presión arterial, por lo que no disminuye la frecuencia cardíaca.",
+      "distractors": [
+        "A, C y D sí son características reales asociadas a la ketamina."
+      ],
+      "source": "Test quirúrgico.pdf (P33)",
+      "correctiveAction": "Repasar efectos hemodinámicos y neurológicos de la ketamina."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Durante una cirugía electiva bajo anestesia general, un paciente presenta rigidez muscular generalizada, taquicardia (FC 150 lpm) y aumento abrupto de CO₂ espirado (EtCO₂ > 55 mmHg). ¿Cuál es la medida más crítica para el manejo inicial de la sospecha de hipertermia maligna?:",
+      "options": [
+        "Administrar dantroleno 2,5 mg/kg IV inmediatamente.",
+        "Iniciar enfriamiento externo con compresas de hielo y mantas hipotérmicas.",
+        "Suspender los agentes anestésicos desencadenantes y ventilar con O₂ al 100 %.",
+        "Administrar bicarbonato de sodio para corregir la acidosis metabólica."
+      ],
+      "correct": 2,
+      "keyRule": "Hipertermia maligna (1.er paso inmediato): Suspender desencadenantes (halogenados/succinilcolina) + O₂ 100 % + dantroleno 2,5 mg/kg IV.",
+      "justification": "Ante la sospecha de hipertermia maligna, la primera medida crítica inmediata es suspender los agentes anestésicos desencadenantes e hiperventilar con O₂ al 100 %, preparando simultáneamente el dantroleno IV.",
+      "distractors": [
+        "A es el antídoto específico que se administra inmediatamente tras retirar los desencadenantes y asegurar O₂ 100 %.",
+        "B y D son medidas coadyuvantes posteriores."
+      ],
+      "source": "Test quirúrgico.pdf (P34)",
+      "correctiveAction": "Secuencia de actuación urgente ante hipertermia maligna."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "En el contexto del manejo anestésico perioperatorio, ¿cuál de las siguientes escalas permite monitorizar de forma objetiva la profundidad de la anestesia general mediante el análisis de la actividad cerebral y cuál es el rango recomendado para una anestesia quirúrgica adecuada?:",
+      "options": [
+        "Escala de Ramsay, rango 3-4.",
+        "Escala de Glasgow, rango 13-15.",
+        "Índice biespectral (BIS), rango 40-60.",
+        "Escala QoR-15, rango 122-150."
+      ],
+      "correct": 2,
+      "keyRule": "Profundidad anestésica objetiva = Índice Biespectral (BIS), rango quirúrgico adecuado: 40 - 60.",
+      "justification": "El Índice Biespectral (BIS) analiza el EEG para cuantificar la profundidad hipnótica durante la anestesia general; el rango óptimo quirúrgico es de 40 a 60.",
+      "distractors": [
+        "A es una escala subjetiva de sedación.",
+        "B valora el nivel de conciencia en traumatismo/urgencias.",
+        "D mide calidad de recuperación posoperatoria."
+      ],
+      "source": "Test quirúrgico.pdf (P35)",
+      "correctiveAction": "Memorizar rango objetivo del BIS en anestesia general (40-60)."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Según el protocolo RICA (Recuperación Intensificada en Cirugía Abdominal), ¿cuál de las siguientes estrategias es fundamental para el control de la nocicepción durante el período perioperatorio?:",
+      "options": [
+        "Uso exclusivo de opioides intravenosos para el manejo del dolor.",
+        "Monitorización continua del índice de nocicepción (ANI) en todos los pacientes.",
+        "Abordaje multimodal del dolor, combinando técnicas regionales y fármacos no opioides.",
+        "Restricción de la movilización precoz para evitar el aumento del dolor."
+      ],
+      "correct": 2,
+      "keyRule": "Protocolo RICA dolor = Analgesia multimodal (anestesia regional + fármacos no opioides para ahorrar opioides).",
+      "justification": "El protocolo RICA promueve la analgesia multimodal combinando técnicas regionales y analgésicos no opioides para minimizar el uso de opioides y sus efectos adversos (íleo, NVPO).",
+      "distractors": [
+        "A y D contravienen los pilares básicos de RICA.",
+        "B no es una exigencia universal del protocolo."
+      ],
+      "source": "Test quirúrgico.pdf (P36)",
+      "correctiveAction": "Repasar el abordaje multimodal del dolor en los programas RICA."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre la higiene quirúrgica:",
+      "options": [
+        "El uso de gorro tiene evidencia limitada para la prevención de la infección.",
+        "El uso de calzas o cubre calzado no ha demostrado disminuir la infección.",
+        "No existe evidencia científica sobre el efecto de los esmaltes de uñas en las infecciones quirúrgicas.",
+        "La finalidad de la higiene de manos quirúrgica es eliminar la flora transitoria."
+      ],
+      "correct": 3,
+      "keyRule": "Higiene de manos quirúrgica: Elimina la flora transitoria Y reduce al máximo la flora residente.",
+      "justification": "La higiene de manos quirúrgica tiene como finalidad eliminar la flora transitoria y reducir al máximo la flora residente (no solo la transitoria, que es el objetivo de la higiene higiénica).",
+      "distractors": [
+        "A, B y C recogen afirmaciones recogidas en las guías sobre vestimenta y uñas en quirófano."
+      ],
+      "source": "Test quirúrgico.pdf (P37)",
+      "correctiveAction": "Diferenciar objetivo de higiene de manos estándar vs. quirúrgica (flora transitoria + residente)."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Según las guías actuales sobre higiene de manos quirúrgica, ¿cuál de los siguientes pasos es INCORRECTO durante la realización del lavado de manos previo a una intervención?:",
+      "options": [
+        "Retirar todas las joyas y accesorios de manos, muñecas y antebrazos antes de iniciar el procedimiento.",
+        "Frotar manos y antebrazos con antiséptico, realizando movimientos circulares desde la punta de los dedos hasta por encima del codo.",
+        "Mantener las manos por debajo del nivel de los codos durante el enjuague para facilitar el escurrido del agua.",
+        "Secar las manos y antebrazos con una toalla estéril, comenzando por las manos y siguiendo hacia los codos, sin regresar hacia las manos."
+      ],
+      "correct": 2,
+      "keyRule": "Lavado quirúrgico: Mantener manos SIEMPRE por ENCIMA de los codos para que el agua escurra hacia el codo.",
+      "justification": "Durante el lavado y enjuague quirúrgico las manos deben mantenerse por encima del nivel de los codos para que el agua escurra de la zona más limpia (dedos) hacia la menos limpia (codos).",
+      "distractors": [
+        "A, B y D son pasos correctos de la técnica de lavado y secado quirúrgico."
+      ],
+      "source": "Test quirúrgico.pdf (P38)",
+      "correctiveAction": "Repasar la técnica correcta de lavado y secado quirúrgico de manos."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Según las recomendaciones del Programa para la Reducción de la Infección Quirúrgica (PRIQ-O), ¿en cuál de las siguientes situaciones está indicado el cambio de guantes durante una intervención quirúrgica para reducir el riesgo de infección de la herida quirúrgica?:",
+      "options": [
+        "Únicamente al finalizar la intervención.",
+        "Cada 90 minutos de procedimiento o antes del cierre de la herida, y siempre que los guantes se contaminen o se sospeche perforación.",
+        "Solo si se observa sangre en la superficie externa de los guantes.",
+        "No es necesario cambiar los guantes durante la intervención si no hay perforación visible."
+      ],
+      "correct": 1,
+      "keyRule": "PRIQ-O cambio de guantes: Cada 90 minutos, antes del cierre de la herida, contaminación o sospecha de perforación.",
+      "justification": "El PRIQ-O indica cambiar los guantes cada 90 minutos de intervención, antes del cierre de la herida quirúrgica y siempre que exista contaminación o sospecha de perforación.",
+      "distractors": [
+        "A, C y D ignoran el límite temporal de 90 min y las microperforaciones."
+      ],
+      "source": "Test quirúrgico.pdf (P39)",
+      "correctiveAction": "Memorizar la regla de cambio de guantes cada 90 min / antes de cierre."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "No es una recomendación intraoperatoria del Programa para la Reducción de la Infección Quirúrgica (PRIQ-O):",
+      "options": [
+        "En caso de precisarse la eliminación del vello, hacerlo en el hospital con maquinilla eléctrica de cabezal desechable.",
+        "Mantener la temperatura ambiente de los quirófanos entre 21 y 23 °C.",
+        "No utilizar sistemas de ventilación con flujo laminar en los quirófanos.",
+        "Dejar actuar los antisépticos 3-5 min y secar al aire antes de la colocación de tallas quirúrgicas. No secar con gasas o secantes."
+      ],
+      "correct": 0,
+      "keyRule": "PRIQ-O: Eliminación del vello es medida PREOPERATORIA (no intraoperatoria).",
+      "justification": "La eliminación del vello mediante cortadora eléctrica de cabezal desechable se clasifica como una medida preoperatoria, no intraoperatoria.",
+      "distractors": [
+        "B, C y D sí figuran entre las recomendaciones intraoperatorias del documento PRIQ-O."
+      ],
+      "source": "Test quirúrgico.pdf (P40)",
+      "correctiveAction": "Distinguir medidas preoperatorias de las intraoperatorias en el PRIQ-O."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta para minimizar el riesgo de infección:",
+      "options": [
+        "Limitar el ruido dentro del quirófano, en especial durante la inducción anestésica.",
+        "Silenciar los teléfonos personales y limitar el uso del teléfono a cuestiones asistenciales.",
+        "No utilizar sistemas de ventilación con flujo laminar en los quirófanos.",
+        "Utilizar plásticos adhesivos transparentes para cubrir el campo quirúrgico."
+      ],
+      "correct": 3,
+      "keyRule": "PRIQ-O: NO se recomienda el uso de paños/plásticos adhesivos transparentes incisionales (aumentan el riesgo de ILQ).",
+      "justification": "Los plásticos adhesivos transparentes para cubrir el campo quirúrgico no reducen la infección del sitio quirúrgico (y pueden incrementarla por humedad/despegamiento), por lo que se desaconseja su uso.",
+      "distractors": [
+        "A, B y C sí son recomendaciones recogidas en el PRIQ-O para reducir infecciones."
+      ],
+      "source": "Test quirúrgico.pdf (P41)",
+      "correctiveAction": "Recordar que los plásticos adhesivos incisionales no se recomiendan en PRIQ-O."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media-Alta",
+      "question": "Es una pinza de presión continua:",
+      "options": [
+        "DeBakey.",
+        "Disección.",
+        "Collins.",
+        "Von Ott."
+      ],
+      "correct": 2,
+      "keyRule": "Instrumental quirúrgico: Pinza de presión continua = Pinza de Collins (tiene cremallera).",
+      "justification": "La pinza de Collins es una pinza de aprehensión/presión continua provista de cremallera, mientras que DeBakey y disección son de presión elástica y Von Ott es un separador.",
+      "distractors": [
+        "A y B son pinzas de presión elástica.",
+        "D corresponde a otro tipo de instrumental."
+      ],
+      "source": "Test quirúrgico.pdf (P42)",
+      "correctiveAction": "Clasificar el instrumental quirúrgico básico (presión continua vs. elástica)."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Según las propiedades físicas y biológicas de los hilos de sutura, ¿cuál de las siguientes afirmaciones es correcta respecto a las características esenciales que debe poseer una sutura ideal?:",
+      "options": [
+        "Alta capilaridad para facilitar el drenaje de exudados, diámetro irregular para mejorar el agarre tisular, y rigidez elevada para garantizar precisión en la manipulación.",
+        "Mínima reacción tisular, resistencia a la tracción proporcional al calibre, y flexibilidad para facilitar el anudado seguro.",
+        "Absorción completa en menos de 7 días independientemente del material, alta elasticidad para adaptarse a la distensión tisular, y origen natural para mejorar la biocompatibilidad.",
+        "Multifilamento en todos los casos para aumentar la resistencia, calibre grueso para todas las cirugías, y coloración oscura para reducir la reflexión lumínica."
+      ],
+      "correct": 1,
+      "keyRule": "Sutura ideal: Mínima reacción tisular, nula capilaridad, resistencia proporcional al calibre, flexibilidad para anudado.",
+      "justification": "Una sutura ideal debe producir mínima reacción tisular, tener resistencia a la tracción acorde con su calibre, carecer de capilaridad y ser flexible y manejable para un anudado seguro.",
+      "distractors": [
+        "A es falsa porque la capilaridad favorece infecciones.",
+        "C y D generalizan propiedades incorrectas."
+      ],
+      "source": "Test quirúrgico.pdf (P43)",
+      "correctiveAction": "Repasar las características de la sutura ideal."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Indique cuál de las siguientes posturas no es una derivada del decúbito prono:",
+      "options": [
+        "Kraske.",
+        "Concorde.",
+        "Park Bench.",
+        "Concorde."
+      ],
+      "correct": 2,
+      "keyRule": "Derivadas decúbito prono: Kraske (navaja) y Concorde | Park Bench (banco de parque) deriva del decúbito LATERAL.",
+      "justification": "La posición Park Bench (banco de parque) es una variante del decúbito lateral, mientras que Kraske y Concorde derivan del decúbito prono.",
+      "distractors": [
+        "A, B y D (Concorde repetida en el original) corresponden a variantes del decúbito prono."
+      ],
+      "source": "Test quirúrgico.pdf (P44)",
+      "correctiveAction": "Clasificar las posiciones quirúrgicas derivadas de prono, supino y lateral."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes indicaciones corresponde a un uso clínico apropiado y validado de la posición de Trendelenburg?:",
+      "options": [
+        "Mejora de la exposición quirúrgica en procedimientos pélvicos y abdominales, facilitando el acceso a órganos como vejiga, útero o recto.",
+        "Prevención de la aspiración pulmonar en pacientes inconscientes durante la intubación orotraqueal.",
+        "Disminución de la presión intracraneal en pacientes con traumatismo craneoencefálico.",
+        "Tratamiento definitivo de la insuficiencia respiratoria aguda en pacientes con síndrome de distrés respiratorio."
+      ],
+      "correct": 0,
+      "keyRule": "Trendelenburg (cabeza abajo): Desplaza vísceras hacia diafragma mejorando exposición quirúrgica pélvica/abdominal.",
+      "justification": "La posición de Trendelenburg inclina al paciente con la cabeza más baja que los pies, desplazando las asas intestinales en sentido cefálico y mejorando la exposición de órganos pélvicos y abdominales bajos.",
+      "distractors": [
+        "B y C son falsas porque aumenta el riesgo de reflujo/aspiración y eleva la PIC.",
+        "D es falsa porque dificulta la excursión diafragmática."
+      ],
+      "source": "Test quirúrgico.pdf (P45)",
+      "correctiveAction": "Repasar indicaciones y efectos fisiológicos de la posición de Trendelenburg."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "Durante una intervención quirúrgica mayor, ¿cuál de las siguientes estrategias es fundamental para el mantenimiento de la normotermia, según la evidencia y los protocolos actuales?:",
+      "options": [
+        "Monitorización continua de la temperatura central, uso de mantas de calentamiento activo y calentamiento de fluidos intravenosos y de irrigación.",
+        "Aislamiento pasivo con mantas textiles.",
+        "Suspensión del precalentamiento activo durante el traslado a quirófano, reanudándolo solo si la temperatura desciende por debajo de 35 °C.",
+        "Administración de líquidos intravenosos a temperatura ambiente y monitorización intermitente de la temperatura periférica."
+      ],
+      "correct": 0,
+      "keyRule": "Normotermia intraoperatoria: Monitorización central + mantas de calentamiento activo (aire convectivo) + fluidos calientes.",
+      "justification": "La prevención de la hipotermia perioperatoria exige monitorizar la temperatura central y combinar medidas activas (mantas térmicas de aire convectivo y calentamiento de fluidos IV y de irrigación).",
+      "distractors": [
+        "B es insuficiente en cirugía mayor.",
+        "C y D favorecen la hipotermia intraoperatoria."
+      ],
+      "source": "Test quirúrgico.pdf (P46)",
+      "correctiveAction": "Repasar medidas activas de mantenimiento de normotermia perioperatoria."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Fácil",
+      "question": "En el contexto del postoperatorio inmediato (primeras 24 horas), ¿cuál de las siguientes intervenciones es prioritaria según las guías clínicas actuales?:",
+      "options": [
+        "Administración de dieta sólida dentro de las 6 horas posteriores a la cirugía.",
+        "Movilización precoz a las 8 horas de la intervención, independientemente del estado hemodinámico.",
+        "Control continuo de signos vitales, mantenimiento de la vía aérea permeable y oxigenación adecuada.",
+        "Retirada sistemática de drenajes quirúrgicos antes de las 24 horas."
+      ],
+      "correct": 2,
+      "keyRule": "Postoperatorio inmediato (URPA): Prioridad ABC → Vía aérea permeable, oxigenación y control continuo de signos vitales.",
+      "justification": "En el posoperatorio inmediato la prioridad absoluta es la vigilancia cardiorrespiratoria y neurológica: control continuo de constantes, permeabilidad de vía aérea y oxigenación.",
+      "distractors": [
+        "A, B y D deben individualizarse y nunca preceden a la estabilización ABC."
+      ],
+      "source": "Test quirúrgico.pdf (P47)",
+      "correctiveAction": "Priorizar cuidados ABC en la unidad de recuperación posanestésica."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "En relación con el Test de Aldrete para la valoración de la recuperación postanestésica, señale la opción correcta:",
+      "options": [
+        "Un paciente puede ser dado de alta de la sala de recuperación con una puntuación igual o superior a 7 puntos.",
+        "Evalúa cinco parámetros: actividad motora, respiración, circulación, conciencia y coloración, asignando a cada uno una puntuación de 0 a 2, con un máximo total de 10 puntos.",
+        "El parámetro \"circulación\" se refiere exclusivamente a la frecuencia cardíaca del paciente.",
+        "El test debe aplicarse únicamente una vez, a los 60 minutos del ingreso en la unidad de recuperación."
+      ],
+      "correct": 1,
+      "keyRule": "Test de Aldrete original: 5 parámetros (actividad, respiración, circulación, conciencia, coloración), 0-2 pts (máx 10); alta ≥ 9.",
+      "justification": "El test de Aldrete clásico evalúa 5 parámetros (actividad, respiración, circulación, conciencia y coloración —sustituido por SatO₂ en el modificado—), puntuados de 0 a 2 hasta un máximo de 10 puntos.",
+      "distractors": [
+        "A es falsa porque el alta requiere ≥ 9 puntos (sin ningún 0 en el modificado).",
+        "C es falsa porque 'circulación' evalúa la presión arterial respecto a la basal.",
+        "D es falsa porque se aplica de forma seriada."
+      ],
+      "source": "Test quirúrgico.pdf (P48)",
+      "correctiveAction": "Diferenciar Test de Aldrete clásico (coloración) vs. modificado (SatO₂) y modificado CMA (20 pts)."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "No es un drenaje activo:",
+      "options": [
+        "Saratoga.",
+        "Blake.",
+        "Penrose.",
+        "Abramson."
+      ],
+      "correct": 2,
+      "keyRule": "Drenaje Penrose = Pasivo (capilaridad y gravedad) | Saratoga, Blake y Abramson = Activos (aspiración).",
+      "justification": "El drenaje de Penrose es un drenaje pasivo abierto que actúa por capilaridad y gravedad, mientras que Saratoga, Blake y Abramson son drenajes activos por aspiración.",
+      "distractors": [
+        "A, B y D son drenajes activos aspirativos."
+      ],
+      "source": "Test quirúrgico.pdf (P49)",
+      "correctiveAction": "Clasificar drenajes quirúrgicos en pasivos (Penrose, Kehr, tejadillo) vs. activos (Redón, Blake, Jackson-Pratt, Saratoga)."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 13,
+      "topicName": "13. Quirúrgico",
+      "difficulty": "Media",
+      "question": "Señala la respuesta incorrecta sobre la herida quirúrgica:",
+      "options": [
+        "Dejan de ser susceptibles a la infección a partir de las 48 horas de forma progresiva.",
+        "Presentan resistencia fisiológica a la infección a partir de las 48 horas tras la cirugía.",
+        "A las 48 horas se recomienda ducha con agua y jabón.",
+        "La mejor forma para favorecer la cicatrización a partir de las 48 horas es dejar la herida al aire."
+      ],
+      "correct": 1,
+      "keyRule": "Herida quirúrgica > 48 h: Ducha con agua y jabón y puede dejarse al aire (plantilla oficial marca B).",
+      "justification": "La plantilla oficial del test marca la opción B como respuesta. A partir de las 48 horas la herida cerrada por primera intención suele estar epitelizada y se permite la ducha con agua y jabón y dejarla al aire.",
+      "distractors": [
+        "A, C y D figuran como opciones válidas según la clave oficial del test."
+      ],
+      "source": "Test quirúrgico.pdf (P50)",
+      "correctiveAction": "Repasar los cuidados de la herida quirúrgica cerrada a partir de las 24-48 horas."
+    }
+  ]
+}
