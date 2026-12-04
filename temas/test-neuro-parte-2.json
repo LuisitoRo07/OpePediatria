@@ -1,0 +1,962 @@
+{
+  "metadata": {
+    "source": "Test neuro.pdf (Parte 2: Preguntas 41 a 80)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 40
+  },
+  "questions": [
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes pares craneales es responsable de la sensibilidad facial y de la función motora de los músculos masticadores?:",
+      "options": [
+        "III par craneal (oculomotor común).",
+        "V par craneal (trigémino).",
+        "VII par craneal (facial).",
+        "IX par craneal (glosofaríngeo)."
+      ],
+      "correct": 1,
+      "keyRule": "V par craneal (trigémino) = sensibilidad facial (oftálmica, maxilar, mandibular) + musculatura masticatoria.",
+      "justification": "El V par craneal o nervio trigémino es un nervio mixto: transmite la sensibilidad táctil, térmica y dolorosa de la cara y cabeza (ramas oftálmica, maxilar y mandibular) e inerva los músculos de la masticación a través de su rama mandibular.",
+      "distractors": [
+        "A es incorrecta porque el III par controla movimientos oculares y función pupilar.",
+        "C es incorrecta porque el VII par inerva los músculos de la mímica facial, no los masticadores.",
+        "D es incorrecta porque el IX par participa en la deglución, gusto del tercio posterior lingual y reflejo nauseoso."
+      ],
+      "source": "Test neuro.pdf (P41)",
+      "correctiveAction": "Repasar las funciones sensitivas y motoras del V par craneal (trigémino)."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Un paciente presenta pérdida del reflejo nauseoso (reflejo faríngeo) y ausencia de sensibilidad gustativa en el tercio posterior de la lengua. Además, se observa disminución de la secreción salival de la glándula parótida. ¿Qué par craneal está afectado?:",
+      "options": [
+        "VII par craneal (facial).",
+        "IX par craneal (glosofaríngeo).",
+        "X par craneal (vago).",
+        "XII par craneal (hipogloso)."
+      ],
+      "correct": 1,
+      "keyRule": "IX par (glosofaríngeo) = gusto 1/3 posterior de la lengua + reflejo nauseoso + secreción de la glándula parótida.",
+      "justification": "El nervio glosofaríngeo (IX par craneal) recoge la sensibilidad general y gustativa del tercio posterior de la lengua, participa en el reflejo nauseoso e inerva a nivel parasimpático la secreción de la glándula parótida.",
+      "distractors": [
+        "A es incorrecta porque el VII par recoge el gusto de los dos tercios anteriores de la lengua e inerva las glándulas submandibular y sublingual.",
+        "C es incorrecta porque el X par no controla el gusto del tercio posterior ni la secreción parotídea.",
+        "D es incorrecta porque el XII par es motor puro para la lengua."
+      ],
+      "source": "Test neuro.pdf (P42)",
+      "correctiveAction": "Diferenciar las funciones sensitivas y parasimpáticas de los pares VII, IX y X."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Un paciente presenta dificultad para articular palabras, atrofia ipsilateral de la lengua y desviación de esta hacia la derecha al intentar protruirla. Además, se observan fasciculaciones musculares en el hemicuerpo lingual afectado. ¿Qué par craneal está lesionado?:",
+      "options": [
+        "VII par craneal (facial).",
+        "X par craneal (vago).",
+        "XII par craneal (hipogloso).",
+        "IX par craneal (glosofaríngeo)."
+      ],
+      "correct": 2,
+      "keyRule": "XII par (hipogloso) = motor puro de la lengua; su lesión desvía la lengua hacia el lado afectado con atrofia y fasciculaciones.",
+      "justification": "El nervio hipogloso (XII par craneal) es un nervio motor puro que inerva la musculatura lingual; su lesión unilateral produce desviación de la lengua hacia el lado lesionado al protruirla, atrofia ipsilateral y fasciculaciones.",
+      "distractors": [
+        "A, B y D son incorrectas porque no proporcionan la inervación motora intrínseca y extrínseca de la lengua."
+      ],
+      "source": "Test neuro.pdf (P43)",
+      "correctiveAction": "Recordar que la lesión del XII par desvía la lengua hacia el lado lesionado."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Un paciente acude a consulta tras una cirugía cervical. Presenta debilidad para girar la cabeza hacia el lado contrario contra resistencia y dificultad para elevar el hombro ipsilateral. ¿Qué par craneal es el responsable de la inervación motora de los músculos afectados?:",
+      "options": [
+        "IX par craneal (glosofaríngeo).",
+        "X par craneal (vago).",
+        "XI par craneal (accesorio).",
+        "XII par craneal (hipogloso)."
+      ],
+      "correct": 2,
+      "keyRule": "XI par (espinal/accesorio) = inerva esternocleidomastoideo (giro contralateral) y trapecio (elevación del hombro).",
+      "justification": "El nervio espinal o accesorio (XI par craneal) es motor puro e inerva los músculos esternocleidomastoideo (rotación contralateral de la cabeza) y trapecio (elevación del hombro). Su lesión provoca incapacidad para elevar el hombro ipsilateral y debilidad para girar la cabeza hacia el lado contrario.",
+      "distractors": [
+        "A, B y D son incorrectas porque no inervan el esternocleidomastoideo ni el trapecio."
+      ],
+      "source": "Test neuro.pdf (P44)",
+      "correctiveAction": "Asociar el XI par craneal con la exploración de trapecio y esternocleidomastoideo."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Un paciente con disfonía, disfagia y pérdida del reflejo nauseoso presenta en la exploración desviación de la úvula hacia la izquierda al fonar y ausencia de contracción faríngea durante la estimulación táctil de la orofaringe. ¿Qué par craneal está afectado?:",
+      "options": [
+        "IX par craneal (glosofaríngeo).",
+        "X par craneal (vago).",
+        "VII par craneal (facial).",
+        "XII par craneal (hipogloso)."
+      ],
+      "correct": 1,
+      "keyRule": "X par (vago) = parálisis del velo del paladar (úvula desviada al lado sano), disfonía (nervio recurrente) y disfagia.",
+      "justification": "El nervio vago o neumogástrico (X par craneal) inerva los músculos del velo del paladar, faringe y laringe (incluyendo el nervio laríngeo recurrente para la fonación). Su lesión produce disfonía, disfagia, pérdida del reflejo nauseoso y desviación de la úvula hacia el lado sano.",
+      "distractors": [
+        "A es incorrecta porque la disfonía y la desviación de la úvula por parálisis del velo palatino son propias de la lesión del X par.",
+        "C y D son incorrectas porque inervan musculatura facial y lingual respectivamente."
+      ],
+      "source": "Test neuro.pdf (P45)",
+      "correctiveAction": "Repasar la exploración del velo del paladar y la fonación en la lesión del X par craneal."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre el tratamiento quirúrgico de la hidrocefalia es correcta?:",
+      "options": [
+        "La derivación ventriculoperitoneal consiste en drenar el LCR hacia el espacio subaracnoideo para reducir su producción.",
+        "La derivación externa se utiliza de forma permanente en hidrocefalias crónicas.",
+        "La ventriculostomía endoscópica del tercer ventrículo está indicada en hidrocefalias obstructivas de niños mayores de dos años.",
+        "La derivación ventrículo-pleural está contraindicada en casos de derivación a la aurícula derecha."
+      ],
+      "correct": 2,
+      "keyRule": "Ventriculostomía endoscópica del III ventrículo: indicada en hidrocefalias obstructivas en niños > 2 años.",
+      "justification": "La ventriculostomía endoscópica del tercer ventrículo crea un orificio en el suelo del tercer ventrículo para permitir el paso directo del LCR al espacio subaracnoideo sin necesidad de válvula, estando indicada en hidrocefalias obstructivas en niños mayores de dos años.",
+      "distractors": [
+        "A es incorrecta porque la derivación ventriculoperitoneal drena el LCR desde los ventrículos hacia la cavidad peritoneal (abdomen), no al espacio subaracnoideo.",
+        "B es incorrecta porque la derivación externa se utiliza en procesos agudos de forma temporal.",
+        "D es incorrecta porque la derivación auricular o pleural son alternativas específicas cuando falla o se contraindica la vía peritoneal."
+      ],
+      "source": "Test neuro.pdf (P46)",
+      "correctiveAction": "Repasar las modalidades de tratamiento quirúrgico de la hidrocefalia pediátrica."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "En lactantes la presión intracraneal aproximada es:",
+      "options": [
+        "10-20 mmHg.",
+        "5 mmHg.",
+        "5-20mmHg.",
+        "5-7 mmHg."
+      ],
+      "correct": 3,
+      "keyRule": "Presión intracraneal (PIC) normal en lactantes ≈ 5–7 mmHg (plantilla oficial: opción 4).",
+      "justification": "La plantilla oficial marca como correcta la opción 4 (5-7 mmHg) como rango aproximado de presión intracraneal fisiológica en lactantes, inferior a los valores de adultos (10-20 mmHg).",
+      "distractors": [
+        "A corresponde al rango de referencia en adultos.",
+        "B y C son valores imprecisos respecto al rango establecido en la plantilla."
+      ],
+      "source": "Test neuro.pdf (P47)",
+      "correctiveAction": "Memorizar los valores normales de PIC por grupos de edad pediátrica."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Señale cual no es una complicación característica del síndrome Waterhouse-Friderichsen:",
+      "options": [
+        "Insuficiencia renal.",
+        "Hipertensión arterial secundaria a la meningitis.",
+        "Coagulación intravascular diseminada.",
+        "Fiebre."
+      ],
+      "correct": 1,
+      "keyRule": "Síndrome de Waterhouse-Friderichsen = necrosis hemorrágica suprarrenal → HIPOTENSIÓN y shock séptico + CID + púrpura (NO HTA).",
+      "justification": "El síndrome de Waterhouse-Friderichsen es una complicación fulminante de la meningitis meningocócica por necrosis hemorrágica suprarrenal masiva que cursa con hipotensión arterial grave, shock séptico, coagulación intravascular diseminada (CID) y púrpuras cutáneas, no con hipertensión arterial.",
+      "distractors": [
+        "A, C y D sí pueden observarse dentro del cuadro de sepsis meningocócica grave y disfunción multiorgánica."
+      ],
+      "source": "Test neuro.pdf (P48)",
+      "correctiveAction": "Recordar que el síndrome de Waterhouse-Friderichsen cursa con hipotensión y shock séptico."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Entre las funciones de la vía extrapiramidal no se encuentra:",
+      "options": [
+        "Control de los movimientos involuntarios.",
+        "Control de la postura.",
+        "Envío de órdenes para llevar a cabo los movimientos.",
+        "Modular el tono muscular."
+      ],
+      "correct": 2,
+      "keyRule": "Vía piramidal = envía las órdenes motoras voluntarias; vía extrapiramidal = postura, tono y movimientos automáticos/involuntarios.",
+      "justification": "La vía extrapiramidal regula los movimientos automáticos e involuntarios, mantiene la postura y el equilibrio y modula el tono muscular; el envío directo de las órdenes motoras para ejecutar movimientos voluntarios corresponde a la vía piramidal o corticoespinal.",
+      "distractors": [
+        "A, B y D son funciones propias del sistema extrapiramidal."
+      ],
+      "source": "Test neuro.pdf (P49)",
+      "correctiveAction": "Distinguir las funciones de la vía piramidal frente a la vía extrapiramidal."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes alteraciones del tono muscular no es velocidad dependiente?:",
+      "options": [
+        "Paratonia.",
+        "Espasticidad.",
+        "Rigidez.",
+        "Hipertonía."
+      ],
+      "correct": 2,
+      "keyRule": "Rigidez = resistencia NO velocidad-dependiente (en tubo de plomo / rueda dentada); espasticidad = sí velocidad-dependiente.",
+      "justification": "La rigidez es una forma de hipertonía extrapiramidal caracterizada por ofrecer una resistencia constante o intermitente al movimiento pasivo que no depende de la velocidad a la que se movilice la extremidad.",
+      "distractors": [
+        "B es incorrecta porque la espasticidad es característicamente velocidad-dependiente.",
+        "A es incorrecta porque la paratonía empeora con la rapidez del movimiento pasivo.",
+        "D es un término general que engloba tanto espasticidad como rigidez."
+      ],
+      "source": "Test neuro.pdf (P50)",
+      "correctiveAction": "Diferenciar las características semiológicas de espasticidad, rigidez y paratonía."
+    },
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "La escala MRC se utiliza para valorar:",
+      "options": [
+        "La dificultad respiratoria.",
+        "Grado de espasticidad.",
+        "Nivel de parálisis.",
+        "Nivel de fuerza."
+      ],
+      "correct": 3,
+      "keyRule": "Escala MRC (Medical Research Council) = valoración de la fuerza muscular de 0 a 5.",
+      "justification": "La escala MRC se emplea en la exploración neurológica para cuantificar el nivel de fuerza muscular en una gradación de 0 (sin contracción visible ni palpable) a 5 (fuerza normal).",
+      "distractors": [
+        "A se valora con escalas respiratorias (Silverman, Wood-Downes, Pulmonary Score).",
+        "B se valora con escalas como Ashworth modificada o Tardieu.",
+        "C es incorrecta porque la escala MRC mide fuerza muscular en todo su rango, no solo el nivel de parálisis."
+      ],
+      "source": "Test neuro.pdf (P51)",
+      "correctiveAction": "Asociar la escala MRC con la graduación de la fuerza muscular (0-5)."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta:",
+      "options": [
+        "Los reflejos superficiales aparecen al estimular un músculo con un objeto romo.",
+        "El reflejo cremastérico es superficial.",
+        "Los reflejos profundos están mediados por la corteza cerebral.",
+        "El reflejo de Babinski es indicativo de lesiones piramidales o primera motoneurona."
+      ],
+      "correct": 1,
+      "keyRule": "El reflejo cremastérico es un reflejo superficial o cutáneo (plantilla oficial: opción 2).",
+      "justification": "La plantilla oficial marca como correcta la opción 2, ya que el reflejo cremastérico (elevación del testículo al estimular la cara interna del muslo) pertenece al grupo de los reflejos superficiales o cutáneos. Nota: aunque la opción 4 también es clínicamente cierta según el temario (signo de Babinski indicativo de lesión piramidal/1ª motoneurona), en el examen oficial la respuesta validada es la opción 2.",
+      "distractors": [
+        "A es incorrecta porque estimular un músculo (o su tendón) con un martillo u objeto romo provoca reflejos profundos o miotáticos; los superficiales se obtienen estimulando piel o mucosas.",
+        "C es incorrecta porque los reflejos profundos son reflejos espinales monosinápticos mediados en la médula espinal (modulados por la corteza, no mediados por ella).",
+        "D figura como verdadera en el temario, pero la plantilla oficial del test valida la opción 2."
+      ],
+      "source": "Test neuro.pdf (P52)",
+      "correctiveAction": "Repasar la clasificación de reflejos superficiales (cutaneoplantar, cremastérico, cutaneoabdominal, corneal, anal) y profundos."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre el reflejo bicipital:",
+      "options": [
+        "El paciente debe estar sentado o en decúbito con el cuadro relajado.",
+        "El codo debe permanecer extendido apoyado sobre una superficie blanda.",
+        "Se palpa el tendón a la altura del pliegue del codo.",
+        "El reflejo bicipital explora la integridad del arco reflejo medular a nivel de las raíces C5-C6 y del nervio musculocutáneo."
+      ],
+      "correct": 1,
+      "keyRule": "Reflejo bicipital (C5-C6): antebrazo SEMIFLEXIONADO y en supinación (NO extendido).",
+      "justification": "Es incorrecta la opción 2 porque para explorar el reflejo bicipital el antebrazo debe mantenerse semiflexionado y en supinación (sujetando el codo con la mano del explorador), no extendido.",
+      "distractors": [
+        "A, C y D describen correctamente la técnica de exploración y las raíces/nervio evaluados (C5-C6, nervio musculocutáneo)."
+      ],
+      "source": "Test neuro.pdf (P53)",
+      "correctiveAction": "Repasar la posición de exploración de los reflejos miotendinosos (bicipital, tricipital, estilorradial, rotuliano y aquíleo)."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Las contracciones pequeñas e involuntarias, que se produce bajo la piel por activación de una unidad motora reciben el nombre de:",
+      "options": [
+        "Mioquimias.",
+        "Calambre.",
+        "Fasciculación.",
+        "Fibrilación."
+      ],
+      "correct": 2,
+      "keyRule": "Fasciculación = contracción pequeña, involuntaria y visible bajo la piel por activación de una unidad motora.",
+      "justification": "Las fasciculaciones son contracciones pequeñas e involuntarias visibles bajo la piel, debidas a la activación espontánea de una unidad motora (todas las fibras musculares inervadas por una misma motoneurona inferior).",
+      "distractors": [
+        "A son contracciones repetitivas benignas y autolimitadas de pocas fibras musculares.",
+        "B es una contracción muscular involuntaria y dolorosa.",
+        "D es la contracción de una sola fibra muscular no visible clínicamente (solo en EMG)."
+      ],
+      "source": "Test neuro.pdf (P54)",
+      "correctiveAction": "Diferenciar fasciculaciones, fibrilaciones, mioquimias y calambres."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "La contracción muscular sostenida secundaria a un aumento de la excitabilidad de los nervios periféricos recibe el nombre de:",
+      "options": [
+        "Clonus.",
+        "Tetania.",
+        "Miotonía.",
+        "Contractura."
+      ],
+      "correct": 1,
+      "keyRule": "Tetania = contracción muscular sostenida secundaria a hiperexcitabilidad de los nervios periféricos.",
+      "justification": "La tetania se define como una contracción muscular sostenida secundaria a un aumento de la excitabilidad de los nervios periféricos.",
+      "distractors": [
+        "A son contracciones y relajaciones rítmicas involuntarias ante un estiramiento súbito mantenido.",
+        "C es un trastorno de la relajación muscular con contracción exagerada y persistente.",
+        "D es un acortamiento muscular doloroso sin despolarización de la membrana muscular."
+      ],
+      "source": "Test neuro.pdf (P55)",
+      "correctiveAction": "Repasar las definiciones de actividad muscular involuntaria (tetania, clonus, miotonía, contractura)."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre la enfermedad de Lou Gehring:",
+      "options": [
+        "Es una enfermedad que afecta a neuronas motoras.",
+        "Tiene una transmisión autosómica dominante.",
+        "Existen cuatro formas de presentación, siendo la clásica la más frecuente.",
+        "En un inicio, las manifestaciones son simétricas."
+      ],
+      "correct": 3,
+      "keyRule": "ELA (enfermedad de Lou Gehrig): las manifestaciones iniciales son ASIMÉTRICAS.",
+      "justification": "Es incorrecta la opción 4 (plantilla oficial: opción 4) porque en la esclerosis lateral amiotrófica (ELA o enfermedad de Lou Gehrig) las manifestaciones clínicas al inicio de la enfermedad son asimétricas, progresando posteriormente hacia paresia y atrofia generalizada.",
+      "distractors": [
+        "A y C son verdaderas sobre la ELA.",
+        "B hace referencia a la forma familiar (10 % de los casos), que suele presentar herencia autosómica dominante."
+      ],
+      "source": "Test neuro.pdf (P56)",
+      "correctiveAction": "Recordar que la ELA debuta de forma asimétrica."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "No es una manifestación de afectación de primera motoneurona:",
+      "options": [
+        "Hiporreflexia.",
+        "Espasticidad.",
+        "Signo de Babinski.",
+        "Ausencia reflejo abdominal."
+      ],
+      "correct": 0,
+      "keyRule": "1.ª motoneurona = HIPERREFLEXIA profunda + espasticidad + Babinski + abolición reflejos cutáneos.",
+      "justification": "La hiporreflexia (o arreflexia) de los reflejos miotáticos profundos es característica de la lesión de segunda motoneurona; la lesión de primera motoneurona cursa con hiperreflexia osteotendinosa, espasticidad, signo de Babinski y ausencia de reflejos cutaneoabdominales.",
+      "distractors": [
+        "B, C y D sí son manifestaciones típicas de lesión de primera motoneurona."
+      ],
+      "source": "Test neuro.pdf (P57)",
+      "correctiveAction": "Dominar la tabla comparativa entre lesión de primera y segunda motoneurona."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Es característico de lesión en segunda motoneurona:",
+      "options": [
+        "Espasticidad.",
+        "Hipertono muscular.",
+        "Atrofia muscular.",
+        "Hiperreflexia."
+      ],
+      "correct": 2,
+      "keyRule": "2.ª motoneurona = atrofia muscular rápida y marcada, hipotonía/flacidez, arreflexia y fasciculaciones.",
+      "justification": "La lesión de segunda motoneurona produce una atrofia muscular rápida y marcada en grupos musculares concretos, acompañada de hipotonía/flacidez, hiporreflexia o arreflexia y fasciculaciones.",
+      "distractors": [
+        "A, B y D son hallazgos característicos de la lesión de primera motoneurona."
+      ],
+      "source": "Test neuro.pdf (P58)",
+      "correctiveAction": "Diferenciar atrofia marcada y flacidez (2.ª motoneurona) de espasticidad e hiperreflexia (1.ª motoneurona)."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "No es característico de la parálisis bulbar:",
+      "options": [
+        "Disartria.",
+        "Labilidad emocional.",
+        "Atrofia lingual.",
+        "Mioclonías."
+      ],
+      "correct": 3,
+      "keyRule": "Parálisis bulbar (ELA): disartria, disfagia, fasciculaciones y atrofia lingual, y labilidad emocional (NO mioclonías).",
+      "justification": "La parálisis bulbar cursa característicamente con disartria, disfagia, fasciculaciones y atrofia lingual, y labilidad emocional; las mioclonías no forman parte de su cuadro clínico típico.",
+      "distractors": [
+        "A, B y C son manifestaciones características recogidas en el cuadro clínico de la parálisis bulbar."
+      ],
+      "source": "Test neuro.pdf (P59)",
+      "correctiveAction": "Repasar las manifestaciones clínicas de la parálisis bulbar."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta:",
+      "options": [
+        "Balismo: movimientos rápidos y violentos de una extremidad.",
+        "Distonias: espasmos musculares secundarios al aumento del tono muscular.",
+        "Atetosis: movimientos voluntarios tipo clónico de flexión y retorcimiento.",
+        "Mioclonías: contracciones bruscas, cortas e irregulares."
+      ],
+      "correct": 2,
+      "keyRule": "Atetosis = movimientos INVOLUNTARIOS, arrítmicos y lentos de flexión y retorcimiento (NO voluntarios).",
+      "justification": "Es incorrecta la opción 3 porque la atetosis consiste en movimientos involuntarios (no voluntarios), arrítmicos, más lentos que las coreas y de tipo clónico de flexión y retorcimiento.",
+      "distractors": [
+        "A, B y D definen correctamente el balismo, las distonías y las mioclonías."
+      ],
+      "source": "Test neuro.pdf (P60)",
+      "correctiveAction": "Repasar las definiciones de discinesias (atetosis, corea, balismo, distonía, mioclonías)."
+    },
+    {
+      "id": 61,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "No es una manifestación de la hipertensión intracraneal en lactantes:",
+      "options": [
+        "Signo del sol naciente.",
+        "Diplopia.",
+        "Abombamiento de la fontanela.",
+        "Dificultad para la succión."
+      ],
+      "correct": 1,
+      "keyRule": "HTIC en lactantes: abombamiento de fontanela, separación de suturas, irritabilidad, rechazo/dificultad de succión y ojos en sol naciente.",
+      "justification": "En lactantes la hipertensión intracraneal se manifiesta con abombamiento de la fontanela anterior, separación de suturas, aumento del perímetro cefálico, irritabilidad, dificultad para la succión y signo del sol naciente; la diplopía es un síntoma subjetivo que se recoge en niños mayores capaces de referirlo.",
+      "distractors": [
+        "A, C y D son manifestaciones características de HTIC en el lactante."
+      ],
+      "source": "Test neuro.pdf (P61)",
+      "correctiveAction": "Diferenciar los signos de hipertensión intracraneal en lactantes frente a niños mayores."
+    },
+    {
+      "id": 62,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "El cierre prematuro de la sutura metópica recibe el nombre de:",
+      "options": [
+        "Escafocefalia.",
+        "Trigonocefalia.",
+        "Oxicefalia.",
+        "Turricefalia."
+      ],
+      "correct": 1,
+      "keyRule": "Sutura metópica (frontal) → Trigonocefalia (frente triangular/en quilla).",
+      "justification": "La sinostosis o cierre prematuro de la sutura metópica produce trigonocefalia, deformidad caracterizada por una frente estrecha y triangular en forma de quilla.",
+      "distractors": [
+        "A corresponde al cierre prematuro de la sutura sagital.",
+        "C y D corresponden al cierre prematuro de múltiples suturas craneales (principalmente sagital y coronal)."
+      ],
+      "source": "Test neuro.pdf (P62)",
+      "correctiveAction": "Asociar cada sutura craneal con su craneosinostosis correspondiente."
+    },
+    {
+      "id": 63,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Señale la neuropatía hereditaria más frecuente:",
+      "options": [
+        "Neuropatía de fibras pequeñas.",
+        "Síndrome de Riley-Day.",
+        "Charcot-Marie-Tooth.",
+        "Síndrome de Guillain-Barré."
+      ],
+      "correct": 2,
+      "keyRule": "Neuropatía hereditaria más frecuente = Enfermedad de Charcot-Marie-Tooth (CMT, 1/2.500).",
+      "justification": "La enfermedad de Charcot-Marie-Tooth (CMT) es la neuropatía hereditaria más frecuente (prevalencia aproximada de 1/2.500 personas), cursando con debilidad distal, arreflexia y deformidades en los pies.",
+      "distractors": [
+        "A y B son neuropatías sensitivo-autonómicas menos frecuentes.",
+        "D es una neuropatía adquirida autoinmune, no hereditaria."
+      ],
+      "source": "Test neuro.pdf (P63)",
+      "correctiveAction": "Recordar la enfermedad de Charcot-Marie-Tooth como neuropatía hereditaria más frecuente."
+    },
+    {
+      "id": 64,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Difícil",
+      "question": "Señale la respuesta incorrecta sobre la enfermedad de Wetphal:",
+      "options": [
+        "Afecta más a hombres.",
+        "Los primeros síntomas son las alteraciones conductuales.",
+        "Predomina la rigidez y bradicinesia.",
+        "Deterioro cognitivo progresivo."
+      ],
+      "correct": 0,
+      "keyRule": "Variante de Westphal (Huntington juvenil): transmisión autosómica dominante sin predominio marcado en hombres (plantilla oficial: opción 1).",
+      "justification": "La plantilla oficial marca como incorrecta la opción 1 («Afecta más a hombres»), ya que la variante de Westphal (enfermedad de Huntington juvenil) cursa típicamente con alteraciones conductuales iniciales, predominio de rigidez y bradicinesia sobre la corea y deterioro cognitivo progresivo.",
+      "distractors": [
+        "B, C y D describen características clínicas reales de la variante juvenil de Westphal."
+      ],
+      "source": "Test neuro.pdf (P64)",
+      "correctiveAction": "Repasar las características de la enfermedad de Huntington juvenil o variante de Westphal."
+    },
+    {
+      "id": 65,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "No es una característica de las neuropatías hereditarias:",
+      "options": [
+        "Reflejos abolidos.",
+        "Inicio agudo.",
+        "Afectación distal y simétrica.",
+        "Evolución irreversible."
+      ],
+      "correct": 1,
+      "keyRule": "Neuropatías hereditarias = inicio INSIDIOSO y progresivo; Guillain-Barré = inicio AGUDO/subagudo.",
+      "justification": "Las neuropatías hereditarias tienen un inicio insidioso y progresivo (no agudo), con afectación distal y simétrica, reflejos abolidos y evolución crónica no reversible. El inicio agudo o subagudo es propio del síndrome de Guillain-Barré.",
+      "distractors": [
+        "A, C y D sí son características propias de las neuropatías hereditarias."
+      ],
+      "source": "Test neuro.pdf (P65)",
+      "correctiveAction": "Repasar la tabla comparativa entre neuropatías hereditarias y síndrome de Guillain-Barré."
+    },
+    {
+      "id": 66,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "La parálisis cerebral discinética, afecta principalmente:",
+      "options": [
+        "Ganglios basales.",
+        "Primera motoneurona.",
+        "Segunda motoneurona.",
+        "Corteza cerebral."
+      ],
+      "correct": 0,
+      "keyRule": "Parálisis cerebral discinética/extrapiramidal = lesión de los ganglios basales (hipoxia perinatal, kernícterus).",
+      "justification": "La parálisis cerebral discinética o distónica (10-15 % de los casos) se produce por lesión de los ganglios basales, generalmente secundaria a hipoxia perinatal o kernícterus, provocando movimientos involuntarios coreoatetósicos o distónicos.",
+      "distractors": [
+        "B y D se asocian fundamentalmente a las formas espásticas.",
+        "C no corresponde a la lesión encefálica de la parálisis cerebral."
+      ],
+      "source": "Test neuro.pdf (P66)",
+      "correctiveAction": "Asociar los tipos de parálisis cerebral infantil con su localización anatómica."
+    },
+    {
+      "id": 67,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Entre los fármacos capaces de causar síndromes extrapiramidales no se encuentran:",
+      "options": [
+        "Risperidona.",
+        "Metoclopramida.",
+        "Cleboprida.",
+        "Biperideno."
+      ],
+      "correct": 3,
+      "keyRule": "Biperideno = anticolinérgico utilizado para TRATAR los síndromes extrapiramidales yatrogénicos, no los causa.",
+      "justification": "Los síndromes extrapiramidales yatrogénicos están causados por fármacos bloqueantes dopaminérgicos como antipsicóticos (risperidona, haloperidol) o procinéticos (metoclopramida, cleboprida). El biperideno es un fármaco anticolinérgico empleado para su tratamiento.",
+      "distractors": [
+        "A, B y C sí son fármacos capaces de desencadenar distonía aguda, acatisia o discinesias extrapiramidales."
+      ],
+      "source": "Test neuro.pdf (P67)",
+      "correctiveAction": "Distinguir fármacos causantes de extrapiramidalismo (neurolépticos, metoclopramida, cleboprida) de su tratamiento (biperideno)."
+    },
+    {
+      "id": 68,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Las crisis convulsivas que aparecen las primeras 72 horas de vida no tienen como causa probable:",
+      "options": [
+        "Meningitis.",
+        "Encefalopatía hipoxicoisquémica.",
+        "Síndrome de abstinencia.",
+        "Accidentes cerebrovasculares."
+      ],
+      "correct": 1,
+      "keyRule": "Crisis neonatales: primeras 24 h → EHI; hasta 72 h → ACV, meningitis, VIH, abstinencia.",
+      "justification": "Según el temario, las crisis que aparecen en las primeras 24 horas de vida se relacionan principalmente con encefalopatía hipóxico-isquémica, mientras que hasta las 72 horas la causa principal suelen ser crisis sintomáticas agudas por accidentes cerebrovasculares, meningitis, VIH o síndrome de abstinencia.",
+      "distractors": [
+        "A, C y D corresponden a las causas más frecuentes descritas para las crisis que debutan hasta las 72 horas de vida."
+      ],
+      "source": "Test neuro.pdf (P68)",
+      "correctiveAction": "Repasar la etiología de las crisis neonatales según el momento de aparición (<24 h, hasta 72 h, >1 semana)."
+    },
+    {
+      "id": 69,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Ante una crisis epiléptica en el recién nacido con refractariedad, se recomienda de forma empírica:",
+      "options": [
+        "Piridoxina.",
+        "Vitamina A.",
+        "Tiopental.",
+        "Vitamina E."
+      ],
+      "correct": 0,
+      "keyRule": "Crisis neonatales refractarias o sospecha metabólica → ensayo empírico con piridoxina (vitamina B6), biotina y ácido folínico.",
+      "justification": "En las crisis neonatales refractarias o con sospecha de causa metabólica se recomienda administrar tratamiento empírico con piridoxina (vitamina B6), además de valorar biotina y ácido folínico, mientras se completa el estudio etiológico.",
+      "distractors": [
+        "B y D no forman parte del tratamiento empírico de las crisis epilépticas neonatales refractarias.",
+        "C (tiopental) se reserva para casos refractarios graves en coma barbitúrico, no como terapia vitamínica empírica inicial."
+      ],
+      "source": "Test neuro.pdf (P69)",
+      "correctiveAction": "Recordar la piridoxina ante crisis neonatales refractarias por posible déficit metabólico."
+    },
+    {
+      "id": 70,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "La ataxia que afecta al núcleo vestibular del oído, y que se asocia a hipoacusia, acúfenos y clínica vegetativa recibe el nombre de:",
+      "options": [
+        "Ataxia cerebelosa.",
+        "Ataxia vestibular central.",
+        "Ataxia vestibular periférica.",
+        "Ataxia sensitiva."
+      ],
+      "correct": 2,
+      "keyRule": "Ataxia vestibular periférica = oído interno/nervio vestibular → vértigo rotatorio intenso + hipoacusia + acúfenos + clínica vegetativa.",
+      "justification": "La ataxia vestibular periférica se debe a afectación del laberinto o del nervio vestibular, asociándose habitualmente a vértigo rotatorio intenso, clínica vegetativa (náuseas, vómitos), hipoacusia, acúfenos y respuestas armónicas en la exploración.",
+      "distractors": [
+        "A cursa con dismetría, disdiadococinesia, disartria y Romberg negativo.",
+        "B afecta a núcleos vestibulares centrales (tronco/cerebelo) con respuestas no armónicas y sin hipoacusia típica.",
+        "D se debe a alteración de los cordones posteriores/propiocepción."
+      ],
+      "source": "Test neuro.pdf (P70)",
+      "correctiveAction": "Diferenciar los hallazgos de ataxia sensitiva, cerebelosa, vestibular periférica y vestibular central."
+    },
+    {
+      "id": 71,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "La ausencia de sensibilidad vibratoria recibe el nombre de:",
+      "options": [
+        "Hipopalestesia.",
+        "Apalestesia.",
+        "Hipoestesia.",
+        "Anestesia."
+      ],
+      "correct": 1,
+      "keyRule": "Palestesia = sensibilidad vibratoria; Apalestesia = ausencia de sensibilidad vibratoria.",
+      "justification": "El término apalestesia designa la ausencia o pérdida completa de la sensibilidad vibratoria (palestesia).",
+      "distractors": [
+        "A corresponde a la disminución (no ausencia) de la sensibilidad vibratoria.",
+        "C es la disminución de la sensibilidad general.",
+        "D es la pérdida total de sensación."
+      ],
+      "source": "Test neuro.pdf (P71)",
+      "correctiveAction": "Repasar la terminología de trastornos sensitivos (-estesia, -algesia, -palestesia)."
+    },
+    {
+      "id": 72,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta incorrecta sobre la esclerosis múltiple:",
+      "options": [
+        "La incidencia es menor en las zonas más alejadas del ecuador.",
+        "Se relaciona con una deficiencia de vitamina D3 y la baja exposición al sol.",
+        "La obesidad es un factor de riesgo, especialmente en la infancia y adolescencia.",
+        "Parece relacionarse con antecedentes de infección por virus de Epstein Barr."
+      ],
+      "correct": 0,
+      "keyRule": "Esclerosis múltiple: MAYOR incidencia en zonas más alejadas del ecuador (menor exposición solar / déficit vitamina D3).",
+      "justification": "Es incorrecta la opción 1 porque la prevalencia e incidencia de la esclerosis múltiple es mayor en las zonas más alejadas del ecuador (especialmente latitudes nórdicas), relacionada con menor exposición solar y déficit de vitamina D3.",
+      "distractors": [
+        "B, C y D son factores ambientales y epidemiológicos asociados a la esclerosis múltiple."
+      ],
+      "source": "Test neuro.pdf (P72)",
+      "correctiveAction": "Repasar la epidemiología y factores de riesgo de la esclerosis múltiple infantil."
+    },
+    {
+      "id": 73,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Un paciente diagnosticado de esclerosis múltiple acude a urgencias refiriendo empeoramiento transitorio de su visión y fatiga tras realizar ejercicio intenso en un ambiente cálido. ¿Con qué nombre se conoce este fenómeno?:",
+      "options": [
+        "Fenómeno de Lhermitte.",
+        "Fenómeno de Uhthoff.",
+        "Bloqueo de la conducción axonal en fibras desmielinizadas por elevación térmica.",
+        "Transmisión efáptica."
+      ],
+      "correct": 1,
+      "keyRule": "Fenómeno de Uhthoff = empeoramiento transitorio de síntomas neurológicos en EM al aumentar la temperatura corporal.",
+      "justification": "El fenómeno o signo de Uhthoff es característico de las enfermedades desmielinizantes y consiste en el empeoramiento transitorio de los síntomas neurológicos (como alteraciones visuales o fatiga) cuando aumenta la temperatura corporal por calor ambiental, ejercicio físico o fiebre.",
+      "distractors": [
+        "A es una sensación de descarga eléctrica cervical irradiada hacia las extremidades al flexionar el cuello.",
+        "C describe el mecanismo fisiopatológico subyacente, no el nombre propio del fenómeno clínico.",
+        "D no corresponde a la denominación de este fenómeno clínico."
+      ],
+      "source": "Test neuro.pdf (P73)",
+      "correctiveAction": "Diferenciar el fenómeno de Uhthoff (calor) del signo de Lhermitte (flexión cervical)."
+    },
+    {
+      "id": 74,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes características permite diferenciar el síndrome de Guillain-Barré de la esclerosis múltiple?:",
+      "options": [
+        "Afecta predominantemente al sistema nervioso central.",
+        "Suele cursar en brotes y remisiones.",
+        "La debilidad progresa rápidamente y afecta de forma ascendente y simétrica.",
+        "Es una enfermedad crónica con evolución impredecible."
+      ],
+      "correct": 2,
+      "keyRule": "Guillain-Barré = SNP + inicio agudo + debilidad progresiva ascendente y simétrica; EM = SNC + brotes/remisiones.",
+      "justification": "El síndrome de Guillain-Barré es una polineuropatía desmielinizante aguda del sistema nervioso periférico caracterizada por debilidad muscular rápidamente progresiva, ascendente (desde extremidades inferiores) y simétrica.",
+      "distractors": [
+        "A, B y D son características propias de la esclerosis múltiple (afectación del SNC, curso en brotes y remisiones y evolución crónica)."
+      ],
+      "source": "Test neuro.pdf (P74)",
+      "correctiveAction": "Diferenciar el perfil clínico de Guillain-Barré (SNP, agudo, ascendente) frente a la esclerosis múltiple (SNC, crónico)."
+    },
+    {
+      "id": 75,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta incorrecta sobre la parálisis de Todd:",
+      "options": [
+        "Aparece después de una crisis convulsiva.",
+        "Puede dejar secuelas permanentes.",
+        "Puede cursar con alteraciones de la visión.",
+        "La duración suele ser limitada entre 36-48 horas."
+      ],
+      "correct": 1,
+      "keyRule": "Parálisis de Todd = paresia posictal TRANSITORIA (36-48 h) que se resuelve completa y espontáneamente, SIN secuelas permanentes.",
+      "justification": "Es incorrecta la opción 2 porque la parálisis o paresia de Todd es un déficit neurológico transitorio posterior a una crisis convulsiva que dura habitualmente hasta 36-48 horas y se resuelve de forma completa y espontánea sin dejar secuelas permanentes.",
+      "distractors": [
+        "A, C y D son afirmaciones verdaderas sobre la parálisis de Todd."
+      ],
+      "source": "Test neuro.pdf (P75)",
+      "correctiveAction": "Recordar el carácter transitorio y completamente reversible de la parálisis de Todd."
+    },
+    {
+      "id": 76,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes características clínicas es más indicativa de miastenia gravis?:",
+      "options": [
+        "Debilidad muscular fluctuante, con fatigabilidad que mejora con el reposo.",
+        "Debilidad muscular simétrica, progresiva y arreflexia.",
+        "Pérdida de sensibilidad distal y debilidad muscular distal.",
+        "Espasticidad y signos piramidales en miembros inferiores."
+      ],
+      "correct": 0,
+      "keyRule": "Miastenia gravis = debilidad muscular fluctuante + fatigabilidad que empeora con el ejercicio y mejora con el reposo.",
+      "justification": "La miastenia gravis se caracteriza clínicamente por debilidad muscular fluctuante y fatigabilidad que se agrava con el ejercicio o uso repetido (empeorando a lo largo del día) y mejora con el reposo.",
+      "distractors": [
+        "B orienta a síndrome de Guillain-Barré o neuropatía.",
+        "C corresponde a polineuropatías sensitivo-motoras distales.",
+        "D corresponde a lesión de primera motoneurona."
+      ],
+      "source": "Test neuro.pdf (P76)",
+      "correctiveAction": "Asociar la miastenia gravis con fatigabilidad muscular fluctuante que mejora tras el reposo."
+    },
+    {
+      "id": 77,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Difícil",
+      "question": "Entre las recomendaciones a una persona afectada por esclerosis múltiple no se encuentra:",
+      "options": [
+        "Mantener una dieta equilibrada, evitar el azúcar refinado y adaptar la consistencia de los alimentos en casos de disfagia.",
+        "Vacunación antigripal y antineumocócica, y tratamiento precoz de infecciones.",
+        "Ante la presencia de sensación de falta de aire, es esencial descansar para que los músculos se recuperen.",
+        "En caso de timoma, realización de una timectomía."
+      ],
+      "correct": 2,
+      "keyRule": "Plantilla oficial: opción 3 (con observación clínica respecto a la opción 4 sobre timectomía).",
+      "justification": "La plantilla oficial marca como respuesta correcta la opción 3 («Ante la presencia de sensación de falta de aire, es esencial descansar para que los músculos se recuperen»). Observación clínica: en el temario, la timectomía en caso de timoma figura en el apartado de miastenia gravis, mientras que en las recomendaciones de la miastenia se desaconseja ignorar la disnea por riesgo de crisis miasténica respiratoria.",
+      "distractors": [
+        "A y B corresponden a recomendaciones nutricionales y preventivas habituales.",
+        "D corresponde en realidad al manejo de la miastenia gravis con timoma, aunque la plantilla oficial señala la opción 3."
+      ],
+      "source": "Test neuro.pdf (P77)",
+      "correctiveAction": "Revisar esta pregunta junto con la plantilla oficial y las recomendaciones específicas de esclerosis múltiple frente a miastenia gravis."
+    },
+    {
+      "id": 78,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre la cefalea crónica sin aura:",
+      "options": [
+        "Es la más habitual en pediatría.",
+        "Duración entre 4-72 horas.",
+        "Dolor pulsátil.",
+        "Holocraneal."
+      ],
+      "correct": 3,
+      "keyRule": "Migraña sin aura: es la más habitual en pediatría, dolor pulsátil, duración 4-72 h (2-72 h en niños), típicamente unilateral (NO holocraneal).",
+      "justification": "Es incorrecta la opción 4 (Holocraneal) porque en los criterios diagnósticos de la migraña sin aura la localización característica es unilateral (en niños puede ser bilateral frontal o frontoparietal), pulsátil, de duración entre 4 y 72 horas y constituye el tipo más habitual en pediatría.",
+      "distractors": [
+        "A, B y C recogen características descritas para la migraña sin aura."
+      ],
+      "source": "Test neuro.pdf (P78)",
+      "correctiveAction": "Repasar los criterios ICHD-3 de migraña sin aura frente a cefalea tensional."
+    },
+    {
+      "id": 79,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "El dolor de cabeza que no se agrava con el ejercicio físico es característico de:",
+      "options": [
+        "Cefalea tensional.",
+        "Migraña con aura.",
+        "Migraña común.",
+        "Migraña retiniana."
+      ],
+      "correct": 0,
+      "keyRule": "Cefalea tensional = dolor opresivo, bilateral, que NO empeora con la actividad física.",
+      "justification": "La cefalea tensional se caracteriza por ser un dolor opresivo, habitualmente bilateral, de intensidad leve-moderada, que a diferencia de la migraña no se agrava con la actividad física ni suele asociar náuseas o vómitos.",
+      "distractors": [
+        "B, C y D son formas de migraña, las cuales empeoran típicamente con la actividad física."
+      ],
+      "source": "Test neuro.pdf (P79)",
+      "correctiveAction": "Diferenciar cefalea tensional (no empeora con ejercicio) de migraña (sí empeora)."
+    },
+    {
+      "id": 80,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre el síndrome de West:",
+      "options": [
+        "Se caracteriza por la triada de: espasmos+ regresión + hipsiarritmias.",
+        "La cusas suelen ser estructurales, metabólica so genéticas.",
+        "Se considera resulta en personas que están libres de crisis durante cinco años.",
+        "La dieta cetogénica suele utilizarse en casos refractarios."
+      ],
+      "correct": 2,
+      "keyRule": "Epilepsia resuelta (ILAE): libre de crisis durante los últimos 10 años y sin fármacos antiepilépticos al menos 5 años (NO solo 5 años sin crisis).",
+      "justification": "Es incorrecta la opción 3 porque, según la ILAE, la epilepsia se considera resuelta en personas que han permanecido libres de crisis durante los últimos 10 años y sin medicación antiepiléptica durante al menos los últimos 5 años (o tras superar la edad aplicable en un síndrome dependiente de la edad), no bastando cinco años libres de crisis.",
+      "distractors": [
+        "A, B y D son afirmaciones correctas sobre la tríada clínica, etiología y uso de dieta cetogénica en el síndrome de West."
+      ],
+      "source": "Test neuro.pdf (P80)",
+      "correctiveAction": "Repasar la tríada y tratamiento del síndrome de West, y los criterios ILAE de epilepsia resuelta (10 años sin crisis / 5 sin medicación)."
+    }
+  ]
+}
