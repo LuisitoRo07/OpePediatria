@@ -1,0 +1,1670 @@
+{
+  "metadata": {
+    "source": "Test Vacunas.pdf (Parte 1: Preguntas 1 a 35)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 35
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "Según las recomendaciones actuales frente al VPH, ¿a qué edad se realiza la vacunación sistemática en población general?:",
+      "options": [
+        "A los 12 años, con pauta de 1 dosis.",
+        "A los 14 años, con pauta de 2 dosis.",
+        "A los 16 años, con pauta de 3 dosis.",
+        "A los 18 años, con pauta de 1 dosis."
+      ],
+      "correct": 0,
+      "keyRule": "Vacunación sistemática VPH = 12 años (niños y niñas), pauta de 1 dosis.",
+      "justification": "La vacunación sistemática frente al virus del papiloma humano (VPH) en población general se administra por vía intramuscular a los 12 años de edad (niños y niñas) con una pauta de 1 dosis.",
+      "distractors": [
+        "B, C y D no se corresponden con la edad ni el número de dosis de la pauta sistemática actual en población general."
+      ],
+      "source": "Test Vacunas.pdf (P1)",
+      "correctiveAction": "Repasar edad y pauta de vacunación sistemática frente al VPH en Tema Vacunas.pdf."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes opciones supone un avance reciente en el desarrollo de vacunas?:",
+      "options": [
+        "Las vacunas de ARNm, como las de COVID-19.",
+        "La vacuna de la viruela, descubierta en el siglo XVIII.",
+        "La primera vacuna de Pasteur contra la rabia en el siglo XIX.",
+        "La erradicación de la viruela en 1980 sin el uso de vacunas."
+      ],
+      "correct": 0,
+      "keyRule": "Avance reciente en vacunas = tecnología de ARNm (COVID-19).",
+      "justification": "Las vacunas de ARN mensajero (ARNm), empleadas frente a la COVID-19, representan uno de los avances tecnológicos más recientes en vacunología, introduciendo material genético para inducir la respuesta inmune.",
+      "distractors": [
+        "B y C corresponden a hitos históricos de los siglos XVIII y XIX.",
+        "D es falsa porque la erradicación de la viruela en 1980 se logró precisamente gracias a la vacunación."
+      ],
+      "source": "Test Vacunas.pdf (P2)",
+      "correctiveAction": "Repasar la evolución histórica y las nuevas plataformas vacunales (vacunas génicas/ARNm)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "El término \"efectividad\" de una vacuna se refiere a:",
+      "options": [
+        "La capacidad de la vacuna para generar una respuesta inmune en condiciones de laboratorio.",
+        "La reducción en la incidencia de casos de una enfermedad en la población a la que se administra la vacuna.",
+        "La relación entre el coste de la vacuna y los beneficios económicos que aporta al sistema de salud.",
+        "La probabilidad de que una vacuna cause efectos adversos graves en un individuo."
+      ],
+      "correct": 1,
+      "keyRule": "Eficacia (condiciones ideales/ensayo) vs Efectividad (condiciones reales en la población) vs Eficiencia (coste-beneficio).",
+      "justification": "La efectividad vacunal mide el grado de protección o reducción de la incidencia de la enfermedad en condiciones reales de uso en la población vacunada.",
+      "distractors": [
+        "A alude a la inmunogenicidad o eficacia en condiciones controladas.",
+        "C define el concepto de eficiencia.",
+        "D hace referencia a la seguridad o reactogenicidad."
+      ],
+      "source": "Test Vacunas.pdf (P3)",
+      "correctiveAction": "Diferenciar los conceptos de eficacia, efectividad, eficiencia e inmunogenicidad vacunal."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué papel juega la inmunoglobulina G (Ig G) en la respuesta inmune a una vacuna?:",
+      "options": [
+        "Actúa como un refuerzo de la respuesta inmune inicial, prolongando la protección.",
+        "Es el principal tipo de anticuerpo involucrado en la respuesta inmune primaria tras la vacunación.",
+        "Facilita la respuesta del sistema inmunitario ante un patógeno ya conocido por exposiciones previas.",
+        "Es responsable de la respuesta inflamatoria que se produce tras la administración de la vacuna."
+      ],
+      "correct": 2,
+      "keyRule": "IgM inicia la respuesta primaria; IgG refuerza la respuesta inicial y prolonga la protección.",
+      "justification": "Tras la respuesta inicial mediada por IgM, la IgG consolida y refuerza la respuesta inmunitaria frente a la vacuna, proporcionando una protección más duradera y memoria humoral.",
+      "distractors": [
+        "B es incorrecta porque el principal anticuerpo inicial de la respuesta primaria es la IgM.",
+        "D no describe la función principal de la IgG."
+      ],
+      "source": "Test Vacunas.pdf (P4)",
+      "correctiveAction": "Repasar la cinética de IgM e IgG tras la vacunación."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué factor es crucial para mantener la \"estabilidad\" de una vacuna y asegurar su efectividad?:",
+      "options": [
+        "La capacidad de la vacuna para adaptarse a diferentes esquemas de dosificación.",
+        "La inducción de una respuesta inmune superior al combinar diferentes tipos de vacunas.",
+        "La protección que ofrece la vacuna a un porcentaje significativo de la población, previniendo la propagación de la enfermedad.",
+        "El mantenimiento de la \"cadena de frío\" durante el transporte, almacenamiento y manejo de la vacuna."
+      ],
+      "correct": 3,
+      "keyRule": "Estabilidad y efectividad vacunal = mantenimiento estricto de la cadena de frío (2–8 °C).",
+      "justification": "Las vacunas son productos biológicos termosensibles; mantener la cadena de frío durante el transporte, almacenamiento y manipulación es esencial para preservar su estabilidad y potencia inmunogénica.",
+      "distractors": [
+        "A, B y C no definen factores de estabilidad fisicoquímica o conservación de la vacuna."
+      ],
+      "source": "Test Vacunas.pdf (P5)",
+      "correctiveAction": "Repasar los requisitos de conservación y cadena de frío en vacunas."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿A qué se refiere el concepto de \"protección cruzada\" relacionado con las vacunas?:",
+      "options": [
+        "A la administración de diferentes tipos de vacunas para un mismo patógeno o para varios patógenos diferentes, lo que produce una inmunidad superior.",
+        "A la capacidad de una vacuna para generar una respuesta inmune en el organismo vacunado.",
+        "A la protección que ofrece la vacuna a un porcentaje significativo de la población, previniendo la propagación de la enfermedad.",
+        "A la capacidad de la vacuna para adaptarse a diferentes esquemas de dosificación y a las necesidades cambiantes de la población."
+      ],
+      "correct": 0,
+      "keyRule": "Protección cruzada: inmunidad ampliada frente a distintos tipos/patógenos.",
+      "justification": "De las opciones planteadas, la opción A recoge el concepto de ampliar la respuesta inmunitaria frente a diferentes variantes o patógenos relacionados.",
+      "distractors": [
+        "B define la inmunogenicidad.",
+        "C define la inmunidad de grupo o rebaño.",
+        "D alude a la flexibilidad de pautas."
+      ],
+      "source": "Test Vacunas.pdf (P6)",
+      "correctiveAction": "Repasar los conceptos generales de inmunidad de grupo, inmunogenicidad y protección cruzada."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "La función de la inmunidad innata en el organismo:",
+      "options": [
+        "Es la primera línea de defensa del organismo, que proporciona una respuesta rápida y no específica frente a patógenos.",
+        "Es una respuesta inmune específica que se desarrolla tras la exposición a un patógeno y que confiere protección a largo plazo.",
+        "Es un tipo de inmunidad que se adquiere a través de la vacunación o la exposición previa a una enfermedad.",
+        "Es una respuesta inmune que se caracteriza por la producción de anticuerpos y la activación de células de memoria."
+      ],
+      "correct": 0,
+      "keyRule": "Inmunidad innata = primera línea de defensa, rápida, inespecífica y sin memoria.",
+      "justification": "La inmunidad innata actúa de forma inmediata como primera barrera defensiva frente a cualquier agente extraño, mediante mecanismos rápidos e inespecíficos.",
+      "distractors": [
+        "B, C y D describen características propias de la inmunidad adquirida o adaptativa."
+      ],
+      "source": "Test Vacunas.pdf (P7)",
+      "correctiveAction": "Repasar las características básicas de la inmunidad innata frente a la adquirida."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es una diferencia importante entre inmunidad innata e inmunidad adquirida?:",
+      "options": [
+        "La innata es específica, la adquirida es inespecífica.",
+        "La innata actúa lentamente, la adquirida rápidamente.",
+        "La innata no tiene memoria, mientras que la adquirida sí.",
+        "La innata solo incluye barreras físicas, la adquirida solo células."
+      ],
+      "correct": 2,
+      "keyRule": "Inmunidad innata = sin memoria inmunológica | Inmunidad adquirida = con memoria inmunológica.",
+      "justification": "Una diferencia esencial es que la inmunidad innata carece de memoria inmunológica (responde igual ante exposiciones repetidas), mientras que la adquirida genera memoria y responde más rápido y eficazmente en reexposiciones.",
+      "distractors": [
+        "A y B invierten las propiedades de ambos tipos de inmunidad.",
+        "D es falsa porque la innata también incluye células (fagocitos, NK) y la adquirida incluye moléculas solubles (anticuerpos)."
+      ],
+      "source": "Test Vacunas.pdf (P8)",
+      "correctiveAction": "Repasar el cuadro comparativo entre inmunidad innata y adquirida."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cómo se diferencia la respuesta inmune secundaria de la respuesta inmune primaria en la inmunidad adquirida?:",
+      "options": [
+        "La respuesta inmune secundaria es más lenta y produce menos anticuerpos que la respuesta inmune primaria.",
+        "La respuesta inmune secundaria es más rápida y eficaz debido a la memoria inmunológica generada tras la exposición inicial al antígeno.",
+        "La respuesta inmune secundaria se basa en la activación de la inmunidad innata, mientras que la respuesta inmune primaria depende de la inmunidad adaptativa.",
+        "La respuesta inmune secundaria involucra principalmente a los linfocitos B, mientras que la respuesta inmune primaria se centra en los linfocitos T."
+      ],
+      "correct": 1,
+      "keyRule": "Respuesta secundaria = más rápida, intensa y eficaz gracias a la memoria inmunológica.",
+      "justification": "Gracias a las células de memoria generadas tras el primer contacto antigénico, la respuesta secundaria es mucho más rápida, de mayor magnitud y con anticuerpos de mayor afinidad.",
+      "distractors": [
+        "A invierte la velocidad y cantidad de anticuerpos.",
+        "C y D atribuyen erróneamente mecanismos exclusivos a cada fase."
+      ],
+      "source": "Test Vacunas.pdf (P9)",
+      "correctiveAction": "Repasar las diferencias entre respuesta inmune primaria y secundaria."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes características NO es propia de la inmunidad innata?:",
+      "options": [
+        "Incluye mecanismos de barrera como piel y mucosas.",
+        "Los fagocitos y monocitos pertenecen a este tipo de inmunidad.",
+        "Las células pertenecientes a este tipo de inmunidad reconocen patrones moleculares de los patógenos.",
+        "La inmunidad innata es anamnésica."
+      ],
+      "correct": 3,
+      "keyRule": "Anamnésica = con memoria inmunológica → NO es propia de la inmunidad innata.",
+      "justification": "El término anamnésica hace referencia a la memoria inmunológica, propiedad exclusiva de la inmunidad adaptativa o adquirida, no de la inmunidad innata.",
+      "distractors": [
+        "A, B y C sí son características reales de la inmunidad innata."
+      ],
+      "source": "Test Vacunas.pdf (P10)",
+      "correctiveAction": "Repasar los componentes y propiedades de la inmunidad innata."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál es la principal función de los linfocitos T en el sistema inmunitario?:",
+      "options": [
+        "Producir anticuerpos específicos que neutralizan y eliminan patógenos.",
+        "Reconocer antígenos presentados por los fagocitos y estimular la producción de células defensoras, lo que se conoce como respuesta celular o inmunidad celular.",
+        "Activar la respuesta inmune innata a través de la liberación de citoquinas y la activación de otras células inmunitarias.",
+        "Regular la respuesta inmune, previniendo la autoinmunidad y manteniendo la homeostasis del sistema inmunitario."
+      ],
+      "correct": 1,
+      "keyRule": "Linfocitos T = inmunidad celular | Linfocitos B = inmunidad humoral (anticuerpos).",
+      "justification": "Los linfocitos T son los responsables principales de la inmunidad celular: reconocen antígenos presentados por células presentadoras y coordinan o ejecutan la respuesta celular defensiva.",
+      "distractors": [
+        "A corresponde a los linfocitos B (células plasmáticas).",
+        "C y D describen funciones parciales o reguladoras, no la definición principal de la inmunidad celular mediada por linfocitos T."
+      ],
+      "source": "Test Vacunas.pdf (P11)",
+      "correctiveAction": "Diferenciar las funciones de linfocitos T (celular) y linfocitos B (humoral)."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de inmunidad está mediada principalmente por los linfocitos B?:",
+      "options": [
+        "Inmunidad innata.",
+        "Inmunidad celular.",
+        "Inmunidad humoral.",
+        "Inmunidad pasiva."
+      ],
+      "correct": 2,
+      "keyRule": "Linfocitos B → células plasmáticas → anticuerpos = Inmunidad humoral.",
+      "justification": "Los linfocitos B se diferencian en células plasmáticas productoras de inmunoglobulinas (anticuerpos), constituyendo la base de la inmunidad humoral.",
+      "distractors": [
+        "A es inespecífica y no depende de linfocitos B.",
+        "B está mediada por linfocitos T.",
+        "D se refiere a la transferencia de anticuerpos preformados."
+      ],
+      "source": "Test Vacunas.pdf (P12)",
+      "correctiveAction": "Asociar linfocitos B con inmunidad humoral."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes características NO pertenece a la inmunoglobulina G (Ig G)?:",
+      "options": [
+        "Es la principal inmunoglobulina involucrada en la respuesta inmune primaria y activa el sistema del complemento.",
+        "Es la inmunoglobulina más abundante en la sangre y participa en la neutralización y opsonización de patógenos.",
+        "Es la única inmunoglobulina capaz de atravesar la barrera placentaria y proporcionar inmunidad pasiva al feto.",
+        "Está involucrada en la respuesta inmune secundaria, que es más rápida y eficaz que la respuesta primaria."
+      ],
+      "correct": 0,
+      "keyRule": "Respuesta inmune primaria = IgM (no IgG). IgG = más abundante, atraviesa placenta, respuesta secundaria.",
+      "justification": "La principal inmunoglobulina involucrada de forma precoz en la respuesta inmune primaria es la IgM, no la IgG. La IgG predomina en la respuesta secundaria, es la más abundante en suero y atraviesa la placenta.",
+      "distractors": [
+        "B, C y D son características verdaderas de la inmunoglobulina G."
+      ],
+      "source": "Test Vacunas.pdf (P13)",
+      "correctiveAction": "Repasar las funciones diferenciales de IgG, IgM, IgA e IgE."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué función desempeña la inmunoglobulina A (Ig A) en el organismo?:",
+      "options": [
+        "Activa el sistema del complemento y participa en la respuesta inmune primaria.",
+        "Se une a alérgenos y desencadena la liberación de histamina en reacciones alérgicas.",
+        "Es la principal inmunoglobulina en la sangre y participa en la neutralización y opsonización de patógenos.",
+        "Se encuentra en las mucosas y secreciones, donde neutraliza patógenos y previene su adhesión."
+      ],
+      "correct": 3,
+      "keyRule": "IgA = inmunoglobulina de mucosas y secreciones (incluida la leche materna).",
+      "justification": "La IgA secretora es la inmunoglobulina predominante en secreciones y mucosas (respiratoria, digestiva, calostro), donde impide la adhesión y entrada de patógenos.",
+      "distractors": [
+        "A corresponde a la IgM.",
+        "B corresponde a la IgE.",
+        "C corresponde a la IgG."
+      ],
+      "source": "Test Vacunas.pdf (P14)",
+      "correctiveAction": "Asociar IgA con mucosas y secreciones."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la inmunoglobulina M (Ig M) es correcta?:",
+      "options": [
+        "Es la inmunoglobulina más abundante en la sangre y atraviesa la placenta.",
+        "Se encuentra en mucosas y secreciones, donde neutraliza patógenos.",
+        "Es la primera inmunoglobulina en responder a una infección y activa el sistema del complemento.",
+        "Está involucrada en reacciones alérgicas y en la defensa contra parásitos."
+      ],
+      "correct": 2,
+      "keyRule": "IgM = primera inmunoglobulina en aparecer en una infección aguda y activa el complemento.",
+      "justification": "La IgM es el primer anticuerpo sintetizado en la respuesta inmune primaria frente a una infección y es un potente activador del sistema del complemento.",
+      "distractors": [
+        "A corresponde a la IgG.",
+        "B corresponde a la IgA.",
+        "D corresponde a la IgE."
+      ],
+      "source": "Test Vacunas.pdf (P15)",
+      "correctiveAction": "Recordar que IgM indica respuesta aguda/primaria y activa el complemento."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes reacciones antígeno-anticuerpo se caracteriza por la formación de grandes complejos insolubles que se eliminan a través de fluidos corporales?:",
+      "options": [
+        "Precipitación.",
+        "Aglutinación.",
+        "Neutralización.",
+        "Opsonización."
+      ],
+      "correct": 0,
+      "keyRule": "Precipitación = antígeno soluble + anticuerpo → complejos insolubles que precipitan.",
+      "justification": "La reacción de precipitación ocurre cuando anticuerpos se unen a antígenos solubles formando grandes redes o complejos inmunes insolubles que precipitan para ser eliminados.",
+      "distractors": [
+        "B ocurre con antígenos particulados o células formando grumos.",
+        "C bloquea la unión del patógeno o toxina a su receptor.",
+        "D recubre al patógeno para facilitar su fagocitosis."
+      ],
+      "source": "Test Vacunas.pdf (P16)",
+      "correctiveAction": "Diferenciar precipitación, aglutinación, neutralización y opsonización."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué tipo de inmunoglobulina juega un papel central en la opsonización?:",
+      "options": [
+        "Ig M.",
+        "Ig A.",
+        "Ig G.",
+        "Ig E."
+      ],
+      "correct": 2,
+      "keyRule": "Opsonización mediada por anticuerpos = papel central de IgG.",
+      "justification": "La IgG recubre microorganismos y se une a los receptores Fc de los fagocitos, facilitando de forma central la opsonización y fagocitosis de patógenos.",
+      "distractors": [
+        "A, B y D no desempeñan el papel principal en la opsonización mediada por receptores Fc de fagocitos."
+      ],
+      "source": "Test Vacunas.pdf (P17)",
+      "correctiveAction": "Recordar el papel central de la IgG en neutralización, opsonización y paso transplacentario."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué consideraciones son importantes al actualizar el calendario de vacunación de un niño incorrectamente inmunizado?:",
+      "options": [
+        "Se valoran las dosis previas documentadas y se completan las necesarias según la edad actual.",
+        "Se reinicia el calendario desde cero, sin importar las dosis previas.",
+        "Se administran todas las vacunas necesarias según la edad actual, sin considerar registros previos.",
+        "Se administran todas las vacunas del calendario actual, sin importar la edad o registros previos."
+      ],
+      "correct": 0,
+      "keyRule": "\"Dosis puesta, dosis que cuenta\" → valorar dosis documentadas y completar según edad actual.",
+      "justification": "En los calendarios acelerados o de rescate se consideran válidas las dosis documentadas por escrito y nunca se reinicia la pauta desde cero; se completan las dosis restantes según la edad actual.",
+      "distractors": [
+        "B, C y D contradicen el principio básico de 'dosis puesta, dosis que cuenta'."
+      ],
+      "source": "Test Vacunas.pdf (P18)",
+      "correctiveAction": "Repasar las normas de calendarios acelerados en Tema Vacunas.pdf."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes opciones no es un tipo de inmunización?:",
+      "options": [
+        "Inmunización activa natural.",
+        "Inmunización pasiva artificial.",
+        "Inmunización activa artificial.",
+        "Inmunización adaptativa."
+      ],
+      "correct": 3,
+      "keyRule": "Tipos de inmunización: Activa (natural/artificial) y Pasiva (natural/artificial). 'Adaptativa' es tipo de inmunidad.",
+      "justification": "La inmunización se clasifica en activa o pasiva, y cada una en natural o artificial. 'Adaptativa' hace referencia al tipo de inmunidad (innata vs adaptativa), no a una categoría de inmunización.",
+      "distractors": [
+        "A, B y C son categorías reales de inmunización."
+      ],
+      "source": "Test Vacunas.pdf (P19)",
+      "correctiveAction": "Distinguir la clasificación de inmunización (activa/pasiva, natural/artificial)."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué caracteriza a la inmunización pasiva natural?:",
+      "options": [
+        "La producción de anticuerpos por el propio individuo tras una enfermedad.",
+        "La administración de una vacuna para estimular la producción de anticuerpos.",
+        "La transferencia de anticuerpos de la madre al feto o lactante.",
+        "La inyección de anticuerpos formados para proporcionar protección inmediata."
+      ],
+      "correct": 2,
+      "keyRule": "Inmunización pasiva natural = paso de anticuerpos maternos vía placentaria (IgG) o leche materna (IgA).",
+      "justification": "La inmunización pasiva natural consiste en la transferencia fisiológica de anticuerpos preformados de la madre al feto (IgG transplacentaria) o al lactante (IgA en la leche materna).",
+      "distractors": [
+        "A es inmunización activa natural.",
+        "B es inmunización activa artificial.",
+        "D es inmunización pasiva artificial."
+      ],
+      "source": "Test Vacunas.pdf (P20)",
+      "correctiveAction": "Repasar los cuatro tipos de inmunización y sus ejemplos."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es una limitación de la inmunización pasiva artificial?:",
+      "options": [
+        "Proporciona protección inmediata y duradera.",
+        "Estimula la memoria inmunitaria a largo plazo.",
+        "Confiere protección temporal y no genera memoria inmunitaria.",
+        "Es eficaz contra una amplia gama de patógenos."
+      ],
+      "correct": 2,
+      "keyRule": "Inmunización pasiva artificial (inmunoglobulinas/anticuerpos monoclonales) = protección inmediata pero temporal, sin memoria.",
+      "justification": "La administración de inmunoglobulinas o anticuerpos monoclonales proporciona protección inmediata, pero transitoria, ya que los anticuerpos se catabolizan y no estimulan la generación de memoria inmunológica propia.",
+      "distractors": [
+        "A y B son falsas porque la protección no es duradera ni genera memoria.",
+        "D es falsa porque suelen ser específicos frente a un agente concreto."
+      ],
+      "source": "Test Vacunas.pdf (P21)",
+      "correctiveAction": "Recordar las diferencias en inicio, duración y memoria entre inmunización activa y pasiva."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones NO es correcta sobre las vacunas vivas atenuadas?:",
+      "options": [
+        "Contienen patógenos debilitados que estimulan tanto la inmunidad humoral y la inmunidad celular.",
+        "Generalmente requieren múltiples dosis para generar una respuesta inmunológica eficaz.",
+        "Existe una posibilidad, aunque extremadamente rara, de que causen la enfermedad infecciosa.",
+        "Algunos ejemplos incluyen las vacunas contra el sarampión, la rubéola y la parotiditis."
+      ],
+      "correct": 1,
+      "keyRule": "Vacunas vivas atenuadas = requieren MENOS dosis (a menudo 1 o 2), pero son más reactógenas.",
+      "justification": "Las vacunas vivas atenuadas replican de forma limitada en el organismo, por lo que suelen requerir menos dosis que las inactivadas para inducir inmunidad eficaz y duradera.",
+      "distractors": [
+        "A, C y D son afirmaciones correctas sobre las vacunas vivas atenuadas."
+      ],
+      "source": "Test Vacunas.pdf (P22)",
+      "correctiveAction": "Repasar el cuadro 'Para recordar' de clasificación microbiológica en Tema Vacunas.pdf (pág. 7)."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué diferencia importante existe entre las vacunas vivas atenuadas y las inactivadas?:",
+      "options": [
+        "Las vacunas vivas atenuadas solo estimulan la inmunidad humoral, mientras que las inactivadas estimulan ambas, humoral y celular.",
+        "Las vacunas vivas atenuadas contienen los patógenos vivos debilitados, mientras que las inactivadas contienen patógenos muertos.",
+        "Las vacunas inactivadas tienen más posibilidades de causar la enfermedad que las vacunas vivas atenuadas.",
+        "Las vacunas vivas atenuadas requieren múltiples dosis, mientras que las inactivadas solo necesitan una dosis."
+      ],
+      "correct": 1,
+      "keyRule": "Vivas atenuadas = patógenos vivos debilitados | Inactivadas = patógenos muertos o fragmentos.",
+      "justification": "La diferencia esencial es que las vacunas atenuadas contienen microorganismos vivos con virulencia reducida, mientras que las inactivadas contienen agentes muertos o fracciones antigénicas incapaces de replicarse.",
+      "distractors": [
+        "A, C y D invierten las características reales de ambos grupos de vacunas."
+      ],
+      "source": "Test Vacunas.pdf (P23)",
+      "correctiveAction": "Repasar las diferencias entre vacunas vivas atenuadas e inactivadas."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes vacunas se encuentra clasificada en las vacunas inactivadas?:",
+      "options": [
+        "Vacuna contra la polio oral (Sabin).",
+        "Vacuna contra la fiebre amarilla.",
+        "Vacuna contra la hepatitis A.",
+        "Vacuna contra el sarampión, la rubéola y la parotiditis (triple vírica)."
+      ],
+      "correct": 2,
+      "keyRule": "Hepatitis A = inactivada | Polio oral (Sabin), fiebre amarilla y triple vírica = vivas atenuadas.",
+      "justification": "La vacuna frente a la hepatitis A contiene antígeno inactivado del virus mediante cultivos celulares. En cambio, la polio oral (Sabin), la fiebre amarilla y la triple vírica son vacunas vivas atenuadas.",
+      "distractors": [
+        "A, B y D son vacunas vivas atenuadas."
+      ],
+      "source": "Test Vacunas.pdf (P24)",
+      "correctiveAction": "Memorizar qué vacunas del calendario y del viajero son vivas atenuadas frente a inactivadas."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de vacuna se elabora a partir de toxinas inactivadas de agentes patógenos?:",
+      "options": [
+        "Vacunas enteras.",
+        "Vacunas polisacáridas.",
+        "Vacuna contra el tétanos.",
+        "Vacunas de ingeniería genética."
+      ],
+      "correct": 2,
+      "keyRule": "Vacunas toxoides (toxinas desnaturalizadas/inactivadas) = difteria y tétanos.",
+      "justification": "Las vacunas toxoides se desarrollan utilizando la toxina desnaturalizada/inactivada del agente infeccioso; los ejemplos clásicos son las vacunas frente a tétanos y difteria (dT).",
+      "distractors": [
+        "A, B y D emplean microorganismos completos, polisacáridos capsulares o tecnología genética, no toxoides."
+      ],
+      "source": "Test Vacunas.pdf (P25)",
+      "correctiveAction": "Repasar los ejemplos de vacunas toxoides en Tema Vacunas.pdf (pág. 7)."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes vacunas se considera una vacuna polisacárida conjugada?:",
+      "options": [
+        "Vacuna contra la difteria.",
+        "Vacuna contra la gripe.",
+        "Vacuna triple vírica.",
+        "Vacuna antineumocócica 13v."
+      ],
+      "correct": 3,
+      "keyRule": "Polisacáridas conjugadas neumocócicas = VNC10, VNC13, VNC15, VNC20 (la VNP23 es polisacárida pura).",
+      "justification": "La vacuna antineumocócica 13-valente (VNC13) es una vacuna conjugada que une polisacáridos capsulares de 13 serotipos a una proteína transportadora para inducir respuesta T-dependiente.",
+      "distractors": [
+        "A es un toxoide.",
+        "B es vírica (fraccionada, subunidades o atenuada).",
+        "C es vírica viva atenuada."
+      ],
+      "source": "Test Vacunas.pdf (P26)",
+      "correctiveAction": "Diferenciar vacunas polisacáridas puras (VNP23) de conjugadas (VNC13/15/20)."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué tipo de vacuna introduce material genético (ADN o ARNm) directamente en las células del paciente?:",
+      "options": [
+        "Vacunas de subunidades recombinantes.",
+        "Vacunas de vectores virales.",
+        "Vacunas génicas.",
+        "Vacunas inversas o reversas."
+      ],
+      "correct": 2,
+      "keyRule": "Vacunas génicas = introducen partes génicas (ADN o ARNm) directamente en las células.",
+      "justification": "Las vacunas génicas (como las de ARNm frente a la COVID-19) introducen material genético del patógeno directamente en las células del huésped para que sinteticen el antígeno.",
+      "distractors": [
+        "A aportan proteínas purificadas obtenidas por recombinación.",
+        "B emplean un virus inocuo como vehículo.",
+        "D se refiere a la vacunología reversa como método de diseño."
+      ],
+      "source": "Test Vacunas.pdf (P27)",
+      "correctiveAction": "Repasar la clasificación de vacunas génicas en Tema Vacunas.pdf (pág. 7)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "En un adulto mayor de 18 años sin antecedentes vacunales y sin factores de riesgo, ¿cuántas dosis forman la primovacunación frente a tétanos-difteria (Td)?:",
+      "options": [
+        "3 dosis.",
+        "2 dosis.",
+        "1 dosis.",
+        "5 dosis."
+      ],
+      "correct": 0,
+      "keyRule": "Adulto Td sin antecedentes: 3 dosis de primovacunación (0, 1, 6–12 m) + 2 refuerzos = 5 dosis totales.",
+      "justification": "La primovacunación frente a Td en el adulto no vacunado consta de 3 dosis (0, al mes y a los 6–12 meses); las otras 2 dosis posteriores completan las 5 dosis de protección total como recuerdos.",
+      "distractors": [
+        "B y C son insuficientes para la primovacunación.",
+        "D corresponde al total de dosis incluida la pauta completa de recuerdos, no solo a la primovacunación."
+      ],
+      "source": "Test Vacunas.pdf (P28)",
+      "correctiveAction": "Distinguir primovacunación Td (3 dosis) de pauta completa con recuerdos (5 dosis) en Tema Vacunas.pdf (págs. 21 y 28)."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de vacuna contiene múltiples antígenos de diferentes serotipos de una misma especie?:",
+      "options": [
+        "Monovalente.",
+        "Polivalente.",
+        "Combinada.",
+        "Toxoide."
+      ],
+      "correct": 1,
+      "keyRule": "Polivalente = varios serotipos de una misma especie | Combinada = antígenos de distintos patógenos.",
+      "justification": "Una vacuna polivalente incluye varios antígenos de diferentes serotipos de una misma especie (por ejemplo, VPH, neumocócica 13v/15v/20v/23v o meningocócica ACWY).",
+      "distractors": [
+        "A contiene un único antígeno de un único patógeno.",
+        "C combina antígenos de patógenos o enfermedades diferentes en una sola inyección.",
+        "D se elabora con toxinas desnaturalizadas."
+      ],
+      "source": "Test Vacunas.pdf (P29)",
+      "correctiveAction": "Repasar la clasificación según contenido antigénico: monovalente, polivalente y combinada (pág. 7)."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes vacunas es un ejemplo de vacuna combinada?:",
+      "options": [
+        "Vacuna contra la varicela.",
+        "Vacuna contra el VPH (virus del papiloma humano).",
+        "Vacuna antineumocócica 23v.",
+        "Vacuna hexavalente."
+      ],
+      "correct": 3,
+      "keyRule": "Vacunas combinadas = hexavalente, DTPa, dT, triple vírica (distintos patógenos en una inyección).",
+      "justification": "La vacuna hexavalente es una vacuna combinada porque incluye en un mismo preparado antígenos de seis enfermedades diferentes (difteria, tétanos, tosferina, Hib, hepatitis B y poliomielitis).",
+      "distractors": [
+        "A es monovalente.",
+        "B y C son vacunas polivalentes (varios serotipos/tipos de un mismo agente)."
+      ],
+      "source": "Test Vacunas.pdf (P30)",
+      "correctiveAction": "Repasar ejemplos de vacunas monovalentes, polivalentes y combinadas en Tema Vacunas.pdf (pág. 7)."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál es el papel de la inmunidad innata en relación con la inmunidad adquirida?:",
+      "options": [
+        "Sustituye completamente a la inmunidad adquirida frente a las infecciones.",
+        "Activa y orienta la inmunidad adquirida en respuesta a infecciones y vacunas.",
+        "Produce anticuerpos específicos frente a cada patógeno.",
+        "Genera memoria inmunológica duradera."
+      ],
+      "correct": 1,
+      "keyRule": "La inmunidad innata activa y orienta a la inmunidad adquirida (base del efecto de los adyuvantes).",
+      "justification": "Las células de la inmunidad innata (como macrófagos y células dendríticas) capturan antígenos y secretan citocinas que activan y dirigen la respuesta inmunitaria adquirida frente a infecciones y vacunas.",
+      "distractors": [
+        "A es falsa porque ambas cooperan sin sustituirse.",
+        "C y D son funciones exclusivas de la inmunidad adquirida."
+      ],
+      "source": "Test Vacunas.pdf (P31)",
+      "correctiveAction": "Repasar la cooperación entre inmunidad innata y adaptativa (y el papel de los adyuvantes)."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones sobre las vacunas monovalentes es correcta?:",
+      "options": [
+        "Contienen múltiples antígenos de diferentes serotipos de una misma especie.",
+        "Contienen antígenos de diferentes patógenos.",
+        "Están elaboradas con toxinas inactivadas.",
+        "Contienen un solo tipo de antígeno."
+      ],
+      "correct": 3,
+      "keyRule": "Vacuna monovalente = un solo tipo de antígeno correspondiente a un único patógeno (ej. varicela, hepatitis B).",
+      "justification": "Las vacunas monovalentes están desarrolladas con un único tipo de antígeno correspondiente a un solo patógeno (como la vacuna frente a la varicela o frente a la hepatitis B).",
+      "distractors": [
+        "A define las vacunas polivalentes.",
+        "B define las vacunas combinadas.",
+        "C define las vacunas toxoides."
+      ],
+      "source": "Test Vacunas.pdf (P32)",
+      "correctiveAction": "Repasar el apartado 2 de Tema Vacunas.pdf (pág. 7)."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué función cumplen los estabilizadores en las vacunas?:",
+      "options": [
+        "Mejorar la respuesta inmune frente a los antígenos.",
+        "Evitar la contaminación de la vacuna por microorganismos.",
+        "Mantener el pH de la vacuna en un rango adecuado.",
+        "Evitan el deterioro biológico y conservan su capacidad inmunogénica."
+      ],
+      "correct": 3,
+      "keyRule": "Estabilizadores = evitan el deterioro biológico y conservan la capacidad inmunogénica hasta caducidad.",
+      "justification": "Los estabilizadores (gelatina, sacarosa, lactosa, albúmina, sulfato de magnesio, polisorbato 80) ayudan a evitar el deterioro biológico y conservar la capacidad inmunogénica durante el almacenamiento.",
+      "distractors": [
+        "A corresponde a los adyuvantes.",
+        "B corresponde a los conservantes.",
+        "C corresponde a los buffers o tampones."
+      ],
+      "source": "Test Vacunas.pdf (P33)",
+      "correctiveAction": "Memorizar los componentes de las vacunas (estabilizadores, adyuvantes, conservantes, buffers) en pág. 7."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes componentes se utiliza como adyuvante en algunas vacunas?:",
+      "options": [
+        "Gelatina.",
+        "Hidróxido de aluminio.",
+        "Neomicina.",
+        "Sulfato de sodio."
+      ],
+      "correct": 1,
+      "keyRule": "Adyuvante más utilizado = Hidróxido de aluminio (también MF59, ASO3, ASO4, virosomas).",
+      "justification": "El hidróxido de aluminio es el adyuvante clásico más empleado en vacunas (vacunas adsorbidas) para potenciar de forma inespecífica la inmunidad innata y mejorar la respuesta frente al antígeno.",
+      "distractors": [
+        "A es un estabilizador.",
+        "C es un antibiótico usado como conservante.",
+        "D actúa como tampón o buffer."
+      ],
+      "source": "Test Vacunas.pdf (P34)",
+      "correctiveAction": "Repasar ejemplos de adyuvantes en Tema Vacunas.pdf (pág. 7)."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué antibióticos no se utilizan como conservantes en las vacunas debido a posibles alergias?:",
+      "options": [
+        "Neomicina, polimixina y estreptomicina.",
+        "Penicilinas, cefalosporinas y quinolonas.",
+        "Kanamicina y gentamicina.",
+        "Todos los antibióticos se pueden utilizar como conservantes en las vacunas."
+      ],
+      "correct": 1,
+      "keyRule": "Conservantes permitidos: neomicina, polimixina, estreptomicina, kanamicina | NUNCA: penicilinas, cefalosporinas, quinolonas.",
+      "justification": "Para evitar la contaminación bacteriana de las vacunas se emplean antibióticos como neomicina, polimixina, estreptomicina y kanamicina, pero nunca se utilizan penicilinas, cefalosporinas ni quinolonas.",
+      "distractors": [
+        "A y C incluyen antibióticos que sí se utilizan como conservantes (neomicina, polimixina, estreptomicina, kanamicina).",
+        "D es falsa porque los betalactámicos y quinolonas están excluidos."
+      ],
+      "source": "Test Vacunas.pdf (P35)",
+      "correctiveAction": "Memorizar los antibióticos prohibidos como conservantes vacunales (Tema Vacunas.pdf, pág. 7)."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué factor no influye en el efecto inmunizador de las vacunas?:",
+      "options": [
+        "Tipo de antígeno que contengan.",
+        "Dosis y edad de administración.",
+        "Presencia de anticuerpos maternos en el lactante.",
+        "Nivel de estrés del individuo."
+      ],
+      "correct": 3,
+      "keyRule": "Efecto inmunizador: antígeno, dosis, edad, adyuvantes, anticuerpos previos, nutrición, enfermedades pasadas y genética (NO el estrés).",
+      "justification": "El efecto inmunizador depende del tipo de antígeno, dosis, edad, adyuvantes, anticuerpos previamente existentes, nutrición, enfermedades pasadas y aspectos genéticos individuales, pero no del nivel de estrés del individuo.",
+      "distractors": [
+        "A, B y C son factores que sí condicionan directamente la respuesta inmunitaria vacunal."
+      ],
+      "source": "Test Vacunas.pdf (P36)",
+      "correctiveAction": "Repasar los factores que determinan el efecto inmunizador de las vacunas."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la edad mínima recomendada para la administración de la vacuna contra el meningococo B?:",
+      "options": [
+        "Recién nacido.",
+        "2 meses.",
+        "6 semanas.",
+        "12 meses."
+      ],
+      "correct": 1,
+      "keyRule": "Edad mínima Meningococo B = 2 meses.",
+      "justification": "Según la tabla de edad mínima recomendada para la primovacunación, la vacuna frente al meningococo B puede administrarse a partir de los 2 meses de vida.",
+      "distractors": [
+        "A es incorrecta porque al nacimiento solo corresponden VHB y BCG.",
+        "C es incorrecta porque 6 semanas es la edad mínima para DTP, VPI, Hib, neumococo, rotavirus, SARS-CoV-2 y MenACWY-TT (Pfizer).",
+        "D es incorrecta porque 12 meses corresponde a TV, varicela y MenACWY-TT (Sanofi)."
+      ],
+      "source": "Test Vacunas.pdf (P37)",
+      "correctiveAction": "Repasar la tabla de edades mínimas de administración para primovacunación."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué precaución especial se debe tener en cuenta al administrar vacunas vivas atenuadas parenterales?:",
+      "options": [
+        "Si no se administran en el mismo acto vacunal, deben separarse al menos 4 semanas.",
+        "Se pueden administrar indistintamente con otras vacunas inactivadas.",
+        "Se deben administrar siempre en el mismo lugar anatómico para evitar reacciones adversas.",
+        "No se requiere ninguna precaución especial, se pueden administrar junto con cualquier otra vacuna."
+      ],
+      "correct": 0,
+      "keyRule": "Vivas atenuadas parenterales: mismo acto vacunal en zonas distintas O separar ≥ 4 semanas (28 días).",
+      "justification": "Las vacunas vivas atenuadas parenterales pueden coadministrarse en el mismo acto vacunal en sitios anatómicos diferentes; si no se administran a la vez, deben separarse al menos 4 semanas (28 días) para evitar interferencias.",
+      "distractors": [
+        "B y D son incorrectas porque aunque no interfieren con inactivadas, sí requieren separación mínima de 4 semanas entre sí si no se ponen simultáneamente.",
+        "C es incorrecta porque deben aplicarse en zonas anatómicas distintas (o separadas ≥ 2,52 cm)."
+      ],
+      "source": "Test Vacunas.pdf (P38)",
+      "correctiveAction": "Repasar las normas de coadministración de vacunas vivas atenuadas parenterales."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué ocurre si no se respeta el intervalo mínimo entre dosis de una misma vacuna?:",
+      "options": [
+        "La dosis se considera válida si se adelantó como máximo 8 días (\"periodo de gracia\").",
+        "La dosis se considera no válida y debe administrarse una dosis adicional respetando el intervalo mínimo.",
+        "No ocurre nada, la vacuna sigue siendo efectiva independientemente del intervalo entre dosis.",
+        "Se debe consultar con un médico para determinar si es necesario repetir la dosis."
+      ],
+      "correct": 1,
+      "keyRule": "Periodo de gracia = 4 días. Si se adelanta > 4 días, dosis NO válida → repetir respetando intervalo mínimo desde la dosis mal aplicada.",
+      "justification": "Si no se respeta el intervalo mínimo (más allá del periodo de gracia de 4 días), la última dosis se considera no válida y debe administrarse una dosis adicional una vez transcurrido el intervalo mínimo desde la dosis aplicada incorrectamente.",
+      "distractors": [
+        "A es incorrecta porque el periodo de gracia es de 4 días, no de 8.",
+        "C y D son incorrectas porque el incumplimiento del intervalo mínimo invalida la dosis y exige repetirla."
+      ],
+      "source": "Test Vacunas.pdf (P39)",
+      "correctiveAction": "Repasar el concepto de intervalo mínimo y periodo de gracia de 4 días."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál es el efecto esperado al añadir una proteína transportadora a un antígeno polisacárido?:",
+      "options": [
+        "Generar una respuesta T-independiente mediada solo por linfocitos B.",
+        "Disminuir la producción de anticuerpos frente al antígeno.",
+        "Impedir la formación de memoria inmunológica.",
+        "Inducir una respuesta T-dependiente con participación de linfocitos T."
+      ],
+      "correct": 3,
+      "keyRule": "Polisacárido + proteína transportadora (conjugada) → respuesta T-dependiente → memoria inmunológica y eficacia en < 2 años.",
+      "justification": "La conjugación de un antígeno polisacárido con una proteína transportadora convierte una respuesta T-independiente en una respuesta T-dependiente, reclutando linfocitos T colaboradores y generando memoria inmunológica duradera.",
+      "distractors": [
+        "A, B y C describen precisamente lo contrario al efecto buscado con las vacunas conjugadas."
+      ],
+      "source": "Test Vacunas.pdf (P40)",
+      "correctiveAction": "Repasar la diferencia inmunológica entre vacunas polisacáridas puras y conjugadas."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué ocurre con las vacunas inactivadas y vivas atenuadas en relación con su administración conjunta?:",
+      "options": [
+        "Las vacunas inactivadas no se pueden administrar junto con vacunas vivas atenuadas.",
+        "Las vacunas inactivadas y vivas atenuadas se pueden administrar en cualquier momento, antes o después, sin necesidad de respetar ningún intervalo.",
+        "Las vacunas inactivadas se deben administrar siempre antes que las vivas atenuadas.",
+        "Se recomienda esperar al menos 4 semanas entre la administración de una vacuna inactivada y una viva atenuada."
+      ],
+      "correct": 1,
+      "keyRule": "Inactivada + Viva atenuada = sin interferencia → se pueden administrar simultáneamente o con cualquier intervalo.",
+      "justification": "Entre vacunas inactivadas y vacunas vivas atenuadas no existen interferencias inmunológicas, por lo que pueden administrarse en el mismo acto o separadas por cualquier intervalo de tiempo.",
+      "distractors": [
+        "A, C y D son incorrectas porque el intervalo mínimo de 4 semanas solo aplica entre dos vacunas vivas atenuadas parenterales."
+      ],
+      "source": "Test Vacunas.pdf (P41)",
+      "correctiveAction": "Diferenciar los intervalos de coadministración entre inactivadas y atenuadas."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué interacción existe entre la vacuna oral antitifoidea y ciertos fármacos antipalúdicos?:",
+      "options": [
+        "La administración conjunta de la vacuna y los antipalúdicos no presenta ninguna interacción.",
+        "La vacuna oral antitifoidea puede perder eficacia.",
+        "Los antipalúdicos interfieren con la acción de todas las vacunas vivas atenuadas.",
+        "La vacuna oral antitifoidea potencia el efecto de los antipalúdicos."
+      ],
+      "correct": 1,
+      "keyRule": "Vacuna oral antitifoidea (bacteria viva atenuada) + antipalúdicos/antibióticos → puede perder eficacia.",
+      "justification": "Determinados fármacos antipalúdicos (y antibióticos) pueden inhibir la replicación de la cepa viva atenuada de Salmonella typhi de la vacuna oral antitifoidea, reduciendo su eficacia inmunológica.",
+      "distractors": [
+        "A y D son incorrectas porque sí existe interacción inhibitoria sobre la vacuna.",
+        "C es incorrecta porque no afecta a todas las vacunas vivas atenuadas."
+      ],
+      "source": "Test Vacunas.pdf (P42)",
+      "correctiveAction": "Repasar las interacciones de la vacuna oral frente a la fiebre tifoidea."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la razón para cambiar el nombre a \"Calendario de vacunación e inmunización\" en España?:",
+      "options": [
+        "Porque ahora incluye vacunas contra la gripe.",
+        "Porque incorpora anticuerpos monoclonales frente al VRS.",
+        "Porque se aplica solo a adultos.",
+        "Porque solo se basa en criterios políticos."
+      ],
+      "correct": 1,
+      "keyRule": "Inclusión de anticuerpos monoclonales frente al VRS (nirsevimab) → cambio a 'Calendario de vacunación e inmunización'.",
+      "justification": "Al introducir dentro del calendario los anticuerpos monoclonales frente al virus respiratorio sincitial (VRS), que son inmunización pasiva y no vacunas, se pasó a denominar «Calendario de vacunación e inmunización».",
+      "distractors": [
+        "A, C y D no explican la incorporación terminológica de la inmunización pasiva en el calendario."
+      ],
+      "source": "Test Vacunas.pdf (P43)",
+      "correctiveAction": "Repasar la evolución histórica y terminológica del calendario vacunal en España."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué diferencia un \"evento adverso\" de una \"reacción adversa medicamentosa\"?:",
+      "options": [
+        "Un evento adverso es siempre leve, mientras que una reacción adversa puede ser grave.",
+        "Un evento adverso no está relacionado causalmente con la administración de un fármaco, mientras que una reacción adversa sí.",
+        "Un evento adverso es predecible, mientras que una reacción adversa es impredecible.",
+        "Un evento adverso ocurre solo con vacunas, mientras que una reacción adversa ocurre con cualquier medicamento."
+      ],
+      "correct": 1,
+      "keyRule": "Evento adverso = asociación temporal sin relación causal necesaria; Reacción adversa = daño con relación de causalidad.",
+      "justification": "Un evento adverso es una situación asociada temporalmente a la administración de la vacuna sin que haya necesariamente relación causal (p. ej., síncope vasovagal), mientras que una reacción adversa medicamentosa implica un daño no deseado en el que sí existe relación de causalidad.",
+      "distractors": [
+        "A, C y D son definiciones incorrectas respecto al criterio clave de causalidad."
+      ],
+      "source": "Test Vacunas.pdf (P44)",
+      "correctiveAction": "Repasar las definiciones de farmacovigilancia: evento adverso vs. reacción adversa medicamentosa."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "Según la clasificación de la OMS, ¿qué tipo de reacción adversa se debe a errores en el programa de vacunación, almacenamiento, manipulación o administración?:",
+      "options": [
+        "Reacción tipo A.",
+        "Reacción tipo B.",
+        "Reacción tipo C.",
+        "Reacción tipo D."
+      ],
+      "correct": 2,
+      "keyRule": "OMS reacciones adversas vacunas: A = inducidas, B = defecto vacuna, C = error programa/manipulación, D = ansiedad.",
+      "justification": "La categoría C de la OMS agrupa las reacciones debidas a errores de programa, almacenamiento, manipulación o administración, siendo por tanto prevenibles y evitables.",
+      "distractors": [
+        "A corresponde a reacciones inducidas por la vacunación en vacuna bien administrada.",
+        "B corresponde a defectos intrínsecos de la vacuna.",
+        "D corresponde a procesos ansiosos relacionados con el acto vacunal."
+      ],
+      "source": "Test Vacunas.pdf (P45)",
+      "correctiveAction": "Repasar las 6 categorías (A–F) de la OMS sobre reacciones adversas asociadas a vacunas."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la estrategia más efectiva para reducir el impacto global del VPH?:",
+      "options": [
+        "Tratamiento temprano de lesiones por VPH.",
+        "Solo vacunar a mujeres jóvenes.",
+        "Vacunación universal de ambos sexos.",
+        "Mejorar los métodos de diagnóstico sin vacunar."
+      ],
+      "correct": 2,
+      "keyRule": "VPH: máxima efectividad global = vacunación universal de ambos sexos.",
+      "justification": "La única posibilidad de hacer frente con la máxima efectividad al impacto de la enfermedad producida por el VPH a nivel global es la vacunación universal de ambos sexos.",
+      "distractors": [
+        "A, B y D son medidas parciales o secundarias con menor impacto poblacional que la vacunación universal."
+      ],
+      "source": "Test Vacunas.pdf (P46)",
+      "correctiveAction": "Repasar las recomendaciones de vacunación frente al VPH en ambos sexos."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué se ha demostrado sobre la relación entre el tiomersal y la neurotoxicidad, la triple vírica y el autismo, la vacuna contra el VPH y las alteraciones neurológicas, y las vacunas ARNm contra la COVID-19 y la miocarditis?:",
+      "options": [
+        "Se ha demostrado una relación de causalidad entre estos elementos.",
+        "Se ha demostrado que no existe ninguna relación de causalidad entre estos elementos.",
+        "Se ha demostrado una relación de causalidad en algunos casos y en otros no.",
+        "No se ha realizado ninguna investigación al respecto."
+      ],
+      "correct": 1,
+      "keyRule": "Evidencia científica: NO relación de causalidad (tiomersal-neurotoxicidad, TV-autismo, VPH-neurológicas, ARNm COVID-miocarditis según temario).",
+      "justification": "El temario recoge expresamente que la evidencia científica ha demostrado la no relación de causalidad entre esos pares de vacunas/componentes y los citados efectos adversos.",
+      "distractors": [
+        "A, C y D contradicen lo establecido en el apartado de seguridad vacunal del temario."
+      ],
+      "source": "Test Vacunas.pdf (P47)",
+      "correctiveAction": "Repasar el listado de falsas asociaciones causales en seguridad vacunal."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes vacunas requiere comprobar serología negativa antes de la primovacunación en un adulto sin registros de vacunación?:",
+      "options": [
+        "Td (tétanos-difteria).",
+        "TV (triple vírica).",
+        "VVZ (varicela).",
+        "VPI (poliomielitis inactivada)."
+      ],
+      "correct": 2,
+      "keyRule": "Adulto sin registro vacunal: extraer serología IgG previa para Varicela (VVZ); para TV no hace falta.",
+      "justification": "Para administrar las dos dosis de vacuna frente a varicela (VVZ) en un adulto sin registros ni antecedente clínico conocido se necesita presentar una serología negativa para IgG; para la triple vírica no se necesita extraer serología.",
+      "distractors": [
+        "A, B y D no requieren comprobación serológica previa antes de iniciar la vacunación en adultos sin registros."
+      ],
+      "source": "Test Vacunas.pdf (P48)",
+      "correctiveAction": "Repasar los requisitos serológicos en calendarios acelerados y vacunación del adulto sano."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué papel importante juega el Sistema de Farmacovigilancia de la AEMPS en la seguridad de las vacunas?:",
+      "options": [
+        "Evalúa la seguridad de las vacunas antes de su comercialización.",
+        "Realiza estudios para determinar la eficacia de las vacunas.",
+        "Recopila y analiza notificaciones de sospechas de reacciones adversas a medicamentos.",
+        "Desarrolla nuevas vacunas y evalúa su seguridad en ensayos clínicos."
+      ],
+      "correct": 2,
+      "keyRule": "SEFV-H (AEMPS) = Sistema de Notificación Espontánea (tarjetas amarillas) poscomercialización.",
+      "justification": "Una vez aprobada la vacuna, el Sistema Español de Farmacovigilancia (SEFV-H) de la AEMPS monitoriza su seguridad mediante el Sistema de Notificación Espontánea (tarjetas amarillas), recopilando y analizando sospechas de reacciones adversas.",
+      "distractors": [
+        "A, B y D corresponden a fases de investigación preclínica/clínica o de autorización previa."
+      ],
+      "source": "Test Vacunas.pdf (P49)",
+      "correctiveAction": "Repasar el funcionamiento de la farmacovigilancia poscomercialización (AEMPS / tarjetas amarillas)."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué situaciones constituyen contraindicaciones absolutas para la administración de una vacuna?:",
+      "options": [
+        "Haber padecido la enfermedad para la que se vacuna.",
+        "Reacción anafiláctica a una dosis previa de la vacuna.",
+        "Enfermedad aguda leve, con o sin fiebre.",
+        "Prematuridad."
+      ],
+      "correct": 1,
+      "keyRule": "Contraindicaciones absolutas: anafilaxia previa, encefalopatía post-tosferina (≤7 días), invaginación/IDCG en rotavirus.",
+      "justification": "Una reacción anafiláctica a una dosis previa de una vacuna o a alguno de sus componentes constituye una contraindicación absoluta y permanente para recibir nuevas dosis de esa vacuna.",
+      "distractors": [
+        "A, C y D son falsas contraindicaciones de las vacunas."
+      ],
+      "source": "Test Vacunas.pdf (P50)",
+      "correctiveAction": "Diferenciar contraindicaciones absolutas, relativas y falsas contraindicaciones."
+    },
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿En qué casos la vacuna contra la tosferina está contraindicada de forma absoluta?:",
+      "options": [
+        "Si el paciente presenta antecedentes de convulsiones febriles.",
+        "Si el paciente presenta una enfermedad aguda leve, con o sin fiebre.",
+        "Si el paciente ha sufrido una encefalopatía o encefalitis en los 7 días posteriores a la administración de una dosis previa de la vacuna, y se ha atribuido directamente a la vacuna, y el paciente no se ha recuperado en menos de una semana.",
+        "Si el paciente tiene antecedentes de alergia a la penicilina."
+      ],
+      "correct": 2,
+      "keyRule": "Tosferina contraindicación absoluta: encefalopatía en los 7 días posteriores atribuida a la vacuna sin recuperación en < 1 semana.",
+      "justification": "Si tras una vacuna con componente antipertúsico aparece encefalopatía en los 7 días posteriores atribuida a la vacuna y sin recuperación completa en menos de una semana, está contraindicada de forma absoluta cualquier dosis posterior.",
+      "distractors": [
+        "A, B y D son falsas contraindicaciones."
+      ],
+      "source": "Test Vacunas.pdf (P51)",
+      "correctiveAction": "Repasar los criterios exactos de contraindicación absoluta de la vacuna antipertúsica."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué situaciones se consideran precauciones al administrar una vacuna?:",
+      "options": [
+        "Haber padecido la enfermedad para la que se vacuna.",
+        "Antecedentes de asma, eccema o atopia.",
+        "Encefalopatías refractarias y Síndrome de Guillain-Barré.",
+        "Lactancia materna (excepto fiebre amarilla)."
+      ],
+      "correct": 2,
+      "keyRule": "Precauciones: trastorno neurológico inestable/progresivo, SGB (≤6 semanas), inmunosupresión, cirugía/anestesia, reacción tipo Arthus.",
+      "justification": "Los trastornos neurológicos progresivos o inestables (encefalopatías refractarias) y el Síndrome de Guillain-Barré aparecido en las 6 semanas posteriores a una dosis previa son precauciones en las que debe valorarse riesgo/beneficio.",
+      "distractors": [
+        "A, B y D son falsas contraindicaciones."
+      ],
+      "source": "Test Vacunas.pdf (P52)",
+      "correctiveAction": "Repasar las 5 situaciones de precaución vacunal frente a las falsas contraindicaciones."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué opción es correcta en la vacunación en niños con VIH?:",
+      "options": [
+        "Se recomienda seguir el calendario de vacunación habitual sin adaptarlo al estado inmunológico del niño.",
+        "Las vacunas vivas están contraindicadas en todos los niños con VIH, independientemente de su estado inmunológico.",
+        "Se recomienda revacunar a los niños con VIH 6 meses después de la normalización de los linfocitos CD4 y la supresión viral.",
+        "Se priorizan las vacunas vivas atenuadas sobre las vacunas inactivadas en niños con VIH."
+      ],
+      "correct": 2,
+      "keyRule": "VIH con TAR: revacunar 6 meses tras normalizar CD4 y conseguir supresión viral.",
+      "justification": "En niños con VIH en tratamiento antirretroviral (TAR), se recomienda revacunar a los 6 meses de alcanzar la normalización de los linfocitos CD4 y la supresión viral. Además, sí pueden recibir vacunas vivas si sus CD4 cumplen los umbrales establecidos.",
+      "distractors": [
+        "A, B y D son incorrectas porque la vacunación en VIH sí se adapta al recuento de CD4, no contraindica todas las vivas de forma absoluta y no prioriza las atenuadas sobre las inactivadas."
+      ],
+      "source": "Test Vacunas.pdf (P53)",
+      "correctiveAction": "Repasar las pautas de inmunización en pacientes pediátricos con infección por VIH."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué es la reacción de hipersensibilidad de tipo Arthus y cuándo se debe tener precaución al administrar la vacuna toxoide difteria-tétanos en relación con esta reacción?:",
+      "options": [
+        "Es una reacción alérgica grave de tipo II que ocurre inmediatamente después de la vacunación.",
+        "Es una reacción local leve que aparece a las pocas horas de la vacunación y desaparece en pocos días.",
+        "Es una reacción inflamatoria local intensa que ocurre en la vacunación en personas con altos niveles de anticuerpos contra el toxoide. Si aparece tras una dosis de la vacuna, no se recomienda administrar otra dosis hasta pasados al menos 10 años.",
+        "Es una reacción sistémica grave de tipo I que puede poner en peligro la vida del paciente."
+      ],
+      "correct": 2,
+      "keyRule": "Reacción de Arthus = hipersensibilidad tipo III (4–12 h) por exceso de Ac anti-toxoide → no repetir Td en al menos 10 años.",
+      "justification": "La reacción de Arthus es una reacción de hipersensibilidad de tipo III mediada por inmunocomplejos en personas con títulos elevados de anticuerpos frente al toxoide diftérico o tetánico; si aparece, no debe administrarse otra dosis hasta pasados al menos 10 años.",
+      "distractors": [
+        "A y D confunden el tipo de hipersensibilidad y la gravedad sistémica.",
+        "B minimiza la intensidad inflamatoria de la reacción de Arthus."
+      ],
+      "source": "Test Vacunas.pdf (P54)",
+      "correctiveAction": "Repasar la reacción de hipersensibilidad tipo Arthus y su intervalo de 10 años."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué se recomienda para prevenir el episodio vasovagal en adolescentes después de la vacunación?:",
+      "options": [
+        "Vacunar al adolescente mientras está sentado, mantenerlo sentado o acostado si presenta síntomas.",
+        "Administrar la vacuna con el paciente de pie.",
+        "Permitir que el paciente interactúe con otros adolescentes que esperan ser vacunados.",
+        "Administrar la vacuna rápidamente sin prestar atención a la comodidad del paciente."
+      ],
+      "correct": 0,
+      "keyRule": "Prevención síncope vasovagal en adolescentes: vacunar sentados, observar 15–30 min y evitar contacto con los que esperan.",
+      "justification": "Para prevenir caídas por síncopes vasovagales en niños mayores y adolescentes, se recomienda vacunarlos sentados, mantenerlos sentados o acostados si presentan palidez o ansiedad, y evitar que interactúen con otros adolescentes que esperan ser vacunados.",
+      "distractors": [
+        "B, C y D aumentan el riesgo de síncope vasovagal, traumatismo por caída o efecto contagio ansioso."
+      ],
+      "source": "Test Vacunas.pdf (P55)",
+      "correctiveAction": "Repasar las medidas preventivas frente al episodio vasovagal en el acto vacunal."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el tratamiento de primera línea ante una sospecha de anafilaxia tras la vacunación?:",
+      "options": [
+        "Administración de antihistamínicos.",
+        "Administración de adrenalina intramuscular.",
+        "Administración de oxígeno.",
+        "Administración de líquidos intravenosos."
+      ],
+      "correct": 1,
+      "keyRule": "Anafilaxia postvacunal: 1.ª línea = Adrenalina IM precoz (0,01 mg/kg).",
+      "justification": "Ante una sospecha de anafilaxia tras la vacunación es crucial administrar adrenalina intramuscular de forma precoz (0,01 mg/kg), incluso si el diagnóstico no es de certeza, y trasladar al paciente a urgencias hospitalarias.",
+      "distractors": [
+        "A, C y D son medidas coadyuvantes o de soporte, nunca el tratamiento de primera línea."
+      ],
+      "source": "Test Vacunas.pdf (P56)",
+      "correctiveAction": "Repasar el protocolo de actuación urgente ante anafilaxia postvacunal."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "Según la Ley 41/2002, de 14 de noviembre, de autonomía del paciente, ¿cuál de las siguientes afirmaciones es correcta con respecto al consentimiento para la vacunación en menores?:",
+      "options": [
+        "En el caso de menores de edad el consentimiento lo dará su representante legal.",
+        "Los menores emancipados o los jóvenes mayores de 16 años son plenamente responsables de dar su consentimiento para la vacunación, y no es necesario el consentimiento por representación.",
+        "La vacunación en centros escolares debe consentirse por escrito.",
+        "Todas las anteriores."
+      ],
+      "correct": 3,
+      "keyRule": "Ley 41/2002 en vacunación: menores → representante legal (escuchando su opinión); ≥ 16 años o emancipados → consentimiento propio; centros escolares → por escrito.",
+      "justification": "Las tres afirmaciones figuran recogidas en el apartado de consentimiento para la vacunación: en menores lo otorga su representante legal tras escuchar su opinión, a partir de 16 años o emancipados deciden directamente (salvo incapacidad modificada) y en centros escolares requiere consentimiento escrito.",
+      "distractors": [
+        "A, B y C son todas verdaderas de forma individual, por lo que la respuesta completa es D."
+      ],
+      "source": "Test Vacunas.pdf (P57)",
+      "correctiveAction": "Repasar el consentimiento informado en vacunación según la Ley 41/2002."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué se debe hacer si se detecta una anomalía de temperatura en la conservación de las vacunas?:",
+      "options": [
+        "Administrar la vacuna de inmediato.",
+        "Ajustar la temperatura y continuar usando las vacunas.",
+        "Mezclar las vacunas afectadas con las que están bien conservadas.",
+        "Inmovilizar las vacunas afectadas e informar del incidente."
+      ],
+      "correct": 3,
+      "keyRule": "Rotura de cadena de frío (+2 a +8 °C): NO administrar, inmovilizar/etiquetar lotes afectados e informar al responsable.",
+      "justification": "Ante cualquier excursión térmica fuera del rango +2 °C a +8 °C, deben inmovilizarse (poner en cuarentena e identificar) las vacunas afectadas sin administrarlas ni mezclarlas, notificando el incidente para valorar su termoestabilidad.",
+      "distractors": [
+        "A, B y C comprometen la seguridad y eficacia inmunológica de las dosis."
+      ],
+      "source": "Test Vacunas.pdf (P58)",
+      "correctiveAction": "Repasar el protocolo de actuación ante rotura de la cadena de frío."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuáles son los lugares anatómicos recomendados para la administración de vacunas intramusculares según la edad?:",
+      "options": [
+        "En todos los casos se recomienda el deltoides.",
+        "En lactantes menores de 12 meses, la cara anterolateral externa del muslo; en lactantes de 1 a 2 años, el muslo o el deltoides; en niños mayores de 3 años y adolescentes, el deltoides.",
+        "En lactantes menores de 12 meses, el glúteo y en niños mayores de 1 año, el deltoides.",
+        "Se recomienda siempre la cara anterolateral externa del muslo, independientemente de la edad."
+      ],
+      "correct": 1,
+      "keyRule": "IM según edad: < 12 meses = vasto externo (muslo); 1–2 años = muslo o deltoides; ≥ 3 años = deltoides (nunca glúteo).",
+      "justification": "En menores de 12 meses se utiliza la cara anterolateral externa del muslo (vasto externo), entre 1 y 2 años puede elegirse muslo o deltoides según masa muscular, y a partir de los 3 años el deltoides.",
+      "distractors": [
+        "A y D generalizan un único punto sin respetar el desarrollo muscular por edad.",
+        "C es incorrecta porque la zona glútea está desaconsejada para vacunación por riesgo ciático y menor inmunogenicidad."
+      ],
+      "source": "Test Vacunas.pdf (P59)",
+      "correctiveAction": "Repasar las zonas anatómicas de inyección intramuscular vacunal por edades."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "El nirsevimab es un anticuerpo monoclonal humano producido mediante tecnología ADN recombinante y es cierto que:",
+      "options": [
+        "Se utiliza como inmunización activa protegiendo del virus respiratorio sincitial (VRS).",
+        "En los lactantes sanos entre 5-12 meses de vida se pauta una dosis al inicio de la temporada del VRS.",
+        "Se administra antes posible preferiblemente entre 24 y 48 días tras nacer.",
+        "La de 50 mg se recomienda para lactantes de menos de 5 kilogramos de peso y la de 100 mg para lactantes de 5 kilogramos o más."
+      ],
+      "correct": 3,
+      "keyRule": "Nirsevimab (inmunización pasiva VRS): 50 mg si < 5 kg; 100 mg si ≥ 5 kg.",
+      "justification": "La dosificación de nirsevimab en lactantes es de 50 mg en menores de 5 kg y de 100 mg en aquellos de 5 kg o más.",
+      "distractors": [
+        "A es falsa porque es inmunización pasiva, no activa.",
+        "B es falsa porque se pauta a los nacidos entre el 1 de abril y el 31 de marzo (menores de 6 meses al inicio de la temporada o nacidos durante ella), no de forma general hasta 12 meses sanos.",
+        "C es falsa porque en nacidos en temporada se administra entre las 24 y 48 horas, no días."
+      ],
+      "source": "Test Vacunas.pdf (P60)",
+      "correctiveAction": "Repasar las características, pauta y dosis de nirsevimab frente al VRS."
+    },
+    {
+      "id": 61,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué medidas se deben tomar para garantizar el correcto almacenamiento de las vacunas en el frigorífico?:",
+      "options": [
+        "Colocar las vacunas en cualquier estante del frigorífico, sin importar su sensibilidad a la temperatura.",
+        "Llenar el frigorífico con vacunas hasta el 90 % de su capacidad.",
+        "Colocar las vacunas más sensibles al calor cerca del congelador.",
+        "Guardar las vacunas en las puertas del frigorífico, incluyendo las que se compran en farmacias."
+      ],
+      "correct": 2,
+      "keyRule": "Frigorífico vacunas (+2 a +8 °C): nunca en puertas, ocupación máx ~50%, más termolábiles (sensibles al calor) arriba/cerca del congelador y sensibles a congelación abajo.",
+      "justification": "Las vacunas más sensibles al calor (como las vivas atenuadas) se ubican en los estantes superiores cerca del congelador, mientras que las sensibles a la congelación (con adyuvantes de aluminio) se colocan en los estantes inferiores.",
+      "distractors": [
+        "A es falsa porque hay que distribuirlas según su termosensibilidad.",
+        "B es falsa porque no debe superarse la mitad de su capacidad para permitir la circulación del aire frío.",
+        "D es falsa porque las puertas sufren mayores oscilaciones térmicas."
+      ],
+      "source": "Test Vacunas.pdf (P61)",
+      "correctiveAction": "Repasar las normas de colocación y conservación de vacunas en nevera."
+    },
+    {
+      "id": 62,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la vacuna contra la hepatitis B es incorrecta?:",
+      "options": [
+        "Se administra por vía intramuscular en tres dosis, aunque en pacientes en hemodiálisis o inmunodeprimidos pueden ser necesarias más dosis.",
+        "Si la madre tiene hepatitis B activa, el recién nacido debe recibir la primera dosis junto con la inmunoglobulina específica (IGHB) en las primeras 12 horas de vida.",
+        "La pauta para adultos es de tres dosis, y se consideran protegidos si presentan niveles de anticuerpos iguales o superiores a 10 mUI/ml tras la vacunación.",
+        "La vacuna no genera memoria inmunológica, por lo que la protección disminuye con el tiempo y se recomienda revacunación cada 5-15 años."
+      ],
+      "correct": 3,
+      "keyRule": "Hepatitis B: SÍ genera memoria inmunológica duradera aunque bajen los anti-HBs a los 5–15 años (no se revacuna rutinariamente en sanos).",
+      "justification": "Aunque el 50 % de los vacunados pierde anticuerpos detectables entre los 5 y 15 años, la memoria inmunológica permite mantener una respuesta protectora eficaz tras la exposición sin necesidad de dosis de recuerdo rutinarias.",
+      "distractors": [
+        "A, B y C son afirmaciones correctas sobre la vacuna de la hepatitis B."
+      ],
+      "source": "Test Vacunas.pdf (P62)",
+      "correctiveAction": "Repasar la duración de la protección y memoria inmunológica de la vacuna frente a hepatitis B."
+    },
+    {
+      "id": 63,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Qué componentes incluye la vacuna hexavalente?:",
+      "options": [
+        "Antígenos de difteria, tétanos, tosferina acelular, Haemophilus influenzae tipo b (Hib), hepatitis B y poliovirus inactivado, además de aluminio, lactosa, polimixina B y neomicina.",
+        "Antígenos de difteria, tétanos, tosferina, Hib, hepatitis B y poliovirus inactivado.",
+        "Antígenos de difteria, tétanos, tosferina acelular, hepatitis B y poliovirus inactivado.",
+        "Antígenos de difteria, tétanos, tosferina, Hib y hepatitis B."
+      ],
+      "correct": 0,
+      "keyRule": "Hexavalente = DTPa + Hib + VHB + VPI (+ aluminio, polimixina B y neomicina).",
+      "justification": "La vacuna hexavalente combina antígenos frente a difteria, tétanos, tosferina acelular, Haemophilus influenzae tipo b, hepatitis B y poliovirus inactivado, e incluye aluminio como adyuvante y trazas de polimixina B y neomicina.",
+      "distractors": [
+        "B omite que la tosferina es acelular y los excipientes/adyuvantes.",
+        "C y D omiten uno de los seis antígenos (Hib o VPI)."
+      ],
+      "source": "Test Vacunas.pdf (P63)",
+      "correctiveAction": "Repasar la composición completa de la vacuna hexavalente."
+    },
+    {
+      "id": 64,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la vacuna meningocócica B es incorrecta?:",
+      "options": [
+        "Existen dos vacunas con diferente número de antígenos intercambiables.",
+        "La pauta de vacunación varía según la edad, siendo necesarias más dosis en niños pequeños.",
+        "Los efectos adversos más frecuentes son dolor y eritema en el lugar de inyección, y la fiebre se reduce con el uso profiláctico de antipiréticos.",
+        "Está desarrolla con el agente patógeno vivo."
+      ],
+      "correct": 3,
+      "keyRule": "MenB = vacuna recombinante de proteínas (NO contiene agente vivo).",
+      "justification": "Las vacunas frente a meningococo B (4CMenB y MenB-fHbp) están elaboradas mediante tecnología recombinante con proteínas subcapsulares y aluminio, nunca con el agente patógeno vivo.",
+      "distractors": [
+        "A, B y C son afirmaciones correctas según el temario (el uso profiláctico de antitérmicos reduce la reactogenicidad sin interferir en la inmunogenicidad)."
+      ],
+      "source": "Test Vacunas.pdf (P64)",
+      "correctiveAction": "Repasar la naturaleza y características de las vacunas frente a meningococo B."
+    },
+    {
+      "id": 65,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes antígenos NO forma parte de la vacuna hexavalente?:",
+      "options": [
+        "Haemophilus influenzae tipo b (Hib).",
+        "Virus de la hepatitis B (HB).",
+        "Virus del sarampión (TV).",
+        "Poliovirus inactivado (VPI)."
+      ],
+      "correct": 2,
+      "keyRule": "Hexavalente NO incluye sarampión (TV).",
+      "justification": "El virus del sarampión forma parte de la vacuna triple vírica (junto a rubéola y parotiditis) o tetravírica, no de la vacuna hexavalente.",
+      "distractors": [
+        "A, B y D sí forman parte de los seis antígenos de la hexavalente."
+      ],
+      "source": "Test Vacunas.pdf (P65)",
+      "correctiveAction": "Repasar los 6 antígenos incluidos en la vacuna hexavalente."
+    },
+    {
+      "id": 66,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "¿Qué se debe tener en cuenta al actualizar el calendario de vacunación de un niño adoptado o migrante?:",
+      "options": [
+        "Se consideran válidas las dosis de vacunas documentadas por escrito y se debe tener en cuenta el tipo de vacunas utilizadas en su país de origen.",
+        "Se asume que el niño está correctamente vacunado si procede de un país con un sistema de salud desarrollado.",
+        "Se deben repetir todas las vacunas independientemente de la documentación que se presente.",
+        "Se debe realizar una serología completa para determinar qué vacunas necesita el niño."
+      ],
+      "correct": 0,
+      "keyRule": "Adoptados/migrantes: dosis documentada = dosis válida; valorar vacunas específicas del país de origen (ej. BCG, China MenC/MenACWY).",
+      "justification": "Se valoran como válidas las dosis documentadas por escrito sin reiniciar el calendario, teniendo en cuenta las vacunas administradas en el país de origen (como BCG o posibles diferencias en meningococo).",
+      "distractors": [
+        "B, C y D son incorrectas porque no se asume vacunación sin registro ni se repiten todas ni se hace serología universal sistemática."
+      ],
+      "source": "Test Vacunas.pdf (P66)",
+      "correctiveAction": "Repasar los criterios de calendarios acelerados en niños migrantes y adoptados."
+    },
+    {
+      "id": 67,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "Según la legislación española, ¿cuál es la situación general de la obligatoriedad de las vacunas?:",
+      "options": [
+        "Todas las vacunas son obligatorias para menores y adultos.",
+        "Las vacunas son obligatorias solo para adultos mayores de 65 años.",
+        "Las vacunas no son obligatorias.",
+        "Solo algunas vacunas infantiles son obligatorias por ley."
+      ],
+      "correct": 2,
+      "keyRule": "España: vacunación voluntaria (recomendada), NO obligatoria.",
+      "justification": "En España no existe obligatoriedad legal de vacunarse; las vacunas incluidas en el calendario son recomendaciones sanitarias voluntarias.",
+      "distractors": [
+        "A, B y D son incorrectas porque no hay vacunación infantil ni adulta obligatoria por ley general en España."
+      ],
+      "source": "Test Vacunas.pdf (P67)",
+      "correctiveAction": "Repasar los aspectos legales sobre obligatoriedad y voluntariedad de las vacunas en España."
+    },
+    {
+      "id": 68,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la vacuna de difteria-tétanos-tosferina es INCORRECTA?:",
+      "options": [
+        "Si aparece la reacción de Arthus tras una dosis, no se debe administrar otra dosis hasta al menos 5 años después.",
+        "El componente de la difteria puede aparecer como alta carga antigénica (D mayúscula) o baja carga antigénica (d minúscula), y el componente pertúsico aparece de forma acelular inactivado.",
+        "Se administra por vía intramuscular, y el número de dosis en calendario infantil es de 5, incluyendo la vacuna DTPa-VPI a los 6 años.",
+        "Se recomienda administrar la vacuna dTpa (baja carga antigénica) a la gestante."
+      ],
+      "correct": 0,
+      "keyRule": "Reacción de Arthus tras toxoide difteria-tétanos → esperar al menos 10 años (NO 5 años).",
+      "justification": "Si tras una dosis con toxoide diftérico o tetánico aparece una reacción de hipersensibilidad tipo Arthus, no se debe administrar otra dosis hasta pasados al menos 10 años (no 5).",
+      "distractors": [
+        "B, C y D son afirmaciones correctas sobre la nomenclatura, pauta infantil de 5 dosis y vacunación de la gestante."
+      ],
+      "source": "Test Vacunas.pdf (P68)",
+      "correctiveAction": "Repasar la nomenclatura D/d, P/p y la precaución de 10 años tras reacción de Arthus."
+    },
+    {
+      "id": 69,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la vacuna de la varicela es INCORRECTA?:",
+      "options": [
+        "Presenta el agente vivo atenuado sin adyuvantes y se debe evitar la congelación de la vacuna y proteger de la luz.",
+        "Se administra por vía subcutánea o intramuscular y el número de dosis recomendadas son 2, la primera a los 15 meses de edad y la segunda entre los 3 y 4 años de vida.",
+        "Está contraindicada durante el embarazo y en niños con alergia al huevo no anafiláctica se recomienda administrarla con precaución.",
+        "Se puede utilizar como profilaxis postexposición y si se administra junto con la vacuna contra la fiebre amarilla se recomienda separarlas al menos 4 semanas."
+      ],
+      "correct": 2,
+      "keyRule": "Varicela NO tiene relación con alergia al huevo (esa es la triple vírica / gripe).",
+      "justification": "La vacuna frente a la varicela no contiene proteína de huevo (se cultiva en células diploides humanas), por lo que la alergia al huevo no requiere precaución especial con ella (a diferencia de las indicaciones sobre huevo en triple vírica o fiebre amarilla).",
+      "distractors": [
+        "A, B y D son afirmaciones correctas recogidas en el apartado de vacuna frente a varicela del temario."
+      ],
+      "source": "Test Vacunas.pdf (P69)",
+      "correctiveAction": "Diferenciar los excipientes y precauciones de alergia al huevo entre triple vírica, gripe, fiebre amarilla y varicela."
+    },
+    {
+      "id": 70,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 15,
+      "topicName": "15. Vacunación",
+      "difficulty": "Fácil",
+      "question": "Un paciente con una herida profunda y sucia acude a urgencias. No recuerda cuándo recibió su última dosis de la vacuna antitetánica. ¿Qué se debe administrar?:",
+      "options": [
+        "Solo la vacuna antitetánica (Td).",
+        "Solo la inmunoglobulina antitetánica (IGT).",
+        "Ambas: la vacuna antitetánica y la inmunoglobulina antitetánica.",
+        "Ninguna, no es necesario administrar nada."
+      ],
+      "correct": 2,
+      "keyRule": "Herida potencialmente tetanígena + < 3 dosis o estado vacunal desconocido → Vacuna (Td) + IGT en lugares distintos.",
+      "justification": "Ante una herida potencialmente tetanígena (profunda y sucia) en un paciente con menos de 3 dosis o antecedentes desconocidos, se debe administrar tanto la vacuna antitetánica (Td, para completar primovacunación) como inmunoglobulina antitetánica (IGT) en distinta localización anatómica.",
+      "distractors": [
+        "A, B y D dejan desprotegido al paciente de forma inmediata (sin IGT) o a medio plazo (sin vacuna)."
+      ],
+      "source": "Test Vacunas.pdf (P70)",
+      "correctiveAction": "Repasar la tabla de profilaxis post-exposición frente al tétanos según tipo de herida y dosis previas."
+    }
+  ]
+}

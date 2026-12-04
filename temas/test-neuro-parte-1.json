@@ -1,0 +1,606 @@
+{
+  "metadata": {
+    "source": "Test neuro.pdf (Parte 1 disponible: Preguntas 1 a 15 y 31 a 40)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 25
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "El cerebro, el tálamo y el hipotálamo provienen de una estructura embrionaria llamada:",
+      "options": [
+        "Mesencéfalo.",
+        "Prosoencéfalo.",
+        "Diencéfalo.",
+        "Romboencéfalo."
+      ],
+      "correct": 1,
+      "keyRule": "Prosencéfalo → origina el telencéfalo (cerebro) y el diencéfalo (tálamo e hipotálamo).",
+      "justification": "Durante el desarrollo embrionario, el prosencéfalo (cerebro anterior) da origen tanto a los hemisferios cerebrales (telencéfalo) como al diencéfalo, que comprende el tálamo, el hipotálamo y la hipófisis.",
+      "distractors": [
+        "A es incorrecta porque el mesencéfalo forma la parte superior del tronco del encéfalo.",
+        "C es incompleta porque el diencéfalo incluye tálamo e hipotálamo, pero no los hemisferios cerebrales.",
+        "D es incorrecta porque el romboencéfalo origina la protuberancia, el cerebelo y el bulbo raquídeo."
+      ],
+      "source": "Test neuro.pdf (P1)",
+      "correctiveAction": "Repasar las vesículas encefálicas primarias del desarrollo embrionario (prosencéfalo, mesencéfalo y romboencéfalo)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "El tronco del encéfalo está formado por el mesencéfalo, la protuberancia y el bulbo raquídeo, y derivan de la estructura embrionaria:",
+      "options": [
+        "Mesencéfalo.",
+        "Prosoencéfalo.",
+        "Diencéfalo.",
+        "Romboencéfalo."
+      ],
+      "correct": 3,
+      "keyRule": "Protuberancia y bulbo raquídeo derivan del romboencéfalo (plantilla oficial: opción 4).",
+      "justification": "La plantilla oficial marca como correcta la opción 4 (Romboencéfalo), estructura embrionaria de la que derivan la protuberancia (metencéfalo) y el bulbo raquídeo (mielencéfalo), componentes principales del tronco encefálico junto con el mesencéfalo.",
+      "distractors": [
+        "B y C son incorrectas porque corresponden al cerebro anterior (hemisferios, tálamo e hipotálamo).",
+        "A corresponde únicamente al mesencéfalo, no al conjunto de protuberancia y bulbo."
+      ],
+      "source": "Test neuro.pdf (P2)",
+      "correctiveAction": "Asociar romboencéfalo con el origen embriológico de protuberancia y bulbo raquídeo."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta incorrecta sobre la neurona:",
+      "options": [
+        "Es la unidad funcional básica del sistema nervioso.",
+        "Los cuerpos de Nissl se encargan de la síntesis de proteínas en los axones.",
+        "Pueden ser piramidales, esféricas, estrelladas o incluso en forma de cesta.",
+        "Las neuritas son ramificaciones del pericarion y pueden ser dendritas o axones."
+      ],
+      "correct": 1,
+      "keyRule": "Cuerpos de Nissl = retículo endoplasmático rugoso en el SOMA (pericarion), NO en los axones.",
+      "justification": "Es incorrecta la opción 2 porque los cuerpos de Nissl (acúmulos de retículo endoplasmático rugoso encargados de la síntesis y transporte de proteínas) se localizan en el citoplasma del soma o pericarion neuronal, no en los axones.",
+      "distractors": [
+        "A, C y D son afirmaciones verdaderas sobre la estructura y morfología neuronal."
+      ],
+      "source": "Test neuro.pdf (P3)",
+      "correctiveAction": "Repasar la localización y función de los orgánulos del soma neuronal (cuerpos de Nissl)."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre la anatomía del sistema nervioso:",
+      "options": [
+        "Los nódulos de Ranvier carecen de vaina de mielina y permiten el impulso saltatorio.",
+        "Las células de Schwann fabrican vaina de mielina en el sistema nervioso periférico.",
+        "Los oligodendrocitos fabrican vaina de mielina en el sistema nervioso central.",
+        "Las fibras nerviosas son agrupaciones de axones rodeados de vaina de mielina."
+      ],
+      "correct": 3,
+      "keyRule": "Fibras nerviosas = agrupación de varios axones, que pueden ser mielínicas o amielínicas.",
+      "justification": "Es incorrecta la opción 4 porque las fibras nerviosas son agrupaciones de axones que no siempre están rodeadas de vaina de mielina: existen tanto fibras mielínicas como fibras amielínicas.",
+      "distractors": [
+        "A, B y C son afirmaciones correctas sobre la mielinización y la conducción saltatoria."
+      ],
+      "source": "Test neuro.pdf (P4)",
+      "correctiveAction": "Recordar la existencia de fibras nerviosas mielínicas y amielínicas y qué células mielinizan en SNC vs. SNP."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta correcta:",
+      "options": [
+        "La corteza cerebral está formada por los axones neuronales.",
+        "Los axones neuronales se sitúan en la corteza cerebral, y es la parte funcional del cerebro.",
+        "Los ganglios basales conforman la vía extrapiramidal, y su función principal es controlar el movimiento.",
+        "En la médula espinal, los cuerpos neuronales se sitúan en la periferia, y los axones en la parte interna con forma de H."
+      ],
+      "correct": 2,
+      "keyRule": "Ganglios basales = sustancia gris subcortical, origen de la vía extrapiramidal (control del movimiento).",
+      "justification": "Los núcleos o ganglios basales (núcleo caudado, putamen, globo pálido) constituyen el origen de la vía extrapiramidal, cuya función fundamental es controlar y modular el movimiento.",
+      "distractors": [
+        "A y B son falsas porque la corteza cerebral está formada por sustancia gris (cuerpos neuronales o somas), mientras que la sustancia blanca (axones mielinizados) es interna.",
+        "D es falsa porque en la médula espinal la sustancia gris (cuerpos neuronales) está en la parte interna con forma de H y la sustancia blanca (axones) en la periferia."
+      ],
+      "source": "Test neuro.pdf (P5)",
+      "correctiveAction": "Distinguir la distribución de sustancia gris y blanca en cerebro frente a médula espinal."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Indique cuál de las siguientes alteraciones, no es característica de una lesión en el lóbulo frontal:",
+      "options": [
+        "Abulia.",
+        "Discinesias.",
+        "Desinhibición.",
+        "Moria."
+      ],
+      "correct": 1,
+      "keyRule": "Discinesias = alteración de vía extrapiramidal (ganglios basales), NO del lóbulo frontal.",
+      "justification": "Las discinesias (movimientos involuntarios anormales como temblor, corea, atetosis o distonías) son características de la afectación de la vía extrapiramidal/ganglios basales, no del lóbulo frontal.",
+      "distractors": [
+        "A (falta de iniciativa), C (comportamiento social inapropiado) y D (euforia inapropiada) son síntomas característicos de lesión prefrontal/lóbulo frontal."
+      ],
+      "source": "Test neuro.pdf (P6)",
+      "correctiveAction": "Repasar los síndromes lobares (frontal, temporal, parietal y occipital) frente a la patología extrapiramidal."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Indique cuál de las siguientes funciones, no es característica de una lesión en el lóbulo temporal:",
+      "options": [
+        "Permite el reconocimiento de objetos y personas.",
+        "Integra la información que entra a través del olfato.",
+        "Se encuentra la memoria para los sonidos o la música.",
+        "Su lesión puede producir alteraciones en la memoria reciente a largo plazo."
+      ],
+      "correct": 1,
+      "keyRule": "Plantilla oficial: opción 2 (lóbulo temporal: audición, comprensión lenguaje/Wernicke, memoria y reconocimiento).",
+      "justification": "Según la plantilla oficial del test, se marca la opción 2 (el lóbulo temporal se caracteriza por albergar la corteza auditiva, el área de Wernicke, el reconocimiento de objetos/personas y la memoria reciente y a largo plazo, incluida la musical).",
+      "distractors": [
+        "A, C y D recogen funciones atribuidas directamente al lóbulo temporal en el temario."
+      ],
+      "source": "Test neuro.pdf (P7)",
+      "correctiveAction": "Repasar las funciones principales del lóbulo temporal y sus alteraciones (prosopagnosia, amusia, afasia de Wernicke)."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "La incapacidad para realizar cálculos matemáticos se corresponde con una lesión del lóbulo:",
+      "options": [
+        "Temporal.",
+        "Frontal.",
+        "Occipital.",
+        "Parietal."
+      ],
+      "correct": 3,
+      "keyRule": "Acalculia (incapacidad para el cálculo matemático) → lesión del lóbulo PARIETAL.",
+      "justification": "El lóbulo parietal integra la información sensorial permitiendo el pensamiento abstracto y el cálculo; su lesión produce acalculia (junto con agrafia, agnosognosia y agrafestesia).",
+      "distractors": [
+        "A, B y C no son los responsables principales del cálculo matemático."
+      ],
+      "source": "Test neuro.pdf (P8)",
+      "correctiveAction": "Asociar acalculia, agrafia y agnosognosia al lóbulo parietal."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "La pérdida para poder expresarse a través de la escritura, haciendo signos o hablando, y manteniendo la capacidad de entendimiento, recibe el nombre de:",
+      "options": [
+        "Afasia de Broca.",
+        "Afasia de Werkicke.",
+        "Afasia global.",
+        "Afasia anómica."
+      ],
+      "correct": 0,
+      "keyRule": "Afasia de Broca (motora) = NO fluidez, SÍ comprensión, NO repetición.",
+      "justification": "La lesión del área de Broca (lóbulo frontal dominante) produce una afasia motora o no fluente en la que el paciente pierde la capacidad de articular palabras y escribir con fluidez, manteniendo intacta la comprensión.",
+      "distractors": [
+        "B es incorrecta porque en la afasia de Wernicke está alterada la comprensión.",
+        "C es incorrecta porque la afasia global altera tanto fluidez como comprensión.",
+        "D es incorrecta porque en la afasia anómica se conserva la fluidez y la comprensión, fallando solo la nominación."
+      ],
+      "source": "Test neuro.pdf (P9)",
+      "correctiveAction": "Dominar la tabla de afasias (Broca vs. Wernicke vs. conducción vs. anómica)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "La afasia sensitiva se produce por una lesión a nivel:",
+      "options": [
+        "Área de Broca.",
+        "Lóbulo temporal.",
+        "Lóbulo Parietal.",
+        "Lóbulo Frontal."
+      ],
+      "correct": 1,
+      "keyRule": "Afasia sensitiva (Wernicke) = lesión en el lóbulo TEMPORAL dominante.",
+      "justification": "El área de Wernicke (zona receptiva del lenguaje) se localiza en el lóbulo temporal dominante; su lesión provoca afasia sensitiva o receptiva, impidiendo comprender órdenes sencillas y emitir un mensaje con sentido.",
+      "distractors": [
+        "A y D corresponden a la afasia motora (área de Broca en lóbulo frontal).",
+        "C es incorrecta porque el lóbulo parietal no aloja el área de Wernicke."
+      ],
+      "source": "Test neuro.pdf (P10)",
+      "correctiveAction": "Recordar: Broca = frontal (motora); Wernicke = temporal (sensitiva)."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre la anencefalia:",
+      "options": [
+        "Afecta al extremo cefálico del tubo neural.",
+        "Las estructuras centrales superiores no se forman correctamente.",
+        "Afecta entre los días 23 y 26.",
+        "No existe tratamiento ni intervenciones curativas."
+      ],
+      "correct": 2,
+      "keyRule": "Plantilla oficial: opción 3 (Nota: el temario recoge cierre del extremo cefálico entre los días 23 y 26 tras la concepción).",
+      "justification": "La plantilla oficial marca la opción 3 como respuesta correcta al enunciado negativo. Conviene tener presente que en el temario se describe la anencefalia como falta de cierre del tubo neural en el extremo cefálico entre los días 23 y 26 tras la concepción, con ausencia de estructuras cerebrales superiores y sin tratamiento curativo.",
+      "distractors": [
+        "A, B y D recogen características propias de la anencefalia como defecto grave del cierre del tubo neural."
+      ],
+      "source": "Test neuro.pdf (P11)",
+      "correctiveAction": "Repasar los plazos embrionarios de cierre del tubo neural (extremo cefálico días 23-26 vs. caudal semanas 3-4)."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "El principal regulador de la vida vegetativa es:",
+      "options": [
+        "Tálamo.",
+        "Hipotálamo.",
+        "Hormonas de acción directa.",
+        "Hormonas de acción indirecta."
+      ],
+      "correct": 1,
+      "keyRule": "Hipotálamo = centro integrador y regulador principal de la vida vegetativa y homeostasis.",
+      "justification": "El hipotálamo (en el diencéfalo) es el principal regulador del sistema nervioso autónomo o vegetativo, la temperatura corporal, la ingesta, el equilibrio hídrico y el eje neuroendocrino.",
+      "distractors": [
+        "A es incorrecta porque el tálamo actúa como estación de relevo sensitivo y motor.",
+        "C y D son incorrectas porque no son estructuras reguladoras centrales de la vida vegetativa."
+      ],
+      "source": "Test neuro.pdf (P12)",
+      "correctiveAction": "Diferenciar las funciones del tálamo y el hipotálamo dentro del diencéfalo."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "La decusación de las neuronas motoras se produce a nivel de:",
+      "options": [
+        "Téctum.",
+        "Tegmentum.",
+        "Mielencéfalo.",
+        "Puente de Varolio."
+      ],
+      "correct": 2,
+      "keyRule": "Decusación piramidal (fibras motoras corticoespinales) = bulbo raquídeo o MIELENCÉFALO.",
+      "justification": "Las fibras corticoespinales que descienden de la corteza motora se cruzan al lado opuesto en la decusación piramidal situada en la superficie anterior del bulbo raquídeo, también denominado mielencéfalo.",
+      "distractors": [
+        "A y B son incorrectas porque el téctum y el tegmentum forman parte del mesencéfalo.",
+        "D es incorrecta porque la protuberancia o puente de Varolio se sitúa por encima del bulbo."
+      ],
+      "source": "Test neuro.pdf (P13)",
+      "correctiveAction": "Recordar que bulbo raquídeo = mielencéfalo y que allí ocurre la decusación piramidal."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre el Síndrome de Brown-Séquard:",
+      "options": [
+        "Se produce por una lesión unilateral (hemisección) de la médula espinal.",
+        "Aparece hipoalgesia termoalgésica en el lado ipsilateral.",
+        "Hiperreflexia y signo de Babinski en el lado ipsilateral.",
+        "Se conserva el tacto fino en el lado contralateral."
+      ],
+      "correct": 1,
+      "keyRule": "Brown-Séquard (hemisección medular): déficit motor y propioceptivo IPSILATERAL; termoalgesia CONTRALATERAL.",
+      "justification": "Es incorrecta la opción 2 porque la sensibilidad termoalgésica (vía espinotalámica lateral) decusa al entrar en la médula espinal, por lo que en el síndrome de hemisección medular o de Brown-Séquard la hipoestesia termoalgésica aparece en el lado CONTRALATERAL a la lesión.",
+      "distractors": [
+        "A, C y D son ciertas: la lesión es unilateral y produce paresia espástica (Babinski/hiperreflexia) e hipoestesia profunda/tacto epicrítico ipsilateral, conservando el tacto fino en el lado contralateral."
+      ],
+      "source": "Test neuro.pdf (P14)",
+      "correctiveAction": "Esquematizar qué vías decusan en la médula (termoalgésica) y cuáles en el bulbo (motora y cordones posteriores)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre el Shock medular:",
+      "options": [
+        "Cursa con hipotensión, bradicardia e hipotermia.",
+        "Es una lesión secundaria a la isquemia medular.",
+        "Desaparece la función refleja de la médula espinal.",
+        "Es irreversible."
+      ],
+      "correct": 2,
+      "keyRule": "Shock medular = estado fisiológico transitorio (~48 h) con arreflexia/parálisis flácida por debajo de la lesión.",
+      "justification": "En el shock medular (estado fisiológico transitorio tras un traumatismo medular) desaparece temporalmente la función refleja de la médula espinal por debajo de la lesión, cursando con parálisis flácida, arreflexia y pérdida de sensibilidad y control de esfínteres.",
+      "distractors": [
+        "A describe el shock neurogénico (distributivo por pérdida simpática), no el shock medular.",
+        "B y D son falsas porque es un estado fisiológico transitorio que dura aproximadamente 48 horas y revierte al recuperarse la actividad refleja."
+      ],
+      "source": "Test neuro.pdf (P15)",
+      "correctiveAction": "No confundir shock medular (arreflexia transitoria ~48 h) con shock neurogénico (hipotensión + bradicardia + hipotermia)."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Una puntuación de 3 en la escala de Ranking modificada indica:",
+      "options": [
+        "Afectación muy leve: pueden realizar tareas y actividades habituales con alguna limitación.",
+        "Moderada: requieren algo de ayuda, pero pueden caminar solos.",
+        "Moderadamente grave: dependiente para actividades básicas de la vida diaria, pero sin necesidad de supervisión continuada (necesidades personales sin ayuda).",
+        "Leve: incapacidad para realizar algunas actividades previas, pero pueden valerse por sí mismos, sin necesidad de ayuda."
+      ],
+      "correct": 1,
+      "keyRule": "Rankin modificada (mRS): 0 sin síntomas; 1-2 leve independiente; 3 moderada (requiere algo de ayuda, camina solo).",
+      "justification": "En la escala de Rankin modificada (mRS), una puntuación de 3 corresponde a discapacidad moderada: el paciente requiere algo de ayuda en sus actividades, pero puede caminar solo sin asistencia.",
+      "distractors": [
+        "A (1 punto) y D (2 puntos) corresponden a grados leves con independencia.",
+        "C corresponde a una puntuación de 4 (incapacidad moderadamente grave)."
+      ],
+      "source": "Test neuro.pdf (P31)",
+      "correctiveAction": "Repasar la graduación de 0 a 6 de la escala de Rankin modificada (mRS)."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "No es un síntoma característico de la presencia de un tumor cerebral:",
+      "options": [
+        "Cefalea.",
+        "Papiledema.",
+        "Vómitos de predominio nocturno.",
+        "Diabetes insípida."
+      ],
+      "correct": 2,
+      "keyRule": "Tumores cerebrales / HTIC: cefalea que despierta al niño + vómitos MATUTINOS repetitivos (no nocturnos).",
+      "justification": "Los tumores cerebrales en pediatría cursan de forma característica con vómitos matutinos repetitivos (en escopetazo), no de predominio nocturno.",
+      "distractors": [
+        "A (cefalea matutina o que despierta al niño), B (papiledema) y D (trastornos endocrinos como diabetes insípida en localización diencefálica) sí son síntomas frecuentes de tumor cerebral."
+      ],
+      "source": "Test neuro.pdf (P32)",
+      "correctiveAction": "Recordar la clínica típica de los tumores del SNC en pediatría y su relación con la HTIC."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Ante la presencia de ataxia, vértigo, tortícolis y nistagmo ¿en qué zona anatómica sospecharía que se presenta una tumoración?:",
+      "options": [
+        "Troncoencefálico.",
+        "Supratentorial.",
+        "Medular.",
+        "Cerebeloso."
+      ],
+      "correct": 3,
+      "keyRule": "Tumor cerebeloso → ataxia, vértigo, tortícolis y nistagmo.",
+      "justification": "Los tumores de localización cerebelosa se manifiestan de forma predominante con ataxia, vértigo, tortícolis y nistagmo.",
+      "distractors": [
+        "A cursa con pares craneales, piramidalismo y vómitos intratables.",
+        "B cursa con crisis, hemiparesia y alteración cognitiva o del comportamiento.",
+        "C cursa con dolor dorsolumbar, paraplejía y trastornos esfinterianos."
+      ],
+      "source": "Test neuro.pdf (P33)",
+      "correctiveAction": "Asociar cada localización tumoral (supratentorial, cerebelosa, troncoencefálica, diencefálica, medular) con su clínica guía."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre la mielopatía aguda:",
+      "options": [
+        "La esclerosis múltiple es un tipo de mielopatía.",
+        "El déficit puede instaurarse en semanas.",
+        "Se incluyen causas traumáticas.",
+        "Puede producirse por lesiones de parto."
+      ],
+      "correct": 2,
+      "keyRule": "Mielopatía aguda = lesión medular brusca excluyendo las causas traumáticas evidentes (según definición clásica del tema; plantilla: opción 3).",
+      "justification": "La plantilla oficial señala como incorrecta la opción 3, dado que la definición clásica de mielopatía aguda recoge cualquier proceso patológico que afecte bruscamente a la médula espinal excluyendo las causas traumáticas evidentes.",
+      "distractors": [
+        "A, B y D figuran en el tema y en la tabla etiológica de mielopatía aguda (inflamatoria como EM, formas crónicas en semanas y lesiones de parto por hiperextensión/nalgas)."
+      ],
+      "source": "Test neuro.pdf (P34)",
+      "correctiveAction": "Repasar la definición y clasificación cronológica y etiológica de la mielopatía aguda."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre el ICTUS en pediatría:",
+      "options": [
+        "El ictus arterial neonatal aparece entre la 20 semana de gestación a los 28 días post natales.",
+        "Las cardiopatías son la causa embólica principal.",
+        "La enfermedad de moyamoya causa inflamación vascular.",
+        "Las trombofilias es la causa hemorrágica más habitual."
+      ],
+      "correct": 3,
+      "keyRule": "Ictus pediátrico: trombofilias = causa de ictus ISQUÉMICO; hemorrágico = MAV, cavernomas, tumores o aneurismas.",
+      "justification": "Es incorrecta la opción 4 porque las trombofilias constituyen un factor predisponente de ictus ISQUÉMICO en pediatría, mientras que las causas habituales de ictus hemorrágico son las malformaciones arteriovenosas, cavernomas, tumores o aneurismas.",
+      "distractors": [
+        "A, B y C son afirmaciones recogidas en el apartado de ictus pediátrico del temario."
+      ],
+      "source": "Test neuro.pdf (P35)",
+      "correctiveAction": "Diferenciar las etiologías del ictus isquémico frente al ictus hemorrágico en pediatría."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Difícil",
+      "question": "Señale la respuesta correcta sobre la Otawa SAH Rule:",
+      "options": [
+        "Está indicada en personas mayores de 21 años.",
+        "El paciente debe presentar cefalea aguda de al menos 6 horas de duración.",
+        "No debe usarse en pacientes con déficits neurológicos previos.",
+        "Si el paciente presenta tres o más criterios tiene alto riesgo de presentar una hemorragia subaracnoidea no traumática."
+      ],
+      "correct": 2,
+      "keyRule": "Ottawa SAH Rule: NO debe usarse en pacientes con déficits neurológicos nuevos/previos (se aplica en cefalea aguda sin déficit neurológico).",
+      "justification": "La regla de Ottawa para hemorragia subaracnoidea (Ottawa SAH Rule) se aplica en pacientes adultos (> 15 años) con cefalea aguda no traumática que alcanza su intensidad máxima en ≤ 1 hora y sin déficits neurológicos, por lo que no debe emplearse cuando existen déficits neurológicos previos.",
+      "distractors": [
+        "A es incorrecta porque se aplica desde los 15 años.",
+        "B es incorrecta porque el criterio es cefalea que alcanza su pico en menos de 1 hora (no ≥ 6 horas).",
+        "D es incorrecta porque basta con cumplir 1 solo criterio de la regla para no poder descartar HSA."
+      ],
+      "source": "Test neuro.pdf (P36)",
+      "correctiveAction": "Repasar los criterios de aplicación y exclusión de la Ottawa SAH Rule."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "Para la identificación rápida de un posible ICTUS en el servicio de urgencias se utiliza:",
+      "options": [
+        "FASTR.",
+        "Escala ROSIER.",
+        "PedNIHSS.",
+        "Rankin Modificado."
+      ],
+      "correct": 1,
+      "keyRule": "FASTR = extrahospitalaria; ROSIER = cribado rápido en URGENCIAS; PedNIHSS = gravedad hospitalaria; Rankin = discapacidad postictus.",
+      "justification": "La escala ROSIER (Recognition of Stroke in the Emergency Room) es la herramienta clínica utilizada para la identificación rápida de un posible ictus en el servicio de urgencias (positiva si puntuación ≥ +1).",
+      "distractors": [
+        "A (FASTR) es una escala de detección rápida extrahospitalaria.",
+        "C (PedNIHSS) valora la gravedad y evolución neurológica a nivel intrahospitalario.",
+        "D (Rankin Modificado) mide la discapacidad funcional postictus."
+      ],
+      "source": "Test neuro.pdf (P37)",
+      "correctiveAction": "Distinguir el ámbito de uso de FASTR, ROSIER, PedNIHSS y Rankin Modificada."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre el sistema nervioso autónomo:",
+      "options": [
+        "El sistema simpático se localiza a la altura de C1-L2.",
+        "Los núcleos parasimpáticos se sitúan en los pares craneales II, III, VIII, IX y X.",
+        "El principal neurotransmisor del sistema parasimpático son las catecolaminas.",
+        "El simpático relaja el músculo detrusor."
+      ],
+      "correct": 3,
+      "keyRule": "Simpático en vejiga: relaja el músculo detrusor y contrae el trígono y esfínter vesical ('aguanta' la micción).",
+      "justification": "El sistema nervioso simpático relaja el músculo detrusor de la vejiga y contrae el trígono y el esfínter vesical, inhibiendo la micción ('aguanta' la micción en situación de lucha o huida).",
+      "distractors": [
+        "A es falsa porque el sistema simpático se localiza en las astas laterales de T1 a L2 (no C1-L2).",
+        "B es falsa porque los núcleos parasimpáticos craneales corresponden a los pares III, VII, IX y X.",
+        "C es falsa porque el neurotransmisor del sistema parasimpático es la acetilcolina (ACh), no las catecolaminas."
+      ],
+      "source": "Test neuro.pdf (P38)",
+      "correctiveAction": "Repasar la tabla comparativa entre sistema nervioso simpático y parasimpático (localización, neurotransmisores y efectos)."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Media",
+      "question": "Para valorar el II par craneal:",
+      "options": [
+        "Daremos al paciente a oler diferentes sustancias con los ojos cerrados.",
+        "Iluminaremos el ojo con una linterna y valoraremos el movimiento pupilar del mismo ojo.",
+        "Iluminaremos el ojo con una linterna y valoraremos el movimiento pupilar del mismo ojo contario.",
+        "Colocaremos un diapasón retroauricular."
+      ],
+      "correct": 1,
+      "keyRule": "II par (nervio óptico): rama aferente del reflejo fotomotor (al iluminar el ojo se valora la miosis pupilar).",
+      "justification": "El II par craneal (nervio óptico) constituye la rama aferente del reflejo fotomotor: al iluminar el ojo con una linterna se valora la respuesta pupilar (miosis) mediada por la vía aferente del II par y la eferente del III par.",
+      "distractors": [
+        "A explora el I par craneal (nervio olfatorio).",
+        "C describe incorrectamente la exploración ('mismo ojo contrario').",
+        "D explora el VIII par craneal (nervio vestibulococlear, prueba de Rinne)."
+      ],
+      "source": "Test neuro.pdf (P39)",
+      "correctiveAction": "Repasar la exploración de los 12 pares craneales y los reflejos fotomotor directo y consensual."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 17,
+      "topicName": "17. Neurología",
+      "difficulty": "Fácil",
+      "question": "La parálisis de Bell es una afectación unilateral del:",
+      "options": [
+        "III par craneal.",
+        "VII par craneal.",
+        "V par craneal.",
+        "VIII par craneal."
+      ],
+      "correct": 1,
+      "keyRule": "Parálisis de Bell ('a frigore') = afectación unilateral del VII par craneal (Nervio Facial).",
+      "justification": "La parálisis de Bell o 'a frigore' es la forma más frecuente de parálisis facial periférica y se debe a la inflamación o compresión del VII par craneal (nervio facial), provocando debilidad o parálisis de la hemicara ipsilateral.",
+      "distractors": [
+        "A (III par: motor ocular común), C (V par: trigémino) y D (VIII par: estatoacústico) no causan parálisis de Bell."
+      ],
+      "source": "Test neuro.pdf (P40)",
+      "correctiveAction": "Asociar la parálisis de Bell y el síndrome de Ramsay Hunt con el VII par craneal (facial)."
+    }
+  ]
+}

@@ -1,0 +1,2373 @@
+{
+  "metadata": {
+    "source": "Test Epidemiología.pdf (Parte 1: Preguntas 1 a 50)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 100
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Según el origen etimológico de la palabra \"epidemiología\", ¿qué significa este término?:",
+      "options": [
+        "Estudio o tratado sobre enfermedades.",
+        "Estudio o tratado sobre la población.",
+        "Estudio de las condiciones de la salud en el tiempo.",
+        "Estudio de la distribución de enfermedades en la población."
+      ],
+      "correct": 1,
+      "keyRule": "Etimología de epidemiología: epi (sobre) + demos (pueblo/población) + logos (estudio/tratado).",
+      "justification": "Etimológicamente, epidemiología deriva de los vocablos griegos 'epi' (sobre o encima), 'demos' (pueblo o población) y 'logía' de 'logos' (estudio o tratado), por lo que significa estudio o tratado sobre la población.",
+      "distractors": [
+        "A, C y D describen definiciones conceptuales modernas o parciales, no el significado etimológico literal."
+      ],
+      "source": "Test Epidemiología.pdf (P1)",
+      "correctiveAction": "Repasar la etimología y los fundamentos históricos de la epidemiología."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el documento más antiguo relacionado con actividades epidemiológicas?:",
+      "options": [
+        "Los textos médicos de Hipócrates.",
+        "El papiro de Ebers.",
+        "El tratado de John Snow sobre el cólera.",
+        "La obra de Hirsch de 1883."
+      ],
+      "correct": 1,
+      "keyRule": "Documento más antiguo con actividades epidemiológicas = Papiro de Ebers (1534 a.C.).",
+      "justification": "El documento histórico más antiguo que refleja actividades epidemiológicas es el papiro de Ebers, datado en el año 1534 a.C. en el antiguo Egipto, donde se describían enfermedades infecciosas y oculares.",
+      "distractors": [
+        "A, C y D son obras posteriores en la historia de la medicina y la epidemiología."
+      ],
+      "source": "Test Epidemiología.pdf (P2)",
+      "correctiveAction": "Recordar el papiro de Ebers como el primer testimonio histórico epidemiológico."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Por qué es reconocido John Snow en el ámbito de la epidemiología moderna?:",
+      "options": [
+        "Por ser el autor del primer tratado médico de enfermedades infecciosas.",
+        "Por descubrir el mecanismo de transmisión del cólera a través del aire.",
+        "Por demostrar que el cólera se transmitía por aguas contaminadas.",
+        "Por describir enfermedades infecciosas en la población egipcia."
+      ],
+      "correct": 2,
+      "keyRule": "John Snow (1854) = Padre de la epidemiología moderna → cólera por aguas contaminadas.",
+      "justification": "John Snow (1854) es considerado el padre de la epidemiología moderna por sus trabajos en Londres que demostraron la transmisión del cólera a través de aguas fecales contaminadas.",
+      "distractors": [
+        "B es incorrecta porque la transmisión demostrada fue hídrica, no aérea.",
+        "A y D no corresponden a la aportación de John Snow."
+      ],
+      "source": "Test Epidemiología.pdf (P3)",
+      "correctiveAction": "Asociar a John Snow (1854) con el brote de cólera en Londres y el agua contaminada."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Según McMahon y Pugh, en 1970, ¿cuál es un objetivo clave de la epidemiología?:",
+      "options": [
+        "Estudiar las causas de las enfermedades infecciosas.",
+        "Planificar correctamente los servicios de salud.",
+        "Identificar los remedios más efectivos para las enfermedades.",
+        "Describir las enfermedades de una población en el tiempo."
+      ],
+      "correct": 1,
+      "keyRule": "McMahon y Pugh (1970): asegurar una planificación correcta de los servicios de salud.",
+      "justification": "McMahon y Pugh (1970) definieron la epidemiología como el estudio de la distribución de la salud, de la enfermedad y de sus determinantes para asegurar una planificación correcta de los servicios de salud, vigilar la enfermedad y ejecutar programas de prevención y control.",
+      "distractors": [
+        "A, C y D no recogen la finalidad explícita destacada en la definición de McMahon y Pugh."
+      ],
+      "source": "Test Epidemiología.pdf (P4)",
+      "correctiveAction": "Repasar las definiciones históricas de epidemiología por autor (Hirsch, Taylor, McMahon y Pugh, Rich)."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué definió Hirsch en 1883 como parte de la epidemiología?:",
+      "options": [
+        "El estudio de las enfermedades infecciosas en la Antigüedad.",
+        "La identificación de los determinantes ecológicos de las enfermedades.",
+        "La intervención en el curso natural de la enfermedad para mejorar la salud de la población.",
+        "La descripción de la ocurrencia y distribución de enfermedades en distintas épocas y lugares."
+      ],
+      "correct": 3,
+      "keyRule": "Hirsch (1883) = descripción de ocurrencia, distribución y tipos de enfermedades en distintas épocas y lugares.",
+      "justification": "Hirsch (1883) definió la epidemiología como una descripción de las ocurrencias, distribución y tipos de enfermedades que afectan al ser humano en distintas épocas y puntos de la superficie terrestre, junto con sus condiciones externas.",
+      "distractors": [
+        "B alude a Rich (1967) y C a Taylor (1967)."
+      ],
+      "source": "Test Epidemiología.pdf (P5)",
+      "correctiveAction": "Distinguir la definición de Hirsch (1883) de las de Taylor y Rich (1967)."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes características define principalmente el paradigma de la \"caja negra\" en epidemiología, según la clasificación de Mervyn Susser?:",
+      "options": [
+        "Estudio de los determinantes sociales de la salud y diseño de intervenciones comunitarias.",
+        "Empleo de técnicas de biología molecular para explicar mecanismos fisiopatológicos de las enfermedades.",
+        "Análisis estadístico de factores de riesgo individuales asociados a enfermedades crónicas, sin explorar mecanismos causales subyacentes.",
+        "Investigación de enfermedades infecciosas mediante modelos monocausales basados en la teoría del germen."
+      ],
+      "correct": 2,
+      "keyRule": "Era de enfermedades crónicas y caja negra (Susser, desde 1950): asociación estadística exposición-enfermedad sin detallar mecanismos causales.",
+      "justification": "La tercera era descrita por Mervyn Susser (desde 1950) es la de las enfermedades crónicas y de la caja negra, caracterizada por relacionar estadísticamente factores de riesgo individuales con enfermedades crónicas sin profundizar necesariamente en los mecanismos causales intermedios.",
+      "distractors": [
+        "D corresponde a la segunda era (enfermedades infecciosas y teoría microbiológica, 1880-1950).",
+        "A y B no definen el paradigma de la caja negra."
+      ],
+      "source": "Test Epidemiología.pdf (P6)",
+      "correctiveAction": "Repasar las tres eras epidemiológicas de Mervyn Susser."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Según la OMS, ¿cuál es el propósito principal de la epidemiología en el control de problemas de salud?:",
+      "options": [
+        "Estudiar la distribución y los determinantes de estados o eventos relacionados con la salud.",
+        "Evaluar la efectividad de los tratamientos médicos en pacientes individuales.",
+        "Identificar exclusivamente los agentes infecciosos responsables de enfermedades.",
+        "Diseñar medicamentos para el tratamiento de enfermedades crónicas."
+      ],
+      "correct": 0,
+      "keyRule": "OMS: estudio de la distribución y determinantes de estados o eventos relacionados con la salud y su aplicación al control.",
+      "justification": "La OMS define la epidemiología como el estudio de la distribución y los determinantes de estados o eventos, en particular de enfermedades, relacionados con la salud y la aplicación de esos estudios al control de enfermedades y otros problemas de salud.",
+      "distractors": [
+        "B, C y D restringen o desvían el enfoque poblacional definido por la OMS."
+      ],
+      "source": "Test Epidemiología.pdf (P7)",
+      "correctiveAction": "Memorizar la definición literal de epidemiología de la OMS."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué considera la epidemiología al analizar los determinantes sociales de la salud?:",
+      "options": [
+        "Identificar la historia natural de la enfermedad.",
+        "Valorar las herramientas diagnósticas para enfermedades emergentes.",
+        "Determinar quiénes son afectados, cuándo y dónde.",
+        "Estudiar la frecuencia de los fenómenos patológicos en los brotes."
+      ],
+      "correct": 2,
+      "keyRule": "Epidemiología social / triada epidemiológica: persona (quiénes), tiempo (cuándo) y lugar (dónde).",
+      "justification": "Al considerar los determinantes sociales de la salud (epidemiología social), se define a qué personas afecta el factor, cuándo son afectados y dónde, utilizando las variables persona, tiempo y lugar como triada epidemiológica.",
+      "distractors": [
+        "A, B y D corresponden a otros objetivos generales de la epidemiología distintos de las variables de la triada epidemiológica."
+      ],
+      "source": "Test Epidemiología.pdf (P8)",
+      "correctiveAction": "Relacionar la epidemiología social con las variables de la triada epidemiológica (persona, tiempo y lugar)."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué fase del proceso de planificación sanitaria NO utiliza la epidemiología de manera directa?:",
+      "options": [
+        "Ejecución de las actividades diseñadas.",
+        "Identificación del problema.",
+        "Evaluación de lo realizado.",
+        "Priorización de las necesidades del grupo afectado."
+      ],
+      "correct": 0,
+      "keyRule": "Planificación sanitaria: la epidemiología participa en identificación, priorización, diseño y evaluación, NO en la ejecución directa.",
+      "justification": "En el proceso de planificación sanitaria, la epidemiología interviene en la identificación del problema, la priorización de necesidades y la evaluación de resultados; la ejecución operativa de las actividades diseñadas no utiliza la epidemiología de manera directa.",
+      "distractors": [
+        "B, C y D son fases en las que el análisis epidemiológico sí es una herramienta directa."
+      ],
+      "source": "Test Epidemiología.pdf (P9)",
+      "correctiveAction": "Repasar el papel de la epidemiología dentro de las fases de la planificación sanitaria."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes es un objetivo general de la epidemiología relacionado con las enfermedades infrecuentes o nuevas patologías en la población?:",
+      "options": [
+        "Estudiar la evolución de los procesos patológicos en una pandemia.",
+        "Describir los determinantes sociales de la salud.",
+        "Diseñar estrategias para la ejecución de programas sanitarios.",
+        "Identificar nuevas patologías y sus pruebas diagnósticas."
+      ],
+      "correct": 3,
+      "keyRule": "Objetivo general: identificar nuevas patologías, su clínica y las pruebas diagnósticas adecuadas.",
+      "justification": "Uno de los objetivos o fines generales de la epidemiología es descubrir nuevas patologías o enfermedades infrecuentes para su rápida identificación, descripción clínica y elección de las pruebas diagnósticas adecuadas.",
+      "distractors": [
+        "A, B y C corresponden a otros objetivos distintos (historia natural, determinantes y planificación)."
+      ],
+      "source": "Test Epidemiología.pdf (P10)",
+      "correctiveAction": "Repasar la lista completa de objetivos o fines de la epidemiología."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Uno de los objetivos de la epidemiología es la docencia e investigación en relaciones de causalidad. ¿Qué implica este objetivo para el desarrollo de la disciplina?:",
+      "options": [
+        "Confirmar que los tratamientos aplicados han tenido éxito en un grupo específico.",
+        "Aumentar el conocimiento científico y formar nuevos epidemiólogos.",
+        "Identificar precozmente enfermedades de declaración obligatoria.",
+        "Diseñar normativas legales para la declaración de enfermedades."
+      ],
+      "correct": 1,
+      "keyRule": "Docencia e investigación = ampliar el conocimiento científico y formar nuevos profesionales.",
+      "justification": "El objetivo de docencia e investigación en relaciones de causalidad busca incrementar el conocimiento científico de la disciplina y formar nuevos epidemiólogos.",
+      "distractors": [
+        "C corresponde a vigilancia epidemiológica y A y D no definen la docencia e investigación."
+      ],
+      "source": "Test Epidemiología.pdf (P11)",
+      "correctiveAction": "Diferenciar cada objetivo de la epidemiología con su finalidad práctica."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Dentro de los objetivos de la epidemiología, ¿cuál se relaciona con la vigilancia epidemiológica según lo establecido en el RD 2210/1995?:",
+      "options": [
+        "Evaluar las intervenciones aplicadas para controlar enfermedades crónicas.",
+        "Incrementar el conocimiento científico sobre nuevas patologías.",
+        "Detectar tempranamente y controlar enfermedades de declaración obligatoria.",
+        "Analizar las relaciones entre determinantes sociales y eventos de salud."
+      ],
+      "correct": 2,
+      "keyRule": "Vigilancia epidemiológica (RD 2210/1995) = identificación precoz y control de las EDO.",
+      "justification": "El objetivo de vigilancia epidemiológica se refiere a la identificación precoz y el control de las enfermedades de declaración obligatoria (EDO) reguladas en el Real Decreto 2210/1995.",
+      "distractors": [
+        "A, B y D aluden a evaluación, investigación o determinantes sociales, no al objeto específico del RD 2210/1995."
+      ],
+      "source": "Test Epidemiología.pdf (P12)",
+      "correctiveAction": "Asociar RD 2210/1995 con Red Nacional de Vigilancia Epidemiológica y EDO."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál es la función principal de la epidemiología dentro de su marco conceptual propio y su relación con la planificación sanitaria?:",
+      "options": [
+        "Analizar los determinantes sociales de la salud en poblaciones vulnerables.",
+        "Identificar las razones detrás de las variaciones en los problemas de salud a lo largo del tiempo.",
+        "Recopilar datos experimentales para verificar hipótesis científicas en laboratorio.",
+        "Desarrollar estrategias para la ejecución de actividades de planificación sanitaria."
+      ],
+      "correct": 1,
+      "keyRule": "Función principal de la epidemiología: identificar las razones de las variaciones de los problemas de salud en el tiempo.",
+      "justification": "El temario distingue los objetivos generales de la función principal de la epidemiología, que consiste en identificar las razones detrás de las variaciones en los problemas de salud que surgen en una comunidad a lo largo del tiempo.",
+      "distractors": [
+        "A, C y D no recogen la definición literal de la función principal de la epidemiología."
+      ],
+      "source": "Test Epidemiología.pdf (P13)",
+      "correctiveAction": "Distinguir entre los objetivos de la epidemiología y su función principal."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "En relación con el método epidemiológico, ¿qué fase implica la elaboración de una pregunta de investigación basada en los datos observados?:",
+      "options": [
+        "Valoración del fenómeno a estudiar.",
+        "Generación de la hipótesis de trabajo.",
+        "Verificación de la hipótesis.",
+        "Conclusiones y medidas a adoptar."
+      ],
+      "correct": 1,
+      "keyRule": "Método epidemiológico fase 3: Generación de la hipótesis de trabajo = enunciar pregunta de investigación.",
+      "justification": "En la tercera fase del método epidemiológico (generación de la hipótesis de trabajo), tras la valoración y cuantificación inicial, se enuncia una pregunta de investigación.",
+      "distractors": [
+        "A es la fase 1 (visualización directa), C es la fase 4 (aceptar/rechazar hipótesis nula) y D es la fase 5."
+      ],
+      "source": "Test Epidemiología.pdf (P14)",
+      "correctiveAction": "Memorizar las 5 fases ordenadas del método epidemiológico."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de epidemiología se utiliza para medir la frecuencia y distribución de eventos epidemiológicos y contribuir a la planificación sanitaria?:",
+      "options": [
+        "Epidemiología descriptiva.",
+        "Epidemiología analítica.",
+        "Epidemiología experimental.",
+        "Epidemiología social."
+      ],
+      "correct": 0,
+      "keyRule": "Epidemiología descriptiva = mide frecuencia y distribución, genera hipótesis y apoya planificación sanitaria.",
+      "justification": "La epidemiología descriptiva mide la frecuencia y distribución de los eventos epidemiológicos, contribuye a la planificación sanitaria y permite generar hipótesis de trabajo.",
+      "distractors": [
+        "B verifica hipótesis con datos observacionales y C las comprueba con datos experimentales."
+      ],
+      "source": "Test Epidemiología.pdf (P15)",
+      "correctiveAction": "Diferenciar epidemiología descriptiva, analítica y experimental."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué característica fundamental define a una tasa como medida epidemiológica utilizada para medir la frecuencia y distribución de un proceso patológico?:",
+      "options": [
+        "Su numerador es mayor que el denominador para analizar tendencias.",
+        "Su fórmula matemática siempre depende de factores externos al fenómeno.",
+        "Su numerador representa una estimación de eventos posibles.",
+        "Su denominador incluye una unidad de tiempo para evaluar la progresión."
+      ],
+      "correct": 3,
+      "keyRule": "Tasa = incluye unidad de tiempo en el denominador (mide progresión en el tiempo).",
+      "justification": "La tasa es la medida epidemiológica más importante para medir frecuencia y distribución; su fórmula incluye una unidad de tiempo en el denominador, informando de la progresión del problema a lo largo del tiempo.",
+      "distractors": [
+        "A es falsa porque es una proporción (el numerador está incluido en el denominador)."
+      ],
+      "source": "Test Epidemiología.pdf (P16)",
+      "correctiveAction": "Recordar la diferencia matemática entre razón, proporción y tasa (tiempo en el denominador)."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué criterio del modelo de causalidad de Bradford Hill establece que el riesgo relativo de los pacientes expuestos debe ser mayor que el de los no expuestos?:",
+      "options": [
+        "Reversibilidad.",
+        "Fuerza de asociación.",
+        "Gradiente biológico.",
+        "Consistencia de la asociación."
+      ],
+      "correct": 1,
+      "keyRule": "Fuerza de asociación (Bradford Hill) = magnitud de la asociación (RR en expuestos > no expuestos).",
+      "justification": "La fuerza de asociación mide la magnitud de la relación entre exposición y efecto (RR u OR elevado), estableciendo que el riesgo en los expuestos supera al de los no expuestos.",
+      "distractors": [
+        "A valora la reducción al eliminar el factor, C la relación dosis-respuesta y D la repetición en distintos estudios."
+      ],
+      "source": "Test Epidemiología.pdf (P17)",
+      "correctiveAction": "Repasar los 9 criterios de causalidad de Bradford Hill."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los criterios del modelo de Bradford Hill describe que el efecto debe aparecer tras la causa y no antes de esta?:",
+      "options": [
+        "Coherencia.",
+        "Analogía.",
+        "Especificidad de la asociación.",
+        "Temporalidad de la asociación."
+      ],
+      "correct": 3,
+      "keyRule": "Temporalidad = único criterio indispensable (la causa siempre precede al efecto).",
+      "justification": "La temporalidad de la asociación exige que la exposición al factor causal preceda cronológicamente a la aparición del efecto o enfermedad.",
+      "distractors": [
+        "A, B y C no se refieren a la secuencia cronológica causa-efecto."
+      ],
+      "source": "Test Epidemiología.pdf (P18)",
+      "correctiveAction": "Recordar que la temporalidad es el criterio imprescindible de causalidad."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué criterio de Bradford Hill explica que una relación de causalidad es más probable si se ha observado en distintos escenarios y poblaciones?:",
+      "options": [
+        "Coherencia.",
+        "Fuerza de asociación.",
+        "Consistencia de la asociación.",
+        "Reversibilidad."
+      ],
+      "correct": 2,
+      "keyRule": "Consistencia = replicación de los resultados en distintos estudios, escenarios y poblaciones.",
+      "justification": "La consistencia de la asociación indica que una relación causal es más verosímil cuando se reproduce de forma repetida en diferentes estudios, poblaciones, lugares y momentos.",
+      "distractors": [
+        "A alude a la compatibilidad con el conocimiento previo de la historia natural y biología."
+      ],
+      "source": "Test Epidemiología.pdf (P19)",
+      "correctiveAction": "Diferenciar consistencia (repetición en estudios) de coherencia (acuerdo con conocimiento biológico)."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Según el modelo de Bradford Hill, ¿qué criterio sugiere que una mayor exposición al factor se asocia con un mayor riesgo de desarrollar la enfermedad?:",
+      "options": [
+        "Gradiente biológico.",
+        "Especificidad de la asociación.",
+        "Analogía.",
+        "Plausibilidad."
+      ],
+      "correct": 0,
+      "keyRule": "Gradiente biológico = relación dosis-respuesta (a mayor exposición, mayor riesgo).",
+      "justification": "El gradiente biológico (efecto dosis-respuesta) establece que al aumentar la intensidad o duración de la exposición al factor, aumenta proporcionalmente el riesgo o frecuencia de la enfermedad.",
+      "distractors": [
+        "B, C y D no describen la relación cuantitativa dosis-respuesta."
+      ],
+      "source": "Test Epidemiología.pdf (P20)",
+      "correctiveAction": "Asociar gradiente biológico con relación dosis-respuesta."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué criterio del modelo de Bradford Hill analiza si la eliminación de un factor de riesgo reduce significativamente la probabilidad de enfermedad?:",
+      "options": [
+        "Fuerza de asociación.",
+        "Plausibilidad.",
+        "Reversibilidad.",
+        "Consistencia de la asociación."
+      ],
+      "correct": 2,
+      "keyRule": "Reversibilidad = si se retira el factor de riesgo, disminuye la enfermedad.",
+      "justification": "El criterio de reversibilidad (o evidencia experimental) evalúa si al suprimir o reducir la exposición al supuesto factor causal disminuye la incidencia o probabilidad de la enfermedad.",
+      "distractors": [
+        "A, B y D evalúan magnitud, verosimilitud biológica y replicación respectivamente."
+      ],
+      "source": "Test Epidemiología.pdf (P21)",
+      "correctiveAction": "Repasar el criterio de reversibilidad de Bradford Hill."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál es la definición más precisa de \"causa suficiente\" según el modelo determinista modificado de Rothman?:",
+      "options": [
+        "Es un único factor que por sí mismo provoca la aparición de una enfermedad.",
+        "Es un conjunto de factores que interactúan entre sí para producir un desenlace, como la aparición de una enfermedad.",
+        "Es cualquier característica de una persona o grupo asociada con un aumento en la probabilidad de desarrollar una enfermedad.",
+        "Es un único componente necesario en todos los casos para que ocurra una enfermedad."
+      ],
+      "correct": 1,
+      "keyRule": "Modelo de Rothman: Causa suficiente = conjunto de causas componentes que al interactuar producen inevitablemente la enfermedad.",
+      "justification": "En el modelo determinista modificado de Rothman, una causa suficiente es un conjunto mínimo de factores o causas componentes que interactúan entre sí para desencadenar inevitablemente el evento o enfermedad.",
+      "distractors": [
+        "C define factor de riesgo y D alude al concepto de causa necesaria."
+      ],
+      "source": "Test Epidemiología.pdf (P22)",
+      "correctiveAction": "Diferenciar causa componente, causa necesaria y causa suficiente en el modelo de Rothman."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué factor se considera causa suficiente y necesaria a la vez en el modelo de causa suficiente de Rothman?:",
+      "options": [
+        "La predisposición genética en el caso del cáncer broncogénico.",
+        "La exposición al tabaco en el cáncer broncogénico.",
+        "La trisomía del cromosoma 21 en el síndrome de Down.",
+        "La contaminación ambiental como factor de riesgo de enfermedades respiratorias."
+      ],
+      "correct": 2,
+      "keyRule": "Causa necesaria y suficiente a la vez = trisomía 21 en el síndrome de Down.",
+      "justification": "La trisomía del cromosoma 21 es causa necesaria (está presente en todos los casos de síndrome de Down) y causa suficiente (basta por sí sola para producir el síndrome).",
+      "distractors": [
+        "A, B y D son causas componentes o factores de riesgo, ni necesarios ni suficientes por sí solos."
+      ],
+      "source": "Test Epidemiología.pdf (P23)",
+      "correctiveAction": "Recordar ejemplos clásicos de causa necesaria/suficiente frente a factores de riesgo multicausales."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe el propósito de los diseños de investigación epidemiológica, como cohortes, casos y controles o ensayos clínicos aleatorios, en el estudio de la relación entre una causa o factor y su efecto?:",
+      "options": [
+        "Identificar los factores de riesgo en una población sin calcular la magnitud de su efecto.",
+        "Establecer la temporalidad entre la exposición y el efecto en poblaciones específicas.",
+        "Determinar la fuerza de asociación entre la causa o factor y el efecto mediante medidas como el Riesgo Relativo y el Odds Ratio.",
+        "Evaluar el impacto de la probabilidad de causalidad sin realizar análisis cuantitativos."
+      ],
+      "correct": 2,
+      "keyRule": "Diseños analíticos y experimentales → cuantifican fuerza de asociación mediante RR y OR.",
+      "justification": "Los diseños analíticos y experimentales (cohortes, casos y controles, ensayos clínicos aleatorios) permiten cuantificar la fuerza de asociación entre exposición y efecto mediante medidas como el Riesgo Relativo (RR) y el Odds Ratio (OR).",
+      "distractors": [
+        "A y D niegan el análisis cuantitativo propio de estos diseños; B no aplica a casos y controles retrospectivos del mismo modo que a cohortes."
+      ],
+      "source": "Test Epidemiología.pdf (P24)",
+      "correctiveAction": "Asociar los diseños analíticos y experimentales con el cálculo de RR y OR."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué mide la incidencia en epidemiología?:",
+      "options": [
+        "El número de casos nuevos de una enfermedad en una población durante un período específico.",
+        "El total de casos existentes en un momento dado.",
+        "La duración de la enfermedad en una población determinada.",
+        "El impacto de una enfermedad en la calidad de vida de los pacientes."
+      ],
+      "correct": 0,
+      "keyRule": "Incidencia = casos NUEVOS en un periodo de tiempo.",
+      "justification": "La incidencia mide el número de casos nuevos de una enfermedad que aparecen en una población en riesgo durante un período de tiempo determinado.",
+      "distractors": [
+        "B define la prevalencia (total de casos existentes, nuevos y antiguos)."
+      ],
+      "source": "Test Epidemiología.pdf (P25)",
+      "correctiveAction": "Distinguir claramente incidencia (casos nuevos) de prevalencia (casos totales)."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones es verdadera acerca de la prevalencia?:",
+      "options": [
+        "Solo mide los casos nuevos de una enfermedad en un periodo de tiempo definido.",
+        "Indica la rapidez con la que una enfermedad se propaga en una población.",
+        "Calcula únicamente la probabilidad de exposición a factores de riesgo.",
+        "Mide los casos existentes, tanto nuevos como antiguos, en una población en un momento determinado."
+      ],
+      "correct": 3,
+      "keyRule": "Prevalencia = casos existentes (nuevos + antiguos) en un momento dado.",
+      "justification": "La prevalencia cuantifica la proporción de individuos de una población que presentan la enfermedad (casos nuevos y antiguos) en un momento o periodo concreto.",
+      "distractors": [
+        "A y B corresponden a la incidencia."
+      ],
+      "source": "Test Epidemiología.pdf (P26)",
+      "correctiveAction": "Repasar las definiciones de prevalencia puntual y de periodo."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es una de las principales diferencias entre la incidencia y la prevalencia?:",
+      "options": [
+        "La incidencia mide casos antiguos, mientras que la prevalencia mide casos nuevos.",
+        "La incidencia se calcula durante un momento específico, mientras que la prevalencia se calcula en un período prolongado.",
+        "La incidencia mide la rapidez de aparición de la enfermedad, mientras que la prevalencia mide la cantidad total de casos existentes.",
+        "La incidencia y la prevalencia son conceptos idénticos utilizados de manera intercambiable."
+      ],
+      "correct": 2,
+      "keyRule": "Incidencia = velocidad de aparición (casos nuevos); Prevalencia = carga total existente.",
+      "justification": "La incidencia refleja la velocidad o rapidez con que aparecen casos nuevos de enfermedad en una población, mientras que la prevalencia mide la carga total de casos existentes (nuevos y antiguos).",
+      "distractors": [
+        "A, B y D invierten o confunden ambas medidas."
+      ],
+      "source": "Test Epidemiología.pdf (P27)",
+      "correctiveAction": "Reforzar la diferencia conceptual entre incidencia (flujo/velocidad) y prevalencia (foto/stock)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué factor puede aumentar la prevalencia de una enfermedad sin que cambie la incidencia?:",
+      "options": [
+        "Una mayor tasa de aparición de casos nuevos.",
+        "Un aumento en la duración de la enfermedad debido a tratamientos más efectivos que prolongan la vida de los pacientes.",
+        "Una disminución en la duración de la enfermedad debido a curas rápidas.",
+        "Una mayor tasa de mortalidad asociada a la enfermedad."
+      ],
+      "correct": 1,
+      "keyRule": "Prevalencia = Incidencia × Duración → si aumenta la duración (supervivencia sin curación), aumenta la prevalencia.",
+      "justification": "Dado que en poblaciones estables Prevalencia ≈ Incidencia × Duración, un aumento en la duración de la enfermedad (por ejemplo, tratamientos que prolongan la supervivencia sin curarla) incrementa la prevalencia sin modificar la incidencia.",
+      "distractors": [
+        "A modifica la incidencia; C y D disminuyen la duración y, por tanto, reducen la prevalencia."
+      ],
+      "source": "Test Epidemiología.pdf (P28)",
+      "correctiveAction": "Practicar los factores que aumentan o disminuyen la prevalencia."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿En qué tipo de estudio epidemiológico suele ser más útil medir la incidencia que la prevalencia?:",
+      "options": [
+        "Estudios de cohortes que investigan el riesgo de desarrollar una enfermedad a lo largo del tiempo.",
+        "Estudios transversales diseñados para medir la carga total de la enfermedad.",
+        "Estudios descriptivos enfocados en el análisis de casos antiguos y nuevos en una población.",
+        "Estudios ecológicos que comparan tasas generales entre diferentes regiones."
+      ],
+      "correct": 0,
+      "keyRule": "Estudios de cohortes (longitudinales) → miden incidencia (riesgo de desarrollar la enfermedad).",
+      "justification": "Los estudios de cohortes siguen a individuos inicialmente sanos a lo largo del tiempo para detectar la aparición de casos nuevos, por lo que permiten calcular directamente la incidencia y el riesgo relativo.",
+      "distractors": [
+        "B y C miden fundamentalmente prevalencia (estudios transversales o de corte)."
+      ],
+      "source": "Test Epidemiología.pdf (P29)",
+      "correctiveAction": "Asociar cada diseño epidemiológico con la medida de frecuencia que permite calcular."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Según la fórmula que relaciona la incidencia, la prevalencia y la duración de una enfermedad (Prevalencia = Incidencia x Duración), ¿qué efecto tendría un aumento significativo en la duración de una enfermedad en una población estable?:",
+      "options": [
+        "Incrementaría la incidencia, pero no la prevalencia.",
+        "Reduciría la prevalencia, manteniendo constante la incidencia.",
+        "Incrementaría la prevalencia sin modificar la incidencia.",
+        "No tendría efecto alguno sobre la prevalencia o la incidencia."
+      ],
+      "correct": 2,
+      "keyRule": "Prevalencia = Incidencia × Duración → ↑ Duración = ↑ Prevalencia (incidencia igual).",
+      "justification": "Al aumentar la duración de la enfermedad en una población estable, la prevalencia aumenta de forma directamente proporcional sin que ello modifique la tasa de aparición de casos nuevos (incidencia).",
+      "distractors": [
+        "A, B y D contradicen la relación matemática Prevalencia = Incidencia × Duración."
+      ],
+      "source": "Test Epidemiología.pdf (P30)",
+      "correctiveAction": "Repasar la relación matemática entre prevalencia, incidencia y duración."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "El NNT (Número Necesario a Tratar) es una herramienta empleada en sanidad y epidemiología. ¿Qué indica un NNT bajo en relación con la efectividad de un tratamiento?:",
+      "options": [
+        "Que el tratamiento es menos efectivo y requiere tratar a más personas para observar un beneficio.",
+        "Que el tratamiento tiene más efectos adversos en comparación con su beneficio.",
+        "Que el tratamiento no aporta ningún beneficio clínico.",
+        "Que el tratamiento es más efectivo y requiere tratar a menos personas para observar un beneficio."
+      ],
+      "correct": 3,
+      "keyRule": "NNT bajo = mayor efectividad del tratamiento (se necesitan menos pacientes tratados para lograr 1 beneficio).",
+      "justification": "Un NNT bajo (cercano a 1) indica alta efectividad clínica, pues se requiere tratar a un menor número de pacientes para prevenir un evento adverso o lograr un beneficio adicional.",
+      "distractors": [
+        "A describe un NNT alto; B hace referencia al NNH."
+      ],
+      "source": "Test Epidemiología.pdf (P31)",
+      "correctiveAction": "Recordar la interpretación inversa de NNT (cuanto más bajo, mejor) frente a NNH (cuanto más alto, mejor)."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "El NNH (Número Necesario a Herir o Dañar) es una herramienta utilizada para estudiar efectos adversos en intervenciones sanitarias. ¿Qué significa un NNH alto?:",
+      "options": [
+        "Que los efectos adversos aparecen con menor frecuencia y el tratamiento es más seguro.",
+        "Que los efectos adversos aparecen con mayor frecuencia y el tratamiento es más inseguro.",
+        "Que el tratamiento es más efectivo para prevenir la enfermedad en cuestión.",
+        "Que el tratamiento no tiene ningún efecto adverso en las personas tratadas."
+      ],
+      "correct": 0,
+      "keyRule": "NNH alto = efectos adversos menos frecuentes (tratamiento más seguro).",
+      "justification": "Un NNH alto significa que es necesario tratar a un gran número de pacientes para que aparezca un efecto adverso adicional, lo que indica menor frecuencia de toxicidad y mayor seguridad del tratamiento.",
+      "distractors": [
+        "B describe un NNH bajo; C se refiere al NNT."
+      ],
+      "source": "Test Epidemiología.pdf (P32)",
+      "correctiveAction": "Distinguir NNT (beneficio) de NNH (daño/seguridad)."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué representa el Riesgo Relativo (RR) en los estudios epidemiológicos con orientación prospectiva de incidencias?:",
+      "options": [
+        "La probabilidad de que ocurra el efecto en relación con el tiempo transcurrido desde la exposición.",
+        "Una comparación entre la probabilidad de que ocurra el efecto y de que no ocurra en un mismo grupo.",
+        "Una medida de cuántas veces es más probable que ocurra el efecto en el grupo expuesto frente al no expuesto.",
+        "El número necesario de pacientes para observar un efecto adverso relacionado con el tratamiento."
+      ],
+      "correct": 2,
+      "keyRule": "Riesgo Relativo (RR) = Incidencia en expuestos / Incidencia en no expuestos.",
+      "justification": "El Riesgo Relativo es el cociente entre la incidencia en el grupo expuesto y la incidencia en el grupo no expuesto, indicando cuántas veces es más probable que ocurra el evento en los expuestos respecto a los no expuestos.",
+      "distractors": [
+        "A alude a Hazard Ratio, B a odds dentro de un grupo y D a NNH."
+      ],
+      "source": "Test Epidemiología.pdf (P33)",
+      "correctiveAction": "Repasar la fórmula e interpretación del Riesgo Relativo (RR)."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué valor del Odds Ratio (OR) indica que el factor evaluado puede ser considerado un factor protector?:",
+      "options": [
+        "OR = 1.",
+        "OR > 1.",
+        "OR < 1.",
+        "OR = 0."
+      ],
+      "correct": 2,
+      "keyRule": "OR < 1 → factor protector; OR = 1 → sin asociación; OR > 1 → factor de riesgo.",
+      "justification": "Cuando el Odds Ratio (al igual que el RR o HR) es menor que 1 (entre 0 y 1), indica que la exposición reduce la probabilidad del evento, actuando como un factor protector.",
+      "distractors": [
+        "A indica ausencia de asociación; B indica factor de riesgo."
+      ],
+      "source": "Test Epidemiología.pdf (P34)",
+      "correctiveAction": "Memorizar la interpretación de RR, OR y HR (<1 protector, =1 nulo, >1 riesgo)."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué característica distingue al Hazard Ratio (HR) de otras medidas como el RR y el OR?:",
+      "options": [
+        "El HR mide la asociación en estudios retrospectivos de casos y controles.",
+        "El HR es una fracción donde el numerador está contenido dentro del denominador.",
+        "El HR se utiliza exclusivamente para determinar efectos adversos relacionados con intervenciones.",
+        "El HR considera el tiempo hasta que ocurre un evento, lo que lo hace útil en estudios de supervivencia."
+      ],
+      "correct": 3,
+      "keyRule": "Hazard Ratio (HR) = razón de riesgos instantáneos que incorpora el tiempo hasta el evento (supervivencia).",
+      "justification": "A diferencia del RR y del OR, el Hazard Ratio incorpora la dimensión temporal (tiempo hasta que ocurre el evento), por lo que es la medida de elección en el análisis de supervivencia.",
+      "distractors": [
+        "A corresponde al OR y B define una proporción."
+      ],
+      "source": "Test Epidemiología.pdf (P35)",
+      "correctiveAction": "Asociar Hazard Ratio con análisis de supervivencia y tiempo hasta el evento."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué representa el Riesgo Atribuible en Expuestos (RAe) en el ámbito de la epidemiología y la salud pública?:",
+      "options": [
+        "La proporción de casos de una enfermedad atribuibles a una exposición en la población general.",
+        "La diferencia entre la incidencia de la enfermedad en los expuestos y no expuestos a un factor de riesgo.",
+        "El número necesario de personas a tratar para prevenir un caso de enfermedad en una población.",
+        "La relación entre el riesgo de la enfermedad en expuestos frente a no expuestos."
+      ],
+      "correct": 1,
+      "keyRule": "RAe = Iexp − Io (diferencia de incidencias entre expuestos y no expuestos).",
+      "justification": "El Riesgo Atribuible en Expuestos (RAe) cuantifica el exceso de riesgo en el grupo expuesto mediante la diferencia entre la incidencia acumulada en expuestos y la incidencia en no expuestos (Iexp - Io).",
+      "distractors": [
+        "A define la FEp, C define el NNT y D define el Riesgo Relativo."
+      ],
+      "source": "Test Epidemiología.pdf (P36)",
+      "correctiveAction": "Repasar las medidas de impacto potencial (RAe, RAp, FEe, FEp)."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones es correcta respecto al cálculo del Riesgo Atribuible en Expuestos (RAe)?:",
+      "options": [
+        "El RAe se calcula dividiendo la incidencia en expuestos entre la incidencia en no expuestos.",
+        "El RAe representa la proporción del riesgo total en expuestos que puede atribuirse a la exposición.",
+        "El RAe se obtiene restando la incidencia en no expuestos de la incidencia en expuestos.",
+        "El RAe mide la relación proporcional entre la incidencia en expuestos y el riesgo acumulado en la población general."
+      ],
+      "correct": 2,
+      "keyRule": "Cálculo de RAe: RAe = Iexp − Io.",
+      "justification": "El Riesgo Atribuible en Expuestos (RAe) se calcula mediante la resta RAe = Iexp - Io, es decir, restando la incidencia en no expuestos de la incidencia en expuestos.",
+      "distractors": [
+        "A describe el Riesgo Relativo (cociente) y B describe la Fracción Etiológica en Expuestos (FEe)."
+      ],
+      "source": "Test Epidemiología.pdf (P37)",
+      "correctiveAction": "No confundir RAe (diferencia absoluta: Iexp - Io) con FEe (proporción: (Iexp - Io)/Iexp)."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué es el Riesgo Atribuible Poblacional (RAp)?:",
+      "options": [
+        "La proporción de casos prevenibles entre los expuestos si se elimina el factor de riesgo.",
+        "El cociente entre el Riesgo Atribuible en Expuestos (RAe) y la incidencia acumulada en expuestos.",
+        "La proporción de casos prevenibles en toda la población si se elimina el factor de riesgo.",
+        "La diferencia entre la incidencia acumulada de la enfermedad en la población total y la incidencia en la población no expuesta."
+      ],
+      "correct": 3,
+      "keyRule": "RAp (exceso de riesgo poblacional) = Itotal − Io.",
+      "justification": "El Riesgo Atribuible Poblacional (RAp) es la diferencia entre la incidencia acumulada de la enfermedad en la población total (Itotal) y la incidencia acumulada en la población no expuesta (Io).",
+      "distractors": [
+        "A y B describen la FEe; C describe la Fracción Etiológica en la Población (FEp)."
+      ],
+      "source": "Test Epidemiología.pdf (P38)",
+      "correctiveAction": "Diferenciar RAp (diferencia absoluta: Itotal - Io) de FEp (proporción: (Itotal - Io)/Itotal)."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones describe la Fracción Etiológica en la Población (FEp)?:",
+      "options": [
+        "Representa la proporción de casos de la enfermedad en toda la población atribuibles al factor de riesgo.",
+        "Es la diferencia entre la incidencia acumulada en expuestos y no expuestos.",
+        "Es el cociente entre la incidencia acumulada en la población total y la población no expuesta.",
+        "Representa la proporción de casos prevenibles en expuestos si se elimina el factor de riesgo."
+      ],
+      "correct": 0,
+      "keyRule": "FEp = proporción de casos en toda la población atribuibles al factor (y prevenibles si se elimina).",
+      "justification": "La Fracción Etiológica en la Población (FEp) representa la fracción o proporción de casos de la enfermedad en toda la población que se atribuye a un factor de riesgo específico y que podría prevenirse si se eliminara dicha exposición.",
+      "distractors": [
+        "B define el RAe y D define la Fracción Etiológica en Expuestos (FEe)."
+      ],
+      "source": "Test Epidemiología.pdf (P39)",
+      "correctiveAction": "Repasar las definiciones y fórmulas de FEe y FEp."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "En relación con las enfermedades infecciosas y transmisibles, ¿cuál de las siguientes afirmaciones describe la diferencia entre ambas?:",
+      "options": [
+        "Las enfermedades infecciosas afectan exclusivamente al individuo infectado, mientras que las enfermedades transmisibles pueden propagarse a otros.",
+        "Las enfermedades transmisibles son aquellas que pueden transmitirse de un huésped infectado a otro susceptible, mientras que las infecciosas no necesariamente tienen esta capacidad.",
+        "Todas las enfermedades infecciosas son transmisibles, ya que dependen de la propagación de su agente causal para desarrollarse.",
+        "Las enfermedades infecciosas solo pueden ser causadas por bacterias, mientras que las transmisibles incluyen virus, hongos y parásitos."
+      ],
+      "correct": 1,
+      "keyRule": "Infecciosa = invasión por patógeno; Transmisible = capaz de propagarse de un huésped/reservorio a otro susceptible.",
+      "justification": "Toda enfermedad transmisible es infecciosa (se propaga de un huésped infectado o reservorio a un huésped susceptible), pero no todas las enfermedades infecciosas tienen capacidad de propagación interpersonal o comunitaria.",
+      "distractors": [
+        "A es excesiva porque muchas infecciosas sí se propagan; C y D son conceptualmente falsas."
+      ],
+      "source": "Test Epidemiología.pdf (P40)",
+      "correctiveAction": "Diferenciar enfermedad infecciosa, transmisible y contagiosa."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes NO es un mecanismo de transmisión de una enfermedad transmisible?:",
+      "options": [
+        "Contacto con un fómite contaminado.",
+        "Exposición a un vector biológico.",
+        "Manifestación de síntomas en el huésped.",
+        "Inhalación de partículas infecciosas en el ambiente."
+      ],
+      "correct": 2,
+      "keyRule": "Mecanismos de transmisión: vía directa (gotas, contacto) e indirecta (fómites, agua, alimentos, vectores).",
+      "justification": "La manifestación de síntomas corresponde a la expresión clínica en el huésped, no a un mecanismo de transmisión del agente infeccioso.",
+      "distractors": [
+        "A, B y D son mecanismos reales de transmisión indirecta o directa."
+      ],
+      "source": "Test Epidemiología.pdf (P41)",
+      "correctiveAction": "Repasar los eslabones de la cadena epidemiológica."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Los postulados de Koch marcaron un avance en la identificación de enfermedades infecciosas. ¿Cuál de las siguientes afirmaciones presenta uno de los principios de los postulados originales de Koch?:",
+      "options": [
+        "El microorganismo debe estar presente en todos los individuos, sanos o enfermos, sin excepción.",
+        "Para que un microorganismo sea considerado patógeno debe ser visible al microscopio sin necesidad de tinciones o técnicas de cultivo.",
+        "La enfermedad debe poder curarse al eliminar el microorganismo con antibióticos.",
+        "El microorganismo debe aislarse del huésped enfermo y cultivarse en un medio puro."
+      ],
+      "correct": 3,
+      "keyRule": "Postulados originales de Koch: presencia en enfermos (no sanos), aislamiento y cultivo en medio puro, reproducción al inocular.",
+      "justification": "Uno de los cuatro postulados originales de Koch establece que el microorganismo debe poder aislarse del huésped enfermo y cultivarse en un medio puro.",
+      "distractors": [
+        "A es falsa porque debe estar ausente en sanos; B y C no forman parte de los postulados de Koch."
+      ],
+      "source": "Test Epidemiología.pdf (P42)",
+      "correctiveAction": "Repasar los 4 postulados originales de Koch y los postulados moleculares de Stanley Falkow."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Las enfermedades infecciosas transmisibles pueden propagarse de distintas maneras. ¿Cuál de los siguientes mecanismos de transmisión es característico de una enfermedad contagiosa?:",
+      "options": [
+        "Inhalación de gotas respiratorias expelidas por una persona infectada.",
+        "Contacto con un objeto contaminado por el agente infeccioso.",
+        "Ingesta de agua contaminada con microorganismos patógenos.",
+        "Picadura de un insecto portador del agente infeccioso."
+      ],
+      "correct": 0,
+      "keyRule": "Enfermedad contagiosa = transmisión directa de persona a persona (contacto directo o gotas respiratorias).",
+      "justification": "Se denomina enfermedad contagiosa a la enfermedad infecciosa transmisible que se propaga de persona a persona mediante contacto directo o a través de gotas respiratorias presentes en el aire.",
+      "distractors": [
+        "B, C y D corresponden a transmisión indirecta mediante fómites, agua o vectores."
+      ],
+      "source": "Test Epidemiología.pdf (P43)",
+      "correctiveAction": "Distinguir transmisión directa (enfermedad contagiosa) de transmisión indirecta."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes sistemas forma parte de los sistemas básicos de la Red de Vigilancia Epidemiológica de Castilla y León?:",
+      "options": [
+        "Sistema de Atención Primaria.",
+        "Sistema EDO.",
+        "Sistema de Hospitalización Privada.",
+        "Sistema de Gestión Administrativa."
+      ],
+      "correct": 1,
+      "keyRule": "Sistemas básicos Red Vigilancia CyL (Decreto 69/2006): EDO, Brotes, Alertas Epidemiológicas, Información Microbiológica.",
+      "justification": "Según el Decreto 69/2006, los cuatro sistemas básicos de la Red de Vigilancia Epidemiológica de Castilla y León son: el Sistema EDO, las Situaciones Epidémicas y Brotes, el Sistema de Alertas Epidemiológicas y respuesta rápida, y el Sistema de Información Microbiológica.",
+      "distractors": [
+        "A, C y D no son sistemas básicos de la Red de Vigilancia Epidemiológica de Castilla y León."
+      ],
+      "source": "Test Epidemiología.pdf (P44)",
+      "correctiveAction": "Memorizar los 4 sistemas básicos y los sistemas específicos del Decreto 69/2006 (CyL)."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "El periodo de incubación es un concepto epidemiológico clave para comprender la evolución de una enfermedad infecciosa. ¿Cuál de las siguientes afirmaciones se refiere a este periodo?:",
+      "options": [
+        "Es el tiempo que transcurre entre la exposición a un agente causal y el momento en que el huésped infectado puede transmitir la enfermedad.",
+        "Se refiere al intervalo en el que el agente infeccioso está presente en la sangre del huésped y puede transmitirse mediante fluidos corporales.",
+        "Es el tiempo comprendido entre la exposición inicial al agente causal y la aparición de los signos o síntomas de la enfermedad.",
+        "Es el periodo en el que la enfermedad se propaga en la comunidad y se mide mediante la tasa de ataque."
+      ],
+      "correct": 2,
+      "keyRule": "Periodo de incubación = desde la exposición/infección hasta la aparición de signos o síntomas.",
+      "justification": "El periodo de incubación es el intervalo de tiempo transcurrido entre la exposición inicial al agente infeccioso y la aparición de los primeros signos o síntomas clínicos de la enfermedad.",
+      "distractors": [
+        "A define el periodo de latencia (desde la exposición hasta el inicio de la transmisibilidad)."
+      ],
+      "source": "Test Epidemiología.pdf (P45)",
+      "correctiveAction": "Diferenciar periodo de incubación (hasta síntomas) de periodo de latencia (hasta transmisibilidad)."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "El número básico de reproducción (R0) es un parámetro epidemiológico clave en el análisis de enfermedades infecciosas. ¿Cuál de las siguientes afirmaciones es cierta sobre este concepto?:",
+      "options": [
+        "Representa el número promedio de nuevas infecciones causadas por un caso en una población completamente susceptible.",
+        "Depende únicamente de la tasa de ataque de la enfermedad y del entorno en el que ocurre la transmisión.",
+        "Su valor no puede cambiar en función de las intervenciones sanitarias o las medidas preventivas adoptadas en la comunidad.",
+        "Un R0 menor a 1 indica que la enfermedad tiene un alto potencial de propagación dentro de una población."
+      ],
+      "correct": 0,
+      "keyRule": "R0 = promedio de casos secundarios por cada caso en población 100 % susceptible (R0 > 1 → expansión; R0 < 1 → extinción).",
+      "justification": "El número básico de reproducción (R0) indica el número promedio de infecciones secundarias generadas por un único individuo infectado en una población totalmente susceptible.",
+      "distractors": [
+        "D es falsa porque un R0 < 1 indica que la infección tiende a extinguirse; B y C son incorrectas respecto a su comportamiento epidemiológico."
+      ],
+      "source": "Test Epidemiología.pdf (P46)",
+      "correctiveAction": "Repasar el significado epidemiológico de R0 y su umbral crítico (R0 = 1)."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "El parámetro Theta (θ) es una medida epidemiológica utilizada en el análisis de enfermedades infecciosas. ¿Qué indica este parámetro?:",
+      "options": [
+        "El porcentaje de casos secundarios que surgen en una población expuesta a la enfermedad.",
+        "El tiempo que transcurre entre la aparición de síntomas en el caso primario y en el caso secundario.",
+        "La relación entre el número de personas expuestas a un agente infeccioso y el número de personas que enferman.",
+        "La proporción de transmisiones que ocurren durante el período de transmisibilidad antes del inicio de los síntomas."
+      ],
+      "correct": 3,
+      "keyRule": "Parámetro Theta (θ) = proporción de transmisiones antes del inicio de los síntomas.",
+      "justification": "El parámetro Theta (θ) determina la proporción de transmisiones que, dentro del periodo de transmisibilidad, se produce antes de que aparezcan los síntomas en el caso índice.",
+      "distractors": [
+        "A y C se relacionan con la tasa de ataque secundario y B con el intervalo serial."
+      ],
+      "source": "Test Epidemiología.pdf (P47)",
+      "correctiveAction": "Recordar la definición exacta del parámetro Theta (θ)."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "El factor de dispersión K es una medida utilizada en epidemiología para analizar la propagación de una enfermedad infecciosa dentro de una población. ¿Qué indica este parámetro?:",
+      "options": [
+        "Representa la variabilidad en la distribución de casos secundarios en relación con un caso primario.",
+        "Mide la rapidez con la que un agente infeccioso se propaga dentro de una comunidad.",
+        "Determina la cantidad de personas susceptibles que desarrollan la enfermedad tras la exposición a un caso índice.",
+        "Evalúa la tasa de contagio de una enfermedad infecciosa dentro de una población determinada en un tiempo específico."
+      ],
+      "correct": 0,
+      "keyRule": "Factor de dispersión K = variabilidad/distribución de casos secundarios respecto a un caso primario (propagación no uniforme).",
+      "justification": "El factor de dispersión K se aplica cuando la propagación de una epidemia no es uniforme e indica la variabilidad o medida en que los casos secundarios se distribuyen en relación con un caso primario identificado.",
+      "distractors": [
+        "B, C y D aluden a velocidad de propagación o tasas de ataque, no a la dispersión entre casos primarios y secundarios."
+      ],
+      "source": "Test Epidemiología.pdf (P48)",
+      "correctiveAction": "Repasar los parámetros epidemiológicos: R0, Theta (θ) y factor de dispersión K."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "El índice epidémico es un parámetro epidemiológico que ayuda a detectar la posible aparición de brotes. ¿Qué opción es cierta sobre este índice?:",
+      "options": [
+        "Se calcula dividiendo el número de casos detectados en una semana entre el número de casos esperados en esa misma semana.",
+        "Su valor no tiene relación con la identificación de brotes epidémicos.",
+        "Si su valor es mayor a 0,75 se declara automáticamente un brote de interés supracomunitario.",
+        "Indica la cantidad de transmisiones secundarias que ocurren en un tiempo determinado tras la aparición de un caso primario."
+      ],
+      "correct": 0,
+      "keyRule": "Índice epidémico = Casos observados en la semana / Casos esperados (mediana quinquenio anterior).",
+      "justification": "El índice epidémico se calcula dividiendo los casos observados/detectados en una semana epidemiológica entre los casos esperados para esa semana (mediana de los 5 años previos), considerándose nivel alto/epidémico por encima de 1,24.",
+      "distractors": [
+        "B es falsa porque sirve precisamente para detectar brotes; C es falsa (el rango normal es 0,76-1,24); D describe el número de reproducción."
+      ],
+      "source": "Test Epidemiología.pdf (P49)",
+      "correctiveAction": "Repasar la fórmula del índice epidémico y sus umbrales (bajo < 0,76; normal 0,76-1,24; alto > 1,24)."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Qué sistema se encuentra dentro de los sistemas específicos de la Red de Vigilancia Epidemiológica de Castilla y León?:",
+      "options": [
+        "Sistema de Alertas Epidemiológicas y su respuesta rápida.",
+        "Sistema de Enfermedades de Declaración Obligatoria (EDO).",
+        "Sistema Centinela de vigilancia de la gripe.",
+        "Sistema de Información Microbiológica."
+      ],
+      "correct": 2,
+      "keyRule": "Sistemas específicos CyL: SIDA/VIH, Sistema Centinela de la gripe, Registro de Tuberculosis, Sistema Centinela...",
+      "justification": "El Sistema Centinela de vigilancia de la gripe forma parte de los sistemas específicos de la Red de Vigilancia Epidemiológica de Castilla y León (Decreto 69/2006), mientras que el Sistema de Alertas Epidemiológicas, el EDO y el de Información Microbiológica son sistemas básicos.",
+      "distractors": [
+        "A, B y D pertenecen a los sistemas básicos, no a los sistemas específicos."
+      ],
+      "source": "Test Epidemiología.pdf (P50)",
+      "correctiveAction": "Distinguir los 4 sistemas básicos de los sistemas específicos del Decreto 69/2006."
+    },
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Las epidemias pueden clasificarse según su evolución en función del mecanismo de transmisión y la forma en la que afectan a la población. ¿Cuál de las siguientes afirmaciones es cierta respecto a la forma prosodémica de una epidemia?:",
+      "options": [
+        "Se caracteriza por una aparición y desaparición rápida, con un número elevado de casos en un corto periodo de tiempo.",
+        "Es causada por una fuente única de infección que afecta simultáneamente a un gran número de personas expuestas.",
+        "Se limita a una población extensa y geográficamente bien delimitada, sin propagación adicional tras la exposición inicial.",
+        "Se transmite principalmente de persona a persona y su duración suele superar el período de incubación de la enfermedad."
+      ],
+      "correct": 3,
+      "keyRule": "Epidemia prosodémica = transmisión persona a persona, aparición menos rápida y duración mayor al período de incubación.",
+      "justification": "La forma prosodémica o de persona a persona tiene una aparición y desaparición menos rápida, involucra múltiples fuentes de infección y tiende a prolongarse en el tiempo, superando el período de incubación de la enfermedad.",
+      "distractors": [
+        "A, B y C describen la forma holomiántica o de fuente común (aparición/desaparición rápida y fuente única masiva)."
+      ],
+      "source": "Test Epidemiología.pdf (P51)",
+      "correctiveAction": "Diferenciar la curva epidémica holomiántica (fuente común) de la prosodémica (persona a persona)."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Según la Orden SAN/2128/2006, ¿quiénes deben notificar los casos de Enfermedades de Declaración Obligatoria (EDO) en Castilla y León?:",
+      "options": [
+        "Los médicos del sector público.",
+        "Los servicios de urgencias hospitalarios.",
+        "El personal administrativo de los centros sanitarios.",
+        "Todos los médicos en ejercicio, tanto en el sector público como privado."
+      ],
+      "correct": 3,
+      "keyRule": "Orden SAN/2128/2006 (CyL): obligados a notificar EDO todos los médicos en ejercicio (público y privado).",
+      "justification": "Según la Orden SAN/2128/2006 que regula el sistema EDO en Castilla y León, todos los médicos en ejercicio, tanto en el ámbito público como privado, están obligados a notificar las EDO (el resto del personal sanitario debe comunicarlo a los responsables de la actividad asistencial de su centro).",
+      "distractors": [
+        "A y B son incompletas al excluir el sector privado o el resto de niveles asistenciales.",
+        "C es incorrecta porque la obligación de notificación corresponde a los médicos."
+      ],
+      "source": "Test Epidemiología.pdf (P52)",
+      "correctiveAction": "Repasar los sujetos obligados en el sistema EDO de Castilla y León (Orden SAN/2128/2006)."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál es el plazo máximo para notificar semanalmente los casos de EDO a las Secciones de Epidemiología en Castilla y León?:",
+      "options": [
+        "Antes del lunes siguiente a la semana cerrada.",
+        "Antes del miércoles siguiente a la semana cerrada.",
+        "Antes del jueves siguiente a la semana cerrada.",
+        "Antes del sábado siguiente a la semana cerrada."
+      ],
+      "correct": 2,
+      "keyRule": "Notificación semanal de EDO en CyL: antes del jueves siguiente a la semana cerrada.",
+      "justification": "En Castilla y León, la unidad básica temporal de notificación es la semana (de domingo 00:00 h a sábado 24:00 h), y todos los casos de EDO deben notificarse semanalmente a las Secciones de Epidemiología antes del jueves siguiente a la semana cerrada.",
+      "distractors": [
+        "A es incorrecta: el lunes siguiente es el plazo para que los médicos de Atención Primaria entreguen los formularios al responsable de su centro, no a la Sección de Epidemiología.",
+        "B y D no corresponden a los plazos establecidos en la norma."
+      ],
+      "source": "Test Epidemiología.pdf (P53)",
+      "correctiveAction": "Memorizar los plazos del circuito EDO en CyL (lunes en centro AP → antes del jueves a Epidemiología)."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "En la notificación de Enfermedades de Declaración Obligatoria (EDO) en Atención Primaria en Castilla y León, ¿qué modelo se utiliza para entregar semanalmente al responsable del centro el número total de casos de la semana?:",
+      "options": [
+        "Modelo A: notificación individualizada con datos básicos.",
+        "Modelo B: notificación numérica semanal del médico.",
+        "Modelo C: notificación semanal de centro sanitario.",
+        "Notificación urgente por teléfono."
+      ],
+      "correct": 1,
+      "keyRule": "Modelos EDO CyL: A = individualizada; B = numérica semanal del médico; C = semanal de centro sanitario.",
+      "justification": "En el ámbito de la Atención Primaria en Castilla y León, los médicos entregan semanalmente al responsable de la actividad asistencial de su centro el Modelo B (notificación numérica semanal del médico), acompañado de los Modelos A cuando haya casos individualizados.",
+      "distractors": [
+        "A corresponde a la notificación individualizada con datos básicos de cada caso.",
+        "C es el formulario que agrupa toda la información del centro para remitirla a la Sección de Epidemiología.",
+        "D corresponde a las EDO de declaración urgente."
+      ],
+      "source": "Test Epidemiología.pdf (P54)",
+      "correctiveAction": "Distinguir los tres modelos de notificación EDO en Castilla y León (A, B y C)."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "En Atención Especializada, ¿quién se encarga de remitir a la Sección de Epidemiología la información de los casos de EDO recogida en los Modelos A y B?:",
+      "options": [
+        "El médico que diagnostica cada caso.",
+        "La Consejería de Sanidad directamente.",
+        "El Sistema de Alertas Epidemiológicas (112).",
+        "El responsable de la actividad asistencial del centro."
+      ],
+      "correct": 3,
+      "keyRule": "En Atención Especializada (CyL), el responsable de la actividad asistencial del centro agrupa en Modelo C y remite los Modelos A y B a Epidemiología.",
+      "justification": "En Atención Especializada, los médicos entregan las notificaciones cumplimentadas (Modelos A y B) al responsable de la actividad asistencial del centro, quien agrupa la información en el Modelo C y la remite junto con los Modelos A y B a la Sección de Epidemiología (salvo que exista Servicio de Medicina Preventiva al que se le asigne esta función).",
+      "distractors": [
+        "A es incorrecta porque el médico remite directamente solo en las enfermedades de declaración urgente (dentro de las primeras 24 horas).",
+        "B y C no corresponden al circuito ordinario semanal."
+      ],
+      "source": "Test Epidemiología.pdf (P55)",
+      "correctiveAction": "Repasar el circuito de notificación EDO en Atención Especializada de Castilla y León."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Un huésped susceptible es un individuo que:",
+      "options": [
+        "Tiene defensas suficientes para enfrentarse a cualquier agente infeccioso.",
+        "Ha desarrollado inmunidad natural o adquirida contra enfermedades infecciosas.",
+        "No necesita protección especial, ya que todos los individuos tienen la misma vulnerabilidad ante las enfermedades infecciosas.",
+        "Carece de inmunidad adecuada y puede contraer una infección si entra en contacto con el patógeno."
+      ],
+      "correct": 3,
+      "keyRule": "Huésped susceptible = individuo que carece de inmunidad o defensas suficientes frente a un agente infeccioso específico.",
+      "justification": "En la cadena epidemiológica, el huésped susceptible es cualquier persona que no ha desarrollado inmunidad (natural o adquirida) ni posee defensas suficientes frente al agente infeccioso, por lo que puede contraer la enfermedad si entra en contacto con él.",
+      "distractors": [
+        "A y B describen a un huésped inmune o resistente.",
+        "C es falsa porque la vulnerabilidad varía según edad, estado nutricional e inmunológico."
+      ],
+      "source": "Test Epidemiología.pdf (P56)",
+      "correctiveAction": "Repasar el sexto eslabón de la cadena epidemiológica (huésped susceptible)."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Cuando se sospecha que un huésped susceptible ha contraído una infección es necesario confirmar su estado. En este proceso, se pueden clasificar los casos de la siguiente manera:",
+      "options": [
+        "Caso confirmado: presenta síntomas compatibles y una prueba de laboratorio negativa.",
+        "Caso posible: tiene manifestaciones clínicas sugestivas de la enfermedad, pero no se han realizado pruebas de laboratorio.",
+        "Caso probable: muestra síntomas leves sin necesidad de pruebas adicionales.",
+        "Caso confirmado: es un individuo que ha tenido contacto con un enfermo, pero no tiene síntomas ni diagnóstico."
+      ],
+      "correct": 1,
+      "keyRule": "Caso confirmado = clínica + laboratorio positivo; Caso posible = clínica sugestiva sin pruebas realizadas; Caso probable = clínica sin confirmación por laboratorio negativo o no concluyente.",
+      "justification": "El caso posible es la persona que presenta clínica sugestiva de la enfermedad infecciosa en estudio a la que aún no se le han practicado pruebas de laboratorio.",
+      "distractors": [
+        "A y D son falsas porque el caso confirmado requiere pruebas de laboratorio positivas.",
+        "C es falsa porque el caso probable presenta clínica sin confirmación de laboratorio tras dar negativo o no concluyente."
+      ],
+      "source": "Test Epidemiología.pdf (P57)",
+      "correctiveAction": "Distinguir las definiciones epidemiológicas de caso confirmado, caso posible y caso probable."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "La Red Nacional de Vigilancia Epidemiológica cumple una función esencial dentro del Sistema Nacional de Salud, ya que permite:",
+      "options": [
+        "Realizar tratamientos médicos directos a pacientes con enfermedades de interés epidemiológico.",
+        "Sustituir a los servicios autonómicos de salud en la gestión y control de enfermedades transmisibles.",
+        "Recoger y analizar información epidemiológica para detectar problemas, evaluar cambios en el tiempo y el espacio y aplicar medidas de control.",
+        "Limitar su labor a la elaboración de estadísticas sin intervenir en la toma de decisiones sanitarias."
+      ],
+      "correct": 2,
+      "keyRule": "RENAVE (RD 2210/1995): recogida y análisis de información para detectar problemas, valorar cambios y aplicar medidas de control.",
+      "justification": "La Red Nacional de Vigilancia Epidemiológica (RENAVE) permite la recogida y análisis de la información epidemiológica para detectar problemas, valorar su evolución en el tiempo y en el espacio, y aplicar medidas de control individual y colectivo.",
+      "distractors": [
+        "A, B y D son incorrectas porque la RENAVE no presta asistencia clínica directa, no sustituye a las CCAA y sí orienta las medidas de control."
+      ],
+      "source": "Test Epidemiología.pdf (P58)",
+      "correctiveAction": "Repasar las funciones de la RENAVE según el RD 2210/1995."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Entre las funciones que desempeña la Red Nacional de Vigilancia Epidemiológica se encuentra:",
+      "options": [
+        "Centralizar toda la información epidemiológica sin necesidad de compartirla con las comunidades autónomas.",
+        "Sustituir a los organismos internacionales en la vigilancia de enfermedades con impacto global.",
+        "Proporcionar información exclusivamente para la investigación científica sin relación con la planificación sanitaria.",
+        "Identificar problemas de salud de interés supracomunitario y analizar su evolución en términos de epidemia, endemia y riesgo."
+      ],
+      "correct": 3,
+      "keyRule": "RENAVE: identifica problemas de interés supracomunitario y analiza su evolución epidemiológica (epidemia, endemia y riesgo).",
+      "justification": "La RENAVE tiene entre sus funciones identificar problemas de salud de interés supracomunitario y analizar su evolución en términos de epidemia, endemia y riesgo, compartiendo la información con las comunidades autónomas para establecer medidas de control.",
+      "distractors": [
+        "A, B y C son falsas porque la información se difunde a las CCAA, se coordina con organismos internacionales y sirve para la planificación y el control sanitario."
+      ],
+      "source": "Test Epidemiología.pdf (P59)",
+      "correctiveAction": "Repasar las competencias y funciones de la RENAVE."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "La transmisión del virus Zika ocurre principalmente a través de mosquitos del género Aedes, pero también se ha descrito su transmisión por otros medios. En relación con las características de la infección por el virus Zika, ¿cuál de las siguientes afirmaciones es correcta?:",
+      "options": [
+        "El virus Zika se transmite únicamente por picaduras de mosquitos del género Culex.",
+        "El cuadro clínico del virus Zika suele ser grave en adultos y puede provocar complicaciones neurológicas severas como la encefalitis.",
+        "Las complicaciones más graves del virus Zika en los recién nacidos incluyen malformaciones neurológicas, como la microcefalia, si la madre se infecta durante el embarazo.",
+        "El periodo de incubación del virus Zika es de entre 15 y 20 días."
+      ],
+      "correct": 2,
+      "keyRule": "Virus Zika: vector Aedes + transmisión vertical → malformaciones neurológicas congénitas (microcefalia).",
+      "justification": "La infección por el virus Zika suele ser asintomática o leve en adultos, pero cuando ocurre durante el embarazo puede atravesar la placenta y provocar complicaciones graves en el recién nacido, principalmente microcefalia y otras malformaciones neurológicas.",
+      "distractors": [
+        "A es falsa porque el vector principal es Aedes (no Culex) y también existe transmisión sexual y vertical.",
+        "B es falsa porque en adultos suele ser asintomática o leve.",
+        "D es falsa porque su periodo de incubación es de 3 a 12 días."
+      ],
+      "source": "Test Epidemiología.pdf (P60)",
+      "correctiveAction": "Repasar vector, incubación (3-12 días) y teratogenicidad del virus Zika."
+    },
+    {
+      "id": 61,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones es verdadera respecto a la enfermedad de Chagas y su transmisión?:",
+      "options": [
+        "El parásito Trypanosoma cruzi se transmite por insectos triatominos que defecan cerca de la picadura mientras se alimentan de sangre.",
+        "La enfermedad de Chagas se transmite principalmente a través de la picadura de mosquitos del género Anopheles.",
+        "La transmisión oral es la forma más frecuente de contagio en América Latina.",
+        "La leche materna es un vehículo de transmisión de la enfermedad, por lo que se recomienda suspenderla en madres infectadas."
+      ],
+      "correct": 0,
+      "keyRule": "Chagas (Trypanosoma cruzi): insectos triatominos (vinchucas) que defecan en la picadura; NO se suspende la lactancia materna.",
+      "justification": "La enfermedad de Chagas (tripanosomiasis americana) está causada por el protozoo Trypanosoma cruzi y se transmite principalmente mediante insectos triatominos (vinchucas o chinches besuconas), que defecan cerca de la picadura mientras se alimentan de sangre.",
+      "distractors": [
+        "B es falsa porque Anopheles transmite el paludismo (malaria).",
+        "C es falsa porque la vía vectorial por triatominos es la principal.",
+        "D es falsa porque el parásito no aparece en la leche materna y no se recomienda suspender la lactancia."
+      ],
+      "source": "Test Epidemiología.pdf (P61)",
+      "correctiveAction": "Repasar el mecanismo de transmisión del Trypanosoma cruzi y la compatibilidad con la lactancia materna."
+    },
+    {
+      "id": 62,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "En relación con el botulismo, ¿cuál de las siguientes opciones es cierta sobre su manifestación clínica y tratamiento?:",
+      "options": [
+        "El botulismo afecta principalmente a los músculos de las extremidades inferiores antes de afectar a los músculos respiratorios.",
+        "La enfermedad se resuelve en pocos días sin necesidad de tratamiento, ya que el cuerpo elimina la toxina de forma natural.",
+        "La parálisis que causa el botulismo progresa de forma ascendente, comenzando en las piernas y avanzando hacia la cabeza.",
+        "La administración de la antitoxina botulínica trivalente puede generar el fenómeno de desenmascaramiento, que se manifiesta con una aparente agravación de la debilidad muscular."
+      ],
+      "correct": 3,
+      "keyRule": "Botulismo: parálisis flácida DESCENDENTE simétrica; antitoxina puede producir fenómeno de desenmascaramiento.",
+      "justification": "En el botulismo, la parálisis es flácida, simétrica y descendente (comienza por pares craneales: visión borrosa, disfagia, disartria, midriasis). Al administrar la antitoxina botulínica trivalente puede aparecer el denominado 'fenómeno de desenmascaramiento', manifestado como una aparente agravación de la debilidad muscular.",
+      "distractors": [
+        "A y C son falsas porque la parálisis botulínica es descendente (de cabeza/pares craneales hacia abajo), a diferencia del Guillain-Barré.",
+        "B es falsa porque es una urgencia médica grave que requiere antitoxina y soporte ventilatorio."
+      ],
+      "source": "Test Epidemiología.pdf (P62)",
+      "correctiveAction": "Recordar la clínica descendente del botulismo y el fenómeno de desenmascaramiento tras la antitoxina."
+    },
+    {
+      "id": 63,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Sobre las encefalopatías espongiformes humanas, ¿cuál de las siguientes opciones es cierta en relación con su etiología, transmisión y manifestaciones clínicas?:",
+      "options": [
+        "Se trata de enfermedades causadas por un virus con alta capacidad de mutación, lo que dificulta el desarrollo de un tratamiento eficaz.",
+        "La enfermedad de Creutzfeldt-Jakob presenta cuatro modalidades identificadas según su forma de aparición y transmisión.",
+        "La principal vía de transmisión es la inhalación de partículas infecciosas, lo que explica la alta contagiosidad de estas enfermedades.",
+        "Las encefalopatías espongiformes pueden prevenirse mediante la administración de una vacuna en individuos con antecedentes familiares de la enfermedad."
+      ],
+      "correct": 1,
+      "keyRule": "Enfermedad de Creutzfeldt-Jakob (prión): 4 modalidades (esporádica, iatrogénica, familiar/genética y variante).",
+      "justification": "La enfermedad de Creutzfeldt-Jakob (ECJ) es la encefalopatía espongiforme transmisible humana más frecuente y, según su modo de aparición y contagio, se describen cuatro modalidades: esporádica (80-90 %), iatrogénica o transmitida accidentalmente, familiar o genética y variante.",
+      "distractors": [
+        "A es falsa porque el agente causal es un prión (proteína patógena), no un virus.",
+        "C es falsa porque no se transmite por vía aérea ni tiene alta contagiosidad.",
+        "D es falsa porque no existe vacuna ni forma conocida de prevención."
+      ],
+      "source": "Test Epidemiología.pdf (P63)",
+      "correctiveAction": "Repasar las cuatro modalidades de la enfermedad de Creutzfeldt-Jakob y su etiología priónica."
+    },
+    {
+      "id": 64,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes opciones es correcta en relación con la transmisión, evolución y prevención de la hepatitis B?:",
+      "options": [
+        "En Europa occidental la principal vía de transmisión es la maternofilial, lo que explica la elevada tasa de casos crónicos en adultos.",
+        "La vacuna contra la hepatitis B se administra solo en recién nacidos de madres infectadas, ya que no se considera necesaria para la población general.",
+        "La hepatitis B puede evolucionar a la cronicidad y el riesgo de que esto ocurra es mayor cuando la infección se adquiere en la infancia temprana.",
+        "La hepatitis B aguda siempre requiere tratamiento antiviral para evitar la progresión a la hepatitis fulminante y la insuficiencia hepática."
+      ],
+      "correct": 2,
+      "keyRule": "Hepatitis B: cronificación inversamente proporcional a la edad (90% neonatos, 30% infancia, 5% adultos).",
+      "justification": "El riesgo de cronificación de la infección por VHB es mayor cuanto menor es la edad de adquisición: alrededor del 90 % en neonatos, el 30 % en la infancia y solo el 5 % en la edad adulta.",
+      "distractors": [
+        "A es falsa porque en Europa occidental (baja prevalencia) la vía principal es sexual y consumo de drogas por vía intravenosa; la maternofilial predomina en áreas de alta prevalencia.",
+        "B es falsa porque está incluida en el calendario común de vacunación infantil.",
+        "D es falsa porque la fase aguda suele ser autolimitada y no tiene indicación rutinaria de tratamiento antiviral."
+      ],
+      "source": "Test Epidemiología.pdf (P64)",
+      "correctiveAction": "Repasar las tasas de cronificación de la hepatitis B según la edad y su epidemiología."
+    },
+    {
+      "id": 65,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "En relación con la hepatitis D, ¿cuál de las siguientes opciones es cierta respecto a su transmisión y evolución clínica?:",
+      "options": [
+        "El virus de la hepatitis D (VHD) puede causar infección de forma independiente sin necesidad de otro virus.",
+        "La infección por VHD es menos grave que la hepatitis B y no afecta a su pronóstico.",
+        "La sobreinfección por VHD en pacientes con hepatitis B preexistente mejora la evolución de la enfermedad hepática.",
+        "La infección por VHD ocurre únicamente en personas con infección previa o simultánea por el virus de la hepatitis B (VHB)."
+      ],
+      "correct": 3,
+      "keyRule": "VHD = virus defectivo ARN que requiere obligatoriamente la presencia del VHB (coinfección o sobreinfección).",
+      "justification": "El virus de la hepatitis D es un virus ARN defectivo que solo tiene capacidad de infectar a personas con infección simultánea (coinfección) o previa (sobreinfección) por el virus de la hepatitis B.",
+      "distractors": [
+        "A es falsa porque es un virus satélite dependiente del VHB.",
+        "B y C son falsas porque la infección por VHD empeora el pronóstico y puede ser más agresiva que la hepatitis B aislada."
+      ],
+      "source": "Test Epidemiología.pdf (P65)",
+      "correctiveAction": "Recordar la dependencia obligada del VHD respecto al VHB."
+    },
+    {
+      "id": 66,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones es correcta en relación con su transmisión y manifestaciones clínicas de la hepatitis E?:",
+      "options": [
+        "El virus de la hepatitis E (VHE) es especialmente peligroso en el tercer trimestre del embarazo debido al riesgo de coagulopatía grave.",
+        "La transmisión del virus de la hepatitis E es principalmente por vía parenteral y transfusiones sanguíneas.",
+        "La hepatitis E tiene una alta tasa de cronificación, especialmente en niños.",
+        "Actualmente, existe una vacuna eficaz y ampliamente disponible contra la hepatitis E."
+      ],
+      "correct": 0,
+      "keyRule": "VHE: transmisión fecal-oral, NO cronifica, alta mortalidad en 3.er trimestre del embarazo (CID).",
+      "justification": "La infección por el virus de la hepatitis E es de transmisión oral-fecal y resulta especialmente peligrosa durante el tercer trimestre del embarazo por una elevada mortalidad asociada al desarrollo de coagulación intravascular diseminada (coagulopatía grave).",
+      "distractors": [
+        "B es falsa porque su transmisión principal es oral-fecal.",
+        "C es falsa porque la hepatitis E no cronifica (y en niños suele ser asintomática).",
+        "D es falsa porque según el temario no existe tratamiento específico ni vacuna disponible para el VHE."
+      ],
+      "source": "Test Epidemiología.pdf (P66)",
+      "correctiveAction": "Repasar las características diferenciales de la hepatitis E (embarazo 3.er trimestre, vía oral-fecal)."
+    },
+    {
+      "id": 67,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Respecto al virus de la hepatitis G (VHG), ¿cuál de las siguientes opciones es cierta sobre su transmisión y relevancia clínica?:",
+      "options": [
+        "El VHG es similar al virus de la hepatitis C y se transmite principalmente por vía parenteral.",
+        "El VHG es la principal causa de hepatitis crónica y cirrosis hepática en usuarios de drogas intravenosas.",
+        "El VHG tiene un impacto negativo en la evolución de las infecciones por VHB y VHC, aumentando la gravedad del daño hepático.",
+        "Actualmente existen tratamientos antivirales específicos dirigidos contra el VHG."
+      ],
+      "correct": 0,
+      "keyRule": "VHG: Flavivirus ARN similar al VHC, transmisión parenteral; no agrava el daño hepático por VHB/VHC.",
+      "justification": "El virus de la hepatitis G pertenece a la familia Flaviviridae (virus ARN), es similar al VHC y se transmite por vía parenteral y transfusiones sanguíneas, apareciendo con frecuencia como coinfección en usuarios de drogas parenterales y politransfundidos.",
+      "distractors": [
+        "B y C son falsas porque el VHG no influye sobre la gravedad del daño hepático ni en la respuesta al tratamiento de VHB/VHC (su papel patógeno hepático no está establecido).",
+        "D es falsa porque no existen tratamientos antivirales específicos frente al VHG."
+      ],
+      "source": "Test Epidemiología.pdf (P67)",
+      "correctiveAction": "Repasar las características del VHG frente al VHC."
+    },
+    {
+      "id": 68,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la infección por Chlamydia trachomatis es correcta?:",
+      "options": [
+        "Se manifiesta en todos los casos con uretritis en hombres y cervicitis en mujeres.",
+        "Su diagnóstico excluye la necesidad de investigar otras infecciones de transmisión sexual.",
+        "Puede transmitirse por contacto con secreciones infectadas durante relaciones sexuales y durante el parto.",
+        "El síndrome de Reiter se caracteriza por la presencia de artritis y fiebre alta."
+      ],
+      "correct": 2,
+      "keyRule": "Chlamydia trachomatis: ITS frecuentemente asintomática + transmisión vertical en el canal del parto (conjuntivitis y neumonía atípica neonatal).",
+      "justification": "Chlamydia trachomatis se transmite por vía sexual a través de secreciones infectadas y también a través del canal del parto (pudiendo causar infección conjuntival y neumonía atípica en el recién nacido).",
+      "distractors": [
+        "A es falsa porque hasta el 90 % de las mujeres y el 1-25 % de los hombres cursan de forma asintomática.",
+        "B es falsa porque ante su diagnóstico deben descartarse otras ITS como el VIH.",
+        "D es falsa porque la tríada del síndrome de Reiter es artritis, uretritis y conjuntivitis."
+      ],
+      "source": "Test Epidemiología.pdf (P68)",
+      "correctiveAction": "Repasar la clínica asintomática, transmisión perinatal y tríada de Reiter de Chlamydia trachomatis."
+    },
+    {
+      "id": 69,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Respecto al VIH, ¿cuál de las siguientes afirmaciones es correcta en cuanto a su transmisión, periodo de incubación y efectos sobre el organismo?:",
+      "options": [
+        "Puede transmitirse por contacto sexual sin protección, por material de inyección contaminado y de madre a hijo durante el embarazo, parto o lactancia.",
+        "Su periodo de incubación dura siempre más de cuatro semanas antes de presentar síntomas iniciales.",
+        "La infección por VIH afecta exclusivamente al sistema inmunitario sin repercusiones sobre otros sistemas.",
+        "Los trastornos neurocognitivos menores suelen manifestarse con parálisis facial y pérdida completa de la memoria a corto plazo."
+      ],
+      "correct": 0,
+      "keyRule": "VIH: transmisión sexual, parenteral y vertical (embarazo, parto y lactancia).",
+      "justification": "El VIH se transmite de persona a persona por contacto sexual sin protección, por uso compartido de agujas o material de inyección contaminado y por transmisión vertical de madre a hijo durante el embarazo, parto o lactancia.",
+      "distractors": [
+        "B es falsa porque la infección aguda por VIH suele manifestarse en un lapso de 2 a 4 semanas tras adquirirla.",
+        "C es falsa porque también puede afectar al sistema nervioso central desde fases tempranas.",
+        "D es falsa porque los desórdenes neurocognitivos menores cursan con dificultad de concentración, alteraciones leves de memoria y bradipsiquia."
+      ],
+      "source": "Test Epidemiología.pdf (P69)",
+      "correctiveAction": "Repasar vías de transmisión, primoinfección (2-4 semanas) y afectación del SNC en el VIH."
+    },
+    {
+      "id": 70,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el principal objetivo de la terapia antirretroviral (TAR) en el tratamiento del VIH?:",
+      "options": [
+        "Mantener estable el sistema inmunológico.",
+        "Conseguir una carga viral indetectable.",
+        "Prevenir infecciones oportunistas.",
+        "Eliminar el virus del organismo."
+      ],
+      "correct": 1,
+      "keyRule": "Objetivo principal del TAR: alcanzar y mantener una carga viral indetectable (< 50 copias/ml) para evitar progresión y transmisión.",
+      "justification": "Aunque el TAR no erradica el virus del organismo, su principal objetivo terapéutico y preventivo es lograr una carga viral indetectable (< 50 copias/ml), evitando así la transmisión y permitiendo la recuperación inmunológica.",
+      "distractors": [
+        "A y C son consecuencias secundarias de la supresión virológica.",
+        "D es falsa porque los tratamientos actuales no curan ni eliminan por completo el VIH."
+      ],
+      "source": "Test Epidemiología.pdf (P70)",
+      "correctiveAction": "Recordar el objetivo primario del TAR (carga viral indetectable) y los umbrales de fracaso virológico."
+    },
+    {
+      "id": 71,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre la rabia es cierta?:",
+      "options": [
+        "La rabia se transmite principalmente a través del contacto con fluidos corporales de animales infectados.",
+        "El tratamiento para la rabia está disponible y es efectivo si se administra a tiempo.",
+        "La rabia es prevenible mediante la vacunación de los animales y en España se encuentra erradicada desde 1978.",
+        "La rabia afecta principalmente a los humanos y no tiene impacto en los animales salvajes."
+      ],
+      "correct": 0,
+      "keyRule": "Rabia (Lyssavirus): transmisión por mordedura/saliva de animales infectados; no existe tratamiento curativo una vez iniciada la clínica.",
+      "justification": "La rabia es una zoonosis vírica que se transmite principalmente por la mordedura o el contacto con fluidos corporales (saliva) de animales infectados, como perros, murciélagos u otros mamíferos.",
+      "distractors": [
+        "B es falsa porque no existe tratamiento curativo una vez instaurada la clínica (solo profilaxis pre/postexposición).",
+        "C es falsa porque aunque España peninsular e insular está libre de rabia terrestre desde 1978, se han notificado casos importados en Ceuta y Melilla y persiste en murciélagos.",
+        "D es falsa porque afecta fundamentalmente a animales domésticos y salvajes."
+      ],
+      "source": "Test Epidemiología.pdf (P71)",
+      "correctiveAction": "Distinguir entre profilaxis postexposición (vacuna + IGRH) y ausencia de tratamiento curativo en la rabia."
+    },
+    {
+      "id": 72,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes características sobre el tratamiento de la Shigelosis es la más adecuada?:",
+      "options": [
+        "El tratamiento principal de la Shigelosis es el uso de antivirales específicos para controlar la bacteria.",
+        "El tratamiento de la Shigelosis se basa principalmente en la hidratación y no requiere antibióticos.",
+        "El tratamiento para la Shigelosis incluye terapia antiviral junto con antibióticos de amplio espectro.",
+        "El tratamiento para la Shigelosis incluye antibióticos, aunque la elección depende de la severidad de la infección."
+      ],
+      "correct": 3,
+      "keyRule": "Shigelosis (bacteria Shigella): tratamiento con rehidratación y antibióticos según la gravedad clínica.",
+      "justification": "La shigelosis es una infección bacteriana que provoca disentería; además de la reposición hidroelectrolítica, el tratamiento incluye antibióticos cuya indicación y elección dependen de la gravedad del cuadro clínico y la sensibilidad.",
+      "distractors": [
+        "A y C son falsas porque Shigella es una bacteria y no se trata con antivirales.",
+        "B es falsa porque los casos moderados-graves o con riesgo epidemiológico requieren antibioterapia."
+      ],
+      "source": "Test Epidemiología.pdf (P72)",
+      "correctiveAction": "Repasar el manejo terapéutico de las infecciones diarreicas bacterianas (Shigella)."
+    },
+    {
+      "id": 73,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué medida de prevención es más relevante en la transmisión de Shigella?:",
+      "options": [
+        "La vacunación de la población en riesgo es fundamental para prevenir la Shigelosis.",
+        "El uso de mascarillas para prevenir la transmisión de la bacteria en el aire es esencial.",
+        "La cloración del agua cuando no es segura es una recomendación importante para evitar la infección.",
+        "El lavado de manos con agua sola es suficiente para prevenir la infección por Shigella."
+      ],
+      "correct": 2,
+      "keyRule": "Prevención de Shigella (transmisión fecal-oral): saneamiento ambiental, cloración del agua e higiene de manos con agua y jabón.",
+      "justification": "Al transmitirse por vía fecal-oral (agua, alimentos contaminados y contacto directo), garantizar la potabilización y cloración del agua no segura junto con el lavado de manos con agua y jabón es una medida preventiva clave.",
+      "distractors": [
+        "A es falsa porque no existe vacuna comercializada de uso general frente a Shigella.",
+        "B es falsa porque no se transmite por vía aérea.",
+        "D es falsa porque el lavado debe realizarse con agua y jabón."
+      ],
+      "source": "Test Epidemiología.pdf (P73)",
+      "correctiveAction": "Repasar las medidas de prevención de las enfermedades de transmisión fecal-oral."
+    },
+    {
+      "id": 74,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes fases de la sífilis se caracteriza por la aparición de una erupción cutánea, sin picor, en cualquier zona del cuerpo, y con una alta probabilidad de aparecer en las palmas de las manos y las plantas de los pies?:",
+      "options": [
+        "Sífilis primaria.",
+        "Sífilis secundaria.",
+        "Sífilis terciaria.",
+        "Sífilis latente."
+      ],
+      "correct": 1,
+      "keyRule": "Sífilis: 1.ª = chancro indoloro; 2.ª = exantema no pruriginoso palmoplantar; 3.ª = gomas, afectación CV y neurosífilis.",
+      "justification": "La sífilis secundaria se caracteriza por un exantema maculopapuloso no pruriginoso generalizado que afecta de forma muy característica a las palmas de las manos y las plantas de los pies.",
+      "distractors": [
+        "A cursa con la úlcera única indolora (chancro duro).",
+        "C cursa con gomas sifilíticas, lesiones cardiovasculares y neurológicas.",
+        "D es un periodo asintomático con serología positiva."
+      ],
+      "source": "Test Epidemiología.pdf (P74)",
+      "correctiveAction": "Repasar las manifestaciones clínicas de cada fase de la sífilis."
+    },
+    {
+      "id": 75,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la principal medida preventiva frente al tétanos?:",
+      "options": [
+        "Uso de antibióticos específicos.",
+        "Aplicación de desinfectantes en heridas.",
+        "Evitar heridas y quemaduras.",
+        "Inmunización con vacunas que contienen el toxoide tetánico."
+      ],
+      "correct": 3,
+      "keyRule": "Principal medida preventiva frente al tétanos = vacunación con toxoide tetánico (DTPa / Td).",
+      "justification": "La medida preventiva más eficaz y principal frente al tétanos es la inmunización sistemática con vacunas que contienen el toxoide tetánico (DTPa en la infancia y Td en adultos).",
+      "distractors": [
+        "A, B y C son medidas complementarias de manejo de heridas, pero no sustituyen ni igualan la eficacia de la vacunación."
+      ],
+      "source": "Test Epidemiología.pdf (P75)",
+      "correctiveAction": "Repasar prevención primaria y profilaxis postexposición del tétanos."
+    },
+    {
+      "id": 76,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes grupos de personas tiene un riesgo más alto de desarrollar tétanos?:",
+      "options": [
+        "Niños pequeños.",
+        "Personas con diabetes o usuarios de drogas por vía parenteral.",
+        "Personas que no están vacunadas.",
+        "Adultos mayores con historial de heridas no tratadas."
+      ],
+      "correct": 1,
+      "keyRule": "Grupos de riesgo específico en tétanos según temario: pacientes diabéticos y usuarios de drogas por vía parenteral (UDVP).",
+      "justification": "El temario señala explícitamente a los pacientes diabéticos (por úlceras crónicas susceptibles de contaminación por esporas) y a los usuarios de drogas por vía parenteral (UDVP) como grupos de riesgo elevado para el desarrollo de tétanos.",
+      "distractors": [
+        "A, C y D son colectivos vulnerables si carecen de inmunización, pero el enunciado reproduce literalmente los grupos de riesgo definidos en el tema."
+      ],
+      "source": "Test Epidemiología.pdf (P76)",
+      "correctiveAction": "Recordar que diabéticos y UDVP son grupos de riesgo destacados en el tema de tétanos."
+    },
+    {
+      "id": 77,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Señale cuál de las siguientes opciones sobre la tuberculosis es correcta en relación con su biología y transmisión?:",
+      "options": [
+        "El Mycobacterium tuberculosis se caracteriza por ser un bacilo gram positivo, que resiste la desecación y algunos desinfectantes, y su principal forma de transmisión es por vía aérea mediante aerosoles de tamaño reducido.",
+        "El Mycobacterium tuberculosis es un bacilo gram negativo que forma esporas y se transmite principalmente por contacto directo con superficies infectadas.",
+        "El Mycobacterium tuberculosis es un bacilo aeróbico estricto, móvil y no tiene resistencia a los desinfectantes, transmitiéndose por contacto directo con heridas abiertas.",
+        "El Mycobacterium tuberculosis es un bacilo anaeróbico, inmóvil y con resistencia completa a la luz ultravioleta, siendo su principal fuente de transmisión la sangre."
+      ],
+      "correct": 0,
+      "keyRule": "Mycobacterium tuberculosis: bacilo ácido-alcohol resistente (pared rica en lípidos, similar en tinción/resistencia a gram+), resiste desecación/desinfectantes, transmisión aérea por aerosoles.",
+      "justification": "Mycobacterium tuberculosis es un bacilo aerobio estricto, inmóvil, no esporulado, con alta resistencia a la desecación y a varios desinfectantes (por su pared cerosa rica en ácidos micólicos), cuya vía principal de transmisión es la aérea a través de aerosoles de pequeño tamaño (gotas de Wells).",
+      "distractors": [
+        "B es falsa porque no forma esporas ni se transmite principalmente por superficies.",
+        "C es falsa porque es inmóvil, resistente a desinfectantes y se transmite por vía aérea.",
+        "D es falsa porque es aerobio estricto, sensible a la luz ultravioleta y no se transmite por sangre."
+      ],
+      "source": "Test Epidemiología.pdf (P77)",
+      "correctiveAction": "Repasar las características microbiológicas y la transmisión aérea de Mycobacterium tuberculosis."
+    },
+    {
+      "id": 78,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué procedimiento diagnóstico es el más adecuado para la confirmación de la tuberculosis en un paciente que presenta síntomas respiratorios graves y que es sospechoso de infección por Mycobacterium tuberculosis?:",
+      "options": [
+        "Realizar una radiografía de tórax y tratar con antibióticos de amplio espectro sin esperar los resultados de las muestras.",
+        "Administrar tratamiento profiláctico inmediato sin obtener muestras, basándose solo en los síntomas clínicos.",
+        "Obtener una muestra de sangre y realizar un análisis serológico para detectar anticuerpos específicos contra Mycobacterium tuberculosis.",
+        "Obtener tres muestras de esputo en tres días consecutivos y realizar baciloscopia con tinción Ziehl-Neelsen, seguido de cultivo en medio Löwenstein-Jensen."
+      ],
+      "correct": 3,
+      "keyRule": "Diagnóstico confirmatorio de tuberculosis pulmonar: 3 muestras de esputo seriadas (3 días) + baciloscopia Ziehl-Neelsen + cultivo Löwenstein-Jensen.",
+      "justification": "La confirmación microbiológica de la tuberculosis pulmonar se realiza mediante la recogida de tres muestras de esputo en tres días consecutivos (preferiblemente por la mañana en ayunas), realizando baciloscopia con tinción de Ziehl-Neelsen y cultivo en medio sólido de Löwenstein-Jensen.",
+      "distractors": [
+        "A y B son incorrectas porque no debe iniciarse tratamiento sin recogida previa de muestras microbiológicas.",
+        "C es incorrecta porque la serología no es el método diagnóstico confirmatorio de tuberculosis activa."
+      ],
+      "source": "Test Epidemiología.pdf (P78)",
+      "correctiveAction": "Memorizar el protocolo diagnóstico microbiológico de la tuberculosis (3 esputos, Ziehl-Neelsen y Löwenstein-Jensen)."
+    },
+    {
+      "id": 79,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes características es la más importante para distinguir la viruela del mono de otras enfermedades virales relacionadas, como la viruela tradicional?:",
+      "options": [
+        "La viruela del mono es causada por un virus de ARN y tiene un período de incubación más corto que la viruela.",
+        "La viruela del mono es causada por un virus de ADN que se transmite principalmente por contacto físico directo y no es tan contagiosa como la viruela.",
+        "La viruela del mono se transmite exclusivamente a través del aire y tiene un período de incubación prolongado.",
+        "La viruela del mono tiene un tratamiento antiviral específico que la diferencia de otras infecciones virales."
+      ],
+      "correct": 1,
+      "keyRule": "Viruela del mono (Mpox): virus ADN de la familia de la viruela, menos contagioso y transmitido por contacto físico estrecho y directo.",
+      "justification": "La viruela del mono (Mpox) está causada por un virus ADN de la misma familia que el virus de la viruela (Poxviridae), pero resulta menos contagioso y su transmisión se produce principalmente por contacto físico estrecho y directo con lesiones cutáneas o fluidos corporales.",
+      "distractors": [
+        "A es falsa porque es un virus ADN, no ARN.",
+        "C es falsa porque no se transmite exclusivamente por vía aérea.",
+        "D es falsa porque no existe un tratamiento antiviral específico aprobado de uso generalizado (se emplean antivirales de la viruela como tecovirimat en casos indicados)."
+      ],
+      "source": "Test Epidemiología.pdf (P79)",
+      "correctiveAction": "Repasar las características de la viruela del mono (virus ADN, menos contagiosa, contacto directo)."
+    },
+    {
+      "id": 80,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes medidas de prevención es más eficaz para evitar la transmisión de la viruela del mono durante un brote?:",
+      "options": [
+        "La vacunación con la vacuna contra la viruela es eficaz solo para prevenir la viruela, pero no para la viruela del mono.",
+        "Se puede mantener relaciones sexuales durante el periodo de aislamiento, ya que no hay riesgo de transmisión.",
+        "El uso de preservativos tras el aislamiento es recomendable después de la desaparición de los síntomas debido a la presencia del virus en el semen.",
+        "No se requiere ningún tipo de medida preventiva, ya que la viruela del mono es una enfermedad autolimitada."
+      ],
+      "correct": 2,
+      "keyRule": "Prevención Mpox tras aislamiento: usar preservativo tras desaparecer los síntomas por posible persistencia viral en semen.",
+      "justification": "En la viruela del mono se recomienda evitar las relaciones sexuales mientras duren los síntomas y, por precaución, utilizar preservativo tras finalizar el aislamiento y desaparecer las lesiones debido a la posible presencia del virus en el semen.",
+      "distractors": [
+        "A es falsa porque la vacuna frente a la viruela (Imvanex/Jynneos) sí protege frente a la viruela del mono.",
+        "B y D son falsas porque durante el aislamiento existe alto riesgo de transmisión por contacto íntimo."
+      ],
+      "source": "Test Epidemiología.pdf (P80)",
+      "correctiveAction": "Repasar las recomendaciones preventivas post-aislamiento en la viruela del mono."
+    },
+    {
+      "id": 81,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes medidas es más eficaz para prevenir la transmisión de la mononucleosis infecciosa, también conocida como \"enfermedad del beso\"?:",
+      "options": [
+        "Usar métodos de barrera, como mascarillas y evitar el contacto físico cercano como besos y compartir utensilios.",
+        "Evitar el contacto con personas infectadas, sin necesidad de tomar otras precauciones de higiene.",
+        "Tomar antivirales específicos recomendados para la mononucleosis infecciosa.",
+        "Mantener a las personas infectadas en aislamiento completo durante todo el periodo de incubación."
+      ],
+      "correct": 0,
+      "keyRule": "Prevención mononucleosis infecciosa (VEB): no compartir utensilios, mascarilla, evitar besos e higiene corporal rigurosa.",
+      "justification": "La mononucleosis infecciosa (virus Epstein-Barr) se transmite por secreciones salivales y utensilios contaminados; su prevención se basa en evitar compartir utensilios comunes, utilizar métodos de barrera como mascarilla, evitar el contacto íntimo (besos) y mantener una higiene rigurosa.",
+      "distractors": [
+        "B es incompleta al omitir las medidas de higiene y no compartir objetos.",
+        "C es falsa porque no existe tratamiento antiviral específico.",
+        "D es falsa porque no se indica aislamiento estricto durante todo el periodo de incubación (4-6 semanas)."
+      ],
+      "source": "Test Epidemiología.pdf (P81)",
+      "correctiveAction": "Repasar las medidas preventivas de la mononucleosis infecciosa."
+    },
+    {
+      "id": 82,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Un niño de 7 años con fiebre, dolor de garganta, exantema rojo áspero y lengua aframbuesada es llevado a consulta. Varios compañeros han tenido síntomas similares. ¿Cuál es la mejor medida para prevenir la transmisión en la escuela?:",
+      "options": [
+        "Lavado frecuente de manos.",
+        "Uso de mascarillas en todos los alumnos.",
+        "Administración de antibióticos profilácticos a la clase.",
+        "Aislamiento hasta la desaparición del exantema."
+      ],
+      "correct": 0,
+      "keyRule": "Escarlatina (Streptococcus pyogenes): higiene de manos frecuente + exclusión escolar solo hasta 24 h tras inicio de antibiótico.",
+      "justification": "El cuadro clínico corresponde a escarlatina (fiebre, faringitis, exantema en 'papel de lija' y lengua aframbuesada por Streptococcus pyogenes). La medida preventiva poblacional más eficaz y básica en el ámbito escolar es el lavado frecuente de manos.",
+      "distractors": [
+        "B y C no están indicadas de forma sistemática en toda la clase ante un brote de escarlatina.",
+        "D es incorrecta porque el niño deja de ser contagioso a las 24 horas de iniciar el tratamiento antibiótico, sin necesidad de esperar a la desaparición completa del exantema."
+      ],
+      "source": "Test Epidemiología.pdf (P82)",
+      "correctiveAction": "Recordar la clínica típica de la escarlatina y el control de brotes escolares (lavado de manos y 24 h de antibiótico)."
+    },
+    {
+      "id": 83,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes agentes biológicos pertenece a la categoría A, de alta prioridad en bioterrorismo?:",
+      "options": [
+        "Agentes con riesgo moderado y necesidad de respuesta mejorada.",
+        "Agentes con riesgo potencial basado en su desarrollo y modificación futura.",
+        "Agentes con alta mortalidad, rápida diseminación y gran peligrosidad.",
+        "Agentes con capacidad de propagación limitada y baja mortalidad."
+      ],
+      "correct": 2,
+      "keyRule": "Bioterrorismo Categoría A: alta prioridad, gran peligrosidad, alta mortalidad y rápida diseminación (ej. ántrax, viruela, peste, botulismo, tularemia, filovirus).",
+      "justification": "Los agentes biológicos de Categoría A representan la mayor amenaza para la salud pública por su alta capacidad de transmisión o rápida diseminación, alta mortalidad y gran peligrosidad (por ejemplo, Bacillus anthracis, Variola major, Yersinia pestis, Clostridium botulinum, Francisella tularensis y filovirus).",
+      "distractors": [
+        "A describe los agentes de Categoría B.",
+        "B describe los agentes de Categoría C.",
+        "D no corresponde a la Categoría A."
+      ],
+      "source": "Test Epidemiología.pdf (P83)",
+      "correctiveAction": "Repasar la clasificación de agentes biológicos en bioterrorismo (Categorías A, B y C)."
+    },
+    {
+      "id": 84,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Un paciente con fiebre persistente y sospecha de bacteriemia va a ser sometido a extracción de hemocultivos. ¿Cuál de las siguientes opciones es una recomendación fundamental para obtener resultados óptimos?:",
+      "options": [
+        "Extraer la muestra antes de la primera dosis de antibiótico.",
+        "Recolectar la muestra en cualquier momento del día.",
+        "Utilizar cualquier volumen de sangre disponible sin importar la edad del paciente.",
+        "Refrigerar las muestras inmediatamente después de la extracción."
+      ],
+      "correct": 0,
+      "keyRule": "Hemocultivos: extraer preferentemente ANTES de la primera dosis de antibiótico; nunca refrigerar (análisis inmediato o estufa).",
+      "justification": "Para maximizar la rentabilidad diagnóstica, los hemocultivos deben extraerse preferentemente antes de administrar la primera dosis de antibiótico y mediante punciones venosas periféricas distintas con técnica estéril.",
+      "distractors": [
+        "B es menos óptima porque se recomienda coincidir con el pico febril (salvo fiebre continua).",
+        "C es falsa porque el volumen depende de la edad/peso (10-15 ml en adultos y 1-2 ml en pediatría).",
+        "D es falsa porque los hemocultivos nunca deben refrigerarse (se incuban en estufa o se envían de inmediato)."
+      ],
+      "source": "Test Epidemiología.pdf (P84)",
+      "correctiveAction": "Repasar el procedimiento de extracción y conservación de hemocultivos."
+    },
+    {
+      "id": 85,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "En el diagnóstico de bacteriemia relacionada con catéter, ¿cuál de los siguientes criterios sugiere que el catéter es la fuente de la infección?:",
+      "options": [
+        "Crecimiento bacteriano simultáneo en ambas muestras.",
+        "Carga bacteriana cinco veces mayor en la muestra del catéter que en la venosa periférica.",
+        "Ausencia de bacterias en la muestra extraída del catéter.",
+        "Diferencia de 30 minutos en el tiempo de positividad entre las dos muestras."
+      ],
+      "correct": 1,
+      "keyRule": "Bacteriemia relacionada con catéter: recuento cuantitativo ≥ 5:1 en catéter vs periférica (o tiempo diferencial > 2 horas).",
+      "justification": "En los hemocultivos cuantitativos simultáneos (de lisis), una carga bacteriana al menos cinco veces mayor (proporción ≥ 5:1) en la muestra extraída a través del catéter respecto a la obtenida por venopunción periférica indica que el catéter es la fuente de la bacteriemia.",
+      "distractors": [
+        "A y C no confirman el origen en el catéter.",
+        "D es falsa porque en los hemocultivos diferenciales por tiempo de positividad la diferencia significativa debe ser superior a 2 horas (120 minutos), no 30 minutos."
+      ],
+      "source": "Test Epidemiología.pdf (P85)",
+      "correctiveAction": "Memorizar los criterios diagnósticos de bacteriemia relacionada con catéter (ratio ≥ 5:1 y tiempo diferencial > 2 h)."
+    },
+    {
+      "id": 86,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "Para minimizar la contaminación, ¿cuál es el método más adecuado para la toma de urocultivo en un paciente con síntomas de infección urinaria?:",
+      "options": [
+        "Aspiración suprapúbica.",
+        "Muestra de sonda vesical puesta hace 3 días.",
+        "Orina sin asepsia previa.",
+        "Orina de segundo chorro."
+      ],
+      "correct": 0,
+      "keyRule": "Urocultivo con mínima contaminación y máxima fiabilidad = aspiración suprapúbica (cualquier recuento es positivo).",
+      "justification": "La aspiración suprapúbica mediante punción vesical con técnica estéril evita el paso por la uretra y minimiza al máximo la contaminación, considerando positivo cualquier recuento bacteriano (siendo la técnica no invasiva habitual en pacientes continentes la recogida de segundo chorro tras higiene).",
+      "distractors": [
+        "B es incorrecta porque solo debe recogerse muestra de sonda vesical si el catéter está recién colocado (tras un tiempo se coloniza).",
+        "C es incorrecta porque exige higiene exhaustiva previa.",
+        "D reduce la contaminación uretral distal en pacientes colaboradores, aunque la punción suprapúbica es el método de referencia estéril libre de contaminación."
+      ],
+      "source": "Test Epidemiología.pdf (P86)",
+      "correctiveAction": "Repasar las técnicas de recogida de urocultivo y sus puntos de corte de positividad."
+    },
+    {
+      "id": 87,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes opciones es la más adecuada en relación con la recogida y manejo de una muestra de heces para coprocultivo?:",
+      "options": [
+        "Se permite la mezcla de la muestra con orina si es mínima.",
+        "Si la muestra no se envía de inmediato al laboratorio, debe almacenarse en una estufa.",
+        "La muestra debe recogerse en un recipiente estéril y procesarse en menos de 2 horas.",
+        "Se debe evitar recoger muestras con moco, pus o sangre para no alterar los resultados."
+      ],
+      "correct": 2,
+      "keyRule": "Coprocultivo: recipiente estéril, sin orina, seleccionar moco/pus/sangre, procesar < 2 h (o conservar en nevera máx. 2 h, nunca estufa).",
+      "justification": "La muestra para coprocultivo debe recogerse en un recipiente estéril de plástico con tapón de rosca y procesarse en el laboratorio dentro de las 2 horas posteriores a la recogida (si no es posible, se conserva en nevera un máximo de 2 horas).",
+      "distractors": [
+        "A es falsa porque la muestra nunca debe mezclarse con orina.",
+        "B es falsa porque nunca debe guardarse en estufa (sino en nevera).",
+        "D es falsa porque si hay moco, pus o sangre se deben seleccionar precisamente esas porciones."
+      ],
+      "source": "Test Epidemiología.pdf (P87)",
+      "correctiveAction": "Repasar las normas de recogida y conservación de coprocultivos."
+    },
+    {
+      "id": 88,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones define de manera precisa la concentración mínima bactericida (CMB)?:",
+      "options": [
+        "Es la menor concentración de antibiótico capaz de destruir las bacterias en un medio de cultivo.",
+        "Es la menor concentración de antibiótico capaz de inhibir el crecimiento bacteriano.",
+        "Es la concentración por debajo de la cual un antibiótico es ineficaz frente a una bacteria.",
+        "Es la concentración mínima de antibiótico que garantiza la erradicación de cualquier bacteria en un organismo infectado."
+      ],
+      "correct": 0,
+      "keyRule": "CMB = menor concentración de antibiótico capaz de DESTRUIR bacterias in vitro; CMI = inhibir el crecimiento.",
+      "justification": "La concentración mínima bactericida (CMB) es la menor concentración de un agente antimicrobiano capaz de destruir (matar) las bacterias en un medio de cultivo in vitro.",
+      "distractors": [
+        "B define la concentración mínima inhibitoria (CMI), no la bactericida.",
+        "C y D son definiciones imprecisas o falsas (no garantiza erradicación universal in vivo)."
+      ],
+      "source": "Test Epidemiología.pdf (P88)",
+      "correctiveAction": "Diferenciar con precisión los conceptos de CMI (inhibir) y CMB (destruir)."
+    },
+    {
+      "id": 89,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones NO es correcta sobre los antibióticos β-lactámicos?:",
+      "options": [
+        "Actúan inhibiendo la síntesis de la pared celular bacteriana.",
+        "Son eficaces contra bacterias que carecen de pared celular, como el Mycoplasma pneumoniae.",
+        "Incluyen a las penicilinas, cefalosporinas, carbapenémicos y monobactámicos.",
+        "Pueden ser inactivados por β-lactamasas producidas por algunas bacterias."
+      ],
+      "correct": 1,
+      "keyRule": "β-lactámicos inhiben la pared celular → INEFICACES frente a bacterias sin pared celular (Mycoplasma).",
+      "justification": "Los antibióticos β-lactámicos (penicilinas, cefalosporinas, carbapenémicos y monobactámicos) actúan inhibiendo la síntesis de la pared celular bacteriana, por lo que son ineficaces frente a microorganismos que carecen de pared celular como Mycoplasma pneumoniae.",
+      "distractors": [
+        "A, C y D son afirmaciones verdaderas sobre el mecanismo, grupos y resistencias de los β-lactámicos."
+      ],
+      "source": "Test Epidemiología.pdf (P89)",
+      "correctiveAction": "Recordar que los antibióticos que actúan sobre la pared celular no cubren Mycoplasma."
+    },
+    {
+      "id": 90,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes medicamentos es el tratamiento de elección para una infección por citomegalovirus (CMV)?:",
+      "options": [
+        "Aciclovir.",
+        "Famciclovir.",
+        "Valaciclovir.",
+        "Ganciclovir."
+      ],
+      "correct": 3,
+      "keyRule": "CMV = Ganciclovir (alternativa: foscarnet).",
+      "justification": "El ganciclovir es el antiviral de elección para el tratamiento de la infección por citomegalovirus (CMV), inhibiendo su replicación viral.",
+      "distractors": [
+        "A, B y C se emplean fundamentalmente frente a virus herpes simple y varicela-zóster, con escasa o nula eficacia terapéutica frente a CMV."
+      ],
+      "source": "Test Epidemiología.pdf (P90)",
+      "correctiveAction": "Repasar las indicaciones de los principales antivirales (ganciclovir para CMV)."
+    },
+    {
+      "id": 91,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Una persona con VIH decide interrumpir su tratamiento antirretroviral de forma discontinua y sin supervisión médica. ¿Cuál es la consecuencia más probable de esta acción?:",
+      "options": [
+        "Su carga viral se mantendrá indetectable debido a la memoria inmunológica generada por el tratamiento previo.",
+        "El riesgo de desarrollar infecciones oportunistas y enfermedades definitorias de SIDA disminuirá significativamente.",
+        "Se incrementará la probabilidad de que el virus desarrolle resistencias a los fármacos.",
+        "Su recuento de linfocitos CD4+ aumentará progresivamente, fortaleciendo su sistema inmunológico de manera natural."
+      ],
+      "correct": 2,
+      "keyRule": "Interrupción/toma discontinua de TAR → rebote de replicación viral + desarrollo de resistencias a los fármacos.",
+      "justification": "El TAR debe administrarse de forma continua y sin interrupciones; tomarlo de forma discontinua permite la replicación viral en presencia de niveles subóptimos de fármaco, incrementando el riesgo de mutaciones y resistencias farmacológicas.",
+      "distractors": [
+        "A, B y D son falsas porque al suspender el TAR aumenta la carga viral, descienden los linfocitos CD4+ y se eleva el riesgo de infecciones oportunistas."
+      ],
+      "source": "Test Epidemiología.pdf (P91)",
+      "correctiveAction": "Reforzar la importancia de la adherencia estricta al TAR en el VIH."
+    },
+    {
+      "id": 92,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "Una persona ha sido diagnosticada de hepatitis B crónica. ¿Cuál de las siguientes situaciones representa un riesgo significativo de contagio a una persona no vacunada?:",
+      "options": [
+        "Utilizar un cepillo de dientes que previamente ha sido utilizado por la persona con hepatitis B crónica.",
+        "Compartir utensilios de cocina lavados y secados correctamente después de su uso.",
+        "Abrazar o dar la mano a la persona con hepatitis B crónica en un contexto social.",
+        "Compartir el aire en un espacio cerrado con la persona que tiene hepatitis B crónica."
+      ],
+      "correct": 0,
+      "keyRule": "VHB: transmisión parenteral/sanguínea; el virus sobrevive ~7 días en superficies/objetos (cepillo de dientes, cuchillas).",
+      "justification": "El virus de la hepatitis B se transmite por vía parenteral (sangre y fluidos) y permanece estable alrededor de 7 días en superficies; compartir un cepillo de dientes puede provocar microlesiones gingivales y exposición directa a sangre contaminada.",
+      "distractors": [
+        "B, C y D no suponen riesgo de transmisión porque el VHB no se transmite por vía aérea, contacto social ni utensilios correctamente lavados."
+      ],
+      "source": "Test Epidemiología.pdf (P92)",
+      "correctiveAction": "Repasar las vías de transmisión y la estabilidad ambiental del VHB."
+    },
+    {
+      "id": 93,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la vía principal de transmisión de la tuberculosis?:",
+      "options": [
+        "Contacto directo con la piel.",
+        "Ingestión de alimentos contaminados.",
+        "Picaduras de insectos.",
+        "Inhalación de gotitas respiratorias."
+      ],
+      "correct": 3,
+      "keyRule": "Tuberculosis = transmisión aérea por inhalación de aerosoles/gotitas respiratorias.",
+      "justification": "La vía principal de transmisión de Mycobacterium tuberculosis es la vía aérea mediante la inhalación de gotitas respiratorias (núcleos goticulares/aerosoles) expulsadas al toser, estornudar o hablar por un enfermo bacilífero.",
+      "distractors": [
+        "A, B y C no representan el mecanismo principal de contagio de la tuberculosis humana."
+      ],
+      "source": "Test Epidemiología.pdf (P93)",
+      "correctiveAction": "Repasar los mecanismos de transmisión de las infecciones respiratorias."
+    },
+    {
+      "id": 94,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el mecanismo de acción principal de los antibióticos del grupo de las penicilinas?:",
+      "options": [
+        "Inhibición de la síntesis de proteínas bacterianas.",
+        "Bloqueo de la formación de la pared celular bacteriana.",
+        "Interferencia con la replicación del ADN bacteriano.",
+        "Alteración de la permeabilidad de la membrana celular bacteriana."
+      ],
+      "correct": 1,
+      "keyRule": "Penicilinas (β-lactámicos) = bloqueo de la síntesis/formación de la pared celular bacteriana.",
+      "justification": "Las penicilinas pertenecen al grupo de los antibióticos β-lactámicos y ejercen su efecto bactericida bloqueando la formación de la pared celular bacteriana (inhibición de la síntesis de peptidoglucano).",
+      "distractors": [
+        "A corresponde a aminoglucósidos, macrólidos o tetraciclinas.",
+        "C corresponde a quinolonas.",
+        "D corresponde a polimixinas o daptomicina."
+      ],
+      "source": "Test Epidemiología.pdf (P94)",
+      "correctiveAction": "Repasar la clasificación de antibióticos según su mecanismo de acción."
+    },
+    {
+      "id": 95,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el objetivo principal del tratamiento con fármacos antirretrovirales en personas que viven con el VIH?:",
+      "options": [
+        "Eliminar por completo el virus del organismo.",
+        "Fortalecer el sistema inmunológico de forma permanente.",
+        "Prevenir todas las demás infecciones oportunistas.",
+        "Reducir la carga viral del VIH en la sangre."
+      ],
+      "correct": 3,
+      "keyRule": "Objetivo del TAR = reducir la carga viral del VIH en sangre hasta niveles indetectables.",
+      "justification": "El objetivo principal de los fármacos antirretrovirales es inhibir la replicación del VIH para reducir su carga viral en sangre hasta hacerla indetectable, frenando así la progresión de la enfermedad y la transmisión.",
+      "distractors": [
+        "A es falsa porque el TAR no erradica los reservorios virales.",
+        "B y C son efectos secundarios dependientes del control de la carga viral y la adherencia continua."
+      ],
+      "source": "Test Epidemiología.pdf (P95)",
+      "correctiveAction": "Recordar que el TAR controla la carga viral pero no cura ni elimina por completo el VIH."
+    },
+    {
+      "id": 96,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es un paso fundamental en la técnica de extracción de hemocultivos para prevenir la contaminación?:",
+      "options": [
+        "Utilizar guantes no estériles.",
+        "Limpiar la piel del paciente con alcohol de forma breve.",
+        "Extraer la sangre antes de preparar la zona de punción.",
+        "Realizar una antisepsia rigurosa de la piel del paciente."
+      ],
+      "correct": 3,
+      "keyRule": "Prevención de contaminación en hemocultivos: antisepsia rigurosa de la piel (clorhexidina alcohólica 2% dejando secar 3-5 min) + guantes estériles.",
+      "justification": "Para evitar la contaminación por flora cutánea durante la extracción de hemocultivos es fundamental realizar una antisepsia rigurosa de la piel (con clorhexidina alcohólica al 2 % en mayores de 2 meses, dejando secar completamente) y emplear técnica estéril con guantes estériles.",
+      "distractors": [
+        "A es falsa porque deben usarse guantes estériles.",
+        "B y C son incorrectas porque una limpieza breve con alcohol o extraer antes de preparar la zona aumenta la tasa de falsos positivos por contaminación."
+      ],
+      "source": "Test Epidemiología.pdf (P96)",
+      "correctiveAction": "Repasar la técnica estéril de extracción de hemocultivos."
+    },
+    {
+      "id": 97,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes enfermedades requiere notificación urgente e individualizada en Castilla y León?:",
+      "options": [
+        "Botulismo.",
+        "Gripe estacional.",
+        "Varicela.",
+        "Otitis media."
+      ],
+      "correct": 0,
+      "keyRule": "Notificación urgente e individualizada en CyL: incluye botulismo, cólera, difteria, meningococo, rabia, sarampión, tosferina, entre otras 21 EDO.",
+      "justification": "En Castilla y León, el botulismo figura entre las 21 enfermedades sujetas a notificación urgente e individualizada con datos epidemiológicos básicos (debe notificarse dentro de las primeras 24 horas desde la sospecha).",
+      "distractors": [
+        "B y C son EDO de declaración semanal, no urgente e individualizada.",
+        "D no es una enfermedad de declaración obligatoria."
+      ],
+      "source": "Test Epidemiología.pdf (P97)",
+      "correctiveAction": "Repasar el listado de 21 enfermedades de notificación urgente en Castilla y León."
+    },
+    {
+      "id": 98,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes escenarios presenta un riesgo significativo de transmisión indirecta de un patógeno entérico?:",
+      "options": [
+        "Un niño que toca una barandilla contaminada y luego se lleva las manos a la boca.",
+        "Un profesional sanitario que se lava las manos meticulosamente entre pacientes.",
+        "Una persona que comparte una bebida directamente del mismo vaso con otra.",
+        "Dos personas que mantienen una conversación a un metro de distancia."
+      ],
+      "correct": 0,
+      "keyRule": "Transmisión indirecta = mediante fómites (objetos inanimados contaminados como barandillas), agua, alimentos o vectores.",
+      "justification": "La transmisión indirecta ocurre a través de un vehículo intermedio como un fómite (objeto inanimado contaminado); tocar una barandilla contaminada y llevarse las manos a la boca es un ejemplo clásico de transmisión indirecta de un patógeno entérico.",
+      "distractors": [
+        "B es una medida eficaz para cortar la cadena de transmisión.",
+        "C implica intercambio inmediato de saliva/secreciones en contacto directo.",
+        "D corresponde a exposición respiratoria, no a patógeno entérico por fómite."
+      ],
+      "source": "Test Epidemiología.pdf (P98)",
+      "correctiveAction": "Diferenciar transmisión directa e indirecta en la cadena epidemiológica."
+    },
+    {
+      "id": 99,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué se busca principalmente al realizar un urocultivo?:",
+      "options": [
+        "Cuantificar de forma minuciosa los microorganismos presentes en la orina.",
+        "Identificar los microorganismos presentes en la orina.",
+        "Analizar la presencia de glucosa en la orina.",
+        "Evaluar la función de los riñones."
+      ],
+      "correct": 1,
+      "keyRule": "Urocultivo: estudio microbiológico cualitativo para detectar/identificar el germen causante de bacteriuria e iniciar tratamiento adecuado.",
+      "justification": "El urocultivo es el cultivo de una muestra de orina dirigido principalmente a detectar e identificar el microorganismo causante de una bacteriuria o infección del tracto urinario (junto con su antibiograma) para instaurar el tratamiento adecuado.",
+      "distractors": [
+        "A es secundaria respecto al objetivo principal de identificación etiológica (el temario lo define como estudio microbiológico cualitativo).",
+        "C y D corresponden a bioquímica urinaria/sedimento o pruebas de función renal, no al urocultivo."
+      ],
+      "source": "Test Epidemiología.pdf (P99)",
+      "correctiveAction": "Repasar el concepto y finalidad del urocultivo en el tema de recogida de muestras."
+    },
+    {
+      "id": 100,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 16,
+      "topicName": "16. Enfermedades infecciosas",
+      "difficulty": "Fácil",
+      "question": "¿Qué representa la concentración mínima inhibitoria (CMI) de un antibiótico?:",
+      "options": [
+        "La concentración más alta del antibiótico que aún permite el crecimiento bacteriano.",
+        "La concentración del antibiótico necesaria para eliminar completamente todas las bacterias.",
+        "Un valor fijo que indica si una bacteria es resistente a un antibiótico.",
+        "La concentración más baja del antibiótico que detiene el crecimiento visible de la bacteria."
+      ],
+      "correct": 3,
+      "keyRule": "CMI = concentración más baja de antibiótico capaz de INHIBIR/detener el crecimiento visible de la bacteria.",
+      "justification": "La concentración mínima inhibitoria (CMI) representa la menor concentración de un antibiótico capaz de inhibir o detener el crecimiento visible de un microorganismo tras su incubación.",
+      "distractors": [
+        "A es falsa porque es la concentración más baja que lo detiene, no la más alta que lo permite.",
+        "B corresponde al concepto de concentración mínima bactericida (CMB).",
+        "C es falsa porque la CMI varía según el par antibiótico-microorganismo y se interpreta frente a puntos de corte."
+      ],
+      "source": "Test Epidemiología.pdf (P100)",
+      "correctiveAction": "Distinguir CMI (inhibición del crecimiento visible) de CMB (muerte bacteriana)."
+    }
+  ]
+}

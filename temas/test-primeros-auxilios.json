@@ -1,0 +1,2358 @@
+{
+  "metadata": {
+    "source": "Test primeros auxilios.pdf (Parte 1: Preguntas 1 a 100, a falta de la 90)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 99
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "De las tres etapas en que se divide el shock (compensada, descompensada, irreversible), indique cuáles son las características de la respiración, frecuencia cardiaca (FC) y tensión arterial (TA) que corresponden a la fase de descompensación:",
+      "options": [
+        "Taquipnea; frecuencia cardiaca de 150 latidos por minuto (lpm); tensión arterial sistólica 88 mmHg.",
+        "Frecuencia respiratoria de 26 respiraciones por minuto; frecuencia cardiaca mayor de 100 lpm; tensión arterial normal.",
+        "Respiración inefectiva que requiere intubación y ventilación; frecuencia cardiaca errática; tensión arterial que necesita tratamiento farmacológico.",
+        "Respiración: frecuencia cardiaca normal; frecuencia cardiaca mayor a 140 lpm; tensión arterial sistólica mayor de 150 mmHg."
+      ],
+      "correct": 0,
+      "keyRule": "Shock descompensado = falla la compensación → taquipnea + taquicardia marcada + hipotensión arterial (signo tardío).",
+      "justification": "En la fase descompensada o progresiva del shock los mecanismos compensadores fracasan y aparece hipotensión arterial (TAS < 90 mmHg, aquí 88 mmHg) junto con taquipnea y taquicardia marcada (150 lpm).",
+      "distractors": [
+        "B describe la fase compensada (TA normal).",
+        "C describe la fase irreversible o refractaria (respiración agónica/inefectiva y fallo multiorgánico).",
+        "D presenta datos incoherentes e incompatibles con el shock descompensado."
+      ],
+      "source": "Test primeros auxilios.pdf (P1)",
+      "correctiveAction": "Repasar las características clínicas de las fases compensada, descompensada e irreversible del shock."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes enfermedades o cuadros clínicos puede provocar una situación de shock obstructivo?:",
+      "options": [
+        "Mixoma.",
+        "Insuficiencia mitral.",
+        "Rotura de tabique interventricular.",
+        "Taquicardia ventricular."
+      ],
+      "correct": 0,
+      "keyRule": "Shock obstructivo = obstáculo mecánico al llenado o salida cardiaca (taponamiento, neumotórax a tensión, TEP, mixoma).",
+      "justification": "Un mixoma auricular puede obstruir mecánicamente el flujo sanguíneo intracardiaco (válvula mitral o tricúspide), impidiendo el llenado ventricular adecuado y generando un shock obstructivo.",
+      "distractors": [
+        "B, C y D producen fallo intrínseco de bomba o arritmia, correspondiendo a shock cardiogénico."
+      ],
+      "source": "Test primeros auxilios.pdf (P2)",
+      "correctiveAction": "Diferenciar las causas de shock obstructivo frente a shock cardiogénico."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "En la atención inicial y prehospitalaria a un paciente politraumatizado como consecuencia de una caída de un patinete eléctrico, se calcula un índice de shock de 1,3. Indique la conclusión que se puede sacar de este dato:",
+      "options": [
+        "Este dato se obtiene al dividir la tensión arterial media entre la frecuencia cardiaca.",
+        "Estamos ante una situación de normalidad.",
+        "Este dato se obtiene al dividir la tensión arterial sistólica entre la frecuencia cardiaca.",
+        "Al ser un valor superior a 1,1 podemos hablar de gravedad."
+      ],
+      "correct": 3,
+      "keyRule": "Índice de shock = FC / TAS; umbral de normalidad en torno a 1 (> 1-1,1 indica gravedad y mayor mortalidad).",
+      "justification": "El índice de shock se calcula dividiendo la frecuencia cardiaca entre la tensión arterial sistólica (FC/TAS). Valores superiores a 1-1,1 indican hipovolemia significativa, gravedad y peor supervivencia.",
+      "distractors": [
+        "A y C invierten la fórmula (es FC/TAS, no TA/FC).",
+        "B es falsa porque 1,3 está claramente por encima del umbral normal."
+      ],
+      "source": "Test primeros auxilios.pdf (P3)",
+      "correctiveAction": "Recordar la fórmula del índice de shock (FC/TAS) y su umbral patológico (> 1)."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Al atender a Brais, de 8 años, politraumatizado por haber estado involucrado en un accidente de tráfico, de unos 35 kg de peso, medianamente ansioso, con una frecuencia cardiaca de 130 latidos por minuto, una presión arterial sistólica de 80 mmHg y un débito urinario tras sondaje vesical de 40 ml/h, nos planteamos la pérdida sanguínea que ha podido sufrir para establecer el tratamiento oportuno. ¿Qué pérdida de sangre estimada calcula que tiene Brais?:",
+      "options": [
+        "0-15 %.",
+        "15-30 %.",
+        "30-40 %.",
+        "Mayor del 40 %."
+      ],
+      "correct": 1,
+      "keyRule": "Shock hemorrágico clase II (15-30 %): ansiedad moderada, taquicardia leve-moderada, diuresis > 1 ml/kg/h (~20-30 ml/h en adulto / 40 ml/h en 35 kg).",
+      "justification": "Un niño de 35 kg ansioso, con taquicardia de 130 lpm y diuresis conservada de 40 ml/h (> 1 ml/kg/h), encaja en una hemorragia clase II con pérdida estimada del 15-30 % de la volemia.",
+      "distractors": [
+        "A corresponde a hemorragia leve (clase I) sin taquicardia ni hipotensión.",
+        "C y D cursan con oliguria marcada o anuria y deterioro grave del nivel de conciencia."
+      ],
+      "source": "Test primeros auxilios.pdf (P4)",
+      "correctiveAction": "Repasar la clasificación del shock hemorrágico (clases I a IV) y sus parámetros clínicos."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Al atender a una paciente con trauma grave de 13 años, de unos 50 kg de peso, confusa, con una FC de 135 lpm, FR de 35 rpm, diuresis de 10 ml/h y un relleno capilar mayor de 3 segundos, nos planteamos la pérdida sanguínea que ha podido sufrir, para establecer el tratamiento oportuno. ¿Qué pérdida de sangre estimada tendrá?:",
+      "options": [
+        "0-15 %.",
+        "15-30 %.",
+        "30-40 %.",
+        "Mayor al 40 %."
+      ],
+      "correct": 2,
+      "keyRule": "Shock hemorrágico clase III (30-40 %): confusión, FC 120-140, FR 30-40, oliguria marcada (5-15 ml/h) y relleno capilar > 3 s.",
+      "justification": "La presencia de confusión, taquicardia de 135 lpm, taquipnea de 35 rpm, oliguria (10 ml/h) y relleno capilar prolongado (> 3 s) corresponde a una pérdida de volemia del 30-40 % (clase III).",
+      "distractors": [
+        "A y B presentan diuresis más conservada y menor afectación neurológica.",
+        "D (> 40 %) se asocia a letargia/coma, FC > 140 lpm y diuresis despreciable/anuria."
+      ],
+      "source": "Test primeros auxilios.pdf (P5)",
+      "correctiveAction": "Diferenciar los criterios clínicos de las clases II, III y IV del shock hemorrágico."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Dentro de los tres periodos de mortalidad descritos por varios autores de referencia, en pacientes con trauma grave, señale la respuesta correcta:",
+      "options": [
+        "Para el primer periodo o primera etapa no existe ningún tipo de medida preventiva que pueda evitar los fallecimientos.",
+        "La segunda etapa transcurre justo después de la primera hora tras el suceso (hora de oro).",
+        "Una lesión con sangrado masivo puede provocar una muerte incluida en el segundo periodo.",
+        "La atención inicial no influye en las muertes por fracaso multiorgánico."
+      ],
+      "correct": 2,
+      "keyRule": "Distribución trimodal de mortalidad en trauma: 1.º inmediato (prevención), 2.º precoz/hora de oro (hemorragias, vía aérea), 3.º tardío (sepsis/FMO).",
+      "justification": "El segundo periodo de mortalidad (muertes precoces, en las primeras horas tras el traumatismo) se debe a lesiones tratables como hemorragias masivas, neumotórax a tensión o hematomas intracraneales.",
+      "distractors": [
+        "A es falsa porque las medidas preventivas (casco, cinturón, seguridad vial) sí evitan muertes del primer periodo.",
+        "B es falsa porque la hora de oro corresponde precisamente al propio segundo periodo (primera hora/primeras horas), no después.",
+        "D es falsa porque la atención inicial sí condiciona la aparición tardía de sepsis y fracaso multiorgánico."
+      ],
+      "source": "Test primeros auxilios.pdf (P6)",
+      "correctiveAction": "Repasar los tres picos de mortalidad en el paciente politraumatizado."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "La temida y denominada \"triada mortal\" en el paciente con trauma grave incluye la presencia de:",
+      "options": [
+        "Hipotensión, hipotermia y bradipnea.",
+        "Neumotórax, sangrado e hipertermia.",
+        "Acidosis, hipertermia e hipotensión.",
+        "Coagulopatía, hipotermia y acidosis."
+      ],
+      "correct": 3,
+      "keyRule": "Tríada mortal del trauma grave = Coagulopatía + Hipotermia + Acidosis.",
+      "justification": "La tríada mortal del paciente politraumatizado está formada por hipotermia, acidosis metabólica y coagulopatía, que se retroalimentan empeorando el sangrado y la mortalidad.",
+      "distractors": [
+        "A, B y C combinan signos erróneos (como hipertermia o bradipnea) que no integran la tríada mortal."
+      ],
+      "source": "Test primeros auxilios.pdf (P7)",
+      "correctiveAction": "Memorizar los tres componentes de la tríada mortal en trauma grave."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale por medio de cuál de los siguientes criterios se puede llegar a la identificación de un paciente con trauma grave:",
+      "options": [
+        "Mecanismo lesional: caída desde más de 2 metros de altura en adultos.",
+        "Lesión por onda expansiva.",
+        "Atropello de ciclista a velocidad mayor de 20 km/h.",
+        "Glasgow menor a 15."
+      ],
+      "correct": 1,
+      "keyRule": "Criterios de trauma grave / Código Trauma: onda expansiva, TCE con Glasgow ≤ 13 (no < 15), caída > 6 m o > 2 veces la altura del niño.",
+      "justification": "La lesión por onda expansiva es un mecanismo lesional de alta energía que identifica por sí mismo al paciente con potencial trauma grave.",
+      "distractors": [
+        "A es falsa porque el umbral de caída de riesgo en adultos es superior (habitualmente > 6 metros o > 3 metros según guía, no 2 metros).",
+        "C es falsa por umbral de velocidad.",
+        "D es falsa porque el criterio fisiológico en TCE es Glasgow ≤ 13 (o < 14), no < 15."
+      ],
+      "source": "Test primeros auxilios.pdf (P8)",
+      "correctiveAction": "Repasar los criterios anatómicos, fisiológicos y de mecanismo lesional del Código Trauma."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes cánulas no se emplea habitualmente en el ámbito extrahospitalario para mantener permeable la vía aérea en pacientes con trauma grave:",
+      "options": [
+        "VAMA.",
+        "Guedel.",
+        "Mayo.",
+        "Berman."
+      ],
+      "correct": 0,
+      "keyRule": "Cánula Vama®: diseñada para paso de fibrobroncoscopio, NO se utiliza de forma habitual en urgencias.",
+      "justification": "La cánula Vama® es similar a la de Guedel pero diseñada para permitir el paso del fibrobroncoscopio y la posible intubación, por lo que no se utiliza de forma habitual en urgencias extrahospitalarias.",
+      "distractors": [
+        "B, C y D (Guedel/Mayo y Berman) son cánulas orofaríngeas de uso habitual en urgencias para mantener la vía aérea permeable."
+      ],
+      "source": "Test primeros auxilios.pdf (P9)",
+      "correctiveAction": "Diferenciar los tipos de cánulas orofaríngeas (Guedel/Mayo, Berman y Vama)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Indique qué tipo de movimientos de cabeza y cuello impide el collarín Philadelphia en caso de sospecha de lesión medular, en una víctima de un atropello:",
+      "options": [
+        "Flexo-extensión.",
+        "Rotación externa e interna.",
+        "Flexo-extensión, rotaciones y circunducción.",
+        "Rotaciones y lateralizaciones."
+      ],
+      "correct": 0,
+      "keyRule": "Collarín cervical (Philadelphia): limita fundamentalmente la flexo-extensión (requiere inmovilizador lateral de cabeza para bloquear rotaciones/lateralizaciones).",
+      "justification": "Ningún collarín cervical inmoviliza por completo la columna cervical en todos los ejes: el collarín tipo Philadelphia impide principalmente los movimientos de flexo-extensión, por lo que debe completarse con estabilizadores laterales.",
+      "distractors": [
+        "B, C y D atribuyen al collarín un bloqueo completo de rotaciones, lateralizaciones o circunducción que no logra por sí solo."
+      ],
+      "source": "Test primeros auxilios.pdf (P10)",
+      "correctiveAction": "Repasar la función y limitaciones de los collarines cervicales en la restricción del movimiento espinal."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Cuando al monitorizar la saturación periférica de oxígeno en un paciente que ha sufrido una caída obtenemos un valor del 90 %, podemos pensar que:",
+      "options": [
+        "Tiene una PaO2 aproximada de 60 mm Hg.",
+        "Tiene una PaO2 aproximada de 50 mm Hg.",
+        "Tiene una PaO2 aproximada de 70 mm Hg.",
+        "Tiene una PaO2 aproximada de 40 mm Hg."
+      ],
+      "correct": 0,
+      "keyRule": "Regla 90-60 / 75-40 de la curva de disociación de la hemoglobina: SpO2 90 % ≈ PaO2 60 mmHg.",
+      "justification": "Según la curva de disociación de la oxihemoglobina, una saturación periférica de oxígeno (SpO2) del 90 % se corresponde aproximadamente con una presión arterial de oxígeno (PaO2) de 60 mmHg (umbral de insuficiencia respiratoria).",
+      "distractors": [
+        "B (50 mmHg), C (70 mmHg) y D (40 mmHg, que corresponde a SpO2 ~75 %) no se corresponden con el punto de 90 % en la curva."
+      ],
+      "source": "Test primeros auxilios.pdf (P11)",
+      "correctiveAction": "Recordar las equivalencias clave de la curva de disociación de la hemoglobina (SpO2 90 % = PaO2 60 mmHg)."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Las guías actuales de atención al paciente con trauma grave, en caso de pacientes con signos de shock hemorrágico, recomiendan la administración prehospitalaria de:",
+      "options": [
+        "Ácido aminocaproico.",
+        "Factor 7 recombinante.",
+        "Ácido tranexámico.",
+        "Tenecteplasa."
+      ],
+      "correct": 2,
+      "keyRule": "Shock hemorrágico traumático: administrar ácido tranexámico precozmente (< 3 h, idealmente prehospitalario).",
+      "justification": "El ácido tranexámico es un antifibrinolítico recomendado de forma precoz en el ámbito prehospitalario ante shock hemorrágico traumático para reducir la mortalidad por sangrado.",
+      "distractors": [
+        "A y B no son el fármaco de primera línea recomendado en guías prehospitalarias de trauma.",
+        "D (tenecteplasa) es un fibrinolítico, totalmente contraindicado en hemorragia."
+      ],
+      "source": "Test primeros auxilios.pdf (P12)",
+      "correctiveAction": "Repasar el manejo farmacológico inicial del shock hemorrágico en trauma grave."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "La exploración ecográfica en el paciente con trauma grave, buscando líquido libre a nivel peritoneal, pleural o pericárdico, que pueda indicar cirugía o intervención evacuatoria urgente, se denomina:",
+      "options": [
+        "EcoTrauma.",
+        "EcoFast.",
+        "EcoUrg.",
+        "Ecolibre."
+      ],
+      "correct": 1,
+      "keyRule": "E-FAST / EcoFast = Focused Assessment with Sonography for Trauma (líquido libre peritoneal, pleural y pericárdico).",
+      "justification": "La ecografía FAST (o E-FAST) es la exploración rápida a pie de cama en trauma grave para detectar líquido libre en cavidad peritoneal, pericárdica o pleural (hemoperitoneo, hemotórax, taponamiento).",
+      "distractors": [
+        "A, C y D son denominaciones inventadas."
+      ],
+      "source": "Test primeros auxilios.pdf (P13)",
+      "correctiveAction": "Conocer la utilidad de la ecografía E-FAST en la valoración inicial del trauma grave."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Dentro del código rápido AVPU de valoración neurológica del paciente con trauma grave, señale el parámetro o secuencia correcta:",
+      "options": [
+        "Respuesta ocular.",
+        "Respuesta motora a la estimulación.",
+        "Respuesta a la estimulación verbal.",
+        "Respuesta adecuada."
+      ],
+      "correct": 2,
+      "keyRule": "AVPU (AVDN): Alerta - respuesta Verbal - respuesta al dolor (Pain) - No respuesta (Unresponsive).",
+      "justification": "El código AVPU evalúa el nivel de consciencia de forma rápida mediante cuatro niveles: A (Alerta), V (respuesta a la estimulación Verbal), P (respuesta al dolor) y U (no respuesta).",
+      "distractors": [
+        "A, B y D no corresponden a los términos exactos del acrónimo AVPU."
+      ],
+      "source": "Test primeros auxilios.pdf (P14)",
+      "correctiveAction": "Memorizar el significado de las siglas AVPU / AVDN en la valoración neurológica (D)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Dentro de las recomendaciones para el uso del torniquete en caso de hemorragia exanguinante por amputación traumática de extremidad inferior derecha por debajo de la rodilla por accidente de motocicleta, señale la respuesta incorrecta:",
+      "options": [
+        "Aunque existen diferentes recomendaciones, parece lógico con este tipo de hemorragia, no perder tiempo comprimiendo de forma manual y optar directamente por la aplicación del torniquete.",
+        "Colocar el torniquete directamente sobre la piel, permitiendo una holgura máxima de un dedo.",
+        "Colocar el torniquete varios centímetros por encima de la zona de sangrado.",
+        "Tras su colocación, aflojar parcialmente cada 15-20 minutos para restaurar el flujo a los tejidos distales al torniquete."
+      ],
+      "correct": 3,
+      "keyRule": "Torniquete: 5-7 cm por encima del sangrado, directamente sobre la piel y NO aflojar tras su colocación.",
+      "justification": "La opción D es incorrecta porque, una vez colocado el torniquete en una hemorragia exanguinante, no debe aflojarse de forma intermitente; es seguro mantenerlo durante 60-120 minutos hasta control quirúrgico definitivo.",
+      "distractors": [
+        "A, B y C recogen pautas válidas de aplicación del torniquete en hemorragia exanguinante."
+      ],
+      "source": "Test primeros auxilios.pdf (P15)",
+      "correctiveAction": "Repasar las normas de colocación y mantenimiento del torniquete en hemorragias externas masivas."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "La colocación de una manta isotérmica para evitar inestabilización hemodinámica, respiratoria y neurológica por hipotermia o por hipertermia en un paciente con trauma grave, se incluye en la fase de actuación inicial:",
+      "options": [
+        "A.",
+        "C.",
+        "E.",
+        "B."
+      ],
+      "correct": 2,
+      "keyRule": "ABCDE: E = Exposición de otras lesiones y control medioambiental (evitar hipotermia con manta isotérmica).",
+      "justification": "Dentro de la valoración primaria ABCDE, la fase E (Exposición) comprende la retirada de ropa para buscar lesiones ocultas y el control térmico ambiental (manta isotérmica, fluidos calientes) para prevenir la hipotermia.",
+      "distractors": [
+        "A corresponde a vía aérea y control cervical, B a ventilación/respiración y C a circulación y control de hemorragias."
+      ],
+      "source": "Test primeros auxilios.pdf (P16)",
+      "correctiveAction": "Repasar las actuaciones incluidas en cada letra del esquema ABCDE."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "En caso de precisar intubación de emergencia un paciente que ha sufrido una caída accidental desde una altura considerable, el balón de neumotaponamiento se dejará con una presión:",
+      "options": [
+        "20 mm Hg.",
+        "25 mm Hg.",
+        "15 mm Hg.",
+        "35 mm Hg."
+      ],
+      "correct": 0,
+      "keyRule": "Presión del balón de neumotaponamiento en pediatría: vigilar regularmente y mantener por debajo de 20 mmHg (25 cmH2O).",
+      "justification": "La presión de inflado del neumotaponamiento debe vigilarse regularmente y mantenerse en torno o por debajo de 20 mmHg (equivalente a ~25 cmH2O) para evitar isquemia de la mucosa traqueal y estenosis subglótica.",
+      "distractors": [
+        "B (25 mmHg) y D (35 mmHg) superan el límite recomendado en mmHg (25 es el valor en cmH2O).",
+        "C (15 mmHg) puede resultar insuficiente para un sellado adecuado."
+      ],
+      "source": "Test primeros auxilios.pdf (P17)",
+      "correctiveAction": "Distinguir la presión límite del neumotaponamiento en mmHg (20 mmHg) frente a cmH2O (25 cmH2O)."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "La presión sobre el cartílago cricoides durante la intubación, para disminuir el riesgo de broncoaspiración, se conoce como maniobra:",
+      "options": [
+        "Cormack.",
+        "Mallampati.",
+        "Burp.",
+        "Sellick."
+      ],
+      "correct": 3,
+      "keyRule": "Sellick = presión cricoidea (ocluye esófago y evita broncoaspiración); BURP = moviliza cartílago tiroides para visualizar cuerdas vocales.",
+      "justification": "La maniobra de Sellick consiste en aplicar presión sobre el cartílago cricoides para comprimir el esófago contra la columna vertebral y reducir el riesgo de regurgitación y broncoaspiración durante la intubación.",
+      "distractors": [
+        "A y B son escalas de valoración de la vía aérea/laringoscopia.",
+        "C (BURP) desplaza el cartílago tiroides hacia atrás, arriba y a la derecha para mejorar la visión glótica."
+      ],
+      "source": "Test primeros auxilios.pdf (P18)",
+      "correctiveAction": "Diferenciar las maniobras de Sellick y BURP en la secuencia de intubación rápida."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Durante la evaluación secundaria del paciente con trauma grave, una de las herramientas de referencia es la escala RTS (Trauma Score revisada). Señale cuál de los siguientes parámetros no evalúa la herramienta Trauma Score revisada:",
+      "options": [
+        "Tensión arterial sistólica.",
+        "Frecuencia cardiaca.",
+        "Escala de coma.",
+        "Frecuencia respiratoria."
+      ],
+      "correct": 1,
+      "keyRule": "Trauma Score Revisado (RTS) evalúa 3 parámetros: CGS (Glasgow) + TAS + FR (NO evalúa frecuencia cardiaca).",
+      "justification": "El Trauma Score Revisado (RTS) utiliza exclusivamente tres variables fisiológicas: la escala de coma de Glasgow (CGS), la tensión arterial sistólica (TAS) y la frecuencia respiratoria (FR).",
+      "distractors": [
+        "A, C y D sí forman parte de los tres parámetros incluidos en el RTS."
+      ],
+      "source": "Test primeros auxilios.pdf (P19)",
+      "correctiveAction": "Recordar los tres parámetros del Trauma Score Revisado frente al ITP."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Indique con qué valor mínimo de Triaje-RTS (Trauma Score revisada) podríamos afirmar que estamos ante un paciente con trauma grave:",
+      "options": [
+        "Siete.",
+        "Nueve.",
+        "Once.",
+        "Doce."
+      ],
+      "correct": 2,
+      "keyRule": "Triage-RTS: rango 0-12; puntuación ≤ 11 = Paciente con trauma grave (traslado urgente a hospital útil).",
+      "justification": "En el Trauma Score Revisado (rango de 0 a 12 puntos), una puntuación igual o inferior a 11 puntos indica paciente con trauma grave que requiere traslado urgente a un hospital útil.",
+      "distractors": [
+        "D (12 puntos) representa la puntuación máxima de normalidad sin criterios de gravedad en el triaje.",
+        "A y B son valores inferiores, no el punto de corte."
+      ],
+      "source": "Test primeros auxilios.pdf (P20)",
+      "correctiveAction": "Memorizar el punto de corte del Triage-RTS (≤ 11 puntos)."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Tomando como referencia la teoría de Monro-Kellie, señale la distribución de volumen intracraneal correcta en condiciones de normalidad o no patológicas en un adulto:",
+      "options": [
+        "Parénquima cerebral 90 %, territorio vascular 7 % y líquido cefalorraquídeo 3 %.",
+        "Parénquima cerebral 80 %, líquido cefalorraquídeo 12 % y territorio vascular 8 %.",
+        "Parénquima cerebral 80 %, territorio vascular 10 % y líquido cefalorraquídeo 10 %.",
+        "Parénquima cerebral 90 %, líquido cefalorraquídeo 7 % y territorio vascular 3 %."
+      ],
+      "correct": 2,
+      "keyRule": "Doctrina Monro-Kellie: 80 % parénquima cerebral + 10 % LCR + 10 % sangre.",
+      "justification": "Según la doctrina de Monro-Kellie, el volumen intracraneal normal se distribuye aproximadamente en un 80 % de parénquima cerebral, un 10 % de líquido cefalorraquídeo (LCR) y un 10 % de sangre/territorio vascular.",
+      "distractors": [
+        "A, B y D muestran porcentajes incorrectos que no corresponden a la distribución clásica 80/10/10."
+      ],
+      "source": "Test primeros auxilios.pdf (P21)",
+      "correctiveAction": "Repasar la doctrina de Monro-Kellie y la fisiopatología de la presión intracraneal."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale la puntuación que daríamos a un paciente de 14 años con la escala GCS (Glasgow Coma Scale), cuando solo abre los ojos a la presión digital sobre el arco supraorbicular, emite simplemente sonidos tipo quejido de forma espontánea, y realiza una flexión anómala de miembros a la presión:",
+      "options": [
+        "O2V2M2.",
+        "O1V2M3.",
+        "O2V3M2.",
+        "O2V2M3."
+      ],
+      "correct": 3,
+      "keyRule": "GCS: Apertura ocular a presión = O2; sonidos incomprensibles/quejido = V2; flexión anómala (decorticación) = M3.",
+      "justification": "En la escala de coma de Glasgow: apertura ocular a la presión = 2 (O2); sonidos incomprensibles/quejidos = 2 (V2); flexión anómala o postura de decorticación = 3 (M3). Total: O2V2M3 (7 puntos).",
+      "distractors": [
+        "A asigna M2 (extensión/descerebración).",
+        "B asigna O1 (nula).",
+        "C asigna V3M2."
+      ],
+      "source": "Test primeros auxilios.pdf (P22)",
+      "correctiveAction": "Repasar uno a uno los ítems y puntuaciones de la Escala de Coma de Glasgow."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "El valor medido en un paciente con sonda específica, que indica la existencia de presión intracraneal gravemente elevada o hipertensión intracraneal, es:",
+      "options": [
+        "Presión mayor a 10 mm Hg.",
+        "Presión mayor a 12 mm Hg.",
+        "Presión mayor a 15 mm Hg.",
+        "Presión mayor a 20 mm Hg."
+      ],
+      "correct": 3,
+      "keyRule": "PIC normal en adultos 10-20 mmHg (niños 3-7 mmHg); hipertensión intracraneal grave/umbral terapéutico > 20 mmHg.",
+      "justification": "Una presión intracraneal sostenida superior a 20 mmHg define la hipertensión intracraneal gravemente elevada y requiere intervención terapéutica activa para preservar la presión de perfusión cerebral.",
+      "distractors": [
+        "A, B y C representan valores inferiores al umbral clásico de hipertensión intracraneal grave (> 20 mmHg)."
+      ],
+      "source": "Test primeros auxilios.pdf (P23)",
+      "correctiveAction": "Memorizar los valores normales de PIC por edad y el umbral de HTIC (> 20 mmHg)."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes manifestaciones se considera que no aparece inicialmente ante la elevación de la presión intracraneal (PIC) en un paciente con traumatismo cráneo encefálico:",
+      "options": [
+        "Vómitos proyectivos.",
+        "Edema de papila.",
+        "Cefalea.",
+        "Bradicardia."
+      ],
+      "correct": 3,
+      "keyRule": "Tríada de Cushing (bradicardia, hipertensión arterial y bradipnea/alteración respiratoria) = signo TARDÍO de HTIC grave/herniación.",
+      "justification": "La bradicardia forma parte de la tríada de Cushing junto con la hipertensión arterial y la alteración respiratoria, constituyendo una manifestación tardía de hipertensión intracraneal grave y compresión troncular.",
+      "distractors": [
+        "A, B y C son manifestaciones clínicas que pueden aparecer de forma más temprana ante la elevación de la PIC."
+      ],
+      "source": "Test primeros auxilios.pdf (P24)",
+      "correctiveAction": "Diferenciar los signos precoces de HTIC frente a los signos tardíos (tríada de Cushing)."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "En la transferencia que nos hacen de un paciente en el servicio de Urgencias se nos transmite que presenta un GCS (Glasgow Coma Scale) de 7. Presenta respuesta motora de decorticación y solo emite sonidos incomprensibles. Indique cómo será la respuesta ocular:",
+      "options": [
+        "No tendrá respuesta ocular.",
+        "Apertura de ojos al estímulo de presión.",
+        "Apertura de ojos a la llamada.",
+        "Apertura de ojos espontánea."
+      ],
+      "correct": 1,
+      "keyRule": "GCS total = 7; decorticación (M3) + sonidos incomprensibles (V2) = 5 → O = 7 - 5 = 2 (apertura al estímulo de presión).",
+      "justification": "La postura de decorticación (flexión anómala) puntúa 3 en la respuesta motora y los sonidos incomprensibles puntúan 2 en la respuesta verbal (suma = 5). Para alcanzar un GCS total de 7, la respuesta ocular debe ser 2 (apertura al estímulo de presión).",
+      "distractors": [
+        "A daría un GCS total de 6.",
+        "C daría un GCS total de 8.",
+        "D daría un GCS total de 9."
+      ],
+      "source": "Test primeros auxilios.pdf (P25)",
+      "correctiveAction": "Practicar el desglose numérico de los tres componentes de la escala de Glasgow."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "En la valoración neurológica de un niño de 3 años obtenemos los siguientes datos: apertura de ojos espontánea, llora, pero se le puede consolar, y localiza el estímulo de presión. Señale la puntuación que se obtendrá con la escala GCS pediátrica:",
+      "options": [
+        "11.",
+        "13.",
+        "12.",
+        "14."
+      ],
+      "correct": 1,
+      "keyRule": "GCS pediátrica: apertura espontánea (4) + llora pero consolable (4) + localiza estímulo (5) = 13 puntos.",
+      "justification": "En la escala de coma de Glasgow pediátrica: apertura ocular espontánea = 4; respuesta verbal «llora, pero se le puede consolar» = 4; respuesta motora «localiza el dolor/estímulo» = 5. La suma total es 13 puntos.",
+      "distractors": [
+        "A (11), C (12) y D (14) resultan de sumar erróneamente alguno de los tres apartados."
+      ],
+      "source": "Test primeros auxilios.pdf (P26)",
+      "correctiveAction": "Repasar la adaptación pediátrica de la respuesta verbal en la escala de Glasgow."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes respuestas muestra una intervención inicial adecuada en un paciente que se ha golpeado accidentalmente la cabeza y ha perdido la conciencia durante al menos 5 minutos:",
+      "options": [
+        "Colocarle en posición lateral de seguridad.",
+        "Descubrir el pecho.",
+        "Realizar estimulación continua, con sacudidas, para mantenerle despierto.",
+        "Asegurar una buena tensión arterial."
+      ],
+      "correct": 3,
+      "keyRule": "TCE: PPC = TAM - PIC → asegurar buena tensión arterial es prioritario para evitar hipoperfusión e isquemia cerebral secundaria.",
+      "justification": "En un traumatismo craneoencefálico con pérdida de consciencia, mantener una adecuada tensión arterial es esencial para garantizar la presión de perfusión cerebral (PPC = TAM - PIC) y prevenir lesiones cerebrales secundarias isquémicas.",
+      "distractors": [
+        "A es inadecuada si existe sospecha de lesión cervical sin inmovilización en bloque.",
+        "B no es prioritaria frente al soporte hemodinámico/neurológico.",
+        "C (sacudidas continuas) está contraindicada ante posible lesión cervical o intracraneal."
+      ],
+      "source": "Test primeros auxilios.pdf (P27)",
+      "correctiveAction": "Repasar el manejo inicial del TCE y el mantenimiento de la presión de perfusión cerebral."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Durante la evaluación secundaria se objetiva la presencia de hematoma retroauricular en un paciente que atendemos tras caída accidental. Este hallazgo se relaciona con:",
+      "options": [
+        "Hemotímpano.",
+        "Lesión cervical.",
+        "Fractura de huesos de la base del cráneo.",
+        "Edema cerebral."
+      ],
+      "correct": 2,
+      "keyRule": "Signo de Battle (hematoma retroauricular/mastoideo) + ojos de mapache + otolicuorrea/rinolicuorrea = fractura de base de cráneo.",
+      "justification": "El hematoma retroauricular (signo de Battle) es un signo clínico clásico indicador de fractura de la base del cráneo (fosa media/peñasco temporal).",
+      "distractors": [
+        "A, B y D no son la asociación diagnóstica directa del signo de Battle (aunque el hemotímpano puede coexistir en fractura de base de cráneo)."
+      ],
+      "source": "Test primeros auxilios.pdf (P28)",
+      "correctiveAction": "Memorizar los signos clínicos de fractura de base de cráneo (Battle, ojos de mapache, licuorrea)."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes lesiones torácicas no se considera que genera riesgo inminente de muerte en la mayor parte de pacientes atendidos en el ámbito prehospitalario:",
+      "options": [
+        "Neumotórax abierto.",
+        "Volet costal.",
+        "Asfixia traumática.",
+        "Taponamiento cardiaco."
+      ],
+      "correct": 2,
+      "keyRule": "Lesiones RIM torácicas: obstrucción vía aérea, neumotórax a tensión, neumotórax abierto, hemotórax masivo, volet costal/contusión pulmonar y taponamiento cardiaco.",
+      "justification": "La asfixia traumática no forma parte del listado clásico de las seis lesiones torácicas con riesgo inminente de muerte (RIM) en el paciente con trauma grave.",
+      "distractors": [
+        "A (neumotórax abierto), B (volet costal) y D (taponamiento cardiaco) sí son lesiones RIM que comprometen la vida de forma inmediata."
+      ],
+      "source": "Test primeros auxilios.pdf (P29)",
+      "correctiveAction": "Repasar el listado de las lesiones torácicas con riesgo inminente de muerte (RIM)."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "En la atención inicial a un joven de 15 años que ha recibido una puñalada en el hemitórax derecho en el transcurso de una reyerta, tras la valoración de la respiración se considera que padece neumotórax a tensión. Señale cuál de las siguientes manifestaciones es muy difícil encontrar en este caso:",
+      "options": [
+        "Dificultad respiratoria.",
+        "Venas del cuello aplanadas por falta de volumen.",
+        "Percusión con sonido timpánico en el tórax derecho.",
+        "Desviación manifiesta de la tráquea hacia el lado izquierdo."
+      ],
+      "correct": 1,
+      "keyRule": "Neumotórax a tensión → ↑ presión intratorácica → compresión de cavas → INGURGITACIÓN YUGULAR (venas del cuello distendidas, nunca aplanadas).",
+      "justification": "En el neumotórax a tensión el aumento de presión intratorácica dificulta el retorno venoso al corazón derecho, produciendo ingurgitación yugular (distensión venosa cervical), por lo que es muy difícil encontrar las venas del cuello aplanadas (salvo shock hipovolémico masivo extremo asociado).",
+      "distractors": [
+        "A (disnea), C (timpanismo ipsilateral) y D (desviación traqueal contralateral) son signos característicos del neumotórax a tensión."
+      ],
+      "source": "Test primeros auxilios.pdf (P30)",
+      "correctiveAction": "Diferenciar los hallazgos clínicos del neumotórax a tensión frente al hemotórax masivo."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes parámetros no se incluye en el triángulo de evaluación pediátrica (TEP)?:",
+      "options": [
+        "Trabajo respiratorio.",
+        "Apariencia.",
+        "Consciencia.",
+        "Circulación cutánea."
+      ],
+      "correct": 2,
+      "keyRule": "Lados del Triángulo de Evaluación Pediátrica (TEP): Apariencia + Trabajo respiratorio + Circulación cutánea.",
+      "justification": "El Triángulo de Evaluación Pediátrica (TEP) valora tres lados visuales y auditivos rápidos: apariencia (que refleja el estado neurológico/SNC de forma global), trabajo respiratorio y circulación cutánea. La «consciencia» como tal no es un lado nominal del TEP.",
+      "distractors": [
+        "A, B y D son exactamente los tres lados del TEP."
+      ],
+      "source": "Test primeros auxilios.pdf (P31)",
+      "correctiveAction": "Memorizar los tres componentes exactos del Triángulo de Evaluación Pediátrica (TEP)."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Dentro de la sintomatología que presentaría inicialmente un paciente apuñalado en hemitórax izquierdo, con posible taponamiento cardiaco evaluado en el ámbito prehospitalario, no se incluiría:",
+      "options": [
+        "Hipotensión arterial severa.",
+        "Bradicardia extrema por disfunción cardiaca.",
+        "Auscultación cardiaca alejada con sonidos muy \"apagados\".",
+        "Ingurgitación yugular."
+      ],
+      "correct": 1,
+      "keyRule": "Taponamiento cardiaco = Tríada de Beck (hipotensión + tonos apagados + ingurgitación yugular) + taquicardia compensatoria.",
+      "justification": "El taponamiento cardiaco se manifiesta por la tríada de Beck (hipotensión arterial, ruidos cardiacos amortiguados/apagados e ingurgitación yugular) acompañada de taquicardia refleja para intentar mantener el gasto cardiaco, no de bradicardia extrema inicial.",
+      "distractors": [
+        "A, C y D forman exactamente la tríada de Beck característica del taponamiento cardiaco."
+      ],
+      "source": "Test primeros auxilios.pdf (P32)",
+      "correctiveAction": "Repasar la tríada de Beck y el signo de Kussmaul en el taponamiento cardiaco."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Según el mecanismo lesional, se considera que las quemaduras registradas y atendidas más frecuentemente en el ámbito sanitario son:",
+      "options": [
+        "Por radiación solar.",
+        "Químicas.",
+        "Por escaldadura.",
+        "Eléctricas."
+      ],
+      "correct": 2,
+      "keyRule": "Quemaduras térmicas = 85 % del total; en pediatría destaca la escaldadura por líquido caliente (~65 %).",
+      "justification": "Las quemaduras térmicas son las más frecuentes (85 % del total), destacando en población pediátrica y en el ámbito sanitario las producidas por escaldadura con líquidos calientes (hasta el 65 % en menores de 5 años).",
+      "distractors": [
+        "A, B y D tienen una incidencia sanitaria mucho menor que la escaldadura."
+      ],
+      "source": "Test primeros auxilios.pdf (P33)",
+      "correctiveAction": "Repasar la epidemiología y etiología más frecuente de las quemaduras en la infancia."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes pacientes con quemaduras sería candidato al ingreso de una Unidad de Grandes Quemados en nuestro medio:",
+      "options": [
+        "Mecánico de taller de automoción que ha sufrido quemaduras en las manos por el ácido de una batería.",
+        "Niño de 7 años con quemaduras por agua caliente, de segundo grado, en el 5 % del cuerpo.",
+        "Quemaduras de grado III en la mitad de la parte anterior del muslo en un varón de 35 años.",
+        "Quemaduras de grado I en el 60 % del cuerpo tras un día de playa sin protección solar."
+      ],
+      "correct": 0,
+      "keyRule": "Criterios de quemadura grave / Unidad de Quemados: quemaduras químicas en áreas de riesgo y afectación de zonas especiales (manos, cara, cuello, pies, genitales, articulaciones).",
+      "justification": "Las quemaduras químicas en áreas de riesgo y cualquier quemadura que afecte a zonas especiales como las manos (por su alto riesgo de secuelas funcionales) se consideran graves y tributarias de valoración/ingreso en Unidad de Grandes Quemados.",
+      "distractors": [
+        "B (< 10 % de 2.º grado en niño, sin zona especial) es quemadura menor.",
+        "C (mitad anterior de muslo ≈ 4,5 % de 3.º grado en adulto < 10 % sin zona especial) es moderada no complicada.",
+        "D (grado I, eritema solar) no se contabiliza para criterios de gravedad ni reposición."
+      ],
+      "source": "Test primeros auxilios.pdf (P34)",
+      "correctiveAction": "Repasar los criterios de quemadura grave de la American Burn Association y las zonas especiales."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Dentro de las características de las quemaduras más frecuentemente tratadas en pediatría no se incluye:",
+      "options": [
+        "Quemaduras por contacto con líquido caliente.",
+        "Quemaduras térmicas.",
+        "Quemaduras extensas, pero poco profundas.",
+        "Quemaduras eléctricas por descarga de enchufes."
+      ],
+      "correct": 3,
+      "keyRule": "En pediatría predominan quemaduras térmicas por líquidos calientes (extensas y poco profundas); las eléctricas son infrecuentes (~3 %).",
+      "justification": "Las quemaduras eléctricas representan un porcentaje muy bajo del total (en torno al 3 %) y son poco frecuentes en comparación con las quemaduras térmicas por líquidos calientes (escaldaduras), que suelen ser más extensas y poco profundas.",
+      "distractors": [
+        "A, B y C describen correctamente el perfil más habitual de las quemaduras pediátricas."
+      ],
+      "source": "Test primeros auxilios.pdf (P35)",
+      "correctiveAction": "Diferenciar la frecuencia y características de quemaduras térmicas frente a eléctricas en niños."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes se considera una característica de las quemaduras eléctricas:",
+      "options": [
+        "El paso de corriente eléctrica a través del organismo provoca lesiones casi siempre profundas con alto porcentaje de superficie corporal afectada.",
+        "Son relativamente frecuentes, sobre todo en la población pediátrica.",
+        "Dentro de las complicaciones más graves se podrían incluir las arritmias cardiacas o el fallo renal por rabdomiólisis.",
+        "Las quemaduras eléctricas en niños pequeños, aunque poco frecuentes, suelen ser por corrientes de alto voltaje, afectando a manos y boca principalmente."
+      ],
+      "correct": 2,
+      "keyRule": "Quemaduras eléctricas = daño interno profundo (bajo % SCQ externo), riesgo de arritmias/tetania cardiaca y fallo renal por rabdomiólisis.",
+      "justification": "Las quemaduras eléctricas se consideran siempre graves porque provocan daño tisular profundo en músculos, nervios y vasos, asociando complicaciones graves como arritmias cardiacas (sobre todo con corriente alterna) y fallo renal agudo por rabdomiólisis.",
+      "distractors": [
+        "A es falsa porque suelen tener poca superficie corporal externa afectada en comparación con el gran daño interno.",
+        "B es falsa porque son poco frecuentes.",
+        "D es falsa porque en niños pequeños suelen deberse a corrientes domésticas de bajo voltaje (enchufes/cables)."
+      ],
+      "source": "Test primeros auxilios.pdf (P36)",
+      "correctiveAction": "Repasar la fisiopatología y complicaciones de las quemaduras eléctricas."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Muchos productos de limpieza empleados de forma inadecuada pueden generar gases irritantes que producen quemaduras químicas en la vía respiratoria. La ingesta accidental de los mismos puede provocar quemaduras químicas en aparato digestivo. Señale la respuesta correcta:",
+      "options": [
+        "Los ácidos ocasionan las quemaduras químicas más profundas y extensas que los álcalis.",
+        "Suelen ser quemaduras con baja mortalidad, pero con secuelas de tipo estético.",
+        "Los álcalis ocasionan quemaduras más profundas y progresivas que los ácidos.",
+        "Las quemaduras por químicos no generan secuelas funcionales."
+      ],
+      "correct": 2,
+      "keyRule": "Álcalis = necrosis por licuefacción (penetración más profunda y progresiva) vs. Ácidos = necrosis por coagulación (autolimitada).",
+      "justification": "Los álcalis producen saponificación de grasas y necrosis por licuefacción, lo que permite que el agente siga penetrando en profundidad y ocasione quemaduras más profundas y progresivas que los ácidos.",
+      "distractors": [
+        "A es falsa porque los ácidos producen necrosis coagulativa más superficial/limitada.",
+        "B y D son falsas porque las quemaduras químicas en vía aérea/digestiva tienen elevada mortalidad y graves secuelas funcionales (estenosis)."
+      ],
+      "source": "Test primeros auxilios.pdf (P37)",
+      "correctiveAction": "Diferenciar el mecanismo lesional de quemaduras químicas por ácidos frente a álcalis."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "La clasificación tradicional de quemaduras como primer, segundo y tercer grado, está siendo reemplazada por un sistema que refleja el potencial de curación y la necesidad de intervención quirúrgica (injertos cutáneos). La designación actual \"espesor parcial profundo\" se corresponde con:",
+      "options": [
+        "Quemadura de segundo grado superficial.",
+        "Quemadura de tercer grado.",
+        "Quemadura de segundo grado profundo.",
+        "Quemadura de cuarto grado."
+      ],
+      "correct": 2,
+      "keyRule": "Espesor parcial superficial = 2.º grado superficial; Espesor parcial profundo = 2.º grado profundo; Espesor total = 3.º grado.",
+      "justification": "La quemadura dérmica profunda o de espesor parcial profundo afecta a la dermis reticular y se corresponde con la clasificación tradicional de quemadura de segundo grado profundo.",
+      "distractors": [
+        "A corresponde a espesor parcial superficial.",
+        "B corresponde a espesor total.",
+        "D corresponde a carbonización/afectación de planos profundos."
+      ],
+      "source": "Test primeros auxilios.pdf (P38)",
+      "correctiveAction": "Repasar la equivalencia entre grados clásicos y clasificación por espesor de las quemaduras."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La regla \"de los 9\" o de Wallace se usa frecuentemente para valorar grandes superficies de un modo rápido en mayores de 14 años y adultos. En ella las distintas regiones anatómicas representan un 9 % o un múltiplo del 9 de la superficie corporal total (SCT). Señale qué puntuación se obtendría en una mujer de 36 años con quemaduras de segundo grado que afectan a la cara anterior de ambos muslos, sin afectación genital:",
+      "options": [
+        "9 %.",
+        "18 %.",
+        "36 %.",
+        "4,5 %."
+      ],
+      "correct": 0,
+      "keyRule": "Regla de Wallace (> 14 años): cada extremidad inferior completa = 18 % (9 % cara anterior + 9 % cara posterior); cara anterior de ambos muslos ≈ 9 %.",
+      "justification": "En la regla de los 9 de Wallace, cada extremidad inferior completa equivale al 18 % (9 % su cara anterior y 9 % su cara posterior). Al afectarse únicamente la cara anterior de ambos muslos (la mitad proximal de la cara anterior de ambas piernas), corresponde a 4,5 % + 4,5 % = 9 %.",
+      "distractors": [
+        "B (18 %) equivaldría a toda una extremidad inferior completa o a toda la cara anterior de ambas extremidades inferiores.",
+        "C (36 %) equivaldría a ambas extremidades inferiores completas.",
+        "D (4,5 %) equivaldría a la cara anterior de un solo muslo."
+      ],
+      "source": "Test primeros auxilios.pdf (P39)",
+      "correctiveAction": "Practicar el cálculo de superficie corporal quemada con la regla de los 9 de Wallace."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Juan Luis presenta una quemadura con restos de ampollas rotas, exudativa, con lecho pálido y moteado, afectando al 20 % de la superficie del antebrazo derecho, provocada por escaldadura con agua caliente de una olla. Según la clasificación según profundidad, esta quemadura es:",
+      "options": [
+        "Segundo grado superficial.",
+        "Espesor parcial profundo.",
+        "Tercer grado.",
+        "Espesor total."
+      ],
+      "correct": 1,
+      "keyRule": "2.º grado profundo (espesor parcial profundo) = ampollas generalmente rotas, exudativas y lecho blanquecino/pálido o moteado.",
+      "justification": "Las quemaduras dérmicas profundas (espesor parcial profundo) afectan a la dermis reticular y se caracterizan por presentar ampollas rotas, superficie exudativa y un fondo pálido, blanquecino o moteado.",
+      "distractors": [
+        "A (2.º grado superficial) presenta flictenas íntegras con fondo rosado/rojizo brillante y muy doloroso.",
+        "C y D (3.º grado / espesor total) presentan aspecto seco, acartonado/apergaminado, amarillento-marrón oscuro e indoloro en la zona lesionada."
+      ],
+      "source": "Test primeros auxilios.pdf (P40)",
+      "correctiveAction": "Diferenciar los signos locales de quemaduras de 2.º grado superficial, 2.º profundo y 3.º grado."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "La temperatura del agua con la que se enfría una quemadura de forma inmediata debe ser:",
+      "options": [
+        "No inferior a 8 °C.",
+        "No inferior a 9 °C.",
+        "No inferior a 7 °C.",
+        "Cercana a 0 °C."
+      ],
+      "correct": 0,
+      "keyRule": "Enfriamiento de quemaduras: suero fisiológico o agua del grifo > 8 °C (NUNCA hielo ni agua helada por riesgo de hipotermia/vasoconstricción).",
+      "justification": "En el tratamiento inicial de las quemaduras se recomienda refrescar la lesión con suero fisiológico o agua del grifo a una temperatura superior a 8 °C (nunca aplicar hielo) para aliviar el dolor y frenar el daño térmico sin provocar hipotermia.",
+      "distractors": [
+        "B y C modifican el umbral exacto establecido en las guías (> 8 °C).",
+        "D (cercana a 0 °C) agrava la vasoconstricción isquémica y favorece la hipotermia."
+      ],
+      "source": "Test primeros auxilios.pdf (P41)",
+      "correctiveAction": "Recordar la temperatura mínima del agua para el enfriamiento inicial de quemaduras (> 8 °C)."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Señale cuál es el tipo de fluidoterapia de elección para la reposición inicial de volemia en grandes quemados según las guías de práctica clínica y de recomendaciones de nuestro medio:",
+      "options": [
+        "Solución coloide natural, tipo albúmina.",
+        "Ringer lactato.",
+        "Glucosa 5 %.",
+        "Salino hipertónico 2 %."
+      ],
+      "correct": 1,
+      "keyRule": "Fluidoterapia inicial en grandes quemados (primeras 24 h): cristaloides balanceados (Ringer lactato de elección); evitar coloides al inicio.",
+      "justification": "En las primeras 24 horas tras una gran quemadura, el suero inicial de elección para la reanimación hídrica es un cristaloide balanceado como el Ringer lactato, evitando coloides en las primeras horas por el riesgo de edema.",
+      "distractors": [
+        "A (coloides como albúmina) se reserva para fases posteriores (pasadas 12-24 h) si persisten requerimientos elevados.",
+        "C (glucosado 5 % aislado) y D no son la solución de reanimación inicial de elección (en < 20 kg se añade glucosa 5 % al líquido de mantenimiento, no como reposición principal)."
+      ],
+      "source": "Test primeros auxilios.pdf (P42)",
+      "correctiveAction": "Repasar la fluidoterapia de elección en las primeras 24 horas del gran quemado."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Indique la velocidad inicial con la que se debe perfundir a un paciente joven de 16 años de 70 kg de peso con quemaduras de tercer grado en el 8 % de la superficie corporal, siguiendo la regla de Parkland:",
+      "options": [
+        "140 ml/h.",
+        "180 ml/h.",
+        "70 ml/h.",
+        "280 ml/h."
+      ],
+      "correct": 0,
+      "keyRule": "Parkland = 4 ml × kg × % SCQ (50 % en las primeras 8 h). Cálculo: 4 × 70 × 8 = 2240 ml → 1120 ml / 8 h = 140 ml/h.",
+      "justification": "Aplicando la fórmula de Parkland (4 ml × 70 kg × 8 % SCQ = 2240 ml para 24 horas), la mitad se administra en las primeras 8 horas (1120 ml). Dividiendo 1120 ml entre 8 horas se obtiene un ritmo inicial de 140 ml/h.",
+      "distractors": [
+        "B, C y D no se corresponden con el cálculo de 4 × 70 × 8 / 2 / 8."
+      ],
+      "source": "Test primeros auxilios.pdf (P43)",
+      "correctiveAction": "Practicar el cálculo de velocidad de perfusión en ml/h con la fórmula de Parkland."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La escala ABSI en el paciente quemado se emplea para:",
+      "options": [
+        "Establecer pronóstico de supervivencia.",
+        "Determinar de forma aproximada la superficie corporal quemada.",
+        "Guiar en la reposición de volemia.",
+        "Determinar la profundidad de las quemaduras."
+      ],
+      "correct": 0,
+      "keyRule": "ABSI (Abbreviated Burn Severity Index) = edad, sexo, lesión inhalatoria, espesor total y % SCQ → pronóstico de supervivencia.",
+      "justification": "El índice de gravedad de quemaduras ABSI valora sexo, edad, lesión inhalatoria, presencia de quemadura de espesor total y % de superficie corporal quemada para estimar la gravedad y el pronóstico de supervivencia.",
+      "distractors": [
+        "B corresponde a Wallace/Lund-Browder/método palmar.",
+        "C corresponde a Parkland/Galveston.",
+        "D corresponde a la valoración clínica del espesor cutáneo."
+      ],
+      "source": "Test primeros auxilios.pdf (P44)",
+      "correctiveAction": "Conocer la finalidad y variables del índice ABSI en pacientes quemados."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Señale cómo se denominan los criterios empleados con mayor frecuencia para decidir la intubación orotraqueal de un paciente rescatado de un incendio con síndrome de inhalación:",
+      "options": [
+        "Galveston.",
+        "Brooke.",
+        "Denver.",
+        "Parkland."
+      ],
+      "correct": 2,
+      "keyRule": "Criterios de Denver = valoran síndrome de inhalación en quemados para decidir intubación emergente.",
+      "justification": "Los criterios de Denver permiten valorar la gravedad del síndrome de inhalación en pacientes quemados (quemadura facial profunda, estridor, disnea, edema laríngeo, etc.) para indicar la intubación orotraqueal precoz.",
+      "distractors": [
+        "A (Galveston), B (Brooke) y D (Parkland) son fórmulas de reposición hídrica en quemados."
+      ],
+      "source": "Test primeros auxilios.pdf (P45)",
+      "correctiveAction": "Diferenciar los criterios de Denver de las fórmulas de fluidoterapia en quemados."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Dentro de las repercusiones gastrointestinales que pueden aparecer en pacientes quemados graves, destacan el íleo paralítico y las úlceras de estrés. Señale el nombre que reciben las úlceras de estrés específicas de pacientes quemados:",
+      "options": [
+        "Úlcera de Cushing.",
+        "Úlcera de Kennedy.",
+        "Úlcera de Curling.",
+        "Úlcera de Marjolin."
+      ],
+      "correct": 2,
+      "keyRule": "Úlcera de Curling = úlcera gástrica de estrés del quemado; Úlcera de Cushing = TCE/politraumatizado.",
+      "justification": "Las úlceras de Curling son las úlceras gástricas/duodenales de estrés características del paciente gran quemado por hipoperfusión esplácnica e hipersecreción ácida.",
+      "distractors": [
+        "A (Cushing) aparece en traumatismos craneoencefálicos/SNC.",
+        "B (Kennedy) es una úlcera terminal por presión al final de la vida.",
+        "D (Marjolin) es un carcinoma epidermoide sobre cicatriz crónica de quemadura."
+      ],
+      "source": "Test primeros auxilios.pdf (P46)",
+      "correctiveAction": "Diferenciar úlcera de Curling (quemados) frente a úlcera de Cushing (TCE) y Marjolin."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Aunque habitualmente los parámetros más evaluados en el paciente con shock son el pulso, la tensión arterial o el relleno capilar, también será importante evaluar el patrón respiratorio. La aparición de respiración de Kussmaul en un paciente con shock nos permite identificar la presencia de fase:",
+      "options": [
+        "Inicial.",
+        "Compensatoria.",
+        "Descompensada.",
+        "Refractaria."
+      ],
+      "correct": 1,
+      "keyRule": "Shock fase compensatoria: acidosis láctica → hiperventilación con taquipnea (respiración de Kussmaul) para compensar acidosis metabólica.",
+      "justification": "En la fase compensatoria del shock, ante la elevación del ácido láctico, se activa una respuesta neuroendocrina y respiratoria consistente en hiperventilación con taquipnea (respiración de Kussmaul) para compensar la acidosis metabólica.",
+      "distractors": [
+        "A (fase inicial) solo presenta alteración metabólica/analítica sin clínica respiratoria compensadora.",
+        "C y D corresponden a fracaso de los mecanismos compensadores con hipotensión y agotamiento respiratorio."
+      ],
+      "source": "Test primeros auxilios.pdf (P47)",
+      "correctiveAction": "Repasar las manifestaciones clínicas específicas de cada fase del shock."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Dentro del tratamiento del shock hemorrágico se incluye la estrategia \"Damage Control\", que ha evidenciado disminución de la mortalidad y que incluye:",
+      "options": [
+        "Búsqueda de normo tensión.",
+        "Uso libre de fluidoterapia cristaloide y restricción de fluidoterapia coloide.",
+        "Uso tardío de hemoderivados para evitar trastornos de coagulación.",
+        "Administración de fármacos antifibrinolíticos."
+      ],
+      "correct": 3,
+      "keyRule": "Resucitación de control de daños (Damage Control): hipotensión permisiva, restricción de cristaloides, hemoderivados precoces (1:1:1) y antifibrinolíticos (ácido tranexámico).",
+      "justification": "La estrategia Damage Control en el shock hemorrágico traumático incluye la administración precoz de fármacos antifibrinolíticos (ácido tranexámico), hipotensión permisiva, restricción de cristaloides y transfusión balanceada precoz de hemoderivados.",
+      "distractors": [
+        "A es falsa porque se busca hipotensión permisiva (salvo TCE grave), no normotensión agresiva.",
+        "B es falsa porque se restringen los cristaloides para evitar coagulopatía dilucional.",
+        "C es falsa porque los hemoderivados se administran de forma precoz."
+      ],
+      "source": "Test primeros auxilios.pdf (P48)",
+      "correctiveAction": "Repasar los pilares de la resucitación de control de daños (Damage Control) en hemorragia masiva."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la causa más frecuente de deshidratación en niños?:",
+      "options": [
+        "Ejercicio físico intenso.",
+        "Gastroenteritis aguda.",
+        "Infección aguda con fiebre alta.",
+        "Quemaduras de segundo grado."
+      ],
+      "correct": 1,
+      "keyRule": "Causa más frecuente de deshidratación aguda en pediatría = Gastroenteritis aguda (vómitos y diarrea).",
+      "justification": "La gastroenteritis aguda, debido a las pérdidas digestivas por diarrea y vómitos, constituye la causa más frecuente de deshidratación en la edad pediátrica.",
+      "distractors": [
+        "A, C y D pueden contribuir a pérdidas hídricas, pero con una frecuencia muy inferior a la gastroenteritis aguda."
+      ],
+      "source": "Test primeros auxilios.pdf (P49)",
+      "correctiveAction": "Repasar la etiología y clasificación de la deshidratación aguda infantil."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Las lesiones RIM son aquellas que, si no se detectan y se tratan con prontitud, pueden ocasionar la muerte del paciente pediátrico con trauma grave. No se incluye en estas lesiones:",
+      "options": [
+        "Neumotórax a tensión.",
+        "Contusión pulmonar bilateral.",
+        "Volet costal.",
+        "Fractura de esternón."
+      ],
+      "correct": 3,
+      "keyRule": "Lesiones RIM torácicas: obstrucción vía aérea, neumotórax a tensión, neumotórax abierto, hemotórax masivo, volet costal/contusión pulmonar bilateral y taponamiento cardiaco (NO fractura de esternón aislada).",
+      "justification": "La fractura de esternón aislada no se incluye entre las lesiones torácicas con riesgo inminente de muerte (RIM), aunque obliga a descartar lesiones cardiacas o aórticas asociadas.",
+      "distractors": [
+        "A (neumotórax a tensión), B (contusión pulmonar bilateral, lesión RIM en niños) y C (volet costal) sí se incluyen en las lesiones RIM."
+      ],
+      "source": "Test primeros auxilios.pdf (P50)",
+      "correctiveAction": "Distinguir las lesiones torácicas RIM en pediatría de las lesiones potencialmente letales no RIM."
+    },
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes condiciones contraindica el uso de ECMO veno-arterial:",
+      "options": [
+        "Insuficiencia aórtica grave.",
+        "Taquicardia ventricular sostenida.",
+        "Shock cardiogénico refractario.",
+        "Descompensación de insuficiencia cardiaca."
+      ],
+      "correct": 0,
+      "keyRule": "ECMO veno-arterial contraindicado en insuficiencia aórtica grave (el flujo retrógrado sobrecarga y dilata el VI).",
+      "justification": "La insuficiencia aórtica grave es una contraindicación para la ECMO veno-arterial porque la perfusión retrógrada aumenta la poscarga y el volumen regurgitante hacia el ventrículo izquierdo, provocando distensión ventricular grave y edema pulmonar.",
+      "distractors": [
+        "B, C y D son indicaciones potenciales de soporte circulatorio mecánico con ECMO-VA cuando son refractarias al tratamiento convencional."
+      ],
+      "source": "Test primeros auxilios.pdf (P51)",
+      "correctiveAction": "Repasar indicaciones y contraindicaciones absolutas/relativas de la ECMO veno-arterial."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "La dosis recomendada de adrenalina mediante auto inyector en caso de shock anafiláctico en niños de menos de 25 kg de peso es:",
+      "options": [
+        "150 mcg.",
+        "300 mcg.",
+        "500 mcg.",
+        "0,3 mg."
+      ],
+      "correct": 0,
+      "keyRule": "Autoinyector adrenalina en anafilaxia: < 25 kg → 150 mcg (0,15 mg); ≥ 25 kg → 300 mcg (0,3 mg).",
+      "justification": "En pediatría, la dosis de adrenalina IM mediante autoinyector para niños con peso inferior a 25 kg es de 150 mcg (0,15 mg).",
+      "distractors": [
+        "B y D (300 mcg = 0,3 mg) corresponden a niños de 25 kg o más y adultos.",
+        "C (500 mcg) es la dosis máxima IM en adultos con ampolla, no la presentación estándar de autoinyector pediátrico."
+      ],
+      "source": "Test primeros auxilios.pdf (P52)",
+      "correctiveAction": "Memorizar las dosis de adrenalina IM por peso en autoinyector pediátrico."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál es el único tipo de shock en el que aparece inicialmente bradicardia, precisando en muchos casos la administración inicial de atropina:",
+      "options": [
+        "Vasogénico.",
+        "Medular.",
+        "Disociativo.",
+        "Obstructivo."
+      ],
+      "correct": 1,
+      "keyRule": "Shock medular / neurogénico → pérdida del tono simpático → hipotensión + bradicardia inicial (tratable con atropina).",
+      "justification": "En el shock medular (neurogénico por lesión medular alta), la interrupción de las vías simpáticas descendentes deja sin oposición el tono vagal parasimpático, produciendo bradicardia e hipotensión desde el inicio.",
+      "distractors": [
+        "A, C y D cursan habitualmente con taquicardia compensadora inicial."
+      ],
+      "source": "Test primeros auxilios.pdf (P53)",
+      "correctiveAction": "Diferenciar la presentación hemodinámica del shock medular/neurogénico frente al resto de shocks."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál es el único tipo de shock en el que el paciente presentará piel seca y caliente, con alto riesgo de desarrollar hipotermia por la vasodilatación:",
+      "options": [
+        "Neurogénico.",
+        "Cariogénico.",
+        "Hipovolémico.",
+        "Anafiláctico."
+      ],
+      "correct": 0,
+      "keyRule": "Shock neurogénico → vasodilatación por pérdida simpática → piel caliente y seca + riesgo de hipotermia.",
+      "justification": "El shock neurogénico provoca vasodilatación periférica generalizada y pérdida de sudoración por debajo del nivel lesional, por lo que la piel está inicialmente caliente y seca y se pierde calor rápidamente favoreciendo la hipotermia.",
+      "distractors": [
+        "B y C cursan con piel fría, pálida y sudorosa por vasoconstricción compensadora.",
+        "D cursa con vasodilatación y eritema/urticaria, pero no con la anhidrosis característica del neurogénico."
+      ],
+      "source": "Test primeros auxilios.pdf (P54)",
+      "correctiveAction": "Asociar signos cutáneos y riesgo térmico con cada tipo de shock."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes herramientas de valoración se emplea para identificar precozmente la posible existencia de shock séptico:",
+      "options": [
+        "Katz.",
+        "Coop-Wonca.",
+        "Phoenix.",
+        "Parkland."
+      ],
+      "correct": 2,
+      "keyRule": "Phoenix Sepsis Score = herramienta internacional actual para identificar sepsis y shock séptico en pediatría.",
+      "justification": "El International Consensus Criteria for Pediatric Sepsis and Septic Shock recomienda el uso del Phoenix Sepsis Score para detectar precozmente disfunción orgánica y shock séptico en pediatría (puntuación ≥ 2 en sepsis y ≥ 1 en componente cardiovascular).",
+      "distractors": [
+        "A mide actividades básicas de la vida diaria.",
+        "B evalúa calidad de vida relacionada con la salud.",
+        "D calcula reposición de fluidos en grandes quemados."
+      ],
+      "source": "Test primeros auxilios.pdf (P55)",
+      "correctiveAction": "Repasar las escalas de cribado de sepsis pediátrica (Phoenix, SIRS, NEWS, qSOFA)."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes parámetros evalúa la escala quick SOFA para el shock séptico:",
+      "options": [
+        "Frecuencia cardiaca, frecuencia respiratoria y tensión arterial media.",
+        "Tensión arterial sistólica, frecuencia respiratoria y nivel de conciencia.",
+        "Tensión arterial media, nivel de conciencia y frecuencia respiratoria.",
+        "Frecuencia cardiaca, nivel de conciencia y relleno capilar."
+      ],
+      "correct": 1,
+      "keyRule": "qSOFA = TAS (≤ 100 mmHg) + FR (≥ 22 rpm) + Nivel de conciencia (GCS < 15).",
+      "justification": "La escala quick SOFA (qSOFA) evalúa tres parámetros clínicos rápidos: tensión arterial sistólica, frecuencia respiratoria y alteración del nivel de conciencia.",
+      "distractors": [
+        "A, C y D mezclan parámetros que no pertenecen a qSOFA (como frecuencia cardiaca, tensión arterial media o relleno capilar)."
+      ],
+      "source": "Test primeros auxilios.pdf (P56)",
+      "correctiveAction": "Memorizar los tres criterios de la escala qSOFA."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale en cuál de los siguientes tipos de shock la medición de una presión venosa central nos daría valores elevados:",
+      "options": [
+        "Anafiláctico.",
+        "Neurogénico.",
+        "Medular.",
+        "Obstructivo."
+      ],
+      "correct": 3,
+      "keyRule": "Shock obstructivo (taponamiento, neumotórax a tensión, TEP) → dificultad al retorno/llenado → PVC elevada.",
+      "justification": "En el shock obstructivo existe un impedimento mecánico al llenado ventricular o al flujo de salida cardiaco, acumulándose sangre en el territorio venoso central y elevando la presión venosa central (PVC).",
+      "distractors": [
+        "A, B y C son shocks distributivos en los que la vasodilatación reduce la precarga efectiva y la PVC suele estar baja o normal-baja."
+      ],
+      "source": "Test primeros auxilios.pdf (P57)",
+      "correctiveAction": "Repasar el perfil hemodinámico (PVC, GC, RVS) de cada tipo de shock."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La monitorización de temperatura central durante la anestesia general en un paciente intervenido quirúrgicamente, se puede llevar a cabo de forma muy fiable a través de sensores en:",
+      "options": [
+        "Sonda vesical.",
+        "Membrana timpánica, nasofaringe, esófago distal y arteria pulmonar.",
+        "Sonda rectal o sonda vesical.",
+        "Sonda rectal, sonda bucal, catéter de arteria pulmonar y sonda vesical."
+      ],
+      "correct": 1,
+      "keyRule": "Temperatura central más fiable en anestesia: membrana timpánica, nasofaringe, esófago distal y arteria pulmonar.",
+      "justification": "Las localizaciones de referencia para medir la temperatura central de forma rápida y fiable durante la anestesia general son la arteria pulmonar, el esófago distal, la nasofaringe y la membrana timpánica.",
+      "distractors": [
+        "A y C: la sonda rectal o vesical presentan mayor retraso térmico respecto a cambios rápidos.",
+        "D incluye la cavidad bucal, que mide temperatura periférica."
+      ],
+      "source": "Test primeros auxilios.pdf (P58)",
+      "correctiveAction": "Distinguir lugares de medición de temperatura central frente a periférica."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Durante nuestro viaje al Reino Unido necesitamos tomarnos la temperatura y nos facilitan en nuestro lugar de residencia un termómetro, pero las unidades de medida son grados Fahrenheit. Muestra una temperatura de 97 por lo que debemos pensar que:",
+      "options": [
+        "Estamos en situación de normotermia.",
+        "Nuestra temperatura está por debajo de las cifras de normalidad.",
+        "Presentamos febrícula.",
+        "Existe fiebre."
+      ],
+      "correct": 0,
+      "keyRule": "Conversión °F a °C: (°F − 32) × 5/9 → 97 °F = 36,1 °C (normotermia).",
+      "justification": "Al convertir 97 °F a grados Celsius [(97 − 32) × 5 / 9] se obtienen 36,1 °C, valor situado dentro del rango normal de temperatura corporal (normotermia).",
+      "distractors": [
+        "B, C y D no corresponden a 36,1 °C."
+      ],
+      "source": "Test primeros auxilios.pdf (P59)",
+      "correctiveAction": "Practicar la fórmula de conversión entre grados Fahrenheit y Celsius."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Cuando una persona presenta periodos temporales de fiebre que se alternan con días sin ella, decimos que presenta:",
+      "options": [
+        "Fiebre ondulante.",
+        "Fiebre remitente.",
+        "Fiebre recurrente.",
+        "Fiebre mantenida."
+      ],
+      "correct": 2,
+      "keyRule": "Fiebre recurrente = episodios febriles separados por días de apirexia completa.",
+      "justification": "La fiebre recurrente (o en agujas/periódica según patrón de días afebriles) se caracteriza por periodos febriles de duración variable que alternan con días completos sin fiebre.",
+      "distractors": [
+        "A sube y baja progresivamente en ondas.",
+        "B oscila > 1 °C sin llegar a normalizarse.",
+        "D se mantiene elevada con variaciones < 1 °C sin apirexia."
+      ],
+      "source": "Test primeros auxilios.pdf (P60)",
+      "correctiveAction": "Repasar las curvas febriles (continua, remitente, intermitente, recurrente y ondulante)."
+    },
+    {
+      "id": 61,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Dentro de las complicaciones asociadas a la exposición a altas temperaturas ambientales se incluyen el estrés por calor, el síncope por calor y el golpe de calor. Señale cuál de las siguientes características no concurre cuando un paciente sufre un golpe de calor:",
+      "options": [
+        "Daño en el centro de termorregulación hipotalámico.",
+        "Temperatura corporal superior a 40 °C.",
+        "Bajo nivel de conciencia.",
+        "Deshidratación isotónica."
+      ],
+      "correct": 3,
+      "keyRule": "Golpe de calor = fallo hipotalámico + Tª > 40 °C + disfunción SNC (bajo nivel de conciencia).",
+      "justification": "El golpe de calor se define por fallo de la termorregulación hipotalámica, hipertermia (> 40 °C) y afectación del sistema nervioso central (bajo nivel de conciencia, convulsiones, coma); no implica necesariamente una deshidratación isotónica característica.",
+      "distractors": [
+        "A, B y C son criterios definitorios del golpe de calor."
+      ],
+      "source": "Test primeros auxilios.pdf (P61)",
+      "correctiveAction": "Repasar criterios diagnósticos y fisiopatología del golpe de calor."
+    },
+    {
+      "id": 62,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "La medida considerada como más importante, o pilar fundamental del tratamiento de un paciente con golpe de calor, será:",
+      "options": [
+        "Medidas de enfriamiento corporal rápido.",
+        "Control hidroelectrolítico.",
+        "Tratamiento de las complicaciones neurológicas.",
+        "Soporte cardiopulmonar."
+      ],
+      "correct": 0,
+      "keyRule": "Golpe de calor → prioridad absoluta: enfriamiento corporal rápido.",
+      "justification": "El pronóstico del golpe de calor depende directamente de la rapidez con la que se reduzca la temperatura central, siendo el enfriamiento corporal rápido el pilar terapéutico fundamental.",
+      "distractors": [
+        "B, C y D son medidas de soporte necesarias, pero secundarias al descenso rápido de la temperatura."
+      ],
+      "source": "Test primeros auxilios.pdf (P62)",
+      "correctiveAction": "Recordar la prioridad terapéutica en el golpe de calor."
+    },
+    {
+      "id": 63,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes tipologías de posibles pacientes no se incluirían dentro del golpe de calor clásico cuando se encuentran expuestas a altas temperaturas ambientales cuando desarrollan daño a nivel hipotalámico:",
+      "options": [
+        "Lactante de 5 meses de edad.",
+        "Persona que trabaja al aire libre durante el día.",
+        "Anciano con pluripatología y medicación diurética y anticolinérgica.",
+        "Paciente con alcoholismo crónico."
+      ],
+      "correct": 1,
+      "keyRule": "Golpe de calor clásico (pasivo) = lactantes, ancianos, enfermos crónicos/alcoholismo. Activo = ejercicio/trabajo intenso.",
+      "justification": "El trabajador al aire libre sometido a esfuerzo físico se asocia al golpe de calor por esfuerzo (activo), mientras que el golpe de calor clásico o pasivo afecta típicamente a lactantes, ancianos polimedicados o personas con patología crónica o alcoholismo.",
+      "distractors": [
+        "A, C y D son perfiles típicos de golpe de calor clásico o pasivo."
+      ],
+      "source": "Test primeros auxilios.pdf (P63)",
+      "correctiveAction": "Diferenciar golpe de calor clásico (pasivo) frente al golpe de calor por esfuerzo (activo)."
+    },
+    {
+      "id": 64,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "En la información que recibimos durante la transferencia de un paciente de 17 años nos comentan que ha sido atendido por golpe de calor. Señale cuál de los siguientes hallazgos no es habitual encontrar en un paciente atendido por golpe de calor:",
+      "options": [
+        "Bajo nivel de consciencia.",
+        "Shock distributivo.",
+        "Hipoglucemia.",
+        "Síndrome de distrés respiratorio agudo."
+      ],
+      "correct": 2,
+      "keyRule": "Complicaciones del golpe de calor: alteración SNC, shock distributivo, SDRA, rabdomiólisis, CID.",
+      "justification": "En el golpe de calor son habituales la disfunción del SNC (bajo nivel de consciencia), la vasodilatación masiva con shock distributivo y el daño pulmonar agudo (SDRA), pero no es característica la hipoglucemia como hallazgo típico.",
+      "distractors": [
+        "A, B y D son manifestaciones o complicaciones descritas en el golpe de calor."
+      ],
+      "source": "Test primeros auxilios.pdf (P64)",
+      "correctiveAction": "Repasar las complicaciones sistémicas del golpe de calor."
+    },
+    {
+      "id": 65,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La postura corporal indicada en el paciente con golpe de calor para realizar el enfriamiento rápido es:",
+      "options": [
+        "Decúbito lateral izquierdo.",
+        "Decúbito prono.",
+        "Posición antitrendelemburg de al menos 30°.",
+        "Decúbito lateral en posición fetal."
+      ],
+      "correct": 3,
+      "keyRule": "Enfriamiento rápido en golpe de calor → decúbito lateral en posición fetal (protege vía aérea y facilita disipación).",
+      "justification": "El decúbito lateral en posición fetal es la postura indicada en el protocolo de enfriamiento rápido del golpe de calor para proteger la vía aérea ante posible disminución del nivel de conciencia o vómitos y facilitar la aplicación de medidas físicas.",
+      "distractors": [
+        "A, B y C no son la postura específica recomendada en dicho protocolo."
+      ],
+      "source": "Test primeros auxilios.pdf (P65)",
+      "correctiveAction": "Memorizar la postura indicada durante el enfriamiento en el golpe de calor."
+    },
+    {
+      "id": 66,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "En condiciones de normalidad o no patológicas, indique el mecanismo por el que habitualmente perdemos la mayor cantidad de calor corporal:",
+      "options": [
+        "Radiación.",
+        "Evaporación.",
+        "Convección.",
+        "Conducción."
+      ],
+      "correct": 0,
+      "keyRule": "Pérdida de calor en reposo/normalidad: Radiación (~60 %) es el mecanismo principal.",
+      "justification": "En condiciones basales normales, la mayor parte del calor corporal (en torno al 60 %) se pierde mediante radiación infrarroja hacia el entorno.",
+      "distractors": [
+        "B (evaporación), C (convección) y D (conducción) representan porcentajes menores en reposo."
+      ],
+      "source": "Test primeros auxilios.pdf (P66)",
+      "correctiveAction": "Repasar los porcentajes de pérdida de calor por radiación, evaporación, convección y conducción."
+    },
+    {
+      "id": 67,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes manifestaciones clínicas es habitual encontrar en pacientes que sufren hipotermia moderada como consecuencia de inmersión accidental en agua fría:",
+      "options": [
+        "Temperatura corporal central entre 30 y 34 °C.",
+        "Aumento de escalofríos.",
+        "Disminución del gasto cardiaco.",
+        "Anuria."
+      ],
+      "correct": 2,
+      "keyRule": "Hipotermia moderada (28–32 °C): desaparecen escalofríos, letargia, bradicardia, ↓ gasto cardiaco y bradipnea.",
+      "justification": "En la hipotermia moderada (32–28 °C) cesan los escalofríos y aparece depresión metabólica y cardiovascular con bradicardia, bradipnea y disminución del gasto cardiaco.",
+      "distractors": [
+        "A es falsa porque la hipotermia moderada se clasifica entre 32 y 28 °C (35–32 °C es leve).",
+        "B es falsa porque en la fase moderada desaparecen los escalofríos.",
+        "D no es característica (suele haber diuresis por frío inicialmente)."
+      ],
+      "source": "Test primeros auxilios.pdf (P67)",
+      "correctiveAction": "Repasar la clasificación clínica de la hipotermia (leve, moderada y grave)."
+    },
+    {
+      "id": 68,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La onda J de Osborn, no patognomónica pero típica de electrocardiogramas de pacientes con hipotermia, se describe como:",
+      "options": [
+        "Deflexión negativa tras el QRS.",
+        "Deflexión positiva tras la onda P y justo antes del complejo QRS.",
+        "Onda P impactada al QRS por aumento en la conducción.",
+        "Deflexión positiva en la porción terminal del QRS."
+      ],
+      "correct": 3,
+      "keyRule": "Onda J de Osborn (hipotermia) = deflexión positiva en la unión J (porción terminal del QRS).",
+      "justification": "La onda J de Osborn es una deflexión positiva característica que aparece en la parte terminal del complejo QRS (punto J) en pacientes con hipotermia moderada o grave.",
+      "distractors": [
+        "A, B y C describen alteraciones que no corresponden a la morfología de la onda J de Osborn."
+      ],
+      "source": "Test primeros auxilios.pdf (P68)",
+      "correctiveAction": "Identificar las alteraciones electrocardiográficas de la hipotermia."
+    },
+    {
+      "id": 69,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "El recalentamiento de un paciente pediátrico con hipotermia leve tras salir del quirófano, con manta térmica de aire caliente forzado se considera una medida de:",
+      "options": [
+        "Calentamiento externo activo.",
+        "Calentamiento externo pasivo.",
+        "Calentamiento interno activo.",
+        "Calentamiento interno pasivo."
+      ],
+      "correct": 0,
+      "keyRule": "Manta térmica de aire caliente forzado = calentamiento externo activo (aporta calor desde el exterior).",
+      "justification": "La manta térmica de aire caliente forzado aporta energía térmica activa sobre la superficie corporal del paciente, por lo que constituye un método de recalentamiento externo activo.",
+      "distractors": [
+        "B solo aísla o evita pérdidas (mantas convencionales).",
+        "C emplea fluidos calientes IV, lavados cavitarios o ECMO.",
+        "D no existe como categoría estándar."
+      ],
+      "source": "Test primeros auxilios.pdf (P69)",
+      "correctiveAction": "Diferenciar medidas de recalentamiento pasivo, externo activo e interno activo."
+    },
+    {
+      "id": 70,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Dentro del tratamiento de las lesiones tisulares provocadas por frío en las extremidades y con congelación, no se debe considerar:",
+      "options": [
+        "Recalentamiento progresivo.",
+        "Realizar masajes suaves en la zona dañada para recuperar temperatura.",
+        "Sumergir la zona con lesiones en agua a 10-15 °C e ir progresivamente aumentando la temperatura de la misma.",
+        "Utilizar antiséptico diluido en el agua donde se realizar la inmersión para recalentar."
+      ],
+      "correct": 1,
+      "keyRule": "Congelación: NUNCA masajear ni frotar la zona congelada (los cristales de hielo rompen los tejidos).",
+      "justification": "En las lesiones por congelación está contraindicado realizar masajes o fricciones sobre la zona afectada, ya que la movilización mecánica de los cristales intersticiales de hielo agrava el daño tisular.",
+      "distractors": [
+        "A, C y D sí forman parte del protocolo de recalentamiento progresivo con inmersión en agua templada y antiséptico diluido."
+      ],
+      "source": "Test primeros auxilios.pdf (P70)",
+      "correctiveAction": "Repasar cuidados de enfermería en congelaciones y lesiones tisulares por frío."
+    },
+    {
+      "id": 71,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Difícil",
+      "question": "En caso de parada cardiorrespiratoria, si la fibrilación ventricular persiste tras tres descargas en caso de hipotermia severa, señale la respuesta correcta sobre el tratamiento necesario y recomendado:",
+      "options": [
+        "Por debajo de los 30 °C de temperatura no es efectiva la adrenalina habitualmente, pero sí la atropina.",
+        "No se debe administrar adrenalina hasta que la temperatura corporal no supere los 32 °C.",
+        "Se aumentarán los intervalos de administración de adrenalina cada 6-10 minutos cuando la temperatura corporal sea mayor de 30 °C.",
+        "En pacientes con hipotermia grave no se pueden retrasar las medidas de RCP in situ."
+      ],
+      "correct": 2,
+      "keyRule": "PCR + hipotermia: < 30 °C no adrenalina/atropina/marcapasos; > 30 °C duplicar intervalos de adrenalina (cada 6-10 min).",
+      "justification": "En la parada cardiaca por hipotermia, por debajo de 30 °C no se administran fármacos; al superar los 30 °C se administra adrenalina pero duplicando el intervalo habitual (cada 6-10 minutos) hasta alcanzar > 35 °C.",
+      "distractors": [
+        "A es falsa porque por debajo de 30 °C tampoco es efectiva la atropina.",
+        "B es falsa porque el umbral para iniciar adrenalina es > 30 °C.",
+        "D es falsa porque en < 28 °C puede retrasarse la RCP in situ si el rescate es peligroso o no factible."
+      ],
+      "source": "Test primeros auxilios.pdf (P71)",
+      "correctiveAction": "Repasar las modificaciones del algoritmo de SVA en hipotermia grave."
+    },
+    {
+      "id": 72,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Cuando un niño de 12 meses es traído a urgencias por sus progenitores, después de varios días con vómitos y presenta piel seca, ojos hundidos, pero mantiene peso y estabilidad hemodinámica, podemos concluir que presenta:",
+      "options": [
+        "Deshidratación leve.",
+        "Deshidratación moderada.",
+        "Deshidratación grave.",
+        "Deshidratación hipernatrémica."
+      ],
+      "correct": 0,
+      "keyRule": "Deshidratación leve (< 5 % lactante / < 3 % niño): piel seca, ojos hundidos, sequedad mucosas, estabilidad hemodinámica.",
+      "justification": "La presencia de piel seca y ojos hundidos con mantenimiento de la estabilidad hemodinámica y sin deterioro grave ni oliguria marcada corresponde a una deshidratación leve.",
+      "distractors": [
+        "B cursa con palidez, letargia, taquicardia e hipotensión/oliguria.",
+        "C cursa con signos de shock hipovolémico.",
+        "D no puede diagnosticarse sin determinación analítica de sodio sérico."
+      ],
+      "source": "Test primeros auxilios.pdf (P72)",
+      "correctiveAction": "Repasar la tabla clínica de clasificación de la deshidratación (leve, moderada y grave)."
+    },
+    {
+      "id": 73,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Calcule el grado de deshidratación de un niño que presenta mal estado general, llanto sin lágrimas, elasticidad cutánea disminuida, relleno capilar de 1,5 segundos, respiración eupneica, mucosas secas, pulso radial consistente con frecuencia de 130 latidos por minuto y diuresis conservada, tomando como referencia la escala de Gorelick:",
+      "options": [
+        "Deshidratación leve.",
+        "Deshidratación moderada.",
+        "Deshidratación grave.",
+        "Deshidratación muy grave."
+      ],
+      "correct": 1,
+      "keyRule": "Escala de Gorelick (10 ítems): ≥ 3 puntos = deshidratación moderada (≥ 5 %); ≥ 7 puntos = grave (≥ 10 %).",
+      "justification": "El paciente suma 5 ítems positivos en la escala de Gorelick (mal estado general, ausencia de lágrimas, elasticidad cutánea disminuida, mucosas secas y taquicardia > 130 lpm según edad), lo que corresponde a deshidratación moderada (3–6 puntos).",
+      "distractors": [
+        "A corresponde a < 3 ítems.",
+        "C corresponde a ≥ 7 ítems.",
+        "D no existe como categoría en la escala de Gorelick."
+      ],
+      "source": "Test primeros auxilios.pdf (P73)",
+      "correctiveAction": "Repasar los 10 ítems y puntos de corte de la escala de Gorelick."
+    },
+    {
+      "id": 74,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale la cantidad de líquido a perfundir en 24 horas en una paciente de 12 años y 50 kg que presenta deshidratación grave después de varios días de vómitos y diarrea por gastroenteritis aguda, utilizando la fórmula de Holliday-Segar:",
+      "options": [
+        "5.000.",
+        "2.500.",
+        "2.100.",
+        "2.000."
+      ],
+      "correct": 2,
+      "keyRule": "Holliday-Segar: (10 × 100) + (10 × 50) + (kg > 20 × 20) → 50 kg = 1000 + 500 + 600 = 2.100 ml/24 h.",
+      "justification": "Aplicando la regla de Holliday-Segar para 50 kg: primeros 10 kg × 100 ml = 1.000 ml; siguientes 10 kg × 50 ml = 500 ml; restantes 30 kg × 20 ml = 600 ml. Total = 2.100 ml en 24 horas.",
+      "distractors": [
+        "A, B y D son resultados incorrectos del cálculo de Holliday-Segar para 50 kg."
+      ],
+      "source": "Test primeros auxilios.pdf (P74)",
+      "correctiveAction": "Practicar el cálculo de necesidades basales con la fórmula de Holliday-Segar."
+    },
+    {
+      "id": 75,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Para valorar y registrar el estado de conciencia de pacientes que han sufrido intoxicación es habitual utilizar el sistema ALEC en el ámbito de Urgencias y Emergencias. Señale con qué parámetro se corresponde la letra L:",
+      "options": [
+        "Levedad.",
+        "Lavado del tóxico.",
+        "Letargia.",
+        "Limitación funcional."
+      ],
+      "correct": 2,
+      "keyRule": "Sistema ALEC en intoxicaciones: Alerta - Letargia - Estupor - Coma.",
+      "justification": "En el acrónimo ALEC utilizado para graduar el nivel de conciencia en pacientes intoxicados, la L corresponde a Letargia (Alerta, Letargia, Estupor, Coma).",
+      "distractors": [
+        "A, B y D no forman parte del acrónimo ALEC."
+      ],
+      "source": "Test primeros auxilios.pdf (P75)",
+      "correctiveAction": "Memorizar las siglas ALEC en valoración neurológica de intoxicaciones."
+    },
+    {
+      "id": 76,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Señale con cuál de los siguientes tóxicos ingeridos no se debería realizar descontaminación gástrica con carbón activado:",
+      "options": [
+        "Aguarrás.",
+        "Paracetamol.",
+        "Diazepam.",
+        "Ibuprofeno."
+      ],
+      "correct": 0,
+      "keyRule": "Contraindicaciones carbón activado: cáusticos, derivados del petróleo (aguarrás/gasolina), alcoholes e iones metálicos.",
+      "justification": "El aguarrás es un derivado del petróleo/hidrocarburo que no es adsorbido eficazmente por el carbón activado y conlleva alto riesgo de neumonitis química por aspiración, por lo que está contraindicado.",
+      "distractors": [
+        "B, C y D sí son fármacos adsorbibles por carbón activado cuando está indicado."
+      ],
+      "source": "Test primeros auxilios.pdf (P76)",
+      "correctiveAction": "Repasar las contraindicaciones del carbón activado y del lavado gástrico."
+    },
+    {
+      "id": 77,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes complicaciones no se asocia a la técnica de inducción al vómito en caso de intoxicación por vía digestiva, empleando jarabe de ipecacuana:",
+      "options": [
+        "Síndrome de Mallory-Weiss.",
+        "Neumonía aspirativa.",
+        "Neumomediastino.",
+        "Neumotórax catamenial."
+      ],
+      "correct": 3,
+      "keyRule": "Complicaciones graves del jarabe de ipecacuana: Mallory-Weiss, neumonía aspirativa y neumomediastino.",
+      "justification": "El neumotórax catamenial es una entidad asociada a la endometriosis torácica y el ciclo menstrual, sin relación alguna con la inducción del vómito por jarabe de ipecacuana.",
+      "distractors": [
+        "A, B y C son las tres complicaciones graves descritas explícitamente tras la inducción del vómito con jarabe de ipecacuana."
+      ],
+      "source": "Test primeros auxilios.pdf (P77)",
+      "correctiveAction": "Repasar riesgos y contraindicaciones de la inducción del vómito en intoxicaciones."
+    },
+    {
+      "id": 78,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Aitor es un niño que acude a Urgencias traído por sus padres tras haber ingerido accidentalmente líquido de frenos que estaba en un recipiente en el garaje familiar. Ante la presencia de etilenglicol en dicho producto, prepararemos como posible antídoto:",
+      "options": [
+        "Dantroleno.",
+        "Fomepizol.",
+        "Metanol.",
+        "Hidroxicobalamina."
+      ],
+      "correct": 1,
+      "keyRule": "Intoxicación por etilenglicol o metanol → antídoto: Fomepizol (inhibidor de la alcohol deshidrogenasa).",
+      "justification": "El fomepizol inhibe la enzima alcohol deshidrogenasa, impidiendo la biotransformación del etilenglicol en metabolitos ácidos tóxicos (ácido glicólico y oxálico).",
+      "distractors": [
+        "A se usa en hipertermia maligna/síndrome neuroléptico maligno.",
+        "C es otro alcohol tóxico, no el antídoto.",
+        "D es el antídoto de la intoxicación por cianuro."
+      ],
+      "source": "Test primeros auxilios.pdf (P78)",
+      "correctiveAction": "Repasar la tabla de antídotos específicos en intoxicaciones pediátricas."
+    },
+    {
+      "id": 79,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "El antídoto más empleado a nivel de Atención Primaria en pacientes anticoagulados con alto riesgo de sangrado es:",
+      "options": [
+        "Protamina.",
+        "Idarucizumab.",
+        "Andexanet.",
+        "Fitomenadiona."
+      ],
+      "correct": 3,
+      "keyRule": "Fitomenadiona (vitamina K) = antídoto de anticoagulantes antivitamina K (acenocumarol/warfarina) en Atención Primaria.",
+      "justification": "La fitomenadiona (vitamina K1) es el antídoto de elección en Atención Primaria para revertir el efecto de los anticoagulantes orales antagonistas de la vitamina K (como acenocumarol).",
+      "distractors": [
+        "A revierte heparina no fraccionada.",
+        "B revierte dabigatrán (ámbito hospitalario).",
+        "C revierte inhibidores del factor Xa (ámbito hospitalario)."
+      ],
+      "source": "Test primeros auxilios.pdf (P79)",
+      "correctiveAction": "Repasar antídotos de los principales anticoagulantes."
+    },
+    {
+      "id": 80,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de las siguientes medidas no se debe realizar en la atención inicial a una persona de corta edad que ha sufrido la mordedura de una víbora en la pierna:",
+      "options": [
+        "Canalizar una vía venosa en miembros superiores.",
+        "Tener preparada adrenalina.",
+        "Lavar la zona de la mordedura.",
+        "Aplicar crioterapia en la zona de la mordedura."
+      ],
+      "correct": 3,
+      "keyRule": "Mordedura de víbora: NUNCA torniquete, incisión-succión, cauterización ni crioterapia.",
+      "justification": "En el accidente ofídico (mordedura de víbora) está contraindicado aplicar crioterapia (frío local intenso), hacer torniquetes, incisiones con succión o cauterización porque agravan la lesión tisular local.",
+      "distractors": [
+        "A, B y C sí forman parte de la atención inicial correcta (vía en miembro no afectado, adrenalina preparada por riesgo anafiláctico y lavado de la herida)."
+      ],
+      "source": "Test primeros auxilios.pdf (P80)",
+      "correctiveAction": "Repasar qué hacer y qué NO hacer ante mordeduras de víbora."
+    },
+    {
+      "id": 81,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Raúl, de 9 años, está siendo tratado en el módulo de la Cruz Roja de la playa porque ha sufrido una picadura de medusa en la pierna derecha mientras nadaba. Señale cuál de las siguientes intervenciones es incorrecta:",
+      "options": [
+        "Lavar la picadura con agua de mar.",
+        "Frotar la zona tras lavar para facilitar la expulsión del veneno.",
+        "Aplicar frío en la zona, pero no hielo.",
+        "Retirar los restos del tentáculo de la medusa con una tarjeta de crédito."
+      ],
+      "correct": 1,
+      "keyRule": "Picadura de medusa: agua de mar/SSF (NUNCA agua dulce), NO frotar, retirar tentáculos con pinzas/tarjeta y frío indirecto.",
+      "justification": "Nunca se debe frotar la zona tras una picadura de medusa, ya que la fricción activa los nematocistos remanentes y aumenta la liberación de veneno.",
+      "distractors": [
+        "A, C y D son intervenciones correctas en el manejo de picaduras de medusa."
+      ],
+      "source": "Test primeros auxilios.pdf (P81)",
+      "correctiveAction": "Repasar el protocolo de actuación ante picaduras marinas (medusa vs. pez araña)."
+    },
+    {
+      "id": 82,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Señale en cuál de las siguientes picaduras es recomendable la aplicación de calor en la zona dañada:",
+      "options": [
+        "Avispa.",
+        "Abeja.",
+        "Medusa.",
+        "Pez araña."
+      ],
+      "correct": 3,
+      "keyRule": "Pez araña = toxina termolábil → aplicar calor (~45 °C durante 30-90 min). Resto de picaduras → frío.",
+      "justification": "El veneno del pez araña es termolábil, por lo que el tratamiento específico consiste en aplicar calor local (alrededor de 45 °C durante 30–90 minutos) para inactivar la toxina y aliviar el dolor.",
+      "distractors": [
+        "A, B y C requieren aplicación de frío local (el calor empeora o favorece la difusión)."
+      ],
+      "source": "Test primeros auxilios.pdf (P82)",
+      "correctiveAction": "Recordar la excepción del pez araña respecto al uso de calor local."
+    },
+    {
+      "id": 83,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale en cuál de las siguientes situaciones se debería reanimar inmediatamente a una persona que ha sufrido una parada cardiorrespiratoria:",
+      "options": [
+        "Personas en parada cardiorrespiratoria en la zona de impacto de una explosión reciente.",
+        "La persona que se encuentra en parada y presenta livideces.",
+        "La familia de la persona parada nos informa que una situación de enfermedad crónica en fase avanzada.",
+        "Persona que ha sufrido un ahogamiento y ha sido rescatado en parada en una playa hace 30 minutos."
+      ],
+      "correct": 3,
+      "keyRule": "Excepciones al límite de 20 min sin RCP: niños, hipotermia, ahogamiento e intoxicación por barbitúricos.",
+      "justification": "En casos de ahogamiento (al igual que en niños, hipotermia o intoxicación por barbitúricos) se amplía el intervalo de tiempo en el que la RCP sigue estando indicada, por lo que debe iniciarse reanimación inmediata.",
+      "distractors": [
+        "A supone riesgo grave para los reanimadores (zona insegura).",
+        "B indica signos de muerte irreversible.",
+        "C corresponde a PCR esperable por enfermedad crónica terminal."
+      ],
+      "source": "Test primeros auxilios.pdf (P83)",
+      "correctiveAction": "Repasar las situaciones en las que NO hacer RCP y sus excepciones."
+    },
+    {
+      "id": 84,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Fácil",
+      "question": "Indique cuál es la intervención adecuada en caso de atragantamiento con incapacidad para toser en un niño de 11 meses de edad:",
+      "options": [
+        "Facilitar la tos mediante la postura en decúbito prono con la cabeza en un nivel inferior al resto del cuerpo, sujetándolo con nuestros brazos.",
+        "Alternar golpes en la espalda con compresiones abdominales.",
+        "Llamar al 112 informando de una parada respiratoria.",
+        "Realizar golpes interescapulares y compresiones torácicas."
+      ],
+      "correct": 3,
+      "keyRule": "OVACE en lactante (< 1 año) consciente con tos ineficaz → 5 golpes interescapulares + 5 compresiones torácicas (NUNCA abdominales).",
+      "justification": "En lactantes menores de un año conscientes con obstrucción grave de la vía aérea (tos ineficaz), se alternan 5 golpes interescapulares con 5 compresiones torácicas; están contraindicadas las compresiones abdominales (Heimlich).",
+      "distractors": [
+        "A se usa solo si la tos es eficaz (vigilar/facilitar).",
+        "B está contraindicado en menores de 1 año por riesgo de lesión visceral.",
+        "C no es la maniobra de desobstrucción inmediata."
+      ],
+      "source": "Test primeros auxilios.pdf (P84)",
+      "correctiveAction": "Repasar el algoritmo de OVACE en lactantes frente a niños mayores de 1 año."
+    },
+    {
+      "id": 85,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Difícil",
+      "question": "Indique cual es el objetivo marcado en el cuarto escalón de la cadena de supervivencia en pediatría:",
+      "options": [
+        "Restaurar calidad de vida.",
+        "Cuidados postresucitación.",
+        "Preservar función cerebral.",
+        "Disminuir complicaciones."
+      ],
+      "correct": 0,
+      "keyRule": "Cadena de supervivencia pediátrica (4.º eslabón: cuidados post-RCE / recuperación — plantilla oficial marca A: Restaurar calidad de vida).",
+      "justification": "Según la plantilla oficial del test, la respuesta correcta es «Restaurar calidad de vida» (en referencia al objetivo último de los cuidados avanzados/postresucitación y recuperación tras la parada cardiaca pediátrica).",
+      "distractors": [
+        "B, C y D no coinciden con la opción validada en la plantilla oficial de este test."
+      ],
+      "source": "Test primeros auxilios.pdf (P85)",
+      "correctiveAction": "Repasar los eslabones de la cadena de supervivencia pediátrica y sus objetivos."
+    },
+    {
+      "id": 86,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Si al realizar la reanimación cardiopulmonar avanzada nos encontramos al paciente en decúbito prono, existiendo mucha dificultad para el cambio rápido de postura, indique la posición de colocación de los parches del desfibrilador:",
+      "options": [
+        "Posición anterolateral.",
+        "Posición anteroposterior.",
+        "Posición biaxilar.",
+        "Posición postero-posterior (espalda), en espejo a colocación estándar."
+      ],
+      "correct": 2,
+      "keyRule": "Desfibrilación en decúbito prono → parches en posición biaxilar (alternativa: posterolateral izquierda).",
+      "justification": "Cuando el paciente está en decúbito prono y no es posible voltearlo rápidamente a supino, se recomienda colocar los parches de desfibrilación en posición biaxilar.",
+      "distractors": [
+        "A y B requieren acceso a la cara anterior del tórax.",
+        "D no permite un vector eléctrico eficaz a través del miocardio."
+      ],
+      "source": "Test primeros auxilios.pdf (P86)",
+      "correctiveAction": "Repasar las posiciones alternativas de parches de desfibrilación."
+    },
+    {
+      "id": 87,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Tras una descarga del desfibrilador manual en caso de presentar ritmo desfibrilable, en un paciente con parada cardiorrespiratoria, el tiempo máximo de interrupción de las compresiones será (según recomendaciones ERC):",
+      "options": [
+        "10 segundos.",
+        "3 segundos.",
+        "5 segundos.",
+        "15 segundos."
+      ],
+      "correct": 2,
+      "keyRule": "ERC: pausa máxima en compresiones torácicas peri-descarga = 5 segundos.",
+      "justification": "Las guías del European Resuscitation Council (ERC) establecen que las interrupciones de las compresiones torácicas para analizar el ritmo y administrar la descarga deben ser inferiores a 5 segundos.",
+      "distractors": [
+        "A (10 s) es el tiempo máximo para comprobar signos de vida/pulso.",
+        "B y D no corresponden al límite establecido por la ERC para la pausa de descarga."
+      ],
+      "source": "Test primeros auxilios.pdf (P87)",
+      "correctiveAction": "Diferenciar tiempos máximos de pausa en RCP (10 s comprobación vs. 5 s descarga)."
+    },
+    {
+      "id": 88,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Dentro de las causas potencialmente reversibles de parada cardiorrespiratoria que hay que considerar y tratar dentro del soporte avanzado para mayor éxito de la reanimación, no se incluye específicamente:",
+      "options": [
+        "Taponamiento cardiaco.",
+        "Hipotermia/hipertermia.",
+        "Intoxicación.",
+        "Shock."
+      ],
+      "correct": 3,
+      "keyRule": "4H y 4T de la PCR: Hipoxia, Hipovolemia, Hipo/hiperpotasemia-metabólica, Hipotermia/hipertermia + Taponamiento, Neumotórax a Tensión, Trombosis, Tóxicos.",
+      "justification": "Las causas reversibles de PCR se agrupan en las 4H y 4T (incluyendo taponamiento cardiaco, hipotermia/hipertermia e intoxicación), mientras que «shock» de forma genérica no figura como una de las 4H/4T (sí la hipovolemia).",
+      "distractors": [
+        "A, B y C sí están incluidas específicamente en la regla nemotécnica de las 4H y 4T."
+      ],
+      "source": "Test primeros auxilios.pdf (P88)",
+      "correctiveAction": "Repasar las 4H y 4T de las causas reversibles de PCR."
+    },
+    {
+      "id": 89,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Con la aparición de bradiarritmias sintomáticas peri-parada cardiorrespiratoria entra en juego la administración de atropina, según aparece en todas las guías de recomendaciones de RCP. Señale cuál es la dosis máxima total recomendada:",
+      "options": [
+        "0,5 mg (500 mcg).",
+        "1 mg (1.000 mcg).",
+        "2 mg (2.000 mcg).",
+        "3 mg (3.000 mcg)."
+      ],
+      "correct": 3,
+      "keyRule": "Atropina en bradiarritmia sintomática peri-parada: bolos de 0,5 mg IV hasta máximo total de 3 mg (3.000 mcg).",
+      "justification": "En bradiarritmias sintomáticas peri-parada, la atropina se administra en bolos iniciales de 0,5 mg IV repetibles cada 3–5 minutos hasta una dosis máxima total acumulada de 3 mg (3.000 mcg).",
+      "distractors": [
+        "A es la dosis por bolo inicial en adultos.",
+        "B y C quedan por debajo de la dosis máxima total acumulada recomendada."
+      ],
+      "source": "Test primeros auxilios.pdf (P89)",
+      "correctiveAction": "Repasar posología de atropina en bradicardias y peri-parada."
+    },
+    {
+      "id": 91,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Difícil",
+      "question": "La donación de órganos para trasplante, procedentes de un paciente en asistolia tras reanimación extrahospitalaria infructuosa, según la clasificación de Maastricht modificada, será:",
+      "options": [
+        "De tipo I.",
+        "De tipo IA.",
+        "De tipo IB.",
+        "De tipo III."
+      ],
+      "correct": 1,
+      "keyRule": "Maastricht modificada (Madrid 2011): IA = fallecido extrahospitalario sin RCP; IIA = asistolia presenciada extrahospitalaria con RCP infructuosa (en plantilla oficial marca B: Tipo IA).",
+      "justification": "La plantilla oficial de este test asigna la opción 2 (Tipo IA), que en la clasificación de Maastricht modificada corresponde a donante fallecido fuera del hospital (si bien en la subclasificación estricta de Madrid, IA corresponde a fallecido sin maniobras de RCP y IIA a RCP extrahospitalaria infructuosa).",
+      "distractors": [
+        "A, C y D no coinciden con la respuesta validada en la plantilla oficial del test."
+      ],
+      "source": "Test primeros auxilios.pdf (P91)",
+      "correctiveAction": "Repasar los tipos I, II (IIA/IIB), III y IV de la clasificación de Maastricht modificada."
+    },
+    {
+      "id": 92,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Según el protocolo de mantenimiento del potencial donante de órganos de la ONT (Organización Nacional de Trasplantes), un paciente de 13 años ingresado en la Unidad de Cuidados Críticos debe mantener (señale la respuesta correcta):",
+      "options": [
+        "Frecuencia cardiaca 80-120 lpm.",
+        "Saturación de oxígeno superior al 95 %.",
+        "Temperatura inferior a 38 °C.",
+        "Diuresis 0,5-1 ml/kg/h."
+      ],
+      "correct": 3,
+      "keyRule": "Mantenimiento donante ONT: diuresis objetivo 0,5–1 ml/kg/h (en algunos protocolos 1–2 ml/kg/h pediátrico; plantilla marca D).",
+      "justification": "Según el protocolo de mantenimiento del potencial donante de la ONT recogido en el temario, debe asegurarse una perfusión renal adecuada manteniendo una diuresis de 0,5–1 ml/kg/h.",
+      "distractors": [
+        "A, B y C no recogen los rangos exactos del protocolo de mantenimiento del donante de la ONT."
+      ],
+      "source": "Test primeros auxilios.pdf (P92)",
+      "correctiveAction": "Repasar los objetivos hemodinámicos, respiratorios y de diuresis del donante en la ONT."
+    },
+    {
+      "id": 93,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Difícil",
+      "question": "La realización del test de atropina para confirmar la muerte encefálica de un paciente potencial donante de órganos en una Unidad de Cuidados Críticos, precisará una dosis administrada de:",
+      "options": [
+        "0,4 mg por kg de peso por vía IV.",
+        "1 mg por vía SBC o IM.",
+        "0,04 mg por kg de peso por vía IV.",
+        "0,5 mg por vía SBC o IM."
+      ],
+      "correct": 0,
+      "keyRule": "Test de atropina en muerte encefálica: dosis clínica estándar 0,04 mg/kg IV (¡ojo: la plantilla oficial del test marca A: 0,4 mg/kg IV!).",
+      "justification": "La plantilla oficial de respuestas del test marca la opción 1 («0,4 mg por kg de peso por vía IV»). Nota clínica importante: en la normativa española (RD 1723/2012) la dosis real del test de atropina es 0,04 mg/kg IV (opción 3), por lo que la opción 1 de la plantilla contiene una errata decimal.",
+      "distractors": [
+        "B y D son incorrectas por vía y dosis.",
+        "C (0,04 mg/kg IV) es la dosis farmacológica real en la práctica clínica, aunque la plantilla impresa señala la A."
+      ],
+      "source": "Test primeros auxilios.pdf (P93)",
+      "correctiveAction": "Recordar la dosis real del test de atropina (0,04 mg/kg IV) y tener presente la errata de la plantilla."
+    },
+    {
+      "id": 94,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "En los medios de comunicación hemos leído en varias ocasiones en los últimos años sobre la atención a situaciones de catástrofe grave. Tomando como referencia el número total de víctimas, se considera que una catástrofe es grave:",
+      "options": [
+        "Con más de 100 víctimas.",
+        "Con más de 1.000 víctimas.",
+        "Con más de 10 víctimas.",
+        "Con más de 500 víctimas."
+      ],
+      "correct": 1,
+      "keyRule": "Clasificación de catástrofes por nº de víctimas: moderada (25–100), media (100–1.000), grave (> 1.000 víctimas).",
+      "justification": "Según la clasificación por número de afectados, se considera catástrofe grave aquella que provoca más de 1.000 víctimas.",
+      "distractors": [
+        "A, C y D corresponden a umbrales inferiores al de catástrofe grave."
+      ],
+      "source": "Test primeros auxilios.pdf (P94)",
+      "correctiveAction": "Repasar la clasificación de catástrofes según número de víctimas."
+    },
+    {
+      "id": 95,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Difícil",
+      "question": "Una de las intervenciones que ha demostrado mayor eficacia para salvar vidas en caso de incidente con múltiples víctimas o catástrofe es el triaje. Dentro de las características del triaje extrahospitalario no se incluye:",
+      "options": [
+        "Rápido, completo y preciso.",
+        "Capacidad de reevaluación.",
+        "Socialmente aceptado.",
+        "Acto médico delegable."
+      ],
+      "correct": 1,
+      "keyRule": "Características del triaje extrahospitalario (plantilla oficial marca B: Capacidad de reevaluación).",
+      "justification": "La plantilla oficial de este test señala como respuesta la opción 2 («Capacidad de reevaluación»). Nota: conceptualmente el triaje es un proceso dinámico que requiere reevaluación continua, aunque en algunas clasificaciones de características iniciales del primer triaje se excluye como característica aislada.",
+      "distractors": [
+        "A, C y D aparecen recogidas como características del triaje extrahospitalario en el temario de referencia de este test."
+      ],
+      "source": "Test primeros auxilios.pdf (P95)",
+      "correctiveAction": "Repasar las características del triaje extrahospitalario en el tema de primeros auxilios."
+    },
+    {
+      "id": 96,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La intervención propuesta para una víctima con triaje extrahospitalario ya realizado y que presenta una tarjeta de color azul colgando de la muñeca será:",
+      "options": [
+        "Búsqueda y detención de puntos de sangrado.",
+        "Apertura de vía aérea y ventilación.",
+        "Sedoanalgesia.",
+        "Colocar en posición lateral de seguridad."
+      ],
+      "correct": 2,
+      "keyRule": "Tarjeta AZUL en triaje = paciente en situación agónica sin posibilidades de supervivencia → analgesia compasiva / sedoanalgesia.",
+      "justification": "La etiqueta o tarjeta azul se asigna a pacientes en situación agónica sin posibilidades de supervivencia dados los recursos disponibles, siendo la intervención indicada la administración de analgesia compasiva / sedoanalgesia.",
+      "distractors": [
+        "A, B y D son medidas salvadoras propias de prioridades rojas o amarillas."
+      ],
+      "source": "Test primeros auxilios.pdf (P96)",
+      "correctiveAction": "Repasar el código de colores del triaje (rojo, amarillo, verde, negro y azul)."
+    },
+    {
+      "id": 97,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "La zona donde se sitúa el \"redil\" en caso de sectorización por catástrofe, será:",
+      "options": [
+        "Área base o de seguridad.",
+        "Área de socorro.",
+        "Zona de impacto.",
+        "Hospital de campaña."
+      ],
+      "correct": 1,
+      "keyRule": "Sectorización en catástrofes: Área de socorro (zona templada/amarilla) → hospital de campaña, morgue y redil de heridos leves.",
+      "justification": "En el área de socorro o asistencia (zona templada o amarilla) se ubican el puesto sanitario avanzado/hospital de campaña, el depósito de cadáveres y el redil (zona acotada para heridos leves).",
+      "distractors": [
+        "A (zona fría/verde) aloja el puesto de mando y apoyo logístico.",
+        "C (zona caliente/roja) es la zona insegura de rescate.",
+        "D es una estructura asistencial dentro del área de socorro, no el área en sí."
+      ],
+      "source": "Test primeros auxilios.pdf (P97)",
+      "correctiveAction": "Repasar las zonas de sectorización (salvamento, socorro y base) y sus elementos."
+    },
+    {
+      "id": 98,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes valoraciones contempla el sistema SHORT y no contempla el sistema START de triage extrahospitalario:",
+      "options": [
+        "Capacidad de deambulación.",
+        "Respuesta a órdenes.",
+        "Capacidad para hablar.",
+        "Respiración."
+      ],
+      "correct": 2,
+      "keyRule": "SHORT (Sale caminando, Habla sin dificultad, Obedece órdenes, Respira, Taponar hemorragias) vs. START (no valora el habla).",
+      "justification": "El método SHORT evalúa específicamente si la víctima habla sin dificultad (H), parámetro que no contempla el sistema START (que valora deambulación, respiración, perfusión y estado mental/obedece órdenes).",
+      "distractors": [
+        "A, B y D sí son valorados por ambos sistemas (START y SHORT)."
+      ],
+      "source": "Test primeros auxilios.pdf (P98)",
+      "correctiveAction": "Comparar los pasos de los sistemas de triaje START y SHORT."
+    },
+    {
+      "id": 99,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale cuál es el tiempo máximo de espera (recomendable) para asistencia sanitaria a un paciente no urgente según el sistema SET-MAT (Sistema Español de Triaje, basado en el modelo andorrano de triaje) de clasificación intrahospitalaria en servicios de Urgencias:",
+      "options": [
+        "45 minutos.",
+        "60 minutos.",
+        "120 minutos.",
+        "240 minutos."
+      ],
+      "correct": 1,
+      "keyRule": "SET-MAT (5 niveles): I inmediato, II 15 min, III 60 min (en plantilla oficial marca B: 60 min para no urgente / IV-V según criterio).",
+      "justification": "Según la plantilla oficial del test, el tiempo señalado para esta pregunta es de 60 minutos (opción 2).",
+      "distractors": [
+        "A, C y D no coinciden con la opción validada en la plantilla oficial (si bien en SET-MAT clásico el nivel IV es 120 min y el nivel V no urgente es 240 min)."
+      ],
+      "source": "Test primeros auxilios.pdf (P99)",
+      "correctiveAction": "Repasar los tiempos máximos de espera de los 5 niveles del sistema SET-MAT."
+    },
+    {
+      "id": 100,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Señale la distancia a partir de la cual se considera necesario realizar un trasporte sanitario en helicóptero, siempre que este medio esté disponible:",
+      "options": [
+        "100 km.",
+        "150 km.",
+        "200 km.",
+        "300 km."
+      ],
+      "correct": 1,
+      "keyRule": "Transporte sanitario aéreo: helicóptero indicado a partir de 150 km (y avión sanitario > 300 km).",
+      "justification": "Se considera indicado el transporte sanitario en helicóptero para distancias comprendidas entre 150 y 300 km (a partir de 150 km) cuando el recurso está disponible y la situación clínica lo requiere.",
+      "distractors": [
+        "A es inferior al umbral establecido.",
+        "C no marca el inicio del rango.",
+        "D (300 km) marca habitualmente la indicación de avión sanitario."
+      ],
+      "source": "Test primeros auxilios.pdf (P100)",
+      "correctiveAction": "Memorizar los umbrales de distancia para ambulancia, helicóptero y avión sanitario."
+    }
+  ]
+}
