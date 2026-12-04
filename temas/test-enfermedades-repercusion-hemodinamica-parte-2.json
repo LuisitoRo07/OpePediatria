@@ -1,0 +1,732 @@
+{
+  "metadata": {
+    "source": "Teste enfermedades con repercusión hemodinámica.pdf (Parte 2: Preguntas 31 a 60)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes no se considera una de las finalidades descritas para la derivación auriculoventricular?:",
+      "options": [
+        "Se considera un puente a la recuperación en cardiopatías reversibles.",
+        "Se considera un puente a la decisión en pacientes complejos.",
+        "Es la terapia de destino en cardiopatías irreversibles no candidatos a trasplante.",
+        "En general, es el tratamiento de elección en prácticamente todas las cardiopatías congénitas."
+      ],
+      "correct": 3,
+      "keyRule": "DAV (asistencia ventricular): puente a recuperación, decisión o trasplante, o terapia de destino; NO es tratamiento de elección en todas las cardiopatías congénitas.",
+      "justification": "Los dispositivos de asistencia ventricular se emplean como puente a la recuperación, puente a la decisión, puente al trasplante o terapia de destino en casos seleccionados de insuficiencia cardiaca grave refractaria, pero no constituyen el tratamiento de elección general para prácticamente todas las cardiopatías congénitas.",
+      "distractors": [
+        "1, 2 y 3 son indicaciones o finalidades clínicas reales de los dispositivos de asistencia ventricular."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P31)",
+      "correctiveAction": "Repasar las indicaciones y finalidades clínicas de los dispositivos de asistencia ventricular (DAV)."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En función del tiempo de uso, las asistencias ventriculares se clasifican en:",
+      "options": [
+        "Agudas y crónicas.",
+        "Centrales y periféricas.",
+        "De corta duración y de larga duración.",
+        "Auriculares y ventriculares."
+      ],
+      "correct": 2,
+      "keyRule": "DAV según tiempo de uso: corta duración (ECMO, Impella, TandemHeart, BIA) y larga duración (Berlin Heart, HeartMate).",
+      "justification": "Según la duración del soporte, los dispositivos de asistencia ventricular se clasifican en dispositivos de corta duración (días o semanas) y dispositivos de larga duración (meses o años).",
+      "distractors": [
+        "1, 2 y 4 no corresponden a la clasificación según el tiempo de uso."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P32)",
+      "correctiveAction": "Repasar la clasificación de los DAV según duración, tipo de flujo y cámara asistida."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el DAV de larga duración más común en la edad pediátrica, indicado como puente al trasplante cardiaco?:",
+      "options": [
+        "ECMO V-A.",
+        "Tandem Heart.",
+        "Berlin Heart.",
+        "BCIAO."
+      ],
+      "correct": 2,
+      "keyRule": "DAV pediátrico de larga duración más empleado (puente al trasplante) → Berlin Heart EXCOR®.",
+      "justification": "El Berlin Heart (EXCOR®) es actualmente el dispositivo de asistencia circulatoria de larga duración más utilizado en pediatría (desde recién nacidos hasta adultos jóvenes), fundamentalmente como puente al trasplante cardiaco.",
+      "distractors": [
+        "1 (ECMO V-A), 2 (TandemHeart) y 4 (BCIAO) son dispositivos de soporte de corta duración."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P33)",
+      "correctiveAction": "Diferenciar Berlin Heart (larga duración pediátrico) de los DAV de corta duración."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "El dispositivo de asistencia ventricular Berlin Heart (EXCOR®) se clasifica como:",
+      "options": [
+        "Un dispositivo de asistencia uni o biventricular de larga duración con flujo pulsátil paracorpóreo.",
+        "Una asistencia ventricular izquierda continua intracorpórea.",
+        "Un dispositivo intracorpóreo de flujo continuo.",
+        "Un dispositivo que proporciona soporte respiratorio de forma extracorpórea."
+      ],
+      "correct": 0,
+      "keyRule": "Berlin Heart EXCOR® = uni o biventricular + larga duración + flujo pulsátil + externo/paracorpóreo.",
+      "justification": "El Berlin Heart EXCOR® es un dispositivo externo (paracorpóreo) accionado por bombas neumáticas que proporciona asistencia univentricular o biventricular de larga duración con flujo pulsátil.",
+      "distractors": [
+        "2 y 3 son falsas porque es paracorpóreo y de flujo pulsátil (no intracorpóreo continuo como HeartMate).",
+        "4 describe a la ECMO veno-venosa, no al Berlin Heart."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P34)",
+      "correctiveAction": "Repasar las características técnicas del Berlin Heart frente a HeartMate y ECMO."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones no es correcta sobre el ECMO Veno-Venoso?:",
+      "options": [
+        "En ECMO Veno-Venoso, ambas cánulas están conectadas al sistema venoso, permitiendo asistencia exclusivamente respiratoria.",
+        "La cánula de drenaje o venosa extrae la sangre del paciente. Estará insertada en una vena (por ejemplo, vena femoral o vena yugular).",
+        "La cánula de retorno o arterial, en la ECMO Veno-Arterial, estará insertada en otra vena de gran calibre, como la vena femoral o yugular.",
+        "La cánula de drenaje utiliza presión negativa para extraer la sangre del paciente y llevarla hacia la bomba centrífuga a través de la línea venosa."
+      ],
+      "correct": 2,
+      "keyRule": "ECMO Veno-Arterial: retorno a ARTERIA (femoral o aorta); ECMO Veno-Venoso: retorno a VENA (yugular o subclavia).",
+      "justification": "La opción 3 es falsa porque en la ECMO Veno-Arterial la cánula de retorno se inserta en una arteria (normalmente femoral o aorta descendente), no en una vena.",
+      "distractors": [
+        "1, 2 y 4 describen correctamente el funcionamiento y canulación del soporte ECMO veno-venoso."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P35)",
+      "correctiveAction": "Distinguir la localización de las cánulas de drenaje y retorno en ECMO VV frente a ECMO VA."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Una característica importante de la ECMO Veno-Venosa es:",
+      "options": [
+        "Proporciona soporte hemodinámico completo, con cánula y línea de drenaje veno-arterial.",
+        "No tiene efecto sobre el ventrículo derecho, siendo su soporte principal a nivel sistémico.",
+        "No proporciona soporte hemodinámico directo, aunque puede mejorar la función del ventrículo derecho al disminuir las resistencias pulmonares.",
+        "Está contraindicada en casos de distrés respiratorio agudo."
+      ],
+      "correct": 2,
+      "keyRule": "ECMO VV: soporte exclusivamente respiratorio (no hemodinámico directo), pero mejora la función del VD al reducir las resistencias vasculares pulmonares.",
+      "justification": "La ECMO veno-venosa tiene como objetivo aumentar el O2 y eliminar CO2 permitiendo reposar los pulmones. No ofrece soporte hemodinámico directo, pero al mejorar la oxigenación y reducir las resistencias pulmonares puede mejorar la función del ventrículo derecho.",
+      "distractors": [
+        "1 describe a la ECMO veno-arterial.",
+        "2 es falsa porque sí puede beneficiar indirectamente al ventrículo derecho.",
+        "4 es falsa porque el SDRA refractario es precisamente una indicación clásica de ECMO VV."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P36)",
+      "correctiveAction": "Repasar objetivos, efectos fisiológicos e indicaciones de la ECMO veno-venosa."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "La ECMO veno arterial se utiliza para proporcionar:",
+      "options": [
+        "Soporte respiratorio sin alteración hemodinámica.",
+        "Soporte respiratorio y circulatorio.",
+        "Soporte renal en fracaso renal agudo.",
+        "Soporte respiratorio y circulatorio a través de un flujo pulsátil."
+      ],
+      "correct": 1,
+      "keyRule": "ECMO V-A = soporte respiratorio Y circulatorio con flujo CONTINUO.",
+      "justification": "La ECMO veno-arterial proporciona soporte cardiopulmonar completo (respiratorio y circulatorio/hemodinámico) en situaciones de insuficiencia cardiaca severa o shock cardiogénico refractario.",
+      "distractors": [
+        "1 corresponde a la ECMO veno-venosa.",
+        "3 es falsa porque no es una técnica de depuración renal.",
+        "4 es falsa porque la ECMO genera flujo continuo mediante bomba centrífuga, no pulsátil."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P37)",
+      "correctiveAction": "Recordar que la ECMO V-A da soporte dual (respiratorio + circulatorio) y es de flujo continuo."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "En niños de mayor tamaño, además del Berlin Heart y ECMO, propuestos como los principales dispositivos de uso en la edad pediátrica, es correcto que:",
+      "options": [
+        "Pueden usarse marcapasos epicárdicos, que no dependen del tamaño corporal de paciente pediátrico.",
+        "Pueden llegar a utilizarse dispositivos más conocidos en el paciente adulto, como asistencias izquierdas continuas (HeartMate) en centros muy especializados y según superficie corporal.",
+        "Es habitual el uso del balón de contrapulsación intraaórtico en situaciones de urgencia, aunque no de uso prolongado.",
+        "En el paciente pediátrico sólo pueden utilizarse dispositivos intracorpóreos."
+      ],
+      "correct": 1,
+      "keyRule": "Niños mayores: pueden utilizarse DAV de adultos (Impella, TandemHeart, HeartMate) en centros muy especializados según superficie corporal.",
+      "justification": "En niños de mayor tamaño y superficie corporal pueden emplearse dispositivos utilizados en adultos, como asistencias ventriculares izquierdas continuas (HeartMate), Impella o TandemHeart, en centros altamente especializados.",
+      "distractors": [
+        "1 es falsa porque los marcapasos no son DAV y su implante sí considera el tamaño del paciente.",
+        "3 es falsa porque el balón de contrapulsación intraaórtico es de uso casi exclusivo en adultos.",
+        "4 es falsa porque en pediatría el más usado (Berlin Heart) es paracorpóreo/externo."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P38)",
+      "correctiveAction": "Repasar el apartado de otros DAV en niños mayores en el tema de enfermedades hemodinámicas."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Para que un catéter venoso sea considerado central, debe cumplir las siguientes características excepto:",
+      "options": [
+        "El acceso puede ser periférico (PICC) o central (CICC), pero la punta del catéter debe quedar alojada en la vena cava superior, idealmente en su porción distal, en la unión cavo-auricular.",
+        "En el caso de un catéter introducido por la vena femoral (FICC), la punta debe avanzar hasta la vena cava inferior para considerarse central.",
+        "Los midline llegan hasta el final de la vena braquial o hasta la vena axilar y no son considerados accesos centrales.",
+        "Con que la punta del catéter llegue a vena subclavia ya es considerado catéter central."
+      ],
+      "correct": 3,
+      "keyRule": "Catéter venoso central: punta alojada en vena cava superior (unión cavo-auricular) o vena cava inferior (FICC); en subclavia NO es central.",
+      "justification": "La opción 4 es falsa (y por tanto la correcta al pedir el «excepto»): para que un acceso venoso sea considerado central, su extremo distal debe alojarse en la vena cava superior (idealmente unión cavo-auricular) o en la vena cava inferior si es femoral; si se queda en la vena subclavia no alcanza la cava y no es central.",
+      "distractors": [
+        "1, 2 y 3 son criterios correctos de definición y localización de los catéteres centrales y líneas medias (midline)."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P39)",
+      "correctiveAction": "Repasar la localización anatómica exacta de la punta de PICC, CICC, FICC y midline."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "La complicación mecánica que puede presentarse en los casos en los que exista un reservorio implantado en la vena subclavia, donde no existe reflujo a través de este a pesar de estar permeable se refiere a:",
+      "options": [
+        "Síndrome de pinch off.",
+        "Bacteriemia relacionada con el catéter.",
+        "Pistoning.",
+        "Tunelización del catéter."
+      ],
+      "correct": 0,
+      "keyRule": "Síndrome de pinch-off = pinzamiento del catéter subclavio entre la clavícula y la 1.ª costilla (impide reflujo y puede fracturar el catéter).",
+      "justification": "El síndrome de pinch-off es una complicación mecánica de los accesos subclavios debida a la compresión intermitente del catéter entre la clavícula y la primera costilla, manifestándose con dificultad o ausencia de reflujo sanguíneo que mejora al modificar la postura del brazo.",
+      "distractors": [
+        "2 es una complicación infecciosa, no mecánica.",
+        "3 (pistoning) es el movimiento de entrada y salida del catéter que favorece flebitis/infección.",
+        "4 (tunelización) es una técnica de inserción, no una complicación."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P40)",
+      "correctiveAction": "Repasar las complicaciones mecánicas de los reservorios y catéteres centrales (síndrome de pinch-off)."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "Un tejido que no refleja las ondas de ultrasonido, ya que las ondas atraviesan un medio homogéneo que se visualiza como una imagen negra en ecografía, es un tejido:",
+      "options": [
+        "Anecoico o anecogénico.",
+        "Tejido con muy poca ganancia.",
+        "Hipoecoico o hipoecogénico.",
+        "Hiperecoico o hiperecogénico."
+      ],
+      "correct": 0,
+      "keyRule": "Ecografía: Anecoico = negro (líquido/sangre); Hipoecoico = gris oscuro; Hiperecoico = blanco.",
+      "justification": "Las estructuras que no reflejan los ultrasonidos (como la luz vascular llena de sangre o el líquido) permiten el paso libre del haz y se visualizan completamente negras en la pantalla, denominándose anecoicas o anecogénicas.",
+      "distractors": [
+        "2 hace referencia a un ajuste del ecógrafo, no a la naturaleza acústica del tejido.",
+        "3 se visualiza en tonos grises oscuros por baja reflexión.",
+        "4 se visualiza blanco/brillante por alta reflexión (ej. hueso, pleura)."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P41)",
+      "correctiveAction": "Repasar los conceptos básicos de ecogenicidad en canalización vascular ecoguiada."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "El método RAPEVA:",
+      "options": [
+        "Es el indicado para la valoración en el paciente neonatal. Examina las venas superficiales desde el pie a la cabeza pasando por siete zonas consideradas con mayor probabilidad de canalización.",
+        "Es un método rápido de evaluación venosa periférica. Es un mapeo venoso que permite simplificar la valoración ecográfica de las estructuras del brazo a través de 7 pasos, desde la flexura del codo hasta la zona del cuello.",
+        "Es el método desarrollado para elegir el punto o la zona óptima de punción, dividiendo el brazo en tres zonas desde el codo hasta la línea axilar.",
+        "Es la evaluación rápida del sitio de salida del catéter y de las opciones de tunelización disponibles en el acceso vascular."
+      ],
+      "correct": 1,
+      "keyRule": "RAPEVA = Evaluación Venosa Periférica Rápida en 7 pasos (codo → cuello); ZIM = 3 zonas (roja, verde, amarilla); RAVESTO = sitio de salida/tunelización.",
+      "justification": "El protocolo RaPeVA (Rapid Peripheral Vein Assessment) es un mapeo ecográfico sistemático en 7 pasos de las venas del miembro superior y región supraclavicular/cervical, desde la flexura del codo hasta la base del cuello.",
+      "distractors": [
+        "1 describe erróneamente la valoración neonatal (RaSuVA).",
+        "3 corresponde al método ZIM (Zona de Inserción).",
+        "4 corresponde al protocolo RAVESTO."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P42)",
+      "correctiveAction": "Diferenciar los protocolos ecográficos RaPeVA, RaCeVA, ZIM y RAVESTO."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "La zona ideal para la canalización de un PICC, (en términos generales) por las características de diámetro venoso y relación con otras estructuras y las características de la zona de salida del catéter es:",
+      "options": [
+        "Vena basílica, tercio medio del brazo en su cara interna (zona verde ZIM).",
+        "Vena cefálica, zona axilar (zona verde ZIM).",
+        "Vena braquial encima de arteria braquial, tercio distal del brazo (zona amarilla ZIM).",
+        "Vena basílica, tercio proximal del brazo (zona amarilla ZIM)."
+      ],
+      "correct": 0,
+      "keyRule": "Canalización ideal PICC: vena basílica (1.ª elección: basílica → braquial → cefálica) en tercio medio del brazo, cara interna = Zona Verde ZIM.",
+      "justification": "Según el método ZIM, la zona verde (tercio medio del brazo, 7-14 cm por encima del epicóndilo) en su cara interna sobre la vena basílica ofrece el mayor calibre venoso, menor proximidad a nervios/arterias y menor humedad/vello, siendo la localización ideal para un PICC.",
+      "distractors": [
+        "2 es falsa porque la zona axilar pertenece a la zona amarilla y la cefálica es de última elección.",
+        "3 y 4 son falsas porque el tercio distal es zona roja y el tercio proximal es zona amarilla (zona húmeda)."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P43)",
+      "correctiveAction": "Repasar las zonas del método ZIM (roja, verde, amarilla) y el orden de elección venosa para PICC."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Dentro del Proyecto Flebitis Zero, no es correcto afirmar:",
+      "options": [
+        "El paquete de medidas estandarizadas en el proyecto recoge 5 recomendaciones.",
+        "La elección adecuada de tipo de catéter, utilizando el catéter de mayor calibre y menor longitud posible, es una recomendación IB.",
+        "El uso de clorhexidina para la preparación de la piel es una recomendación IA.",
+        "La recomendación de mantenimiento aséptico de catéteres recoge el cambio de apósito estéril al menos cada 7 días."
+      ],
+      "correct": 1,
+      "keyRule": "Flebitis Zero: elegir el catéter de MENOR calibre y menor longitud posible (recomendación IB).",
+      "justification": "La opción 2 es falsa (correcta al pedir lo incorrecto): la primera recomendación del paquete Flebitis Zero (nivel IB) establece utilizar el catéter de MENOR calibre y menor longitud posible para garantizar el tratamiento, no el de mayor calibre.",
+      "distractors": [
+        "1, 3 y 4 recogen fielmente las recomendaciones del proyecto Flebitis Zero (5 medidas, clorhexidina alcohólica 2% IA y cambio de apósito al menos cada 7 días o según clínica pediátrica)."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P44)",
+      "correctiveAction": "Repasar las 5 recomendaciones y niveles de evidencia del Proyecto Flebitis Zero."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre el catéter umbilical:",
+      "options": [
+        "Todos los catéteres umbilicales son monolumen, por el riesgo de bacteriemia en estos pacientes.",
+        "No es posible la canalización de acceso arterial umbilical, ya que la arteria se colapsa completamente una vez pinzado el cordón.",
+        "Es útil el uso de cordonete para evitar el sangrado en la canalización.",
+        "No permite la administración de nutrición parenteral."
+      ],
+      "correct": 2,
+      "keyRule": "Catéter umbilical: se utiliza cordonete alrededor de la base del cordón (sin apretar en exceso) para evitar el sangrado durante la canalización.",
+      "justification": "Durante la canalización umbilical se coloca un cordonete anudado suavemente en la base del cordón umbilical para controlar el sangrado al seccionarlo y visualizar los vasos (dos arterias y una vena).",
+      "distractors": [
+        "1 es falsa porque existen catéteres umbilicales bilumen y trilumen.",
+        "2 es falsa porque sí se canalizan las arterias umbilicales en los primeros días de vida.",
+        "4 es falsa porque la vena umbilical permite administrar nutrición parenteral y medicación."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P45)",
+      "correctiveAction": "Repasar la técnica y cuidados de la canalización arterial y venosa umbilical."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Respecto a los cambios de equipos de infusión y mantenimiento higiénico del paciente es falso:",
+      "options": [
+        "Cuando se cambia un catéter no es necesario cambiar todos los equipos de perfusión que el paciente llevaba colocados.",
+        "Hay que minimizar el número de manipulaciones y entradas a los sistemas de monitorización de presiones y equipo transductor.",
+        "Los equipos y alargaderas y conectores hay que cambiarlos en el caso en que las conexiones estén visiblemente sucias o se desconecten accidentalmente independientemente del tiempo que lleven colocadas.",
+        "No es necesario cambiar los equipos, alargaderas y conectores con una frecuencia superior a las 96 horas, pero sí al menos cada 7 días."
+      ],
+      "correct": 0,
+      "keyRule": "Cambio de catéter = cambio OBLIGATORIO de todos los equipos de perfusión.",
+      "justification": "La opción 1 es falsa: siempre que se canaliza o sustituye un catéter venoso deben cambiarse todos los sistemas de perfusión, alargaderas y conectores asociados para evitar la contaminación desde el circuito previo.",
+      "distractors": [
+        "2, 3 y 4 son medidas correctas de mantenimiento aséptico de líneas de infusión y sistemas de monitorización."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P46)",
+      "correctiveAction": "Repasar los intervalos de cambio de sistemas de infusión y normas de asepsia."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Según su osmolaridad, pH y riesgo vesicante, consideraremos un fármaco como de alto riesgo cuando:",
+      "options": [
+        "Tiene una osmolaridad < 500, un pH de 7 y capacidad vesicante o irritante.",
+        "Tiene una osmolaridad > 600 mOsm/l, un pH < 4 o > 9 y es un fármaco vesicante.",
+        "Presenta una osmolaridad < 450mOsm/l, un pH de 6 y no es vesicante.",
+        "Tiene una osmolaridad > 800mOsm/l, un pH < 5 o > 8 y carácter vesicante."
+      ],
+      "correct": 1,
+      "keyRule": "Fármaco de alto riesgo vascular (indicación de acceso central): osmolaridad > 600 mOsm/L, pH < 4 o > 9 y carácter vesicante.",
+      "justification": "Los fármacos con osmolaridad superior a 600 mOsm/L, pH extremo (< 4 o > 9) o naturaleza vesicante presentan alto riesgo de flebitis química y lesión tisular, requiriendo acceso venoso central.",
+      "distractors": [
+        "1, 3 y 4 presentan umbrales de osmolaridad o pH incorrectos."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P47)",
+      "correctiveAction": "Memorizar los criterios de osmolaridad (>600 mOsm/L) y pH (<4 o >9) para la elección de acceso vascular."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "Según las recomendaciones descritas, ¿cuál es la frecuencia adecuada de cambio del equipo de infusión utilizado para nutrición parenteral total con emulsiones lipídicas?:",
+      "options": [
+        "Cada 12 horas.",
+        "Cada 24 horas.",
+        "Cada 48 horas.",
+        "Entre 96 horas y 7 días."
+      ],
+      "correct": 1,
+      "keyRule": "Equipos de infusión: NPT con lípidos → cada 24 h; lípidos puros / propofol → cada 12 h; fluidos estándar → 96 h - 7 días.",
+      "justification": "Los sistemas de infusión de nutrición parenteral total (que contienen emulsiones lipídicas junto con aminoácidos y glucosa) deben sustituirse cada 24 horas para minimizar el riesgo de proliferación microbiana.",
+      "distractors": [
+        "1 (cada 12 horas) corresponde a emulsiones lipídicas puras o propofol.",
+        "3 y 4 son intervalos demasiado prolongados para NPT (4 corresponde a fluidoterapia estándar)."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P48)",
+      "correctiveAction": "Diferenciar los tiempos de recambio de equipos: 12 h (propofol/lípidos), 24 h (NPT), tras transfusión (hemoderivados) y 96 h-7 días (sueroterapia)."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 14,
+      "topicName": "14. Primeros auxilios",
+      "difficulty": "Media",
+      "question": "Marina es una paciente que ingresa en el servicio de urgencias pediátricas con diagnóstico de shock hipovolémico por deshidratación. Es portadora únicamente de una vía venosa periférica del calibre 22 G. Indique la cantidad aproximada de fluidoterapia cristaloide permite administrar esta vía en correcto funcionamiento:",
+      "options": [
+        "3,5 litros por hora.",
+        "60 mililitros por minuto.",
+        "1,8 litros por hora.",
+        "15 mililitros por minuto."
+      ],
+      "correct": 2,
+      "keyRule": "Catéter 22 G (azul): flujo aproximado ≈ 30-36 mL/min ≈ 1,8 litros/hora.",
+      "justification": "Un catéter venoso periférico de calibre 22 G (color azul, muy utilizado en pediatría) permite un flujo aproximado de 30-36 mL/min, lo que equivale aproximadamente a 1,8 litros por hora.",
+      "distractors": [
+        "1 (3,5 L/h) y 2 (60 mL/min) corresponden aproximadamente a un catéter 20 G.",
+        "4 (15 mL/min) corresponde aproximadamente a un catéter 24 G."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P49)",
+      "correctiveAction": "Repasar la tabla de calibres en Gauges (14G a 24G) y su flujo aproximado en mL/min y L/h."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil",
+      "question": "¿En cuál de los siguientes pacientes estaría contraindicado el uso rutinario de apósitos impregnados en clorhexidina alcohólica sobre un catéter venoso central?:",
+      "options": [
+        "Niño de 8 años inmunodeprimido.",
+        "Niño de 5 años portador de PICC.",
+        "Prematuro de 30 semanas de gestación.",
+        "Adolescente portador de catéter arterial."
+      ],
+      "correct": 2,
+      "keyRule": "Apósitos impregnados en clorhexidina: evitar en menores de 2 meses y prematuros (riesgo de quemadura química y absorción sistémica).",
+      "justification": "El uso rutinario de apósitos impregnados en clorhexidina está contraindicado o debe evitarse en recién nacidos prematuros y lactantes menores de 2 meses debido a la inmadurez de la barrera cutánea y al riesgo de dermatitis grave, quemaduras químicas y toxicidad.",
+      "distractors": [
+        "1, 2 y 4 corresponden a niños mayores (> 2 meses) y adolescentes en los que sí están indicados."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P50)",
+      "correctiveAction": "Repasar las contraindicaciones de la clorhexidina alcohólica y apósitos de clorhexidina en neonatología."
+    },
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En relación con la retirada del catéter venoso periférico en pacientes pediátricos, ¿qué opción es la correcta?:",
+      "options": [
+        "No se recomienda el cambio rutinario, solo por indicación clínica.",
+        "Debe sustituirse de forma sistemática cada 72 horas.",
+        "Solo debe retirarse si no se ha utilizado en las últimas 48 horas.",
+        "Debe cambiarse semanalmente para prevenir tromboflebitis."
+      ],
+      "correct": 0,
+      "keyRule": "CVP en pediatría: NO cambio rutinario/programado → retirar SOLO por indicación clínica (flebitis, obstrucción, extravasación o fin de uso).",
+      "justification": "Las guías actuales (INS/CDC y Flebitis Zero) en pediatría recomiendan retirar o sustituir los catéteres venosos periféricos únicamente cuando exista indicación clínica (signos de flebitis, infiltración, obstrucción o cuando ya no sean necesarios), evitando el reemplazo rutinario programado.",
+      "distractors": [
+        "2 y 4 proponen cambios rutinarios por tiempo no recomendados en pediatría.",
+        "3 es falsa porque un catéter sin uso debe retirarse tras 24 horas, no 48 horas."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P51)",
+      "correctiveAction": "Repasar los criterios de retirada de catéteres venosos periféricos en pediatría."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué se entiende por traumatismo obstétrico del recién nacido y con qué factores de riesgo fetal se relacionan?:",
+      "options": [
+        "Lesiones congénitas debidas a alteraciones genéticas.",
+        "Conjunto de lesiones producidas en el feto o RN relacionadas con desproporción cefalopélvica.",
+        "Conjunto de lesiones producidas en el feto o RN como consecuencia de fuerzas mecánicas durante el trabajo de parto y el nacimiento.",
+        "Cualquier lesión neonatal aparecida en los primeros 28 días de vida relacionada con la prematuridad."
+      ],
+      "correct": 2,
+      "keyRule": "Traumatismo obstétrico = lesiones mecánicas (compresión/tracción) durante el trabajo de parto y el nacimiento.",
+      "justification": "El traumatismo obstétrico comprende el conjunto de lesiones anatómicas producidas en el feto o recién nacido por fuerzas mecánicas (compresión, tracción) durante el trabajo de parto y el nacimiento, pudiendo asociarse a macrosomía, distocias, parto instrumental o desproporción cefalopélvica.",
+      "distractors": [
+        "1 define anomalías congénitas genéticas, no traumáticas.",
+        "2 menciona solo un factor de riesgo (desproporción cefalopélvica), no la definición completa.",
+        "4 incluye cualquier patología neonatal ligada a la prematuridad hasta los 28 días."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P52)",
+      "correctiveAction": "Repasar la definición y factores de riesgo maternos, fetales y del parto del traumatismo obstétrico."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones describe mejor una diferencia clave entre el caput y el cefalohematoma?:",
+      "options": [
+        "El caput succedaneum se limita a un lado del cráneo, mientras que el cefalohematoma afecta todo el cráneo.",
+        "El cefalohematoma generalmente se resuelve en las primeras 24 horas, mientras que el caput succedaneum puede persistir durante semanas.",
+        "El caput succedaneum cruza las suturas craneales, mientras que el cefalohematoma se limita a una sola sutura.",
+        "El cefalohematoma se asocia con coloración amarillenta de la piel, mientras que el caput succedaneum no afecta la coloración de la piel."
+      ],
+      "correct": 2,
+      "keyRule": "Caput succedaneum: edema subcutáneo que CRUZA suturas (se resuelve en días); Cefalohematoma: hemorragia subperióstica que NO cruza suturas (resuelve en semanas).",
+      "justification": "El caput succedaneum es un edema subcutáneo difuso de partes blandas que rebasa las líneas de sutura y aparece al nacimiento resolviéndose en pocos días; en cambio, el cefalohematoma es una hemorragia subperióstica delimitada por las suturas de un único hueso craneal (habitualmente parietal).",
+      "distractors": [
+        "1 invierte los conceptos anatómicos.",
+        "2 invierte los tiempos de resolución.",
+        "4 es falsa porque el caput suele presentar equimosis/edema y el cefalohematoma no cambia inicialmente el color cutáneo (aunque puede favorecer ictericia)."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P53)",
+      "correctiveAction": "Dominar la tabla comparativa entre caput succedaneum, cefalohematoma y hemorragia subgaleal."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "Se encuentra valorando a un recién nacido por parto eutócico de un día de vida. En el examen clínico observa: reflejo de Moro incompleto, espasticidad del músculo esternocleidomastoideo derecho con desaparición de la depresión supraclavicular. ¿Cuál es el diagnóstico?:",
+      "options": [
+        "Parálisis de Klumpke.",
+        "Fractura de clavícula.",
+        "Parálisis de Duchenne.",
+        "Fractura de húmero."
+      ],
+      "correct": 1,
+      "keyRule": "Fractura de clavícula RN: traumatismo óseo más frecuente → Moro asimétrico/incompleto + espasticidad ECM + borramiento fosa supraclavicular + crepitación.",
+      "justification": "La fractura de clavícula es el traumatismo obstétrico óseo más frecuente; cursa con pseudoparálisis del brazo afecto, reflejo de Moro incompleto/asimétrico, dolor a la movilización, crepitación, espasmo del músculo esternocleidomastoideo y desaparición de la depresión supraclavicular.",
+      "distractors": [
+        "1 y 3 producen parálisis flácida neurológica (sin espasticidad del ECM ni borramiento óseo supraclavicular).",
+        "4 produce deformidad e impotencia funcional en el brazo, no en la fosa supraclavicular."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P54)",
+      "correctiveAction": "Diferenciar clínicamente la fractura de clavícula de la parálisis braquial obstétrica."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "La parálisis braquial superior o de Duchenne Erb se produce a nivel de:",
+      "options": [
+        "C3-C5.",
+        "C5-C6.",
+        "C7-D1.",
+        "L1-L2."
+      ],
+      "correct": 1,
+      "keyRule": "Duchenne-Erb (superior) = C5-C6 (a veces C4-C7); Klumpke (inferior) = C7-C8-D1.",
+      "justification": "La parálisis braquial superior o de Duchenne-Erb (la más frecuente) se debe a la lesión de las raíces nerviosas cervicales C5 y C6.",
+      "distractors": [
+        "1 (C3-C5) corresponde al nervio frénico.",
+        "3 (C7-D1) corresponde a la parálisis braquial inferior de Klumpke.",
+        "4 (L1-L2) corresponde a raíces lumbares."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P55)",
+      "correctiveAction": "Memorizar las raíces nerviosas de Duchenne-Erb (C5-C6), Klumpke (C7-D1) y nervio frénico (C3-C5)."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "La posición típica del miembro superior en la parálisis de Duchenne Erb es:",
+      "options": [
+        "Brazo en abducción y rotación externa, antebrazo en flexión y supinación.",
+        "Brazo en aducción y rotación interna, antebrazo en extensión y pronación, mano en flexión.",
+        "Muñeca caída y dedos semiabiertos con flexores largos conservados.",
+        "Flexión forzada de todos los segmentos del miembro superior."
+      ],
+      "correct": 1,
+      "keyRule": "Posición típica Duchenne-Erb («propina de camarero»): brazo en aducción + rotación interna + extensión + pronación + mano en flexión.",
+      "justification": "En la parálisis de Duchenne-Erb (C5-C6), la pérdida de abducción y rotación externa del hombro junto con parálisis de flexores del codo sitúa la extremidad en aducción, rotación interna, extensión del antebrazo, pronación y flexión de la mano (actitud de «propina de camarero»).",
+      "distractors": [
+        "1 describe exactamente los movimientos perdidos, no la postura resultante.",
+        "3 corresponde a la afectación distal de la parálisis de Klumpke.",
+        "4 no corresponde a ninguna parálisis braquial flácida."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P56)",
+      "correctiveAction": "Asociar la postura de «propina de camarero» con la parálisis de Duchenne-Erb."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "La parálisis braquial inferior o de Klumpke se asocia a:",
+      "options": [
+        "Afectación de C5-C6 y parálisis del deltoides, con alteración en la movilidad superior del brazo afecto.",
+        "Afectación de C3-C5 y parálisis diafragmática, con alteración en el patrón respiratorio.",
+        "Afectación exclusiva del nervio facial con desviación de la comisura labial inferior.",
+        "Afectación de C7, C8 y D1 con parálisis de músculos de la mano y flexores largos de la muñeca, muñeca caída y dedos semiabiertos."
+      ],
+      "correct": 3,
+      "keyRule": "Parálisis de Klumpke = C7, C8 y D1 → parálisis distal (mano y flexores largos muñeca, reflejo de prensión ausente, posible Horner si afecta D1).",
+      "justification": "La parálisis braquial inferior o de Klumpke afecta a las raíces C7, C8 y D1 (T1), provocando parálisis de los músculos intrínsecos de la mano y flexores largos de la muñeca, con muñeca caída, dedos semiabiertos y abolición del reflejo de prensión palmar.",
+      "distractors": [
+        "1 corresponde a la parálisis de Duchenne-Erb.",
+        "2 corresponde a la lesión del nervio frénico.",
+        "3 corresponde a la parálisis facial obstétrica."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P57)",
+      "correctiveAction": "Repasar las diferencias clínicas entre parálisis de Duchenne-Erb y parálisis de Klumpke."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "El síndrome de Claude Bernard Horner congénito, cuando se compromete D1 se caracteriza por la tríada de:",
+      "options": [
+        "Anisocoria, exoftalmos y sialorrea.",
+        "Ptosis palpebral, miosis y anhidrosis.",
+        "Nistagmo, midriasis y sudoración excesiva.",
+        "Estrabismo, diplopía y fotofobia."
+      ],
+      "correct": 1,
+      "keyRule": "Síndrome de Claude Bernard-Horner (lesión simpática D1): Ptosis + Miosis + Anhidrosis (homolateral).",
+      "justification": "La lesión de las fibras simpáticas en la raíz D1 (asociada a menudo a parálisis de Klumpke) produce el síndrome de Claude Bernard-Horner homolateral, caracterizado por la tríada clásica de ptosis palpebral, miosis pupilar y anhidrosis facial.",
+      "distractors": [
+        "1, 3 y 4 no corresponden a la tríada clásica de lesión simpática cervical."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P58)",
+      "correctiveAction": "Memorizar la tríada del síndrome de Horner: ptosis, miosis y anhidrosis."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "La lesión del nervio frénico en el recién nacido puede producir:",
+      "options": [
+        "Parálisis diafragmática con respiración paradójica, taquipnea y cianosis.",
+        "Tetraparesia flácida.",
+        "Parálisis de cuerdas vocales.",
+        "Síndrome de Horner."
+      ],
+      "correct": 0,
+      "keyRule": "Lesión nervio frénico (C3-C5) → parálisis diafragmática → dificultad respiratoria, respiración paradójica, taquipnea y cianosis.",
+      "justification": "El nervio frénico (C3-C5) inerva el diafragma; su lesión por tracción obstétrica origina parálisis diafragmática (generalmente unilateral) que cursa con taquipnea, cianosis, respiración paradójica y elevación del hemidiafragma afecto en la radiografía.",
+      "distractors": [
+        "2 se debe a lesión medular cervical alta.",
+        "3 se debe a lesión del nervio laríngeo recurrente/vago.",
+        "4 se debe a lesión simpática de D1."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P59)",
+      "correctiveAction": "Repasar las manifestaciones clínicas de la lesión del nervio frénico en el recién nacido."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "Entre las lesiones viscerales del traumatismo obstétrico, la más característica es:",
+      "options": [
+        "Rotura renal bilateral en todos los casos.",
+        "Rotura hepática y hematoma subcapsular en RN grandes, partos difíciles o reanimaciones vigorosas, con riesgo de shock hipovolémico.",
+        "Rotura vesical quirúrgica.",
+        "Hemorragia gástrica masiva con riesgo de shock hemorrágico."
+      ],
+      "correct": 1,
+      "keyRule": "Lesión visceral más característica del traumatismo obstétrico = hematoma subcapsular / rotura hepática (palidez, distensión abdominal y shock hipovolémico).",
+      "justification": "El hígado es la víscera intraabdominal más frecuentemente lesionada en el traumatismo obstétrico (sobre todo en recién nacidos grandes, partos distócicos o reanimaciones vigorosas), produciendo hematoma subcapsular o rotura hepática con riesgo grave de shock hipovolémico.",
+      "distractors": [
+        "1, 3 y 4 son falsas o excepcionales frente a la lesión hepática."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P60)",
+      "correctiveAction": "Repasar las lesiones viscerales y hemorrágicas graves del traumatismo obstétrico."
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "source": "Teste enfermedades con repercusión hemodinámica.pdf (Parte 1: Preguntas 1 a 30)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "En la edad pediátrica, la taquicardia sostenida puede comprometer el gasto cardiaco porque:",
+      "options": [
+        "Alarga la sístole y disminuye la contractilidad.",
+        "Aumenta de forma mantenida la presión venosa central.",
+        "Acorta la diástole, limitando el tiempo de llenado ventricular.",
+        "Reduce la presión arterial media."
+      ],
+      "correct": 2,
+      "keyRule": "Taquicardia sostenida → acorta la diástole → ↓ llenado ventricular → compromete el gasto cardiaco.",
+      "justification": "En la edad pediátrica, la mayor frecuencia cardiaca fisiológica acorta sobre todo la diástole, reduciendo el tiempo de llenado ventricular. Por ello, las taquicardias sostenidas limitan el llenado y comprometen rápidamente el gasto cardiaco.",
+      "distractors": [
+        "1 es falsa porque no alarga la sístole.",
+        "2 y 4 son falsas porque no explican el mecanismo primario del compromiso del gasto en la taquicardia."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P1)",
+      "correctiveAction": "Repasar las fases del ciclo cardiaco y el impacto de la frecuencia cardiaca en la diástole pediátrica."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En lactantes y niños hasta 3 años, en condiciones normales, el pulso se valora preferentemente en la zona:",
+      "options": [
+        "Radial.",
+        "Carotídeo.",
+        "Apical.",
+        "Femoral."
+      ],
+      "correct": 2,
+      "keyRule": "Lactantes y niños ≤ 3 años (condiciones normales): pulso apical; en urgencias: pulso braquial.",
+      "justification": "En lactantes y niños pequeños hasta 3 años, en condiciones basales o normales se valora preferentemente el pulso apical directamente en el ápex o punta del corazón.",
+      "distractors": [
+        "1 (radial) es de elección en niños mayores de 3 años, adolescentes y adultos.",
+        "2 (carotídeo) se usa en urgencias en niños mayores y adultos.",
+        "4 (femoral) es menos utilizado de forma habitual en condiciones normales."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P2)",
+      "correctiveAction": "Diferenciar la localización del pulso según edad y situación clínica (normal vs. urgencia)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En situaciones de urgencia en el lactante, el pulso que se recomienda valorar es:",
+      "options": [
+        "Pulso radial, en la cara anterior de la muñeca.",
+        "Pulso apical, auscultado en el ápex.",
+        "Pulso femoral, en el triángulo de Scarpa.",
+        "Pulso braquial, palpado en la cara interna del brazo con el lactante en supino y el brazo en abducción y codo flexionado 90°."
+      ],
+      "correct": 3,
+      "keyRule": "Urgencia en lactante → pulso braquial (cara interna del brazo, supino, abducción y codo a 90°).",
+      "justification": "En situaciones de urgencia en lactantes se recomienda valorar el pulso braquial, colocando al niño en decúbito supino, con el brazo en abducción, el codo flexionado 90° y la palma hacia arriba, palpando la cara interna del brazo.",
+      "distractors": [
+        "1 es propio de niños mayores y adultos en condiciones normales.",
+        "2 es la técnica en lactantes en condiciones normales.",
+        "3 (femoral) es una alternativa secundaria menos utilizada."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P3)",
+      "correctiveAction": "Repasar la técnica anatómica de palpación del pulso braquial en el lactante."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "En niños mayores, adolescentes y adultos, en condiciones normales, el pulso que se utiliza habitualmente es:",
+      "options": [
+        "Apical.",
+        "Radial.",
+        "Carotídeo.",
+        "Femoral."
+      ],
+      "correct": 1,
+      "keyRule": "Niños mayores, adolescentes y adultos (condiciones normales) → pulso radial.",
+      "justification": "En niños mayores (a partir de los 3 años), adolescentes y adultos en condiciones normales se utiliza habitualmente el pulso radial en la cara anterior y lateral de la muñeca.",
+      "distractors": [
+        "1 (apical) se reserva para lactantes/niños pequeños o pulsos irregulares.",
+        "3 (carotídeo) es primera opción en situaciones de urgencia en mayores."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P4)",
+      "correctiveAction": "Repasar las zonas de toma de pulso por grupos de edad."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Fácil",
+      "question": "El gasto cardiaco se define como:",
+      "options": [
+        "El volumen total de sangre eyectado por el corazón hacia la aorta por unidad de tiempo.",
+        "El volumen de sangre contenido en los ventrículos al final de la diástole.",
+        "La presión generada por el corazón en cada sístole.",
+        "La cantidad de sangre que retorna al corazón desde la cava por unidad de tiempo."
+      ],
+      "correct": 0,
+      "keyRule": "Gasto cardiaco = volumen total de sangre eyectado hacia la aorta por unidad de tiempo (1 min).",
+      "justification": "El gasto cardiaco (GC = FC × VS) se define como el volumen total de sangre eyectado o bombeado por el corazón hacia la aorta por unidad de tiempo (un minuto).",
+      "distractors": [
+        "2 define el volumen telediastólico (precarga).",
+        "3 hace referencia a la presión sistólica.",
+        "4 define el retorno venoso."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P5)",
+      "correctiveAction": "Repasar las definiciones de gasto cardiaco, índice cardiaco, precarga y retorno venoso."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Se considera oliguria en lactantes cuando la diuresis es:",
+      "options": [
+        "Menor de 0,5 ml/kg/h.",
+        "Menor de 1 ml/kg/h.",
+        "Menor de 2 ml/kg/h.",
+        "Menor de 3 ml/kg/h."
+      ],
+      "correct": 1,
+      "keyRule": "Oliguria en lactantes: diuresis < 1 ml/kg/h (en niños mayores/adultos < 0,5 ml/kg/h).",
+      "justification": "En lactantes y niños pequeños, una diuresis inferior a 1 ml/kg/h se considera oliguria y constituye un indicador precoz de hipoperfusión renal o bajo gasto cardiaco.",
+      "distractors": [
+        "1 (< 0,5 ml/kg/h) es el criterio de oliguria en niños mayores y adultos.",
+        "3 y 4 son valores dentro de la diuresis normal en lactantes."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P6)",
+      "correctiveAction": "Memorizar los umbrales de diuresis normal y oliguria en lactantes vs. niños mayores."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "En el paciente pediátrico, la monitorización de la precarga incluye la valoración clínica de:",
+      "options": [
+        "Disnea de esfuerzo, ortopnea, sudoración fría y taquicardia, crepitantes pulmonares y hepatomegalia dolorosa a la palpación.",
+        "Ingurgitación yugular, aumento del perímetro abdominal, edemas en miembros inferiores y hepatomegalia, asociadas a taquicardia y a ligera oliguria.",
+        "Estado de consciencia, el tono y la irritabilidad o letargia, la coloración cutánea y de mucosas, la temperatura de las extremidades, el tiempo de relleno capilar, la presencia de turgencia yugular y hepatomegalia, así como el balance hídrico detallado y la diuresis.",
+        "Taquipnea, tiraje intercostal, cianosis peribucal y aleteo nasal."
+      ],
+      "correct": 2,
+      "keyRule": "Valoración clínica de la precarga: perfusión periférica + signos de congestión (turgencia yugular, hepatomegalia) + balance hídrico y diuresis.",
+      "justification": "La valoración clínica integral de la precarga en pediatría combina signos de perfusión y estado neurológico (consciencia, tono, coloración, temperatura distal, relleno capilar), signos de congestión venosa (turgencia yugular y hepatomegalia) y el control estricto del balance hídrico y la diuresis.",
+      "distractors": [
+        "1 y 2 enumeran parcialmente signos de fallo izquierdo o congestión derecha sin incluir la valoración completa de perfusión y balance hídrico.",
+        "4 describe signos de dificultad respiratoria."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P7)",
+      "correctiveAction": "Repasar la valoración clínica de la precarga y perfusión en el paciente pediátrico."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Para medir correctamente la presión venosa central con un catéter central en pediatría, la punta del catéter debe situarse:",
+      "options": [
+        "En la vena cava superior, tercio distal, a unos 2 cm de la unión cavo auricular.",
+        "En la aurícula izquierda, previo a la válvula mitral.",
+        "En la vena cava inferior, en la unión cavo-auricular.",
+        "En el ventrículo derecho."
+      ],
+      "correct": 0,
+      "keyRule": "Medición de PVC: punta del CVC en tercio distal de vena cava superior (~2 cm de la unión cavoauricular).",
+      "justification": "La presión venosa central (PVC) valora la precarga del ventrículo derecho y se mide a través de un catéter venoso central cuya punta se sitúa en el tercio distal de la vena cava superior, a unos 2 cm de la unión cavo-auricular.",
+      "distractors": [
+        "2 y 4 son ubicaciones intracardiacas incorrectas y peligrosas.",
+        "3 no es la localización estándar de referencia descrita para la medición por tronco superior."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P8)",
+      "correctiveAction": "Repasar la localización anatómica correcta del catéter venoso central para medir la PVC."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "La poscarga, en la práctica clínica diaria en pediatría, se infiere principalmente a partir de:",
+      "options": [
+        "Presión arterial sistólica y presión arterial media.",
+        "Frecuencia cardiaca y frecuencia respiratoria.",
+        "Saturación de oxígeno y frecuencia cardiaca.",
+        "Presión venosa central."
+      ],
+      "correct": 0,
+      "keyRule": "Poscarga en pediatría → se infiere principalmente de la PAS y la PAM.",
+      "justification": "En la práctica clínica diaria pediátrica, la poscarga (resistencia a la eyección ventricular) se infiere fundamentalmente a partir de la presión arterial sistólica (PAS) y de la presión arterial media (PAM).",
+      "distractors": [
+        "2 y 3 valoran oxigenación y respuesta cronotrópica/respiratoria.",
+        "4 (PVC) valora la precarga del ventrículo derecho, no la poscarga."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P9)",
+      "correctiveAction": "Diferenciar los parámetros clínicos que estiman precarga (PVC) y poscarga (PAS y PAM)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Señale las medidas adecuadas del manguito para la medición de la presión arterial no invasiva:",
+      "options": [
+        "Ancho equivalente al 20 % de la circunferencia del brazo, con una longitud de un 40 %.",
+        "Ancho equivalente al 60 % de la circunferencia del brazo, con una longitud de 2/3 del brazo.",
+        "Debe cubrir el 80-100 % de la circunferencia y el 40 % de la longitud del brazo, a 2-3 cm de la fosa antecubital.",
+        "Longitud que cubra solo el 50 % del brazo, y el 40 % de la circunferencia del brazo."
+      ],
+      "correct": 2,
+      "keyRule": "Manguito PANI pediátrico: 80-100 % de la circunferencia del brazo y 40 % de su longitud, 2-3 cm sobre fosa antecubital.",
+      "justification": "Para una medición fiable de la presión arterial no invasiva (PANI), la cámara del manguito debe cubrir el 80-100 % de la circunferencia del brazo y tener una anchura equivalente al 40 % de la longitud del brazo, colocándose 2-3 cm por encima de la fosa antecubital.",
+      "distractors": [
+        "1, 2 y 4 contienen porcentajes erróneos que provocarían lecturas falsamente altas o bajas."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P10)",
+      "correctiveAction": "Memorizar las dimensiones exactas del manguito de PANI (80-100 % circunferencia / 40 % longitud)."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Respecto a la presión arterial media, señale la respuesta correcta:",
+      "options": [
+        "Se correlaciona de manera más estrecha que la presión sistólica con la perfusión global de órganos vitales, como cerebro, riñón y corazón, y se emplea como objetivo terapéutico en situaciones de inestabilidad hemodinámica.",
+        "Representa fundamentalmente la presión diastólica y se utiliza sobre todo para valorar el tono arterial periférico.",
+        "Es un parámetro útil en el cálculo de variables hemodinámicas como el índice cardiaco, pero sin relevancia específica sobre la perfusión tisular.",
+        "Aporta la misma información clínica que la presión sistólica y se considera de interés secundario en la monitorización hemodinámica habitual."
+      ],
+      "correct": 0,
+      "keyRule": "PAM: mejor correlato con la perfusión de órganos vitales (cerebro, riñón, corazón) y objetivo terapéutico en inestabilidad.",
+      "justification": "La presión arterial media (PAM) refleja mejor que la presión sistólica la presión de perfusión global de los órganos vitales (cerebro, riñón, miocardio), por lo que constituye un objetivo terapéutico clave en el paciente inestable.",
+      "distractors": [
+        "2, 3 y 4 minimizan o distorsionan la relevancia clínica de la PAM sobre la perfusión tisular."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P11)",
+      "correctiveAction": "Repasar el significado fisiológico y utilidad clínica de la PAM."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Para evitar el reflujo de sangre y la coagulación del catéter tras la monitorización de una vía arterial, se debe:",
+      "options": [
+        "Mantener el catéter cerrado con pinzas entre determinaciones y realizar un lavado manual con suero cada 8-12 horas para comprobar la permeabilidad.",
+        "Conectar el catéter a un sistema presurizado con suero, que proporcione un lavado continuo a través de un dispositivo adecuado de presión y monitorización.",
+        "Administrar heparina en bolo de forma periódica y realizar lavados manuales intermitentes con suero cuando se observe enlentecimiento o ausencia de la curva de presión.",
+        "Dejar el catéter conectado al transductor sin sistema de lavado continuo, vigilando visualmente la curva de presión y el punto de inserción para detectar la formación de coágulos."
+      ],
+      "correct": 1,
+      "keyRule": "Vía arterial: sistema presurizado con lavado continuo para evitar reflujo y trombosis del catéter.",
+      "justification": "La vía arterial debe conectarse a un sistema presurizado (bolsa de presión) que mantenga un flujo continuo de lavado a través del transductor para contrarrestar la presión arterial, evitar el reflujo hemático y prevenir la coagulación del catéter.",
+      "distractors": [
+        "1, 3 y 4 favorecen la obstrucción por coágulos o el riesgo de embolia/isquemia por lavados en bolo inadecuados."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P12)",
+      "correctiveAction": "Repasar los cuidados de enfermería en la monitorización invasiva de la presión arterial."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil",
+      "question": "La anoxia/asfixia perinatal se define como:",
+      "options": [
+        "Cualquier hipoxia ocurrida durante el embarazo, independientemente del parto, que ocasiona encefalopatía hipóxico-isquémica.",
+        "Una agresión infecciosa alrededor del nacimiento que afecta al SNC, que ocasiona lesiones hipóxicas.",
+        "Una hipoxia leve durante el parto sin repercusión neurológica inicial, que puede desencadenar en lesión traumática grave.",
+        "Una agresión hipóxica isquémica alrededor del nacimiento que puede condicionar una encefalopatía hipóxico isquémica."
+      ],
+      "correct": 3,
+      "keyRule": "Asfixia perinatal = agresión hipóxico-isquémica periparto que puede condicionar una EHI.",
+      "justification": "La asfixia perinatal es la disminución del aporte de oxígeno y/o de la perfusión tisular fetal-neonatal alrededor del nacimiento (periparto), pudiendo condicionar una encefalopatía hipóxico-isquémica (EHI).",
+      "distractors": [
+        "1 es falsa porque se vincula específicamente al periodo periparto/intraparto.",
+        "2 describe una infección del SNC, no asfixia.",
+        "3 es falsa porque una hipoxia leve sin repercusión no define la asfixia ni causa lesión traumática."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P13)",
+      "correctiveAction": "Repasar las definiciones de asfixia perinatal, anoxia perinatal y EHI."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Señale cuál es el grupo más habitual entre los pacientes con encefalopatía hipóxico-isquémica:",
+      "options": [
+        "Recién nacidos de menos de 28 semanas.",
+        "Recién nacidos entre 28 y 32 semanas.",
+        "Recién nacidos entre 32 y 34 semanas.",
+        "Recién nacidos de ≥ 35-36 semanas."
+      ],
+      "correct": 3,
+      "keyRule": "EHI típica y criterio de hipotermia terapéutica: RN de ≥ 35-36 semanas de edad gestacional.",
+      "justification": "La encefalopatía hipóxico-isquémica (EHI) se define y presenta típicamente en recién nacidos a término o casi a término con edad gestacional ≥ 35-36 semanas.",
+      "distractors": [
+        "1, 2 y 3 corresponden a prematuros menores de 35 semanas, donde la EHI clásica y la indicación estándar de hipotermia no son habituales."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P14)",
+      "correctiveAction": "Recordar el umbral de edad gestacional (≥ 35-36 SG) en la EHI y la hipotermia terapéutica."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes opciones describe la fase latente tras el evento centinela en la encefalopatía hipóxico-isquémica?:",
+      "options": [
+        "Dura minutos y no permite intervención terapéutica.",
+        "Se prolonga más allá de las 72 horas de vida.",
+        "Dura aproximadamente hasta 6 horas tras el evento y representa la ventana diana para iniciar hipotermia terapéutica.",
+        "Se define por empeoramiento clínico inmediato sin recuperación parcial hasta las 6 horas de vida."
+      ],
+      "correct": 2,
+      "keyRule": "Fase latente de la EHI = hasta ~6 horas tras el evento centinela → ventana terapéutica para hipotermia.",
+      "justification": "Tras la insuficiencia energética primaria (evento centinela), la fase latente o de recuperación transitoria dura aproximadamente hasta 6 horas y constituye la ventana diana para iniciar la hipotermia terapéutica.",
+      "distractors": [
+        "1 y 2 son plazos incorrectos.",
+        "4 describe la fase secundaria (a partir de las 6 horas), no la latente."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P15)",
+      "correctiveAction": "Repasar las cuatro fases de la cascada hipóxico-isquémica (primaria, latente, secundaria y terciaria)."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "La fase secundaria de la cascada hipóxico isquémica se caracteriza por:",
+      "options": [
+        "Normalización completa del metabolismo celular sin daño.",
+        "Edema cerebral reversible.",
+        "Activación de vías de toxicidad celular, radicales libres, inflamación, apoptosis y necrosis.",
+        "Se produce necrosis tisular, siendo el periodo ventana para iniciar medidas terapéuticas."
+      ],
+      "correct": 2,
+      "keyRule": "Fase secundaria EHI (> 6 h): toxicidad celular, radicales libres, inflamación, apoptosis y necrosis.",
+      "justification": "A partir de las 6 horas del evento centinela tiene lugar la fase secundaria (insuficiencia energética secundaria), caracterizada por excitotoxicidad, estrés oxidativo (radicales libres), respuesta inflamatoria, apoptosis y necrosis celular.",
+      "distractors": [
+        "1 es falsa porque no hay normalización sin daño.",
+        "2 describe parcialmente cambios iniciales.",
+        "4 es falsa porque el periodo ventana terapéutico es la fase latente (< 6 h), no la fase secundaria."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P16)",
+      "correctiveAction": "Diferenciar la fase latente (ventana terapéutica) de la fase secundaria (daño neurotóxico y apoptosis)."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "Señale cuál es considerado uno de los objetivos clave en el manejo inicial del RN con asfixia y/o encefalopatía hipóxico-isquémica:",
+      "options": [
+        "Evitar \"segundas agresiones\" como alteraciones de ventilación, hipotensión, hipertermia, alteraciones de glucemia y crisis convulsivas.",
+        "Inducir hipocapnia para reducir la presión intracraneal, con el objetivo de disminuir el riesgo de lesiones locales.",
+        "Mantener hipertermia moderada para aumentar el metabolismo cerebral y frenar el riesgo de lesión.",
+        "Restringir la monitorización a lo mínimo para evitar sobrecarga sensorial que pueda derivar en crisis convulsivas."
+      ],
+      "correct": 0,
+      "keyRule": "Manejo inicial EHI: evitar «segundas agresiones» (hipo/hipercapnia, hipotensión, hipertermia, disglucemia, convulsiones). [Nota: en la plantilla oficial figura por errata la opción 3].",
+      "justification": "Según el tema teórico (pág. 8), el objetivo inicial en todo RN con asfixia/EHI es estabilizar y evitar «segundas agresiones»: alteraciones ventilatorias, hipotensión, hipertermia, alteraciones de la glucemia y crisis convulsivas. Nota: la plantilla oficial del PDF marca por error tipográfico la opción 3 (que es clínicamente contraproducente).",
+      "distractors": [
+        "2 es falsa porque se busca normocapnia (tanto la hipocapnia como la hipercapnia empeoran el pronóstico).",
+        "3 es falsa porque la hipertermia agrava el daño neuronal y debe evitarse.",
+        "4 es falsa porque la monitorización intensiva continua es obligatoria."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P17)",
+      "correctiveAction": "Recordar que en EHI se busca normocapnia, normotensión, normoglucemia y evitar la hipertermia."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "En cuanto a la colocación del aEEG, señale cuál es el más utilizado en las Unidades de Cuidados Intensivos Neonatales:",
+      "options": [
+        "Se realiza con 2 electrodos en tórax y 2 en extremidades.",
+        "Utiliza 3 electrodos en cuero cabelludo y 2 en extremidades, que pueden ser agujas o con hidrogel.",
+        "Utiliza un único electrodo frontal.",
+        "Utiliza 5 electrodos en el cuero cabelludo, que pueden ser agujas o con hidrogel."
+      ],
+      "correct": 3,
+      "keyRule": "aEEG bicanal en UCIN: 5 electrodos en el cuero cabelludo (agujas o hidrogel). [Nota: la plantilla oficial marca por errata la 1].",
+      "justification": "Según el tema teórico (pág. 8), el más utilizado en las UCIN es el aEEG bicanal, que monitoriza la función cerebral mediante 5 electrodos colocados en el cuero cabelludo del neonato (agujas o hidrogel). Nota: la plantilla oficial del PDF marca por errata la opción 1.",
+      "distractors": [
+        "1, 2 y 3 no corresponden a la configuración del aEEG bicanal descrita en el temario."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P18)",
+      "correctiveAction": "Memorizar la configuración del aEEG bicanal (5 electrodos en cuero cabelludo)."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "En un aEEG, ¿Qué patrón de fondo se asocia fuertemente a muerte o discapacidad grave?:",
+      "options": [
+        "Patrón continuo variante, con múltiples marckers.",
+        "Patrón discontinuo alterado puntual.",
+        "Patrón isoeléctrico o plano solo si tiene una duración de más de 15 minutos.",
+        "Patrón de fondo gravemente alterado mantenido (brote supresión, bajo voltaje continuo o isoeléctrico)."
+      ],
+      "correct": 3,
+      "keyRule": "aEEG mal pronóstico: patrón de fondo gravemente alterado mantenido (brote-supresión, bajo voltaje continuo o isoeléctrico).",
+      "justification": "Un patrón de fondo gravemente alterado y mantenido en el aEEG (brote-supresión, patrón continuo de bajo voltaje o patrón isoeléctrico/plano) se asocia fuertemente a muerte o discapacidad neurológica grave.",
+      "distractors": [
+        "1, 2 y 3 no recogen correctamente los patrones graves mantenidos de mal pronóstico."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P19)",
+      "correctiveAction": "Repasar la clasificación de los patrones de fondo del aEEG y su valor pronóstico."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta correcta sobre la escala de García Alix:",
+      "options": [
+        "Es una escala numérica basada en exploración clínica que clasifica en EHI leve, moderada y grave.",
+        "Se basa exclusivamente en datos electroencefalográficos.",
+        "Clasifica en leve y grave los trastornos neurológicos.",
+        "Se usa para decidir el alta hospitalaria en función de la adaptación del neonato al medio."
+      ],
+      "correct": 0,
+      "keyRule": "Escala de García-Alix: clínica y numérica → EHI leve (< 8), moderada (8-30) y grave (> 30).",
+      "justification": "La escala de García-Alix es una escala numérica basada en la exploración clínica (nivel de conciencia, tono, postura, reflejos, succión, respiración, crisis) que gradúa la EHI en leve (< 8 puntos), moderada (8-30 puntos) y grave (> 30 puntos).",
+      "distractors": [
+        "2 es falsa porque es clínica, no electroencefalográfica.",
+        "3 es falsa porque distingue tres grados (leve, moderada y grave).",
+        "4 es falsa porque sirve para graduar la EHI e identificar candidatos a hipotermia."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P20)",
+      "correctiveAction": "Memorizar los puntos de corte de la escala de García-Alix (< 8, 8-30, > 30)."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "La hipotermia terapéutica estándar en encefalopatía hipóxico-isquémica consiste en:",
+      "options": [
+        "Disminuir 1-2 °C la temperatura hasta 35-36 °C durante 24 horas, después mantener en esas condiciones 72 horas y posteriormente hacer un calentamiento progresivo.",
+        "Disminuir 3-4 °C la temperatura central hasta 33-34 °C durante 72 horas, seguido de recalentamiento progresivo de 0,2-0,4 °C cada hora hasta normotermia.",
+        "Disminuir la temperatura por debajo de 30 °C durante 48 horas y posteriormente recalentar prograsivamente hasta conseguir la normotermia.",
+        "Mantener la temperatura axilar < 35 °C, con medidas invasivas mantenido durante 72 horas."
+      ],
+      "correct": 1,
+      "keyRule": "Hipotermia terapéutica en EHI: 33-34 °C (33,5 °C) durante 72 h + recalentamiento lento (0,2-0,4 °C/h).",
+      "justification": "El protocolo estándar de hipotermia terapéutica en la EHI moderada-grave consiste en reducir la temperatura central 3-4 °C hasta mantenerla en 33-34 °C durante 72 horas, seguido de un recalentamiento progresivo lento (0,2-0,4 °C/h) hasta alcanzar la normotermia.",
+      "distractors": [
+        "1, 3 y 4 proponen temperaturas objetivo o duraciones erróneas."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P21)",
+      "correctiveAction": "Memorizar temperatura objetivo (33-34 °C), duración (72 h) y ritmo de recalentamiento."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil",
+      "question": "En la práctica clínica se distinguen dos grandes formas de sepsis neonatal. Señale la respuesta correcta:",
+      "options": [
+        "Sepsis temprana y sepsis subclínica.",
+        "Sepsis de origen respiratorio, siendo el síndrome de aspiración meconial la principal entidad, y sepsis de origen digestivo, siendo la enterocolitis necrotizante la patología más prevalente.",
+        "Sepsis de inicio precoz (vertical/perinatal) y sepsis de inicio tardío (nosocomial o comunitaria).",
+        "Sepsis bacteriana, normalmente gram positivas, y sepsis vírica, normalmente por enterovirus y citomegalovirus."
+      ],
+      "correct": 2,
+      "keyRule": "Clasificación clínica de sepsis neonatal: inicio precoz (< 72 h, vertical) vs. inicio tardío (≥ 72 h, nosocomial/comunitaria).",
+      "justification": "En función del momento de aparición y su contexto epidemiológico se distinguen dos grandes formas de sepsis neonatal: sepsis de inicio precoz (vertical o perinatal) y sepsis de inicio tardío (nosocomial o comunitaria).",
+      "distractors": [
+        "1, 2 y 4 no corresponden a la clasificación clínica estándar de la sepsis neonatal."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P22)",
+      "correctiveAction": "Repasar la clasificación temporal y etiológica de la sepsis neonatal."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil",
+      "question": "La sepsis neonatal de inicio precoz se caracteriza por:",
+      "options": [
+        "Presentarse a partir de los 7 días de vida, en recién nacidos hospitalizados.",
+        "Aparecer típicamente en las primeras 72 horas de vida, relacionada con microorganismos del tracto genital materno y/o membranas ovulares.",
+        "Relacionarse con transmisión principalmente comunitaria tras el alta.",
+        "Estar producida por hongos, microorganismo más común en este rango de edad."
+      ],
+      "correct": 1,
+      "keyRule": "Sepsis precoz: primeras 72 h (sobre todo < 24 h) por transmisión vertical del tracto genital materno.",
+      "justification": "La sepsis neonatal de inicio precoz aparece típicamente en las primeras 72 horas de vida (con mayor concentración en las primeras 24 h) y se asocia a transmisión vertical de microorganismos del tracto genital materno o membranas ovulares.",
+      "distractors": [
+        "1 y 3 describen la sepsis de inicio tardío.",
+        "4 es falsa porque la etiología predominante es bacteriana, no fúngica."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P23)",
+      "correctiveAction": "Diferenciar cronología y mecanismo de transmisión entre sepsis precoz y tardía."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes se considera un factor de riesgo materno u obstétrico para sepsis neonatal de inicio precoz?:",
+      "options": [
+        "Prematuridad.",
+        "Necesidad de RCP avanzada.",
+        "Estancia prolongada en UCIN.",
+        "Corioamnionitis clínica o histológica."
+      ],
+      "correct": 3,
+      "keyRule": "FR materno/obstétrico de sepsis precoz: corioamnionitis, colonización/bacteriuria EGB, RPM ≥ 18 h, fiebre intraparto.",
+      "justification": "La corioamnionitis clínica o histológica es un factor de riesgo materno/obstétrico clásico de sepsis neonatal de inicio precoz (vertical).",
+      "distractors": [
+        "1 y 2 son factores de riesgo neonatales (no maternos/obstétricos) de sepsis precoz.",
+        "3 es un factor de riesgo de sepsis tardía nosocomial."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P24)",
+      "correctiveAction": "Distinguir los factores de riesgo maternos/obstétricos de los factores neonatales en sepsis precoz."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil",
+      "question": "En la sepsis de inicio precoz, el patógeno más característico descrito es:",
+      "options": [
+        "Escherichia coli (sepsis de origen digestivo).",
+        "Staphylococcus epidermidis (por contaminación cruzada).",
+        "Streptococcus agalactiae (estreptococo β hemolítico del grupo B, EGB).",
+        "Pseudomonas aeruginosa."
+      ],
+      "correct": 2,
+      "keyRule": "Patógeno más característico de sepsis precoz → Streptococcus agalactiae (EGB); en tardía → S. epidermidis.",
+      "justification": "En la sepsis neonatal de inicio precoz predomina la etiología bacteriana con claro protagonismo de Streptococcus agalactiae (estreptococo beta-hemolítico del grupo B, EGB), seguido de Escherichia coli.",
+      "distractors": [
+        "1 (E. coli) ocupa el segundo lugar (más relevante en MBPN).",
+        "2 (S. epidermidis) y 4 (Pseudomonas) son patógenos característicos de la sepsis nosocomial tardía."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P25)",
+      "correctiveAction": "Asociar EGB a sepsis precoz y estafilococos coagulasa negativos (S. epidermidis) a sepsis tardía."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Fácil",
+      "question": "La sepsis neonatal de inicio tardío (nosocomial o comunitaria) se asocia en RN ingresados en UCIN fundamentalmente a:",
+      "options": [
+        "Transmisión nosocomial por contaminación cruzada y dispositivos invasivos.",
+        "Transmisión vertical durante el parto.",
+        "Contacto con líquido amniótico infectado.",
+        "Lactancia artificial frente a lactancia materna."
+      ],
+      "correct": 0,
+      "keyRule": "Sepsis tardía en UCIN: transmisión nosocomial por contaminación cruzada + dispositivos invasivos (CVC, VM, NPT).",
+      "justification": "En neonatos ingresados en UCIN, la sepsis de inicio tardío (≥ 72 h) se asocia fundamentalmente a la transmisión nosocomial por contaminación cruzada y al uso de dispositivos invasivos (catéteres venosos centrales, vías arteriales, ventilación mecánica, sondas, NPT).",
+      "distractors": [
+        "2 y 3 corresponden a mecanismos de la sepsis de inicio precoz.",
+        "4 no es la causa fundamental descrita en UCIN frente a los dispositivos invasivos."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P26)",
+      "correctiveAction": "Repasar los factores de riesgo de la sepsis neonatal nosocomial."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 5,
+      "topicName": "5. Prematuridad",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones es más correcta en relación con el diagnóstico diferencial entre sepsis de transmisión vertical y sepsis nosocomial?:",
+      "options": [
+        "La presencia de alteraciones analíticas como hiperglucemia y acidosis orienta específicamente a sepsis de transmisión vertical.",
+        "La evolución insidiosa en un paciente previamente hospitalizado y con factores de riesgo apoya el diagnóstico de sepsis nosocomial.",
+        "La inestabilidad térmica es un hallazgo característico exclusivo de la sepsis de transmisión vertical.",
+        "La aparición de signos hemodinámicos como bajo gasto cardiaco descarta sepsis nosocomial."
+      ],
+      "correct": 1,
+      "keyRule": "Sepsis nosocomial: presentación clínica más insidiosa en prematuros o RN críticos ingresados con dispositivos.",
+      "justification": "La sepsis nosocomial o de inicio tardío suele tener una presentación clínica más insidiosa en prematuros o recién nacidos críticamente enfermos previamente hospitalizados con factores de riesgo y dispositivos invasivos.",
+      "distractors": [
+        "1, 3 y 4 son falsas porque la disglucemia, acidosis, inestabilidad térmica y bajo gasto son signos inespecíficos comunes a ambas formas de sepsis."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P27)",
+      "correctiveAction": "Repasar las diferencias clínicas y contextuales entre sepsis precoz y sepsis tardía."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta que describe las características de la adrenalina:",
+      "options": [
+        "Es un antagonista β1, por lo que a dosis bajas reduce la frecuencia cardíaca y el gasto cardiaco, efecto contrario que a dosis altas.",
+        "Es un agonista α y β. A dosis bajas/moderadas predominan los efectos β1-β2 (incremento de frecuencia y contractilidad, vasodilatación en músculo esquelético) y a dosis altas predominan los efectos α (vasoconstricción generalizada).",
+        "Es un agonista selectivo α1, por lo que ejerce un efecto vasoconstrictor sin cambios relevantes sobre el gasto cardiaco, aunque sí sobre la frecuencia cardiaca.",
+        "Su efecto sobre los receptores β2 bronquiales es puntual y precisa administrarse justo con otros broncodilatadores para ejercer el efecto buscado."
+      ],
+      "correct": 1,
+      "keyRule": "Adrenalina = agonista α y β: dosis bajas/moderadas → β1-β2 (↑ FC, ↑ contractilidad, broncodilatación); dosis altas → α (vasoconstricción).",
+      "justification": "La adrenalina es un fármaco agonista α y β adrenérgico: a dosis bajas/moderadas predominan los efectos β1 (inotrópico y cronotrópico positivo) y β2 (broncodilatación y vasodilatación muscular), mientras que a dosis altas predomina el efecto α (vasoconstricción y aumento de la presión arterial).",
+      "distractors": [
+        "1 es falsa porque es agonista, no antagonista.",
+        "3 describe mejor el perfil α1 predominante de la noradrenalina.",
+        "4 es falsa porque produce broncodilatación β2 directa sin necesitar coadministración obligatoria."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P28)",
+      "correctiveAction": "Repasar el perfil receptorial dosis-dependiente de adrenalina, noradrenalina, dopamina y dobutamina."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones es correcta?:",
+      "options": [
+        "Los agonistas α1 producen vasoconstricción, como la noradrenalina. Los antagonistas α1 bloquean sus efectos, por lo que son útiles en casos de hipertensión.",
+        "Los agonistas β2 tienen su mayor efecto sobre los bronquios, provocando broncoconstricción.",
+        "Los agonistas β1 disminuyen la frecuencia cardiaca y la contractilidad del corazón, mejorando el gasto cardiaco.",
+        "La dobutamina tiene efecto diurético a dosis medias."
+      ],
+      "correct": 0,
+      "keyRule": "Receptores α1: agonistas (noradrenalina) → vasoconstricción; antagonistas (urapidilo) → vasodilatación (HTA).",
+      "justification": "La estimulación de los receptores α1 en vasos sanguíneos periféricos produce vasoconstricción (efecto predominante de la noradrenalina), mientras que su bloqueo (antagonistas α1 como el urapidilo) produce vasodilatación y descenso de la presión arterial.",
+      "distractors": [
+        "2 es falsa porque los agonistas β2 producen broncodilatación, no broncoconstricción.",
+        "3 es falsa porque los agonistas β1 aumentan (no disminuyen) la FC y la contractilidad.",
+        "4 es falsa porque el efecto dopaminérgico diurético/vasodilatador renal a dosis bajas (1-4 mcg/kg/min) corresponde a la dopamina, no a la dobutamina."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P29)",
+      "correctiveAction": "Repasar la tabla de receptores adrenérgicos α1, α2, β1 y β2."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 12,
+      "topicName": "12. Cardiología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta relacionada con la milrinona:",
+      "options": [
+        "Antagonista cálcico de canal tipo L, utilizado en crisis hipertensivas.",
+        "Inhibidor de la fosfodiesterasa III del AMPc, con efecto inotrópico positivo e importante vasodilatación, utilizado en casos de disfunción miocárdica.",
+        "Agonista α2 adrenérgico puro, utilizado para el tratamiento de arritmias supraventriculares.",
+        "Bloqueante β no selectivo, útil es crisis asmáticas."
+      ],
+      "correct": 1,
+      "keyRule": "Milrinona = inodilatador (inhibidor PDE III → ↑ AMPc → inotrópico + y vasodilatador), útil en poscirugía cardiaca e HTP.",
+      "justification": "La milrinona es un inhibidor de la fosfodiesterasa III del AMPc que actúa como inodilatador: aumenta el calcio intracelular miocárdico (efecto inotrópico positivo) y disminuye las resistencias vasculares sistémicas y pulmonares (vasodilatación), empleándose en disfunción miocárdica y postoperatorio cardiaco pediátrico.",
+      "distractors": [
+        "1 corresponde a calcioantagonistas (como nifedipino o amlodipino).",
+        "3 corresponde a fármacos como la dexmedetomidina.",
+        "4 es falsa y peligrosa porque los betabloqueantes no selectivos pueden desencadenar broncoespasmo en asma."
+      ],
+      "source": "Teste enfermedades con repercusión hemodinámica.pdf (P30)",
+      "correctiveAction": "Repasar los inodilatadores (milrinona y levosimendán) y sus indicaciones en UCIP."
+    }
+  ]
+}
