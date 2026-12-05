@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "source": "Test consejeria de sanidad.pdf (Preguntas 1 a 10)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 10
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "De los siguientes, ¿cuál es un órgano directivo central de la Consejería de Sanidad de Castilla y León?:",
+      "options": [
+        "Consejo de Dirección del Sistema de Salud.",
+        "Dirección General de Salud Pública.",
+        "Agencia de Protección de la Salud y Seguridad Alimentaria.",
+        "Todas son correctas."
+      ],
+      "correct": 1,
+      "keyRule": "Órganos directivos centrales de la Consejería de Sanidad (Decreto 12/2022): Viceconsejería de Asistencia Sanitaria, Planificación y Resultados en Salud; Secretaría General; Dirección General de Salud Pública; Dirección General de Planificación Sanitaria, Investigación e Innovación.",
+      "justification": "Según el Decreto 12/2022, de 5 de mayo, la Consejería de Sanidad de Castilla y León se estructura en cuatro órganos directivos centrales: la Viceconsejería de Asistencia Sanitaria, Planificación y Resultados en Salud; la Secretaría General; la Dirección General de Salud Pública; y la Dirección General de Planificación Sanitaria, Investigación e Innovación.",
+      "distractors": "Ni el Consejo de Dirección del Sistema de Salud ni la extinta Agencia de Protección de la Salud y Seguridad Alimentaria figuran como órganos directivos centrales de la Consejería de Sanidad en el Decreto 12/2022.",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 1) / Consejeria de sanidad. gerencia regional de salud.pdf (Págs. 3 y 5)",
+      "correctiveAction": "Memorizar los cuatro órganos directivos centrales de la Consejería de Sanidad y distinguirlos de los de la Gerencia Regional de Salud."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "De entre estas competencias, ¿cuál no corresponde a la Secretaría General de la Consejería de Sanidad?:",
+      "options": [
+        "La coordinación intraadministrativa de todos los órganos de la Consejería y de la Gerencia Regional de Salud.",
+        "La realización y coordinación de estadísticas en materia sanitaria.",
+        "La difusión de la política sanitaria desarrollada por la Consejería.",
+        "Asesorar al consejero competente en materia de Sanidad."
+      ],
+      "correct": 3,
+      "keyRule": "Secretaría General (Decreto 12/2022 y art. 39 Ley 3/2001): asistencia técnica y administrativa al Consejero, coordinación de órganos, estadísticas sanitarias y difusión de la política sanitaria; no le corresponde el asesoramiento político/sectorial del Consejero.",
+      "justification": "El Decreto 12/2022 atribuye expresamente a la Secretaría General la realización y coordinación de estadísticas en materia sanitaria, la difusión de la política sanitaria desarrollada por la Consejería y la coordinación de los órganos de la Consejería y de la Gerencia Regional de Salud (con el matiz literal de 'interadministrativa' en el texto normativo), mientras que respecto al Consejero le corresponde prestar asistencia técnica y administrativa, pero no 'asesorar al consejero competente en materia de Sanidad'.",
+      "distractors": "Las opciones 2 y 3 reproducen literalmente las competencias recogidas en las letras d) y c) del Decreto 12/2022 para la Secretaría General; la opción 1 recoge la competencia de coordinación de órganos (letra a).",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 2) / Consejeria de sanidad. gerencia regional de salud.pdf (Págs. 3-4)",
+      "correctiveAction": "Repasar las competencias específicas de la Secretaría General en el ámbito de la sanidad según el Decreto 12/2022."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "La realización sistemática de acciones para la educación para la salud de la población y la promoción de hábitos saludables, le corresponde a:",
+      "options": [
+        "La Gerencia Regional de Salud.",
+        "El Consejo de Dirección del Sistema de Salud.",
+        "La Dirección General de Salud Pública.",
+        "La persona titular de la Consejería de Sanidad."
+      ],
+      "correct": 2,
+      "keyRule": "Decreto 12/2022: la Dirección General de Salud Pública realiza sistemáticamente acciones de educación para la salud y promoción de hábitos saludables.",
+      "justification": "De acuerdo con el Decreto 12/2022, de 5 de mayo, corresponde a la Dirección General de Salud Pública la realización sistemática de acciones para la educación para la salud de la población, la promoción de hábitos saludables, así como la dirección estratégica y ulterior evaluación de las actividades encaminadas a la prevención de la enfermedad.",
+      "distractors": "La Gerencia Regional de Salud gestiona los servicios y prestaciones de carácter asistencial; la persona titular de la Consejería ostenta la dirección superior política y preside el Consejo de Dirección.",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 3) / Consejeria de sanidad. gerencia regional de salud.pdf (Pág. 4)",
+      "correctiveAction": "Asociar promoción de hábitos saludables, educación para la salud y vigilancia epidemiológica con la Dirección General de Salud Pública."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "El órgano de deliberación y coordinación de las actividades de la Consejería de Sanidad es el:",
+      "options": [
+        "Consejo Castellano y Leonés de Salud.",
+        "Consejo de Dirección.",
+        "Consejo de Coordinación.",
+        "Consejo de Salud Pública de Castilla y León."
+      ],
+      "correct": 1,
+      "keyRule": "Consejo de Dirección = órgano de deliberación y coordinación de las actividades de la Consejería de Sanidad, presidido por su titular.",
+      "justification": "El Consejo de Dirección es el órgano de deliberación y coordinación de las actividades de la Consejería de Sanidad. Está presidido por la persona titular de la Consejería y lo integran los titulares de la Viceconsejería, la Secretaría General, las Direcciones Generales de la Consejería, el Director Gerente y los Directores Generales de la Gerencia Regional de Salud.",
+      "distractors": "El Consejo Castellano y Leonés de Salud es el órgano colegiado de carácter consultivo, asesoramiento y participación del Sistema de Salud; Consejo de Coordinación y Consejo de Salud Pública de Castilla y León no corresponden al órgano interno de la Consejería.",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 4) / Consejeria de sanidad. gerencia regional de salud.pdf (Pág. 3)",
+      "correctiveAction": "Diferenciar el Consejo de Dirección (deliberación y coordinación de la Consejería) del Consejo Castellano y Leonés de Salud (participación y consulta)."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "Respecto a la Gerencia Regional de Salud, es falso:",
+      "options": [
+        "Es un organismo autónomo adscrito a la Consejería de Sanidad.",
+        "Tiene competencias en materia de sanidad exterior y relaciones y acuerdos internacionales.",
+        "Se estructura en cuatro Direcciones Generales.",
+        "Es la que administra, gestiona los servicios, programas y prestaciones sanitarias de la Comunidad de Castilla y León."
+      ],
+      "correct": 1,
+      "keyRule": "La sanidad exterior y las relaciones/acuerdos internacionales son competencias exclusivas del Estado (art. 149.1.16ª CE), nunca de la Gerencia Regional de Salud.",
+      "justification": "Es falsa la opción 2 porque la sanidad exterior y las relaciones y acuerdos internacionales corresponden en exclusiva al Estado (art. 149.1.16ª de la Constitución Española). La Gerencia Regional de Salud es un organismo autónomo adscrito a la Consejería de Sanidad que administra y gestiona los servicios asistenciales autonómicos y se estructura en cuatro Direcciones Generales.",
+      "distractors": "Las opciones 1, 3 y 4 describen fielmente la naturaleza jurídica, estructura en cuatro Direcciones Generales y finalidad de la Gerencia Regional de Salud según la Ley 8/2010 y el Decreto 42/2016.",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 5) / Consejeria de sanidad. gerencia regional de salud.pdf (Págs. 5-6)",
+      "correctiveAction": "Tener presente el reparto competencial constitucional: la sanidad exterior es competencia exclusiva estatal."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes no es un órgano directivo central de la Gerencia Regional de Salud?:",
+      "options": [
+        "Dirección General de Seguridad Alimentaria.",
+        "Dirección General de Asistencia Sanitaria y Humanización.",
+        "Dirección General de Calidad e Infraestructuras Sanitarias.",
+        "Dirección General de Salud Digital."
+      ],
+      "correct": 0,
+      "keyRule": "4 Direcciones Generales de la GRS: Asistencia Sanitaria y Humanización; Salud Digital; Calidad e Infraestructuras Sanitarias; Personal y Desarrollo Profesional.",
+      "justification": "Según el Decreto 42/2016 (actualizado por el Decreto 16/2022), los cuatro órganos directivos centrales de la Gerencia Regional de Salud son: Dirección General de Asistencia Sanitaria y Humanización, Dirección General de Salud Digital, Dirección General de Calidad e Infraestructuras Sanitarias, y Dirección General de Personal y Desarrollo Profesional. La Dirección General de Seguridad Alimentaria no existe en su estructura.",
+      "distractors": "Las opciones 2, 3 y 4 sí son Direcciones Generales reales de la Gerencia Regional de Salud.",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 6) / Consejeria de sanidad. gerencia regional de salud.pdf (Pág. 6)",
+      "correctiveAction": "Memorizar el nombre exacto de las cuatro Direcciones Generales de la Gerencia Regional de Salud."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Quién ostenta la representación de la Gerencia Regional de Salud?:",
+      "options": [
+        "Su Presidente.",
+        "El Director Gerente.",
+        "El Director Económico, Presupuestario y Financiero.",
+        "El Director General de Asistencia Sanitaria y Humanización."
+      ],
+      "correct": 0,
+      "keyRule": "El Presidente de la GRS (= titular de la Consejería de Sanidad) es el órgano de superior dirección y ostenta la representación del organismo.",
+      "justification": "El Presidente de la Gerencia Regional de Salud (cargo que recae en el titular de la Consejería competente en materia de Sanidad) es el órgano de superior dirección del organismo autónomo y, como tal, ostenta su representación legal e institucional (art. 31 de la Ley 8/2010 y Decreto 42/2016). El Director Gerente solo puede ostentarla por delegación del Presidente.",
+      "distractors": "El Director Gerente ejerce la dirección ejecutiva y gestión ordinaria (y representa solo por delegación); el Director Económico gestiona el área económico-financiera; y las Direcciones Generales desarrollan competencias sectoriales.",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 7) / Consejeria de sanidad. gerencia regional de salud.pdf (Pág. 6)",
+      "correctiveAction": "Distinguir entre el Presidente (superior dirección y representación) y el Director Gerente (dirección ejecutiva y gestión)."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes es el órgano de participación de la Gerencia Regional de Salud?:",
+      "options": [
+        "El Director Gerente.",
+        "La Dirección General de Personal y Desarrollo Profesional.",
+        "El Consejo Regional de Salud.",
+        "La Comisión Permanente del Consejo Castellano y Leones de Salud."
+      ],
+      "correct": 3,
+      "keyRule": "Órgano central superior de participación de la GRS = Comisión Permanente del Consejo Castellano y Leonés de Salud.",
+      "justification": "Tanto en el esquema de órganos centrales como en el epígrafe 2.2 del temario, se establece que el órgano central superior de participación de la Gerencia Regional de Salud es la Comisión Permanente del Consejo Castellano y Leonés de Salud.",
+      "distractors": "El Director Gerente y la Dirección General de Personal y Desarrollo Profesional son órganos centrales de dirección y gestión; el Consejo Regional de Salud no es la denominación del órgano de participación de la GRS en Castilla y León.",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 8) / Consejeria de sanidad. gerencia regional de salud.pdf (Págs. 5 y 8)",
+      "correctiveAction": "Recordar la distinción orgánica en la GRS: órganos de dirección/gestión vs. órgano de participación (Comisión Permanente del Consejo Castellano y Leonés de Salud)."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "El cargo de Director Gerente de la Gerencia Regional de Salud, reúne las siguientes características:",
+      "options": [
+        "En la jerarquía de la administración pública ostenta rango de Consejero.",
+        "Es un órgano colectivo cuyo fin es la dirección ejecutiva y gestión de la Gerencia Regional de Salud.",
+        "Presta asistencia técnica al Presidente de la Gerencia Regional de Salud en cuantos asuntos éste considere convenientes.",
+        "Todas son correctas."
+      ],
+      "correct": 2,
+      "keyRule": "Director Gerente de la GRS: órgano UNIPERSONAL, rango de SECRETARIO GENERAL, nombrado por la Junta a propuesta del Consejero, presta asistencia técnica al Presidente.",
+      "justification": "Entre las funciones del Director Gerente de la Gerencia Regional de Salud recogidas en el Decreto 42/2016 figura literalmente la de prestar asistencia técnica al Presidente de la Gerencia Regional de Salud en cuantos asuntos éste considere convenientes (letra b).",
+      "distractors": "La opción 1 es falsa porque ostenta rango de Secretario General (no de Consejero); la opción 2 es falsa porque es un órgano unipersonal (no colectivo); por tanto, la opción 4 es incorrecta.",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 9) / Consejeria de sanidad. gerencia regional de salud.pdf (Pág. 6)",
+      "correctiveAction": "Fijar los tres rasgos clave del Director Gerente: órgano unipersonal, rango de Secretario General y nombramiento por la Junta a propuesta del Consejero."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Quién asume de forma integrada, en el ámbito del área de salud, la gestión de los recursos, prestaciones, planes y programas de atención sanitaria en los niveles de atención primaria, atención especializada, atención sociosanitaria y de protección de la salud:",
+      "options": [
+        "La Gerencia de Área.",
+        "La Gerencia de Atención Primaria.",
+        "La Gerencia de Asistencia Sanitaria.",
+        "El Director Gerente de la Gerencia Regional de Salud."
+      ],
+      "correct": 2,
+      "keyRule": "Gerencia de Asistencia Sanitaria (Decreto 42/2016) = órgano periférico único por Área de Salud que sustituye a las Gerencias de Salud de Área, Primaria y Especializada.",
+      "justification": "La Gerencia de Asistencia Sanitaria es la institución sanitaria periférica que, en el ámbito del Área de Salud, asume de forma integrada la gestión de los recursos, prestaciones, planes y programas de atención sanitaria en los niveles de atención primaria, atención especializada, atención sociosanitaria y de protección de la salud.",
+      "distractors": "Con el Decreto 42/2016 se estableció una única Gerencia de Asistencia Sanitaria por Área de Salud, sustituyendo a la Gerencia de Salud de Área y eliminando las extintas Gerencias de Atención Primaria y de Atención Especializada; el Director Gerente es un órgano central.",
+      "source": "Test consejeria de sanidad.pdf (Pág. 2, Preg. 10) / Consejeria de sanidad. gerencia regional de salud.pdf (Págs. 8-9)",
+      "correctiveAction": "Recordar los dos órganos periféricos de la GRS: Gerencias de Asistencia Sanitaria y Gerencia de Emergencias Sanitarias."
+    }
+  ]
+}
