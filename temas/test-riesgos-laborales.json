@@ -1,0 +1,962 @@
+{
+  "metadata": {
+    "source": "Test riesgos laborales.pdf (Preguntas 1 a 40)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 40
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿A quién se le considera el padre de la Medicina del Trabajo?:",
+      "options": [
+        "Hipócrates.",
+        "Bernardino Ramazzini.",
+        "Ulrich Ellenbaf.",
+        "Marc Lalonde."
+      ],
+      "correct": 1,
+      "keyRule": "Padre de la Medicina del Trabajo = Bernardino Ramazzini ('De Morbis Artificum Diatriba').",
+      "justification": "En la Edad Moderna, Bernardino Ramazzini publicó 'De Morbis Artificum Diatriba', considerado el primer estudio científico sistemático sobre las enfermedades producidas por el trabajo y las medidas de protección, por lo que es reconocido como el padre de la Medicina del Trabajo.",
+      "distractors": [
+        "A corresponde a la Antigüedad clásica (textos centrados en el trabajo de la minería).",
+        "C (Ulrich Ellenbaf) publicó el primer texto impreso en materia de salud laboral en la Edad Media.",
+        "D (Marc Lalonde) propuso en 1974 los cuatro determinantes de la salud."
+      ],
+      "source": "Test riesgos laborales.pdf (P1)",
+      "correctiveAction": "Repasar la evolución histórica de la salud laboral (Ellenbaf, Ramazzini y Lalonde)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿En qué año se creó la Organización Internacional del Trabajo (OIT)?:",
+      "options": [
+        "1919.",
+        "1934.",
+        "1944.",
+        "1974."
+      ],
+      "correct": 0,
+      "keyRule": "Creación de la OIT = 1919 (con sede en Ginebra).",
+      "justification": "La Organización Internacional del Trabajo (OIT) se creó en 1919 tras la Primera Guerra Mundial, siendo actualmente un organismo especializado de las Naciones Unidas con sede en Ginebra.",
+      "distractors": [
+        "C (1944) corresponde a la promulgación de la Declaración de Filadelfia (10 de mayo de 1944).",
+        "D (1974) corresponde al informe Lalonde.",
+        "B no corresponde a ningún hito fundacional de la OIT."
+      ],
+      "source": "Test riesgos laborales.pdf (P2)",
+      "correctiveAction": "Diferenciar 1919 (creación de la OIT) de 1944 (Declaración de Filadelfia)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿Quién es el órgano científico-técnico especializado de la Administración General del Estado cuya misión es el análisis y estudio de las condiciones de seguridad y salud en el trabajo, así como su promoción y mejora?:",
+      "options": [
+        "OIT.",
+        "INSST.",
+        "ITSS.",
+        "OMS."
+      ],
+      "correct": 1,
+      "keyRule": "INSST (art. 8.1 Ley 31/1995) = órgano científico-técnico especializado de la AGE para análisis, estudio, promoción y mejora de la seguridad y salud laboral.",
+      "justification": "Según el artículo 8.1 de la Ley 31/1995 de Prevención de Riesgos Laborales, el Instituto Nacional de Seguridad y Salud en el Trabajo (INSST) es el órgano científico técnico especializado de la Administración General del Estado con la misión de analizar y estudiar las condiciones de seguridad y salud en el trabajo, así como promover y apoyar su mejora.",
+      "distractors": [
+        "A y D son organismos internacionales (ONU), no órganos de la Administración General del Estado.",
+        "C (ITSS, Inspección de Trabajo y Seguridad Social) ejerce la función de vigilancia y control del cumplimiento normativo."
+      ],
+      "source": "Test riesgos laborales.pdf (P3)",
+      "correctiveAction": "Distinguir las competencias del INSST (órgano científico-técnico) frente a la ITSS (vigilancia y control)."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿Qué es la Comisión Nacional de Seguridad y Salud en el Trabajo?:",
+      "options": [
+        "Un órgano colegiado asesor de las administraciones públicas en la formulación de las políticas de prevención y un órgano de participación institucional en materia de seguridad y salud en el trabajo.",
+        "Un órgano científico técnico especializado de la Administración General del Estado que tiene como misión el análisis y estudio de las condiciones de seguridad y salud en el trabajo.",
+        "Un órgano cuya misión es recoger y ofrecer información fiable y relevante, análisis y herramientas para aumentar los conocimientos, sensibilizar e intercambiar buenas prácticas sobre seguridad y salud en el trabajo.",
+        "Un órgano al que le corresponde la vigilancia y el control de la normativa sobre prevención de riesgos laborales."
+      ],
+      "correct": 0,
+      "keyRule": "Comisión Nacional de Seguridad y Salud en el Trabajo (art. 13 LPRL) = órgano colegiado asesor y de participación institucional.",
+      "justification": "De acuerdo con el artículo 13 de la Ley 31/1995, la Comisión Nacional de Seguridad y Salud en el Trabajo es el órgano colegiado asesor de las Administraciones públicas en la formulación de las políticas de prevención y órgano de participación institucional en materia de seguridad y salud en el trabajo.",
+      "distractors": [
+        "B define al INSST.",
+        "C define la misión de la Agencia Europea para la Seguridad y la Salud en el Trabajo (EU-OSHA).",
+        "D define la función de la Inspección de Trabajo y Seguridad Social (ITSS)."
+      ],
+      "source": "Test riesgos laborales.pdf (P4)",
+      "correctiveAction": "Repasar los órganos institucionales de la Ley 31/1995: INSST, ITSS, CNSST y EU-OSHA."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "De los principios de la acción preventiva, recogidos en el artículo 15 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, señale el incorrecto:",
+      "options": [
+        "Evitar los riesgos y combatirlos en su origen.",
+        "Adaptar el trabajo a la persona y tener en cuenta la evolución de la técnica.",
+        "Sustituir lo peligroso por lo que entrañe poco o ningún peligro y dar las debidas instrucciones a los trabajadores.",
+        "Planificar la prevención y adoptar medidas que antepongan la protección individual a la colectiva."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 15 LPRL: adoptar medidas que antepongan la protección COLECTIVA a la INDIVIDUAL (nunca al revés).",
+      "justification": "La opción 4 es incorrecta porque el artículo 15.1.h de la Ley 31/1995 establece exactamente lo contrario: adoptar medidas que antepongan la protección colectiva a la individual. Los equipos de protección individual solo deben utilizarse cuando los riesgos no puedan evitarse o limitarse suficientemente por medios técnicos de protección colectiva.",
+      "distractors": [
+        "A, B y C recogen literalmente principios válidos del artículo 15 de la LPRL."
+      ],
+      "source": "Test riesgos laborales.pdf (P5)",
+      "correctiveAction": "Memorizar los 9 principios de la acción preventiva del artículo 15 de la Ley 31/1995."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "En relación con la vigilancia de la salud, señale la respuesta incorrecta:",
+      "options": [
+        "Debe ser planificada, documentada y gratuita.",
+        "Los resultados del reconocimiento se comunicarán al empresario y al trabajador.",
+        "Se realizarán los reconocimientos que causen menos molestias al trabajador.",
+        "Los resultados de los reconocimientos no se podrán usar con fines discriminatorios ni en perjuicio del trabajador."
+      ],
+      "correct": 1,
+      "keyRule": "Confidencialidad de la vigilancia de la salud (art. 22 LPRL): los resultados médicos solo se comunican al trabajador afectado (al empresario solo la aptitud).",
+      "justification": "Es incorrecta la opción 2 porque el artículo 22 de la Ley 31/1995 exige respetar el derecho a la intimidad y a la confidencialidad: los resultados de la vigilancia de la salud se comunicarán exclusivamente al trabajador afectado, sin que el empresario pueda acceder al contenido médico sino únicamente a las conclusiones sobre la aptitud para el puesto.",
+      "distractors": [
+        "A, C y D describen características y garantías reales de la vigilancia de la salud según la LPRL."
+      ],
+      "source": "Test riesgos laborales.pdf (P6)",
+      "correctiveAction": "Recordar las garantías del artículo 22 LPRL: gratuidad, voluntariedad, intimidad, confidencialidad y no discriminación."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "Según el artículo 29 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, son obligaciones de los trabajadores todas las siguientes, excepto:",
+      "options": [
+        "Velar por su propia seguridad y salud en el trabajo y por la de aquellas otras personas a las que pueda afectar su actividad profesional, a causa de sus actos y omisiones en el trabajo, de conformidad con su formación y las instrucciones del empresario.",
+        "Utilizar correctamente los medios y equipos de protección facilitados por el empresario, de acuerdo con las instrucciones recibidas de este.",
+        "Evaluar los riesgos y aplicar las medidas necesarias para que no corra peligro su salud.",
+        "No poner fuera de funcionamiento y utilizar correctamente los dispositivos de seguridad existentes o que se instalen en los medios relacionados con su actividad o en los lugares de trabajo."
+      ],
+      "correct": 2,
+      "keyRule": "La evaluación de riesgos y la aplicación de medidas preventivas son deberes del EMPRESARIO, no obligaciones del trabajador (art. 29 LPRL).",
+      "justification": "La opción 3 no es una obligación de los trabajadores, ya que evaluar los riesgos que no puedan evitarse y planificar y aplicar las medidas preventivas corresponde al empresario (artículos 14, 15 y 16 de la LPRL), no al trabajador.",
+      "distractors": [
+        "A, B y D son obligaciones explícitas de los trabajadores recogidas en el artículo 29 de la Ley 31/1995."
+      ],
+      "source": "Test riesgos laborales.pdf (P7)",
+      "correctiveAction": "Distinguir entre obligaciones del empresario (evaluación y protección) y obligaciones de los trabajadores (art. 29 LPRL)."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿Qué diferencia clave hay entre un servicio de prevención propio y uno mancomunado?:",
+      "options": [
+        "El servicio de prevención mancomunado no puede actuar en centros sanitarios.",
+        "El servicio de prevención propio pertenece a una sola empresa y el mancomunado es compartido por varias.",
+        "El servicio de prevención propio es externo y el mancomunado interno.",
+        "El servicio de prevención mancomunado no está regulado por la Ley de Prevención de Riesgos Laborales."
+      ],
+      "correct": 1,
+      "keyRule": "Servicio de prevención propio = una sola empresa; servicio de prevención mancomunado = constituido entre varias empresas.",
+      "justification": "La diferencia fundamental es que el servicio de prevención propio se constituye dentro de una única empresa con medios propios, mientras que el servicio de prevención mancomunado es un servicio común compartido por varias empresas que desarrollan actividades simultáneas en un mismo centro o pertenecen a un mismo sector o grupo.",
+      "distractors": [
+        "A, C y D son falsas: ambos están regulados normativamente, ambos son modalidades internas/propias respecto a las empresas que los constituyen y pueden actuar en el ámbito sanitario."
+      ],
+      "source": "Test riesgos laborales.pdf (P8)",
+      "correctiveAction": "Repasar las modalidades de organización de los servicios de prevención (propio, mancomunado, ajeno y asunción por el empresario)."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "En un centro de salud se detecta un aumento de lesiones musculoesqueléticas entre el personal de Enfermería. ¿Qué especialidad preventiva debe intervenir prioritariamente?:",
+      "options": [
+        "Medicina del trabajo.",
+        "Higiene industrial.",
+        "Seguridad en el trabajo.",
+        "Ergonomía y psicosociología aplicada."
+      ],
+      "correct": 3,
+      "keyRule": "Lesiones musculoesqueléticas, posturas y carga física = Ergonomía y psicosociología aplicada.",
+      "justification": "Según el RD 39/1997, la ergonomía es la disciplina preventiva que estudia la adaptación del puesto de trabajo al trabajador (incluyendo carga de trabajo física, posturas, movimientos repetitivos y fatiga) para prevenir lesiones musculoesqueléticas y enfermedades profesionales.",
+      "distractors": [
+        "A se centra en la vigilancia de la salud y diagnóstico/tratamiento de patología laboral.",
+        "B se ocupa de contaminantes ambientales físicos, químicos o biológicos.",
+        "C tiene como prioridad evitar los accidentes de trabajo."
+      ],
+      "source": "Test riesgos laborales.pdf (P9)",
+      "correctiveAction": "Asociar cada una de las 4 disciplinas preventivas del RD 39/1997 con su ámbito de actuación."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta:",
+      "options": [
+        "En las empresas de 31 a 49 trabajadores el Delegado de Prevención será el Delegado de Personal.",
+        "En las empresas de 31 a 49 trabajadores habrá un Delegado de Prevención, que será elegido por y entre los Delegados de Personal.",
+        "En las empresas de 50 a 100 trabajadores se nombrarán dos Delegados de Prevención.",
+        "En las empresas de 101 a 500 trabajadores se nombrarán tres Delegados de Prevención."
+      ],
+      "correct": 0,
+      "keyRule": "Hasta 30 trabajadores: el Delegado de Prevención ES el Delegado de Personal; de 31 a 49: 1 elegido por y entre los Delegados de Personal.",
+      "justification": "Es incorrecta la opción 1 porque la Ley 31/1995 establece que en las empresas de hasta 30 trabajadores el Delegado de Prevención será el Delegado de Personal, mientras que en las de 31 a 49 trabajadores habrá un Delegado de Prevención elegido por y entre los Delegados de Personal.",
+      "distractors": [
+        "B, C y D reproducen exactamente la escala de Delegados de Prevención del artículo 35.2 de la Ley 31/1995."
+      ],
+      "source": "Test riesgos laborales.pdf (P10)",
+      "correctiveAction": "Memorizar la escala de Delegados de Prevención del artículo 35 de la LPRL."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "Según el artículo 36.2 de la Ley 31/1995, de Prevención de Riesgos Laborales, los Delegados de Prevención NO podrán:",
+      "options": [
+        "Acompañar a los técnicos en las evaluaciones de carácter preventivo del medio ambiente de trabajo, así como a los Inspectores de Trabajo y Seguridad Social en las visitas y verificaciones que realicen en los centros de trabajo para comprobar el cumplimiento de la normativa sobre prevención de riesgos laborales.",
+        "Acceder a toda la información y documentación de la empresa, incluyendo los resultados de la vigilancia de la salud de los trabajadores y el acceso a la información médica de carácter personal.",
+        "Realizar visitas a los lugares de trabajo para ejercer una labor de vigilancia y control del estado de las condiciones de trabajo.",
+        "Recabar del empresario la adopción de medidas de carácter preventivo y para la mejora de los niveles de protección de la seguridad y la salud de los trabajadores."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 36.2.b LPRL: los Delegados de Prevención acceden a documentación preventiva con garantía de confidencialidad, NUNCA a la información médica de carácter personal.",
+      "justification": "La opción 2 es falsa (lo que no pueden hacer) porque, aunque el artículo 36.2.b reconoce el acceso de los Delegados de Prevención a la información y documentación relativa a las condiciones de trabajo, la ley exige expresamente que la información sobre vigilancia de la salud se suministre garantizando el respeto a la confidencialidad, sin acceso a los datos médicos personales individuales.",
+      "distractors": [
+        "A, C y D corresponden a facultades reales de los Delegados de Prevención recogidas en el artículo 36.2 de la LPRL."
+      ],
+      "source": "Test riesgos laborales.pdf (P11)",
+      "correctiveAction": "Repasar las competencias (art. 36.1) y facultades (art. 36.2) de los Delegados de Prevención."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "Según el Real Decreto 286/2006, de 10 de marzo, sobre la protección de la salud y la seguridad de los trabajadores contra los riesgos relacionados con la exposición al ruido, señale la respuesta correcta:",
+      "options": [
+        "El valor límite del nivel de exposición diario equivalente no debe sobrepasar los 80 dB(A).",
+        "El nivel de ruido medio que recibe un trabajador en cualquier instante no debe sobrepasar nunca los 140 dB(C).",
+        "Los valores de exposición que dan lugar a una acción están entre 85 y 87 dB(A) como nivel diario equivalente, y entre 137 y 140 dB(C) como valor pico.",
+        "El valor límite del nivel de exposición diario equivalente no debe sobrepasar los 65 dB(A)."
+      ],
+      "correct": 1,
+      "keyRule": "RD 286/2006 (ruido): límite diario = 87 dB(A); pico límite = 140 dB(C); acción inferior = 80 / 135; acción superior = 85 / 137.",
+      "justification": "De acuerdo con el Real Decreto 286/2006, el valor límite de exposición de pico diario (en cualquier instante) nunca debe sobrepasar los 140 dB(C), siendo el valor límite de exposición diario equivalente de 87 dB(A).",
+      "distractors": [
+        "A y D son falsas porque el límite diario equivalente es 87 dB(A), no 80 ni 65 dB(A).",
+        "C es falsa porque los valores que dan lugar a acción son 80 dB(A)/135 dB(C) (inferiores) y 85 dB(A)/137 dB(C) (superiores)."
+      ],
+      "source": "Test riesgos laborales.pdf (P12)",
+      "correctiveAction": "Memorizar la tabla de valores límite y valores de acción del ruido del RD 286/2006."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con lo expresado en la Ley 31/1995, de Prevención de Riesgos Laborales, una empresa que cuente con una plantilla de 200 trabajadores, ¿cuántos delegados de prevención de riesgos laborales tendrá?:",
+      "options": [
+        "Un delegado de prevención.",
+        "Dos delegados de prevención.",
+        "Tres delegados de prevención.",
+        "Cinco delegados de prevención."
+      ],
+      "correct": 2,
+      "keyRule": "Plantilla de 101 a 500 trabajadores = 3 Delegados de Prevención.",
+      "justification": "Según el artículo 35.2 de la Ley 31/1995, en las empresas de 101 a 500 trabajadores corresponde designar 3 Delegados de Prevención (por lo que una plantilla de 200 trabajadores tendrá tres delegados).",
+      "distractors": [
+        "A corresponde a 31–49 trabajadores (o hasta 30 con el delegado de personal).",
+        "B corresponde a 50–100 trabajadores.",
+        "D corresponde a 1.001–2.000 trabajadores."
+      ],
+      "source": "Test riesgos laborales.pdf (P13)",
+      "correctiveAction": "Repasar los tramos de plantilla para calcular el número de Delegados de Prevención."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes no es un deber de los empresarios?:",
+      "options": [
+        "Proporcionar los equipos de protección individual.",
+        "Formar a los trabajadores de manera teórica y práctica en materia preventiva.",
+        "Controlar el estado de salud de sus trabajadores, con o sin su consentimiento.",
+        "Informar a los trabajadores de posibles riesgos graves e inminentes."
+      ],
+      "correct": 2,
+      "keyRule": "La vigilancia de la salud es voluntaria como norma general: requiere el consentimiento del trabajador (art. 22 LPRL).",
+      "justification": "La opción 3 no es un deber del empresario porque la vigilancia periódica de la salud solo puede llevarse a cabo cuando el trabajador preste su consentimiento, salvo supuestos legales excepcionales y previo informe de los representantes de los trabajadores.",
+      "distractors": [
+        "A, B y D sí constituyen deberes legales del empresario recogidos en el capítulo III de la LPRL."
+      ],
+      "source": "Test riesgos laborales.pdf (P14)",
+      "correctiveAction": "Recordar la regla general de voluntariedad de la vigilancia de la salud y sus excepciones."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "Indique cuál es la respuesta falsa en relación con las medidas de vigilancia y control de la salud de los trabajadores:",
+      "options": [
+        "Se llevarán a cabo respetando siempre el derecho a la intimidad y a la dignidad de la persona.",
+        "Será confidencial toda la información relacionada con su estado de salud.",
+        "Podrán ser comunicados los resultados, de cada una de las pruebas realizadas, al empresario.",
+        "Los resultados de la vigilancia serán comunicados a los trabajadores afectados."
+      ],
+      "correct": 2,
+      "keyRule": "Los resultados de las pruebas médicas son confidenciales y NO se comunican al empresario (solo al trabajador).",
+      "justification": "Es falsa la opción 3 porque el empresario no puede recibir los resultados clínicos de las pruebas realizadas; únicamente se le informará de las conclusiones derivadas en relación con la aptitud del trabajador para el desempeño del puesto o la necesidad de introducir o mejorar medidas preventivas.",
+      "distractors": [
+        "A, B y D reflejan fielmente las garantías de intimidad, confidencialidad y comunicación al trabajador del artículo 22 de la LPRL."
+      ],
+      "source": "Test riesgos laborales.pdf (P15)",
+      "correctiveAction": "Reforzar la distinción entre comunicación al trabajador (resultados) y al empresario (aptitud)."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿A quién corresponde la función de vigilancia y control de la normativa sobre prevención de riesgos laborales?:",
+      "options": [
+        "A la Inspección de Trabajo y Seguridad Social.",
+        "A los sindicatos.",
+        "A las asociaciones de profesionales.",
+        "A la dirección del centro de trabajo."
+      ],
+      "correct": 0,
+      "keyRule": "Vigilancia y control de la normativa sobre PRL = Inspección de Trabajo y Seguridad Social (ITSS, art. 9 LPRL).",
+      "justification": "Según el artículo 9 de la Ley 31/1995, corresponde a la Inspección de Trabajo y Seguridad Social la función de vigilancia y control de la normativa sobre prevención de riesgos laborales, pudiendo proponer sanciones y ordenar la paralización inmediata de trabajos ante riesgo grave e inminente.",
+      "distractors": [
+        "B, C y D no ostentan la potestad inspectora y sancionadora pública atribuida a la ITSS."
+      ],
+      "source": "Test riesgos laborales.pdf (P16)",
+      "correctiveAction": "Asociar la ITSS con la función de vigilancia y control de la normativa de PRL."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "La definición \"aunar los esfuerzos de los empresarios, los trabajadores y la sociedad para mejorar la salud y el bienestar de las personas en el lugar de trabajo\", se corresponde con el concepto de:",
+      "options": [
+        "Salud laboral.",
+        "Vigilancia de salud.",
+        "Evaluación de la salud laboral.",
+        "Promoción de salud en el lugar de trabajo."
+      ],
+      "correct": 3,
+      "keyRule": "Promoción de la salud en el lugar de trabajo = aunar esfuerzos de empresarios, trabajadores y sociedad para mejorar salud y bienestar laboral.",
+      "justification": "De acuerdo con la plantilla oficial y la definición de la Red Europea de Promoción de la Salud en el Trabajo (ENWHP), aunar los esfuerzos de empresarios, trabajadores y sociedad para mejorar la salud y el bienestar en el lugar de trabajo define la promoción de la salud en el lugar de trabajo.",
+      "distractors": [
+        "A, B y C designan respectivamente el concepto general interdisciplinar, la valoración sanitaria periódica de los trabajadores y el análisis evaluativo."
+      ],
+      "source": "Test riesgos laborales.pdf (P17)",
+      "correctiveAction": "Diferenciar los conceptos de salud laboral, vigilancia de la salud y promoción de la salud en el lugar de trabajo."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "La seguridad en el trabajo es la técnica preventiva que:",
+      "options": [
+        "Previene las enfermedades profesionales.",
+        "Estudia la adaptación del trabajo a las personas.",
+        "Tiene como finalidad la lucha contra los accidentes de trabajo.",
+        "Estudia los aspectos psíquicos y sociales del trabajo."
+      ],
+      "correct": 2,
+      "keyRule": "Seguridad en el trabajo = técnica preventiva cuya prioridad es evitar los accidentes de trabajo.",
+      "justification": "Según el RD 39/1997, la seguridad en el trabajo es la especialidad responsable de las técnicas y procedimientos orientados a prevenir y proteger a los trabajadores, siendo su prioridad evitar los accidentes laborales, especialmente los mortales o graves.",
+      "distractors": [
+        "A corresponde a la Higiene Industrial.",
+        "B corresponde a la Ergonomía.",
+        "D corresponde a la Psicosociología aplicada."
+      ],
+      "source": "Test riesgos laborales.pdf (P18)",
+      "correctiveAction": "Distinguir Seguridad en el trabajo (accidentes) de Higiene industrial (enfermedades profesionales)."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "El análisis y estudio de las condiciones de seguridad y salud en el trabajo, así como la promoción y apoyo a la mejora de las mismas es misión de:",
+      "options": [
+        "El Ministerio de Sanidad.",
+        "El Instituto Nacional de Seguridad e Higiene en el Trabajo.",
+        "La Comisión Nacional de la Seguridad y Salud en el Trabajo.",
+        "La Inspección de Trabajo y Seguridad Social."
+      ],
+      "correct": 1,
+      "keyRule": "Análisis y estudio de condiciones + promoción y apoyo a su mejora = INSHT (actual INSST, art. 8.1 LPRL).",
+      "justification": "El artículo 8.1 de la Ley 31/1995 atribuye al Instituto Nacional de Seguridad e Higiene en el Trabajo (actual Instituto Nacional de Seguridad y Salud en el Trabajo, INSST) la misión de analizar y estudiar las condiciones de seguridad y salud en el trabajo, así como promover y apoyar la mejora de las mismas.",
+      "distractors": [
+        "A, C y D no tienen atribuida esta misión científico-técnica específica."
+      ],
+      "source": "Test riesgos laborales.pdf (P19)",
+      "correctiveAction": "Recordar la equivalencia histórica entre INSHT e INSST."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Difícil",
+      "question": "La Comisión Nacional de Seguridad y Salud en el Trabajo conocerá las actuaciones que desarrollen las Administraciones Públicas competentes en materia de promoción de la prevención de riesgos laborales, de asesoramiento técnico y de vigilancia y control, y podrá informar y formular propuestas en relación con dichas actuaciones, específicamente en lo referente a todo lo siguiente, excepto:",
+      "options": [
+        "Evaluación y vigilancia de los organismos, tanto públicos como privados, respecto al cumplimiento de los planes de actuación en materia industrial.",
+        "Criterios y programas generales de actuación.",
+        "Proyectos de disposiciones de carácter general.",
+        "Coordinación de las actuaciones desarrolladas por las Administraciones Públicas competentes en materia laboral."
+      ],
+      "correct": 0,
+      "keyRule": "La CNSST informa y formula propuestas sobre criterios/programas generales, proyectos de disposiciones generales y coordinación en materia laboral (no sobre planes de actuación en materia industrial).",
+      "justification": "De acuerdo con el artículo 13.2 de la Ley 31/1995, la Comisión Nacional de Seguridad y Salud en el Trabajo informa y formula propuestas sobre criterios y programas generales de actuación, proyectos de disposiciones de carácter general y coordinación entre Administraciones competentes en materia laboral, pero no evalúa ni vigila el cumplimiento de planes de actuación en materia industrial.",
+      "distractors": [
+        "B, C y D son competencias expresamente contempladas en el artículo 13.2 de la Ley 31/1995."
+      ],
+      "source": "Test riesgos laborales.pdf (P20)",
+      "correctiveAction": "Repasar las competencias específicas de la Comisión Nacional de Seguridad y Salud en el Trabajo (art. 13.2 LPRL)."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "De acuerdo con el artículo 27 de la Ley de prevención de riesgos laborales, el Gobierno establecerá las limitaciones a la contratación en trabajos que presenten riesgos específicos a:",
+      "options": [
+        "Trabajadores con una discapacidad igual o superior al 33 %.",
+        "Mujeres gestantes de más de 14 semanas.",
+        "Mayores de 60 años y personas en riesgo de exclusión social.",
+        "Menores de 18 años."
+      ],
+      "correct": 3,
+      "keyRule": "Artículo 27 LPRL = Protección de los menores (limitaciones a la contratación de menores de 18 años en trabajos con riesgos específicos).",
+      "justification": "El artículo 27 de la Ley 31/1995 regula la protección de los menores, disponiendo que antes de la incorporación al trabajo de jóvenes menores de dieciocho años el empresario efectuará una evaluación de los puestos y el Gobierno establecerá las limitaciones a la contratación de menores de 18 años en trabajos que presenten riesgos específicos.",
+      "distractors": [
+        "A corresponde a los trabajadores especialmente sensibles (art. 25).",
+        "B corresponde a la protección de la maternidad (art. 26).",
+        "C no constituye el colectivo específico regulado en el artículo 27."
+      ],
+      "source": "Test riesgos laborales.pdf (P21)",
+      "correctiveAction": "Asociar los artículos 25, 26 y 27 de la LPRL: 25 (especialmente sensibles), 26 (maternidad), 27 (menores)."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "Los servicios de prevención deberán estar en condiciones de proporcionar a la empresa todo lo siguiente, excepto:",
+      "options": [
+        "Diseño, implantación y aplicación de un plan de prevención de riesgos laborales.",
+        "Planificación de la actividad preventiva y la determinación de las prioridades en la adopción de las medidas preventivas y la vigilancia de su eficacia.",
+        "Planificación de los turnos de trabajo y seguimiento horario.",
+        "Prestación de los primeros auxilios y planes de emergencia."
+      ],
+      "correct": 2,
+      "keyRule": "Los servicios de prevención asesoran y apoyan en materia preventiva (art. 31.3 LPRL); NO planifican turnos de trabajo ni hacen seguimiento horario.",
+      "justification": "Según el artículo 31.3 de la LPRL, las funciones de los servicios de prevención abarcan el diseño del plan de prevención, la evaluación de factores de riesgo, la planificación preventiva, la información/formación, los primeros auxilios y planes de emergencia, y la vigilancia de la salud, pero no la gestión organizativa de turnos ni el control horario.",
+      "distractors": [
+        "A, B y D son funciones legales propias de los servicios de prevención."
+      ],
+      "source": "Test riesgos laborales.pdf (P22)",
+      "correctiveAction": "Repasar las seis funciones de los servicios de prevención recogidas en el artículo 31.3 de la LPRL."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "Un técnico en higiene industrial es una persona competente para:",
+      "options": [
+        "Realizar mediciones del medio ambiente del trabajo.",
+        "Prever los riesgos para la salud que pueden originarse como resultado de procesos de trabajo, operaciones y equipos y, en consecuencia, asesorar sobre su planificación y diseño.",
+        "Evaluar la exposición de los trabajadores a agentes y factores potencialmente nocivos y evaluar los resultados.",
+        "Analizar las características de los puestos de trabajo y la actividad que se realiza, considerando las capacidades y limitaciones de los trabajadores."
+      ],
+      "correct": 0,
+      "keyRule": "Técnico en higiene industrial = mediciones del medio ambiente de trabajo (plantilla oficial: opción 1).",
+      "justification": "De acuerdo con la plantilla oficial de respuestas, la competencia característica señalada para el técnico en higiene industrial es realizar mediciones del medio ambiente del trabajo (identificación, medición y control de agentes contaminantes físicos, químicos y biológicos).",
+      "distractors": [
+        "B y C describen funciones más amplias o compartidas de evaluación/planificación preventiva general.",
+        "D corresponde al ámbito de la ergonomía y adaptación del puesto."
+      ],
+      "source": "Test riesgos laborales.pdf (P23)",
+      "correctiveAction": "Asociar la higiene industrial con la medición y control de contaminantes en el medio ambiente de trabajo."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "La Escuela Nacional de Medicina de Trabajo está ubicada en Madrid, dentro de otro organismo cuya función es contribuir a mejorar la salud de los ciudadanos y luchar contra las enfermedades a través del fomento de la investigación y la innovación en Ciencias de la Salud y Biomedicina. ¿De qué organismo se trata?:",
+      "options": [
+        "Ministerio de Sanidad.",
+        "Ministerio de Ciencia, Innovación y Universidades.",
+        "Instituto de Salud Carlos III.",
+        "Instituto Nacional de Seguridad y Salud en el Trabajo."
+      ],
+      "correct": 2,
+      "keyRule": "La Escuela Nacional de Medicina del Trabajo (ENMT) está integrada en el Instituto de Salud Carlos III (ISCIII).",
+      "justification": "La Escuela Nacional de Medicina del Trabajo (ENMT), situada en Madrid, forma parte de la estructura del Instituto de Salud Carlos III (ISCIII), organismo público de investigación cuya misión es impulsar la investigación e innovación en Ciencias de la Salud y Biomedicina.",
+      "distractors": [
+        "A y B son departamentos ministeriales, no el organismo público de investigación al que está adscrita directamente la ENMT.",
+        "D (INSST) es el órgano científico-técnico en prevención de riesgos laborales adscrito al Ministerio de Trabajo."
+      ],
+      "source": "Test riesgos laborales.pdf (P24)",
+      "correctiveAction": "Recordar la adscripción de la Escuela Nacional de Medicina del Trabajo al Instituto de Salud Carlos III."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "El riesgo de exposición a radiaciones ionizantes depende del tiempo de exposición, la distancia entre la fuente y la persona, y la materia interpuesta entre ambos. ¿Cómo se denomina el dispositivo encargado de medir la exposición del trabajador a la radiación?:",
+      "options": [
+        "Radiómetro.",
+        "Ionizador.",
+        "Dosímetro.",
+        "Gaussímetro."
+      ],
+      "correct": 2,
+      "keyRule": "Dispositivo para medir la exposición individual del trabajador a radiaciones ionizantes = Dosímetro.",
+      "justification": "Según el temario, un dosímetro es el dispositivo que permite medir la cantidad de radiación (dosis) a la que una persona, un área o un objeto ha estado expuesto, existiendo dosímetros personales de solapa, de extremidades (muñeca, anillo, tobillo) o de cristalino.",
+      "distractors": [
+        "A mide flujo o intensidad de radiación óptica/electromagnética ambiental, no la dosis individual acumulada.",
+        "B genera iones y D mide campos magnéticos."
+      ],
+      "source": "Test riesgos laborales.pdf (P25)",
+      "correctiveAction": "Diferenciar contador Geiger-Müller (detección) de dosímetro (medición de dosis recibida)."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones sobre los delegados de prevención es correcta?:",
+      "options": [
+        "Pueden imponer sanciones al empleador en caso de incumplimiento.",
+        "Participan activamente en las visitas de evaluación de riesgos y tienen acceso a la información preventiva.",
+        "Son designados por la Inspección de Trabajo y Seguridad Social.",
+        "Su labor está limitada a funciones consultivas sin derecho a formación específica."
+      ],
+      "correct": 1,
+      "keyRule": "Los Delegados de Prevención acompañan en las evaluaciones preventivas y acceden a la documentación e información preventiva (art. 36.2 LPRL).",
+      "justification": "Es correcta la opción 2 porque el artículo 36.2 de la LPRL faculta a los Delegados de Prevención para acompañar a los técnicos en las evaluaciones preventivas y a los Inspectores de Trabajo en sus visitas, así como para acceder a la información y documentación preventiva.",
+      "distractors": [
+        "A es falsa porque la potestad sancionadora corresponde a la autoridad laboral a propuesta de la ITSS.",
+        "C es falsa porque son designados por y entre los representantes del personal.",
+        "D es falsa porque tienen derecho a formación específica por cuenta del empresario (art. 37.2)."
+      ],
+      "source": "Test riesgos laborales.pdf (P26)",
+      "correctiveAction": "Repasar las facultades y garantías de los Delegados de Prevención (arts. 36 y 37 LPRL)."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "En un hospital con múltiples turnos de trabajo, ¿qué obligación tiene el empresario respecto a la formación en prevención en materia de prevención de riesgos laborales?:",
+      "options": [
+        "Impartirla exclusivamente durante la jornada laboral habitual.",
+        "Garantizarla solo a los trabajadores del turno diurno.",
+        "Asegurar que sea específica del puesto, gratuita y en horario laboral, preferentemente.",
+        "Subcontratar la formación a cualquier empresa externa."
+      ],
+      "correct": 2,
+      "keyRule": "Formación en PRL (art. 19 LPRL): específica del puesto, teórica y práctica, gratuita y preferentemente dentro de la jornada laboral.",
+      "justification": "El artículo 19 de la LPRL establece que la formación preventiva debe centrarse específicamente en el puesto de trabajo o función de cada trabajador, su coste no recaerá en ningún caso sobre los trabajadores y deberá impartirse, siempre que sea posible, dentro de la jornada de trabajo (o en otras horas descontando el tiempo invertido de la jornada).",
+      "distractors": [
+        "A es falsa porque dice 'exclusivamente', cuando la ley admite otras horas si se descuenta de la jornada.",
+        "B es falsa porque alcanza a todos los trabajadores independientemente de su turno.",
+        "D es falsa porque puede impartirse por la propia empresa con medios propios o concertados."
+      ],
+      "source": "Test riesgos laborales.pdf (P27)",
+      "correctiveAction": "Recordar las condiciones legales de la formación preventiva del artículo 19 LPRL."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "En relación con la vigilancia de la salud según la Ley de Prevención de Riesgos Laborales, ¿cuál de las siguientes afirmaciones es incorrecta?:",
+      "options": [
+        "Debe realizarse respetando el derecho a la intimidad del trabajador.",
+        "Es obligatoria en todo caso, incluso si el trabajador no consiente.",
+        "Puede realizarse de forma anónima para detectar situaciones colectivas de riesgo.",
+        "Debe integrarse dentro de una estrategia preventiva global."
+      ],
+      "correct": 1,
+      "keyRule": "La vigilancia de la salud es voluntaria como norma general y NO es obligatoria en todo caso.",
+      "justification": "Es incorrecta la opción 2 porque, según el artículo 22.1 de la LPRL, la vigilancia de la salud solo podrá llevarse a cabo cuando el trabajador preste su consentimiento, existiendo únicamente excepciones tasadas previo informe de los representantes de los trabajadores.",
+      "distractors": [
+        "A, C y D son afirmaciones acordes con la regulación de la vigilancia de la salud."
+      ],
+      "source": "Test riesgos laborales.pdf (P28)",
+      "correctiveAction": "Repasar el carácter voluntario de la vigilancia de la salud y sus tres excepciones legales."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de estas afirmaciones es cierta respecto a los EPI en el ámbito hospitalario?:",
+      "options": [
+        "El trabajador puede negarse a utilizarlos si le resultan incómodos.",
+        "Solo se consideran EPI los elementos que cubren la cabeza y extremidades.",
+        "Una vez entregado el EPI, su uso queda a criterio del trabajador.",
+        "El empleador debe garantizar su mantenimiento, almacenamiento y formación sobre uso."
+      ],
+      "correct": 3,
+      "keyRule": "Obligaciones del empresario respecto a los EPI (RD 773/1997): entrega gratuita, mantenimiento, almacenamiento, limpieza/desinfección y formación sobre su uso.",
+      "justification": "Según el Real Decreto 773/1997, el empresario está obligado a proporcionar gratuitamente los EPI, informar y formar sobre su uso correcto y velar por su adecuada utilización y mantenimiento (almacenamiento, limpieza, desinfección y reparación conforme a las instrucciones del fabricante).",
+      "distractors": [
+        "A y C son falsas porque el artículo 29 de la LPRL obliga al trabajador a utilizar correctamente los EPI facilitados.",
+        "B es falsa porque un EPI es cualquier equipo destinado a ser llevado o sujetado por el trabajador para protegerle de riesgos (respiratorios, oculares, tronco, etc.)."
+      ],
+      "source": "Test riesgos laborales.pdf (P29)",
+      "correctiveAction": "Repasar las obligaciones del empresario y del trabajador respecto a los EPI (RD 773/1997)."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿Qué característica define legalmente a un \"trabajador especialmente sensible\" según el artículo 25 de la Ley de Prevención de Riesgos Laborales?:",
+      "options": [
+        "Aquel que tiene problemas disciplinarios previos.",
+        "Aquel que sufre enfermedades profesionales únicamente.",
+        "Aquel cuyas características personales, estado biológico o discapacidad lo hacen vulnerable a determinados riesgos.",
+        "Aquel que tiene un contrato de trabajo temporal."
+      ],
+      "correct": 2,
+      "keyRule": "Trabajador especialmente sensible (art. 25 LPRL) = vulnerable por sus características personales, estado biológico conocido o discapacidad.",
+      "justification": "El artículo 25 de la Ley 31/1995 define la protección de los trabajadores especialmente sensibles a determinados riesgos como aquellos que, por sus propias características personales o estado biológico conocido (incluidos quienes tengan reconocida discapacidad física, psíquica o sensorial), sean especialmente sensibles a los riesgos derivados del trabajo.",
+      "distractors": [
+        "A, B y D no se corresponden con la definición legal del artículo 25 LPRL."
+      ],
+      "source": "Test riesgos laborales.pdf (P30)",
+      "correctiveAction": "Recordar la definición de trabajador especialmente sensible del artículo 25 de la LPRL."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿Qué documento es obligatorio en todo hospital público o privado, y debe reflejar la estructura organizativa, responsabilidades y procedimientos preventivos y recursos necesarios para ello?:",
+      "options": [
+        "La memoria anual de riesgos laborales.",
+        "El plan de prevención de riesgos laborales.",
+        "El acta de constitución del Comité de Seguridad y Salud.",
+        "El parte de accidentes de trabajo."
+      ],
+      "correct": 1,
+      "keyRule": "Plan de Prevención de Riesgos Laborales (art. 16 LPRL) = documento obligatorio que integra estructura organizativa, responsabilidades, procedimientos y recursos.",
+      "justification": "El Plan de Prevención de Riesgos Laborales es el instrumento obligatorio a través del cual se integra la prevención en el sistema general de gestión de la empresa u hospital, debiendo incluir la estructura organizativa, las responsabilidades, las funciones, las prácticas, los procedimientos, los procesos y los recursos necesarios.",
+      "distractors": [
+        "A, C y D son documentos específicos o de registro, no el instrumento marco de integración preventiva."
+      ],
+      "source": "Test riesgos laborales.pdf (P31)",
+      "correctiveAction": "Distinguir el Plan de Prevención de Riesgos Laborales de otros documentos preventivos."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿En qué centros de trabajo es obligatorio constituir un Comité de Seguridad y Salud según la Ley de Prevención de Riesgos Laborales?:",
+      "options": [
+        "En todos los centros, independientemente del número de trabajadores.",
+        "En los que tengan al menos 50 trabajadores.",
+        "Solo en aquellos donde un convenio colectivo así lo exija.",
+        "En centros con más de 250 trabajadores."
+      ],
+      "correct": 1,
+      "keyRule": "Comité de Seguridad y Salud (art. 38 LPRL) = obligatorio en empresas o centros de trabajo con 50 o más trabajadores.",
+      "justification": "De acuerdo con el artículo 38 de la Ley 31/1995, se constituirá un Comité de Seguridad y Salud en todas las empresas o centros de trabajo que cuenten con 50 o más trabajadores, siendo un órgano paritario y colegiado de participación.",
+      "distractors": [
+        "A, C y D indican umbrales o condiciones erróneas."
+      ],
+      "source": "Test riesgos laborales.pdf (P32)",
+      "correctiveAction": "Recordar el umbral obligatorio de 50 trabajadores para el Comité de Seguridad y Salud."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones sobre los Delegados de Prevención es correcta?:",
+      "options": [
+        "Son designados por el comité de empresa tras una evaluación de méritos.",
+        "Pueden paralizar la actividad ante riesgo grave sin consultar al empleador.",
+        "Pueden exigir acceso a información sobre la vigilancia de la salud individual de los trabajadores.",
+        "Tienen derecho a formación específica en materia de prevención de riesgos laborales por cuenta del empleador."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 37.2 LPRL: el empresario debe proporcionar a los Delegados de Prevención los medios y formación en materia preventiva que resulten necesarios para el ejercicio de sus funciones.",
+      "justification": "Es correcta la opción 4 porque el artículo 37.2 de la Ley 31/1995 obliga al empresario a proporcionar a los Delegados de Prevención los medios y la formación necesaria en materia preventiva para el ejercicio de sus funciones, con tiempo considerado como de trabajo efectivo y sin coste para ellos.",
+      "distractors": [
+        "A es falsa: son designados por y entre los representantes del personal.",
+        "B es falsa: proponen al órgano de representación de los trabajadores el acuerdo de paralización en caso de riesgo grave e inminente.",
+        "C es falsa: la información médica individual es confidencial."
+      ],
+      "source": "Test riesgos laborales.pdf (P33)",
+      "correctiveAction": "Repasar las garantías y formación de los Delegados de Prevención (art. 37 LPRL)."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "¿De quién es la responsabilidad legal de un accidente de trabajo sufrido por un profesional sanitario al manipular un equipo de radiología en el caso de que el hospital en el que trabaja hubiese contratado un servicio de prevención ajeno?:",
+      "options": [
+        "Del hospital, que no puede delegar su responsabilidad.",
+        "Del servicio de prevención.",
+        "Del trabajador por no leer el manual del equipo.",
+        "Del fabricante del equipo."
+      ],
+      "correct": 0,
+      "keyRule": "El deber de protección y la responsabilidad legal preventiva del empresario/hospital son indelegables aunque exista servicio de prevención ajeno.",
+      "justification": "La responsabilidad legal recae sobre el hospital (empresario), ya que según el artículo 14.4 de la Ley 31/1995 la atribución de funciones preventivas a trabajadores designados o la concertación con un servicio de prevención ajeno no exime al empresario de su responsabilidad.",
+      "distractors": [
+        "B, C y D no sustituyen el deber legal indelegable de protección del empleador."
+      ],
+      "source": "Test riesgos laborales.pdf (P34)",
+      "correctiveAction": "Recordar que la responsabilidad en materia de seguridad y salud laboral del empresario es indelegable."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "¿Quién es responsable de garantizar la protección radiológica en un centro sanitario?:",
+      "options": [
+        "El Comité de Seguridad y Salud.",
+        "El Servicio de Prevención de Riesgos Laborales.",
+        "El empleador o responsable del centro sanitario.",
+        "La autoridad sanitaria competente."
+      ],
+      "correct": 2,
+      "keyRule": "Protección radiológica (RD 1029/2022) = responsabilidad del titular de la práctica / empleador o responsable del centro sanitario.",
+      "justification": "Según el Real Decreto 1029/2022, el titular de la práctica (el empleador o responsable del centro sanitario) es el responsable de garantizar la protección radiológica, delimitar las zonas de trabajo, clasificar al personal expuesto y asegurar el cumplimiento de los límites de dosis.",
+      "distractors": [
+        "A es un órgano consultivo paritario.",
+        "B asesora y apoya técnicamente.",
+        "D ejerce la supervisión administrativa externa."
+      ],
+      "source": "Test riesgos laborales.pdf (P35)",
+      "correctiveAction": "Asociar al titular/empleador del centro sanitario la responsabilidad última de la protección radiológica."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "Según el Real Decreto 1029/2022, de 20 de diciembre, por el que se aprueba el Reglamento sobre protección de la salud contra los riesgos derivados de la exposición a las radiaciones ionizantes, ¿qué límite anual de dosis efectiva se establece para los trabajadores expuestos mayores de edad?:",
+      "options": [
+        "10 mSv.",
+        "20 mSv.",
+        "50 mSv.",
+        "100 mSv."
+      ],
+      "correct": 1,
+      "keyRule": "RD 1029/2022 (art. 11): límite de dosis efectiva para trabajadores expuestos ≥ 18 años = 20 mSv por año oficial.",
+      "justification": "El artículo 11 del Real Decreto 1029/2022 establece un límite de dosis efectiva para trabajadores expuestos (aplicable también a estudiantes y personas en formación ≥ 18 años) de 20 mSv por año oficial.",
+      "distractors": [
+        "A, C y D no corresponden al límite anual de dosis efectiva vigente (50 mSv en un único año aplica como máximo anual al cristalino dentro del límite de 100 mSv en 5 años)."
+      ],
+      "source": "Test riesgos laborales.pdf (P36)",
+      "correctiveAction": "Memorizar los límites de dosis del RD 1029/2022: 20 mSv dosis efectiva, 100 mSv/5 años cristalino (máx 50 mSv/año), 500 mSv piel y extremidades, 1 mSv embarazo/público."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Media",
+      "question": "¿Cuál es la dosis límite anual equivalente para las extremidades (manos, pies) en trabajadores expuestos a radiaciones ionizantes?:",
+      "options": [
+        "20 mSv.",
+        "100 mSv.",
+        "150 mSv.",
+        "500 mSv."
+      ],
+      "correct": 3,
+      "keyRule": "Límite de dosis equivalente para cada extremidad (y para la piel) en trabajadores expuestos = 500 mSv por año oficial.",
+      "justification": "De acuerdo con el artículo 11 del Real Decreto 1029/2022, el límite de dosis equivalente para cada extremidad (manos, antebrazos, pies y tobillos) y para la piel es de 500 mSv por año oficial.",
+      "distractors": [
+        "A (20 mSv) es el límite anual de dosis efectiva.",
+        "B (100 mSv) es el límite para el cristalino en 5 años consecutivos.",
+        "C (150 mSv) es el límite de dosis equivalente en piel para estudiantes de 16 a 18 años."
+      ],
+      "source": "Test riesgos laborales.pdf (P37)",
+      "correctiveAction": "Diferenciar los límites anuales de dosis efectiva (20 mSv) y dosis equivalente en extremidades y piel (500 mSv)."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "María, una enfermera que trabaja en el departamento de radiología de un hospital, acaba de enterarse de que está embarazada. ¿Qué debe garantizar el centro una vez declarado el embarazo?:",
+      "options": [
+        "Que no entre en zonas controladas.",
+        "Que se mantenga alejada de pacientes irradiados.",
+        "Que la dosis al feto no supere 1 mSv durante todo el embarazo.",
+        "Que se le realice una ecografía mensual."
+      ],
+      "correct": 2,
+      "keyRule": "Mujer trabajadora durante el embarazo (art. 12 RD 1029/2022): las condiciones de trabajo garantizarán que la dosis al feto no supere 1 mSv.",
+      "justification": "Según el artículo 12 del Real Decreto 1029/2022, para la trabajadora embarazada se prevén los mismos límites de dosis efectiva que para los miembros del público, debiendo garantizarse que la dosis al feto sea tan baja como sea razonablemente posible y que no supere 1 mSv durante todo el embarazo.",
+      "distractors": [
+        "A, B y D no constituyen la exigencia dosimétrica legal específica establecida por el artículo 12 del RD 1029/2022."
+      ],
+      "source": "Test riesgos laborales.pdf (P38)",
+      "correctiveAction": "Memorizar el límite de dosis fetal durante el embarazo: 1 mSv."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "Según el Real Decreto 664/1997, de 12 de mayo, sobre la protección de los trabajadores contra los riesgos relacionados con la exposición a agentes biológicos durante el trabajo, ¿qué grupo de agentes biológicos incluye aquellos que pueden causar enfermedades graves y suponen un riesgo serio para los trabajadores, pero frente a los que existe una profilaxis o tratamiento eficaz?:",
+      "options": [
+        "Grupo 1.",
+        "Grupo 2.",
+        "Grupo 3.",
+        "Grupo 4."
+      ],
+      "correct": 2,
+      "keyRule": "Agente biológico Grupo 3 (RD 664/1997): enfermedad grave, serio peligro para trabajadores, riesgo de propagación probable y EXISTE generalmente profilaxis o tratamiento eficaz.",
+      "justification": "El artículo 3 del RD 664/1997 define el Grupo 3 como aquel agente biológico que puede causar una enfermedad grave en el hombre y presenta un serio peligro para los trabajadores, con riesgo de que se propague a la colectividad y existiendo generalmente una profilaxis o tratamiento eficaz (por ejemplo, SARS-CoV-2 o Mycobacterium tuberculosis).",
+      "distractors": [
+        "A (Grupo 1): poco probable que cause enfermedad.",
+        "B (Grupo 2): puede causar enfermedad (no grave), poco probable que se propague.",
+        "D (Grupo 4): enfermedad grave, elevado riesgo de propagación y SIN profilaxis o tratamiento eficaz conocido."
+      ],
+      "source": "Test riesgos laborales.pdf (P39)",
+      "correctiveAction": "Memorizar la tabla comparativa de los 4 grupos de agentes biológicos del RD 664/1997."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 9,
+      "topicName": "9. Prevención de riesgos laborales",
+      "difficulty": "Fácil",
+      "question": "En una Unidad de Cuidados Intensivos un profesional de enfermería se pincha accidentalmente con una aguja utilizada en un paciente con VIH. ¿Qué medida preventiva relacionada debe aplicarse con prioridad tras este accidente?:",
+      "options": [
+        "Informar al comité de empresa para que abra expediente disciplinario.",
+        "Dar parte al servicio de prevención solo si hay síntomas clínicos posteriores.",
+        "Activar el protocolo de actuación frente a exposiciones a agentes biológicos y evaluar el riesgo.",
+        "Notificarlo como incidente sin baja laboral, sin necesidad de investigación."
+      ],
+      "correct": 2,
+      "keyRule": "Ante pinchazo accidental (riesgo biológico) = activar de inmediato el protocolo específico de actuación, evaluar el riesgo, seguimiento serológico y profilaxis postexposición si procede.",
+      "justification": "Ante un accidente laboral con riesgo biológico (como un pinchazo percutáneo con aguja contaminada con sangre de paciente con VIH), debe activarse de forma prioritaria e inmediata el protocolo de actuación del centro para evaluar el riesgo de infección, realizar seguimiento serológico y valorar la profilaxis postexposición en tiempo óptimo.",
+      "distractors": [
+        "A, B y D retrasan o impiden la actuación sanitaria y preventiva inmediata tras la exposición biológica."
+      ],
+      "source": "Test riesgos laborales.pdf (P40)",
+      "correctiveAction": "Repasar las medidas de actuación inmediata y la Orden ESS/1451/2013 sobre prevención de lesiones por cortopunzantes."
+    }
+  ]
+}
