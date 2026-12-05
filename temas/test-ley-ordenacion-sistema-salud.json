@@ -1,0 +1,640 @@
+{
+  "metadata": {
+    "source": "Test ley ordenación del sistema de salud.pdf (Preguntas 1 a 30)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "El artículo 43 de la Constitución Española reconoce:",
+      "options": [
+        "El derecho a la Seguridad Social.",
+        "El derecho a la asistencia sanitaria.",
+        "El derecho a la protección de la salud.",
+        "El derecho a la vivienda."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 43.1 CE: reconoce expresamente el derecho a la protección de la salud.",
+      "justification": "El artículo 43.1 de la Constitución Española establece literalmente que «se reconoce el derecho a la protección de la salud», correspondiendo a los poderes públicos organizar y tutelar la salud pública a través de medidas preventivas y de las prestaciones y servicios necesarios.",
+      "distractors": "El derecho a la Seguridad Social se recoge en el artículo 41 CE y el derecho a la vivienda en el artículo 47 CE; el artículo 43 no emplea la fórmula literal «asistencia sanitaria» sino «protección de la salud».",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 1)",
+      "correctiveAction": "Memorizar la redacción exacta del artículo 43 de la Constitución Española (derecho a la protección de la salud)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes NO es un principio general del Sistema de Salud según la Ley General de Sanidad?:",
+      "options": [
+        "Los medios del sistema sanitario se orientarán prioritariamente a la promoción de la salud.",
+        "La asistencia sanitaria pública se extenderá a toda la población española.",
+        "La política de salud se orientará a la superación de los desequilibrios territoriales y sociales.",
+        "La atención especializada tendrá prioridad sobre la atención primaria."
+      ],
+      "correct": 3,
+      "keyRule": "Ley 14/1986, General de Sanidad: prioriza la promoción de la salud y la prevención de la enfermedad, nunca la atención especializada sobre la atención primaria.",
+      "justification": "La Ley 14/1986, de 25 de abril, General de Sanidad orienta los medios y actuaciones del sistema sanitario prioritariamente a la promoción de la salud y a la prevención de las enfermedades, extiende la asistencia sanitaria pública a toda la población española y persigue la superación de los desequilibrios territoriales y sociales, sin otorgar prioridad a la atención especializada sobre la primaria.",
+      "distractors": "Las opciones 1, 2 y 3 reproducen principios generales expresamente recogidos en los artículos 3 y 12 de la Ley General de Sanidad.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 2)",
+      "correctiveAction": "Repasar los principios generales de la Ley 14/1986, General de Sanidad (título I, capítulo I)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "Los servicios sanitarios, administrativos, económicos y otros precisos para el funcionamiento del Sistema de Salud adecuarán su organización y funcionamiento, según la Ley 14/1986, General de Sanidad, a los principios de:",
+      "options": [
+        "Beneficencia, no maleficencia, autonomía y justicia.",
+        "Equidad, eficacia, efectividad y eficiencia.",
+        "Eficacia, celeridad, economía y flexibilidad.",
+        "Eficacia, economía, efectividad y participación."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 7 Ley 14/1986 (LGS): los servicios sanitarios adecuarán su organización y funcionamiento a los principios de eficacia, celeridad, economía y flexibilidad.",
+      "justification": "El artículo 7 de la Ley 14/1986, General de Sanidad, dispone literalmente que los servicios sanitarios, así como los administrativos, económicos y cualesquiera otros precisos para el funcionamiento del Sistema de Salud, adecuarán su organización y funcionamiento a los principios de eficacia, celeridad, economía y flexibilidad.",
+      "distractors": "La opción 1 recoge los cuatro principios bioéticos de Beauchamp y Childress; las opciones 2 y 4 mezclan dimensiones de calidad asistencial o principios generales del sistema.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 3)",
+      "correctiveAction": "Memorizar la tétrada exacta del artículo 7 LGS: eficacia, celeridad, economía y flexibilidad."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes NO es una obligación de los ciudadanos con las instituciones y organismos del sistema sanitario según la Ley General de Sanidad?:",
+      "options": [
+        "Cumplir las prescripciones generales de naturaleza sanitaria comunes a toda la población.",
+        "Cuidar las instalaciones de las instituciones sanitarias.",
+        "Responsabilizarse del uso adecuado de las prestaciones ofrecidas por el sistema sanitario.",
+        "Utilizar las vías de reclamación y de propuestas de sugerencias en los plazos previstos."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 10.12 vs art. 11 LGS: utilizar las vías de reclamación y sugerencias es un DERECHO del usuario, no una obligación.",
+      "justification": "El artículo 11 de la Ley 14/1986, General de Sanidad, establece como obligaciones de los ciudadanos cumplir las prescripciones generales de naturaleza sanitaria comunes a toda la población, cuidar las instalaciones y colaborar en su mantenimiento, y responsabilizarse del uso adecuado de las prestaciones; en cambio, utilizar las vías de reclamación y propuestas de sugerencias en los plazos previstos figura en el artículo 10.12 como un derecho.",
+      "distractors": "Las opciones 1, 2 y 3 corresponden textualmente a las obligaciones recogidas en los apartados 1, 2 y 3 del artículo 11 de la Ley General de Sanidad.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 4)",
+      "correctiveAction": "Diferenciar los derechos del artículo 10 LGS de las tres obligaciones del artículo 11 LGS."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "En relación con la salud mental, la Ley General de Sanidad establece que:",
+      "options": [
+        "La atención se realizará preferentemente en hospitales psiquiátricos especializados.",
+        "Se potenciará la hospitalización completa frente a otros recursos asistenciales.",
+        "La atención se realizará en el ámbito comunitario, potenciando los recursos asistenciales a nivel ambulatorio.",
+        "Se priorizará la atención en unidades específicas separadas de los hospitales generales."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 20 Ley 14/1986 (LGS): la atención a los problemas de salud mental se realizará en el ámbito comunitario, potenciando los recursos ambulatorios y los sistemas de hospitalización parcial.",
+      "justification": "Según el artículo 20 de la Ley 14/1986, General de Sanidad, la atención a los problemas de salud mental de la población se realizará en el ámbito comunitario, potenciando los recursos asistenciales a nivel ambulatorio y los sistemas de hospitalización parcial y atención a domicilio, integrando las unidades psiquiátricas de hospitalización en los hospitales generales.",
+      "distractors": "La LGS supuso precisamente el cierre progresivo del modelo manicomial/psiquiátrico aislado, descartando priorizar hospitales psiquiátricos especializados, la hospitalización completa o unidades separadas de los hospitales generales.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 5)",
+      "correctiveAction": "Recordar los principios del artículo 20 LGS sobre salud mental (enfoque comunitario, ambulatorio e integración en hospitales generales)."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "Según el artículo 13 de la Ley General de Sanidad, las normas necesarias para evitar el intrusismo profesional y la mala práctica las aprueba:",
+      "options": [
+        "El Gobierno.",
+        "Las Comunidades Autónomas.",
+        "La Consejería de Sanidad.",
+        "El Ministerio de Sanidad."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 13 Ley 14/1986 (LGS): el Gobierno aprobará las normas precisas para evitar el intrusismo profesional y la mala práctica.",
+      "justification": "El artículo 13 de la Ley 14/1986, General de Sanidad, atribuye expresamente al Gobierno la aprobación de las normas precisas para evitar el intrusismo profesional y la mala práctica.",
+      "distractors": "Ni las Comunidades Autónomas, ni la Consejería de Sanidad ni el Ministerio de Sanidad por sí solos ostentan esta atribución literal del artículo 13 LGS.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 6)",
+      "correctiveAction": "Asociar el artículo 13 LGS (intrusismo profesional y mala práctica) con el Gobierno."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Cuáles son las competencias exclusivas del Estado en materia sanitaria según la Constitución Española?:",
+      "options": [
+        "Sanidad exterior, bases y coordinación general de la sanidad y legislación sobre productos farmacéuticos.",
+        "Organización y gestión de todos los servicios sanitarios.",
+        "Planificación y ejecución de la política de salud.",
+        "La organización, funciones, asignación de medios personales y materiales de los Servicios de Salud."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 149.1.16ª CE: competencia exclusiva del Estado sobre sanidad exterior, bases y coordinación general de la sanidad y legislación sobre productos farmacéuticos.",
+      "justification": "El artículo 149.1.16ª de la Constitución Española atribuye al Estado la competencia exclusiva en materia de sanidad exterior, bases y coordinación general de la sanidad, y legislación sobre productos farmacéuticos.",
+      "distractors": "La organización, gestión, planificación y ejecución de los servicios de salud y sus medios personales y materiales corresponden a las Comunidades Autónomas conforme a sus Estatutos de Autonomía (art. 148.1.21ª CE y LGS).",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 7)",
+      "correctiveAction": "Memorizar las tres materias del artículo 149.1.16ª CE (sanidad exterior, bases y coordinación general, y legislación sobre productos farmacéuticos)."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Quién organizará los servicios de salud?:",
+      "options": [
+        "El Estado, de acuerdo con la Constitución.",
+        "Las Comunidades Autónomas, de acuerdo con la Ley General de Sanidad.",
+        "Los Ayuntamientos, de acuerdo con sus ordenanzas.",
+        "El Estado y las Comunidades Autónomas conjuntamente, en función de sus competencias."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 50 LGS: cada Comunidad Autónoma constituye y gestiona su Servicio de Salud conforme a la Ley General de Sanidad.",
+      "justification": "Según la Ley 14/1986, General de Sanidad (artículos 49 y 50), las Comunidades Autónomas organizarán los servicios de salud en su ámbito territorial, constituyendo un Servicio de Salud gestionado bajo su responsabilidad de acuerdo con la propia ley.",
+      "distractors": "El Estado establece las bases y la coordinación general, y los Ayuntamientos no organizan servicios de salud autónomos ni existe cogestión directa con el Estado para la organización de cada Servicio de Salud autonómico.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 8)",
+      "correctiveAction": "Distinguir entre la competencia estatal (bases y coordinación general) y la autonómica (organización y gestión de los servicios de salud)."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "Respecto a las Áreas de Salud, señale la incorrecta:",
+      "options": [
+        "Son estructuras fundamentales del sistema sanitario.",
+        "Gestionan centros del Servicio de Salud.",
+        "Como regla general, la integran entre 100.000 y 150.000 personas.",
+        "Se delimitan teniendo en cuenta factores geográficos, socioeconómicos, demográficos, laborales, epidemiológicos, culturales y climatológicos."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 56.5 LGS: como regla general, el Área de Salud atiende a una población entre 200.000 y 250.000 habitantes (NO 100.000-150.000).",
+      "justification": "Es incorrecta la opción 3 porque el artículo 56.5 de la Ley General de Sanidad establece que, como regla general, el Área de Salud extenderá su acción a una población no inferior a 200.000 habitantes ni superior a 250.000 (salvo excepciones como Baleares, Canarias, Ceuta y Melilla, o que cada provincia cuente al menos con un Área).",
+      "distractors": "Las opciones 1, 2 y 4 recogen correctamente la definición, función de gestión y factores de delimitación de las Áreas de Salud según el artículo 56 de la Ley General de Sanidad.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 9)",
+      "correctiveAction": "Recordar el rango poblacional general del Área de Salud según la LGS: 200.000 a 250.000 habitantes."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes funciones no la asumen los centros de salud?:",
+      "options": [
+        "Albergar la estructura física de consultas y servicios asistenciales personales correspondientes a la población en que se ubica.",
+        "Servir como centro de reunión entre los equipos de gestión y los profesionales sanitarios.",
+        "Mejorar la organización administrativa de la atención de salud en su zona de influencia.",
+        "Facilitar el trabajo en equipo de los profesionales sanitarios de la zona."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 63 LGS: el centro de salud sirve como centro de reunión entre la COMUNIDAD y los profesionales sanitarios (no entre los equipos de gestión y los profesionales).",
+      "justification": "El artículo 63 de la Ley 14/1986, General de Sanidad, establece entre las funciones de los centros de salud servir como centro de reunión entre la comunidad y los profesionales sanitarios, además de albergar la estructura física de consultas y servicios asistenciales, facilitar el trabajo en equipo y mejorar la organización administrativa en su zona de influencia.",
+      "distractors": "Las opciones 1, 3 y 4 reproducen literalmente tres de las funciones enumeradas en el artículo 63 de la Ley General de Sanidad.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 10)",
+      "correctiveAction": "Repasar las funciones exactas de los centros de salud en el artículo 63 de la Ley General de Sanidad."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta. Según la Ley General de Sanidad, en la delimitación de las zonas básicas de salud deberá tenerse en cuenta:",
+      "options": [
+        "El grado de concentración o dispersión de la población.",
+        "Las características epidemiológicas de la zona.",
+        "Las características geográficas de la zona.",
+        "Las distancias máximas de las agrupaciones de población más alejadas de los servicios y el tiempo normal a invertir en su recorrido usando los medios ordinarios."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 62.2 LGS: en la delimitación de las Zonas Básicas de Salud se consideran distancias máximas/tiempo, concentración o dispersión poblacional, características epidemiológicas e instalaciones/recursos; NO «características geográficas» (propias de las Áreas de Salud).",
+      "justification": "Según el artículo 62.2 de la Ley General de Sanidad, para delimitar las zonas básicas de salud se tendrán en cuenta: las distancias máximas de las agrupaciones más alejadas y el tiempo normal de recorrido, el grado de concentración o dispersión de la población, las características epidemiológicas de la zona y las instalaciones y recursos sanitarios de la zona; las «características geográficas» corresponden al criterio de delimitación de las Áreas de Salud (art. 56.4).",
+      "distractors": "Las opciones 1, 2 y 4 figuran literalmente en las letras b), c) y a) del artículo 62.2 de la Ley General de Sanidad.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 11)",
+      "correctiveAction": "Distinguir los criterios de delimitación de las Áreas de Salud (art. 56.4 LGS) de los de las Zonas Básicas de Salud (art. 62.2 LGS)."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "El artículo 2 de la Ley 8/2010 recoge los principios rectores del Sistema de Salud de Castilla y León. De los siguientes, ¿cuál es falso?:",
+      "options": [
+        "La humanización de la asistencia sanitaria y la atención personalizada al paciente.",
+        "La superación de las desigualdades socioeconómicas y la eliminación de los desequilibrios territoriales.",
+        "La integración territorial y la coordinación funcional de todos los recursos sanitarios públicos y privados.",
+        "La mejora continua de la calidad y la seguridad de los servicios y actuaciones."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 2 Ley 8/2010: contempla la integración territorial y coordinación funcional de todos los recursos sanitarios PÚBLICOS (no privados).",
+      "justification": "El artículo 2 de la Ley 8/2010, de 30 de agosto, de Ordenación del Sistema de Salud de Castilla y León, recoge como principio rector la integración territorial y la coordinación funcional de todos los recursos sanitarios públicos (no de todos los públicos y privados).",
+      "distractors": "Las opciones 1, 2 y 4 reproducen principios rectores verdaderos recogidos en el artículo 2 de la Ley 8/2010.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 2, Preg. 12)",
+      "correctiveAction": "Revisar el artículo 2 de la Ley 8/2010 fijándose en el matiz «recursos sanitarios públicos»."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "No es una función propia de la Consejería de Sanidad:",
+      "options": [
+        "La propuesta de creación de nuevas Áreas de Salud.",
+        "La actualización de la cartera de servicios.",
+        "La concertación de acuerdos sanitarios con otros países.",
+        "La acreditación, autorización, seguimiento, control y evaluación de los centros, servicios y establecimientos sanitarios, tanto públicos como privados."
+      ],
+      "correct": 2,
+      "keyRule": "Los acuerdos sanitarios internacionales / sanidad exterior son competencia exclusiva del Estado (art. 149.1.16ª CE), no de la Consejería de Sanidad.",
+      "justification": "La concertación de acuerdos sanitarios con otros países pertenece al ámbito de las relaciones internacionales y la sanidad exterior, competencia exclusiva del Estado conforme al artículo 149.1.16ª de la Constitución Española, por lo que no es una función de la Consejería de Sanidad autonómica.",
+      "distractors": "La propuesta de nuevas Áreas de Salud, la actualización de la cartera de servicios autonómica y la autorización/acreditación/control de centros sanitarios públicos y privados sí corresponden a la Consejería competente en materia de sanidad (art. 7 Ley 8/2010).",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 13)",
+      "correctiveAction": "Distinguir las competencias de la Consejería de Sanidad (art. 7 Ley 8/2010) de las competencias estatales exclusivas."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "¿Quién nombra y cesa al Defensor del Usuario del Sistema de Salud de Castilla y León?:",
+      "options": [
+        "La Junta de Castilla y León.",
+        "El/la Consejero/a de Sanidad.",
+        "El/la director/a Gerente del Servicio Regional de Salud.",
+        "Las Cortes de Castilla y León."
+      ],
+      "correct": 0,
+      "keyRule": "El Defensor del Usuario del Sistema de Salud de Castilla y León es nombrado y cesado por la Junta de Castilla y León (a propuesta de la Consejería de Sanidad).",
+      "justification": "Conforme a la Ley 8/2010 de Ordenación del Sistema de Salud de Castilla y León, el nombramiento y cese del Defensor del Usuario corresponde a la Junta de Castilla y León, a propuesta de la persona titular de la Consejería competente en materia de sanidad.",
+      "distractors": "El Consejero de Sanidad formula la propuesta, pero el nombramiento y cese formal corresponde a la Junta de Castilla y León (no al Director Gerente ni a las Cortes).",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 14)",
+      "correctiveAction": "Memorizar qué órganos nombra la Junta de Castilla y León en el Sistema de Salud (Defensor del Usuario, Director Gerente y órganos directivos de la GRS)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "No es una competencia de la Junta de Castilla y León en materia sanitaria:",
+      "options": [
+        "La aprobación de modificaciones de los límites de las Áreas de Salud, cuando los cambios no alteren los límites provinciales.",
+        "Desarrollar la legislación sanitaria, en el ejercicio de la potestad reglamentaria.",
+        "Aprobar la estructura orgánica de la Gerencia Regional de Salud de Castilla y León.",
+        "Nombrar y cesar a los titulares de los órganos directivos de la Gerencia Regional de Salud de Castilla y León."
+      ],
+      "correct": 0,
+      "keyRule": "Ley 8/2010: la Junta aprueba la modificación de los límites de las Áreas de Salud de forma general, mientras que cuando no alteren los límites provinciales su aprobación corresponde a la Consejería de Sanidad.",
+      "justification": "Según los artículos 6 y 7 de la Ley 8/2010, de Ordenación del Sistema de Salud de Castilla y León, corresponde a la Junta desarrollar reglamentariamente la legislación sanitaria, aprobar la estructura orgánica de la Gerencia Regional de Salud y nombrar y cesar a sus órganos directivos; la aprobación de modificaciones de los límites de las Áreas de Salud cuando no alteren los límites provinciales no corresponde a la Junta (sino a la Consejería de Sanidad).",
+      "distractors": "Las opciones 2, 3 y 4 son competencias expresamente atribuidas a la Junta de Castilla y León en el artículo 6 de la Ley 8/2010.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 15)",
+      "correctiveAction": "Repasar el reparto de competencias entre la Junta de Castilla y León (art. 6) y la Consejería de Sanidad (art. 7) en la Ley 8/2010."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la puerta de acceso de los usuarios a las prestaciones del Sistema Público de Salud?:",
+      "options": [
+        "La cartilla sanitaria individual.",
+        "La cartilla sanitaria familiar.",
+        "La tarjeta sanitaria.",
+        "La tarjeta sanitaria individual."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 10 Ley 8/2010: el acceso de los usuarios a las prestaciones del Sistema Público de Salud se facilitará a través de la tarjeta sanitaria individual.",
+      "justification": "El artículo 10 de la Ley 8/2010, de Ordenación del Sistema de Salud de Castilla y León, establece expresamente que el acceso de los usuarios a las prestaciones del Sistema Público de Salud se facilitará a través de la tarjeta sanitaria individual.",
+      "distractors": "No se denomina cartilla sanitaria individual ni familiar, y la opción 3 omite el término legal exacto «individual».",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 16) / SIMULACRO 2 resuelto.pdf (P12)",
+      "correctiveAction": "Recordar la denominación exacta del artículo 10 de la Ley 8/2010: «tarjeta sanitaria individual»."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "¿Quién define, delimita, desarrolla su estructura y modifica las Demarcaciones Sanitarias?:",
+      "options": [
+        "La Junta de Castilla y León.",
+        "El/la directora/a Gerente del Servicio Regional de Salud.",
+        "La Consejería de Sanidad.",
+        "El/la gerente del Área de Salud correspondiente."
+      ],
+      "correct": 2,
+      "keyRule": "Ley 8/2010: corresponde a la Consejería de Sanidad definir, delimitar, desarrollar la estructura y modificar las Demarcaciones Sanitarias.",
+      "justification": "Conforme a la Ley 8/2010 de Ordenación del Sistema de Salud de Castilla y León, corresponde a la Consejería competente en materia de sanidad definir, delimitar, desarrollar su estructura y modificar las Demarcaciones Sanitarias en las que se ordena territorialmente la atención sanitaria.",
+      "distractors": "Ni la Junta de Castilla y León, ni el Director Gerente ni los gerentes de Área tienen atribuida la definición y modificación de las Demarcaciones Sanitarias.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 17)",
+      "correctiveAction": "Asociar la regulación de las Demarcaciones Sanitarias con la Consejería de Sanidad."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "El marco territorial básico en el que se presta la atención primaria de salud es:",
+      "options": [
+        "El área de salud.",
+        "La zona básica de salud.",
+        "El centro de salud.",
+        "El equipo de atención primaria de salud."
+      ],
+      "correct": 1,
+      "keyRule": "Zona Básica de Salud = marco territorial elemental/básico en el que se presta la atención primaria de salud (art. 19 Ley 8/2010).",
+      "justification": "Tanto la Ley General de Sanidad como la Ley 8/2010 de Ordenación del Sistema de Salud de Castilla y León definen la Zona Básica de Salud como el marco territorial elemental o básico en el que se presta la atención primaria de salud.",
+      "distractors": "El área de salud es la estructura fundamental de nivel superior (que agrupa zonas básicas); el centro de salud es la estructura física y funcional; y el equipo de atención primaria es la estructura organizativa de profesionales.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 18)",
+      "correctiveAction": "Distinguir Zona Básica de Salud (marco territorial básico), Centro de Salud (estructura física) y Equipo de Atención Primaria (profesionales)."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "Entre los principios que se incluyen en el artículo 2 de la Ley 8/2010, no se encuentra:",
+      "options": [
+        "Participación de los ciudadanos.",
+        "Universalidad y equidad.",
+        "Integración de los recursos sanitarios públicos y privados en una misma red.",
+        "Impulso de la formación continua."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 2 Ley 8/2010: no contempla la integración de los recursos privados en una misma red con los públicos.",
+      "justification": "El artículo 2 de la Ley 8/2010 incluye la participación de los ciudadanos, la universalidad y equidad, y el impulso de la formación continua, pero limita la integración territorial y coordinación funcional a los recursos sanitarios públicos, sin integrar los recursos privados en una misma red.",
+      "distractors": "Las opciones 1, 2 y 4 forman parte del catálogo de principios rectores del artículo 2 de la Ley 8/2010.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 19)",
+      "correctiveAction": "Recordar que la integración en red del artículo 2 de la Ley 8/2010 se refiere exclusivamente a los recursos públicos."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "Las prestaciones sanitarias se ordenan funcionalmente de forma integral y coordinada en:",
+      "options": [
+        "Atención primaria, atención especializada y atención de urgencia.",
+        "Atención primaria, atención especializada y atención sociosanitaria.",
+        "Atención primaria, atención especializada, atención de urgencia y salud pública.",
+        "Atención primaria, atención especializada, salud pública, atención de urgencia y atención sociosanitaria."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 14 Ley 8/2010: ordenación funcional en 5 ámbitos: atención primaria, atención especializada, salud pública, atención de urgencia y atención sociosanitaria.",
+      "justification": "El artículo 14 de la Ley 8/2010 ordena funcionalmente las prestaciones sanitarias de forma integral y coordinada en cinco bloques: atención primaria, atención especializada, salud pública, atención de urgencia y atención sociosanitaria.",
+      "distractors": "Las opciones 1, 2 y 3 son incompletas al omitir alguno de los cinco ámbitos funcionales establecidos en el artículo 14.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 20)",
+      "correctiveAction": "Memorizar los 5 niveles/ámbitos de ordenación funcional de la Ley 8/2010 (primaria, especializada, salud pública, urgencia y sociosanitaria)."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "La jefatura superior del personal de la Gerencia Regional de Salud le corresponde:",
+      "options": [
+        "A la persona titular de la Consejería de Sanidad.",
+        "A la persona titular de la Dirección Gerencia del organismo.",
+        "A la Junta de Castilla y León.",
+        "A la persona titular de la Dirección económica, presupuestaria y financiera del organismo."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 32 Ley 8/2010: el Director o Directora Gerente ejerce la dirección ejecutiva, la gestión ordinaria y la jefatura superior del personal de la Gerencia Regional de Salud.",
+      "justification": "Según el artículo 32 de la Ley 8/2010, de Ordenación del Sistema de Salud de Castilla y León, corresponde a la persona titular de la Dirección Gerencia de la Gerencia Regional de Salud ejercer la jefatura superior del personal adscrito al organismo autónomo.",
+      "distractors": "La persona titular de la Consejería ostenta la Presidencia (dirección política y representación superior); la Junta aprueba la estructura orgánica; y la Dirección económica gestiona los recursos económicos y presupuestarios.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 21)",
+      "correctiveAction": "Repasar las funciones específicas del Director Gerente de la GRS en el artículo 32 de la Ley 8/2010."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes no es un Órgano de Dirección y Gestión de la Gerencia Regional de Salud?:",
+      "options": [
+        "La Presidencia.",
+        "La Dirección Gerencia.",
+        "La Dirección económica, presupuestaria y financiera.",
+        "El Consejo Castellano y Leonés de Salud."
+      ],
+      "correct": 3,
+      "keyRule": "El Consejo Castellano y Leonés de Salud es un órgano consultivo, de asesoramiento y participación adscrito a la Consejería de Sanidad (art. 43 Ley 8/2010), NO un órgano de dirección y gestión de la GRS.",
+      "justification": "Los órganos de dirección y gestión de la Gerencia Regional de Salud son la Presidencia, la Dirección Gerencia y los órganos directivos centrales (como la Dirección económica, presupuestaria y financiera). El Consejo Castellano y Leonés de Salud es el órgano colegiado superior de carácter consultivo, de asesoramiento y participación del Sistema de Salud, adscrito a la Consejería de Sanidad.",
+      "distractors": "Las opciones 1, 2 y 3 corresponden a órganos directivos y de gestión de la Gerencia Regional de Salud.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 22)",
+      "correctiveAction": "Diferenciar los órganos de dirección y gestión de la GRS del Consejo Castellano y Leonés de Salud."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "Entre las funciones del Director o Directora Gerente de la Gerencia Regional de Salud no se incluyen:",
+      "options": [
+        "Ostentar la representación del Organismo Autónomo por delegación del Presidente.",
+        "Proceder a la evaluación de las actividades e inspeccionar los diferentes órganos de la Gerencia.",
+        "Conceder subvenciones en el ámbito de las competencias de la Gerencia, de acuerdo con los principios de publicidad, concurrencia y objetividad.",
+        "Dictar instrucciones y circulares relativas al funcionamiento y organización interna de la Gerencia."
+      ],
+      "correct": 2,
+      "keyRule": "En la Ley 8/2010, la concesión de subvenciones corresponde a la Presidencia de la Gerencia Regional de Salud (art. 31), no al Director Gerente.",
+      "justification": "Según la Ley 8/2010, de Ordenación del Sistema de Salud de Castilla y León, conceder subvenciones en el ámbito de competencias de la Gerencia corresponde a la Presidencia del organismo autónomo (artículo 31), mientras que el Director o Directora Gerente asume la representación por delegación del Presidente, la evaluación e inspección interna y la emisión de instrucciones y circulares de funcionamiento.",
+      "distractors": "Las opciones 1, 2 y 4 corresponden a funciones propias del Director o Directora Gerente recogidas en el artículo 32 de la Ley 8/2010.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 23)",
+      "correctiveAction": "Distinguir las competencias del Presidente de la GRS (art. 31) de las del Director Gerente (art. 32)."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "El órgano colegiado de asesoramiento al Sistema de Salud de Castilla y León en temas científicos y técnicos sanitarios, es:",
+      "options": [
+        "El Consejo Asesor Científico-Técnico de Sanidad.",
+        "El Consejo Regional de Salud.",
+        "El Instituto de Estudios de Ciencias de la Salud de Castilla y León.",
+        "El Consejo Castellano y Leonés de Salud."
+      ],
+      "correct": 0,
+      "keyRule": "Consejo Asesor Científico-Técnico de Sanidad = órgano colegiado de asesoramiento al Sistema de Salud de Castilla y León en temas científicos y técnicos sanitarios.",
+      "justification": "La Ley 8/2010 contempla el Consejo Asesor Científico-Técnico de Sanidad como el órgano colegiado encargado del asesoramiento al Sistema de Salud de Castilla y León en cuestiones de carácter científico y técnico sanitario.",
+      "distractors": "El Consejo Castellano y Leonés de Salud es el órgano superior consultivo y de participación social/institucional; el Instituto de Estudios de Ciencias de la Salud (IECSCYL) es una fundación pública dedicada a la formación, investigación y docencia.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 24)",
+      "correctiveAction": "Diferenciar el Consejo Asesor Científico-Técnico de Sanidad del Consejo Castellano y Leonés de Salud y del IECSCYL."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "Son fuentes de financiación de la Gerencia Regional de Salud todas las siguientes, excepto:",
+      "options": [
+        "Los productos y rentas de toda índole, procedentes de sus bienes y derechos.",
+        "Las subvenciones, donaciones y cualquier otra aportación voluntaria de entidades y particulares.",
+        "Los ingresos procedentes de prestaciones de servicio por asistencia sanitaria.",
+        "Las aportaciones que deben realizar las instituciones sanitarias privadas con cargo a su presupuesto."
+      ],
+      "correct": 3,
+      "keyRule": "La GRS se financia con asignaciones presupuestarias, rendimientos de sus bienes, subvenciones/donaciones voluntarias e ingresos por prestaciones asistenciales; nunca con aportaciones obligatorias de centros privados.",
+      "justification": "Según la Ley 8/2010, los recursos económicos de la Gerencia Regional de Salud proceden de las consignaciones presupuestarias de la Comunidad, los productos y rentas de sus bienes y derechos, las subvenciones y aportaciones voluntarias, y los ingresos por prestaciones asistenciales (por ejemplo, a terceros obligados al pago), sin que exista obligación de las instituciones sanitarias privadas de aportar fondos con cargo a su presupuesto.",
+      "distractors": "Las opciones 1, 2 y 3 sí figuran como fuentes de financiación de la Gerencia Regional de Salud en la Ley 8/2010.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 3, Preg. 25)",
+      "correctiveAction": "Repasar las fuentes de financiación de la Gerencia Regional de Salud en la Ley 8/2010."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "El Plan de Salud de Castilla y León será aprobado por:",
+      "options": [
+        "Las Cortes de Castilla y León.",
+        "El Congreso de los Diputados.",
+        "La Junta de Castilla y León.",
+        "El Consejo Castellano y Leonés de Salud."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 6 y Título V Ley 8/2010: el Plan de Salud de Castilla y León es aprobado por la Junta de Castilla y León (a propuesta de la Consejería de Sanidad).",
+      "justification": "De acuerdo con la Ley 8/2010, de Ordenación del Sistema de Salud de Castilla y León, corresponde a la Junta de Castilla y León la aprobación del Plan de Salud de Castilla y León, a propuesta de la persona titular de la Consejería competente en materia de sanidad.",
+      "distractors": "El Consejo Castellano y Leonés de Salud informa previamente el Plan, pero no lo aprueba; las Cortes y el Congreso no son los órganos competentes para su aprobación.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 4, Preg. 26)",
+      "correctiveAction": "Recordar que la Junta de Castilla y León aprueba el Plan de Salud autonómico."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "El órgano colegiado de carácter consultivo, de asesoramiento y de participación en el Sistema de Salud de Castilla y León, en el ámbito de la Comunidad de Castilla y León, adscrito a la Consejería de Sanidad, es:",
+      "options": [
+        "El Consejo Castellano y Leonés de Salud.",
+        "El Sistema de Información de Salud.",
+        "El Sistema de Atención de Salud al ciudadano.",
+        "El Consejo Interterritorial de Salud."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 43 Ley 8/2010: el Consejo Castellano y Leonés de Salud es el órgano colegiado superior de carácter consultivo, asesoramiento y participación, adscrito a la Consejería de Sanidad.",
+      "justification": "El artículo 43 de la Ley 8/2010 define al Consejo Castellano y Leonés de Salud como el órgano colegiado superior de carácter consultivo, de asesoramiento y de participación en el Sistema de Salud de Castilla y León en el ámbito autonómico, adscrito a la Consejería competente en materia de sanidad.",
+      "distractors": "El Consejo Interterritorial es el órgano de coordinación del SNS a nivel estatal; las opciones 2 y 3 no designan órganos colegiados de participación.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 4, Preg. 27)",
+      "correctiveAction": "Memorizar la definición del Consejo Castellano y Leonés de Salud (art. 43 Ley 8/2010)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "Se tipifican como infracciones sanitarias graves todas las siguientes, excepto:",
+      "options": [
+        "Dificultar o impedir el disfrute de cualquiera de los derechos reconocidos en la Ley 8/2010 a las personas.",
+        "El incumplimiento del deber relativo al correcto uso de las instalaciones y servicios sanitarios con el fin de garantizar su conservación y funcionamiento, que perjudique gravemente la prestación de los servicios sanitarios.",
+        "La resistencia a suministrar datos, facilitar información o prestar colaboración a las autoridades sanitarias del Sistema Público de Salud de Castilla y León o sus agentes.",
+        "La negativa a informar, a las personas que se dirijan a los centros, servicios y establecimientos sanitarios, respecto de sus derechos."
+      ],
+      "correct": 3,
+      "keyRule": "Ley 8/2010 (régimen sancionador): la negativa a informar a los usuarios respecto de sus derechos es infracción LEVE; dificultar/impedir derechos, perjudicar gravemente instalaciones o resistirse a colaborar con la autoridad sanitaria son GRAVES.",
+      "justification": "Conforme a la clasificación de infracciones de la Ley 8/2010 de Ordenación del Sistema de Salud de Castilla y León, la negativa a informar sobre sus derechos a las personas que se dirijan a los centros y servicios sanitarios constituye una infracción leve, mientras que las conductas descritas en las opciones 1, 2 y 3 están tipificadas como infracciones sanitarias graves.",
+      "distractors": "Las opciones 1, 2 y 3 corresponden a supuestos tipificados como infracciones graves en la Ley 8/2010.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 4, Preg. 28)",
+      "correctiveAction": "Diferenciar entre la negativa a informar sobre derechos (falta leve) y dificultar o impedir su disfrute (falta grave)."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Media",
+      "question": "¿A quién le corresponde el ejercicio de la potestad sancionadora por la comisión de una infracción grave?:",
+      "options": [
+        "A la Junta de Castilla y León.",
+        "A la Consejería de Sanidad.",
+        "A las personas titulares de los órganos directivos de la Consejería de Sanidad.",
+        "A las personas titulares de las Delegaciones Territoriales de la Junta de Castilla y León."
+      ],
+      "correct": 2,
+      "keyRule": "Potestad sancionadora en la Ley 8/2010: leves → Delegaciones Territoriales; graves → titulares de los órganos directivos de la Consejería de Sanidad; muy graves → titular de la Consejería / Junta de Castilla y León.",
+      "justification": "Según el régimen sancionador de la Ley 8/2010 de Ordenación del Sistema de Salud de Castilla y León, el ejercicio de la potestad sancionadora por la comisión de infracciones graves corresponde a las personas titulares de los órganos directivos centrales de la Consejería competente en materia de sanidad.",
+      "distractors": "Las Delegaciones Territoriales sancionan las infracciones leves, y la persona titular de la Consejería o la Junta de Castilla y León asumen las muy graves.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 4, Preg. 29)",
+      "correctiveAction": "Asociar cada tipo de infracción (leve, grave, muy grave) con su órgano sancionador en la Ley 8/2010."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 27,
+      "topicName": "27. Legislación autonómica",
+      "difficulty": "Fácil",
+      "question": "Entre las actuaciones en materia de salud pública reseñadas en la Ley 8/2010 no se incluye:",
+      "options": [
+        "Promoción y protección de la salud.",
+        "Vigilancia epidemiológica.",
+        "Los cuidados sanitarios de larga duración.",
+        "Promoción y protección de la salud laboral."
+      ],
+      "correct": 2,
+      "keyRule": "Los cuidados sanitarios de larga duración pertenecen a la atención sociosanitaria, no a las actuaciones de salud pública de la Ley 8/2010.",
+      "justification": "En la Ley 8/2010 de Ordenación del Sistema de Salud de Castilla y León, las actuaciones de salud pública comprenden la promoción y protección de la salud, la vigilancia epidemiológica, la prevención de la enfermedad y la promoción y protección de la salud laboral, mientras que los cuidados sanitarios de larga duración se encuadran en el ámbito de la atención sociosanitaria.",
+      "distractors": "Las opciones 1, 2 y 4 forman parte de las actuaciones propias en materia de salud pública recogidas en la Ley 8/2010.",
+      "source": "Test ley ordenación del sistema de salud.pdf (Pág. 4, Preg. 30)",
+      "correctiveAction": "Distinguir las actuaciones de salud pública de las prestaciones de atención sociosanitaria (cuidados de larga duración) en la Ley 8/2010."
+    }
+  ]
+}
