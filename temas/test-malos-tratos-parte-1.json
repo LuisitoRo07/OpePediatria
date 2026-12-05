@@ -1,0 +1,325 @@
+{
+  "metadata": {
+    "source": "Test 22 - malos tratos.pdf (Preguntas 26-40)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 15
+  },
+  "questions": [
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "El fenómeno en el que un niño que previamente controlaba esfínteres, en la etapa lógico-formal, que debuta con enuresis nocturna, comienza a solicitar juguetes, y cuando se le pide que lleve a cabo actos que no le apetece habla con tono agudo, se denomina:",
+      "options": [
+        "Infantilización.",
+        "Regresión.",
+        "Retroversión.",
+        "Conversión."
+      ],
+      "correct": 1,
+      "keyRule": "La regresión es el mecanismo de defensa por el que, ante una situación estresante, el menor adopta conductas propias de un estadio de desarrollo anterior (p. ej., enuresis o habla infantil).",
+      "justification": "Según el Tema 22 (apartado de mecanismos de defensa), la regresión es el fenómeno por el que una persona ante una situación estresante toma conductas propias de un estado de desarrollo anterior, citando expresamente como ejemplo al adolescente que al ser ingresado se orina por la noche en la cama.",
+      "distractors": "Infantilización y retroversión no corresponden a mecanismos de defensa psicológicos descritos en este contexto; la conversión implica responder con síntomas somáticos (como inmovilidad o anestesia) ante situaciones estresantes.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 26) / Tema 22 - Malos tratos.pdf (Pág. 18)",
+      "correctiveAction": "Diferenciar regresión (vuelta a conductas de etapas previas) de conversión (síntomas somáticos) y negación/represión."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "¿En qué etapa de Prochaska y DiClemente estaría indicado el counselling?:",
+      "options": [
+        "Contemplación.",
+        "Acción.",
+        "Precontemplación.",
+        "Mantenimiento."
+      ],
+      "correct": 1,
+      "keyRule": "En el modelo transteórico de Prochaska y DiClemente, el counselling está indicado especialmente en la etapa de Acción (cuando la persona ya está ejecutando el cambio), mientras que la entrevista motivacional se inicia en Contemplación.",
+      "justification": "El modelo de Prochaska y DiClemente distingue el abordaje según la fase del cambio: cuando la persona ya ha tomado la decisión y pasa a la acción (fase de Acción, hasta los 6 meses), el counselling (consejo experto mediante las 5 Aes: averiguar, aconsejar, acordar, ayudar, asegurar) es la intervención idónea para acompañar y consolidar las conductas.",
+      "distractors": "En Precontemplación no hay intención de cambio; en Contemplación se inicia la entrevista motivacional para resolver la ambivalencia; y Mantenimiento (del 6.º mes al 5.º año) se centra en prevenir recaídas.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 27) / Tema 22 - Malos tratos.pdf (Págs. 12-13)",
+      "correctiveAction": "Asociar Contemplación -> Entrevista motivacional y Acción -> Counselling."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "¿En qué etapa del modelo de Prochaska y DiClemente se iniciaría la entrevista motivacional?:",
+      "options": [
+        "Mantenimiento.",
+        "Acción.",
+        "Contemplación.",
+        "Preparación."
+      ],
+      "correct": 2,
+      "keyRule": "La entrevista motivacional de Miller se inicia en la etapa de Contemplación de Prochaska y DiClemente para ayudar a resolver la ambivalencia hacia el cambio.",
+      "justification": "En el modelo transteórico, la etapa de Contemplación se caracteriza por la ambivalencia (la persona empieza a considerar el cambio en los próximos meses pero aún duda). Es en esta fase donde se inicia la entrevista motivacional para explorar razones y potenciar la motivación intrínseca.",
+      "distractors": "Mantenimiento y Acción corresponden a fases posteriores cuando el cambio ya se ha iniciado; Preparación es la fase inmediata previa a la acción en la que ya existe compromiso de cambio.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 28) / Tema 22 - Malos tratos.pdf (Pág. 12)",
+      "correctiveAction": "Repasar las 6 etapas de Prochaska y DiClemente y la intervención enfermera recomendada en cada una."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "En las personas con un alto nivel de control y motivación, las metas y objetivos que se plantearán serán:",
+      "options": [
+        "Dirigidas, con supervisión poco frecuente.",
+        "A largo plazo y con dificultad moderada.",
+        "Con metas cercanas en el tiempo y supervisión poco frecuente.",
+        "Metas y objetivos acordados, con metas cercanas en el tiempo."
+      ],
+      "correct": 1,
+      "keyRule": "Los pacientes con alta motivación son candidatos a metas enfocadas a largo plazo y con situaciones desafiantes, mientras que los de baja motivación requieren metas a corto-medio plazo y exigencias moderadas.",
+      "justification": "Según el Tema 22 (apartado de entrevista motivacional y fijación de objetivos), en las personas con alta motivación se plantean metas enfocadas a largo plazo (a diferencia de los pacientes con baja motivación, en quienes se priorizan metas a corto-medio plazo cercanas en el tiempo).",
+      "distractors": "Las opciones 3 y 4 proponen metas cercanas en el tiempo (propias de baja motivación); la opción 1 habla de metas dirigidas en lugar de pactadas a largo plazo.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 29) / Tema 22 - Malos tratos.pdf (Pág. 13)",
+      "correctiveAction": "Recordar la regla: alta motivación = largo plazo; baja motivación = corto-medio plazo."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "alta",
+      "question": "En el modelo de Prochaska y DiClemente, la etapa de acúmulo de la tensión de Lenore Walker correspondería a (marque las más adecuada):",
+      "options": [
+        "Acción.",
+        "Contemplación.",
+        "Mantenimiento.",
+        "Precontemplación."
+      ],
+      "correct": 3,
+      "keyRule": "La fase de acumulación de la tensión del ciclo de la violencia de Lenore Walker se asocia con la etapa de Precontemplación, donde aún predomina la minimización/adaptación y no se plantea el cambio.",
+      "justification": "En el paralelismo entre el ciclo de la violencia de Lenore Walker (acumulación de tensión, explosión/agresión y luna de miel) y el modelo transteórico de Prochaska y DiClemente, la fase inicial de acúmulo de tensión se corresponde con la Precontemplación, ya que la víctima tiende a justificar o minimizar los incidentes menores sin percibir aún la necesidad de iniciar una salida.",
+      "distractors": "Acción y Mantenimiento implican haber ejecutado y sostenido el cambio; Contemplación supone tomar conciencia clara del problema y valorar el cambio (habitualmente tras la fase de explosión/crisis).",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 30)",
+      "correctiveAction": "Relacionar las tres fases del ciclo de Lenore Walker con las etapas del cambio de Prochaska y DiClemente."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "La teoría del rol enfermo de Parsons contempla las siguientes características del rol:",
+      "options": [
+        "Disfuncionalidad, limitado, sanación, desviación de la norma y aceptación.",
+        "Disfuncionalidad, limitación, desviación de la norma y aceptación.",
+        "Desviación de la norma, disfuncionalidad, limitado, sanción social y aceptación.",
+        "Sanción de la sociedad, desviación del estado de salud, limitación y aceptación."
+      ],
+      "correct": 2,
+      "keyRule": "Las cinco características del rol de enfermo según Parsons son: desviación de la norma social, disfuncionalidad, limitado (en el tiempo), sanción de la sociedad y aceptación.",
+      "justification": "El Tema 22 recoge literalmente las cinco características del rol de enfermo de Talcott Parsons: 1) desviación de la norma social, 2) disfuncionalidad, 3) limitado (procurar que dure lo mínimo posible), 4) sanción de la sociedad (ratificación profesional de los signos) y 5) aceptación (la sociedad acoge y cuida al enfermo eximiéndole de deberes productivos).",
+      "distractors": "La opción 1 sustituye 'sanción' por 'sanación'; las opciones 2 y 4 omiten una de las cinco características esenciales (sanción social y disfuncionalidad, respectivamente).",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 31) / Tema 22 - Malos tratos.pdf (Págs. 17-18)",
+      "correctiveAction": "Memorizar los 5 atributos del rol de enfermo de Parsons: desviación, disfuncionalidad, limitado, sanción social y aceptación."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Una de las características principales de la hospitalización pediátrica es:",
+      "options": [
+        "La atención centrada únicamente en el proceso patológico.",
+        "El enfoque integral, incluyendo aspectos psicoemocionales, nutricionales e inmunológicos.",
+        "El ingreso indistinto en unidades de adultos o pediátricas a partir de los 14 años.",
+        "La prioridad absoluta de la atención tecnológica frente al entorno."
+      ],
+      "correct": 1,
+      "keyRule": "Las unidades asistenciales pediátricas se caracterizan por un enfoque integral del niño y adolescente (0-18 años) que abarca el desarrollo psicoemocional, fisiológico, nutricional e inmunológico.",
+      "justification": "Según el Tema 22 (apartado 5.1, Características de las unidades asistenciales pediátricas), la atención no debe centrarse únicamente en el proceso patológico, sino en un enfoque integral que garantice el correcto desarrollo psicoemocional, fisiológico, nutricional y el adecuado estado de inmunizaciones.",
+      "distractors": "La opción 1 niega el enfoque integral; la opción 3 es falsa porque la norma general contempla la admisión de 0 a 18 años en pediatría (siendo lo idóneo mantenerlos hasta los 18 años en el ingreso); y la opción 4 ignora la importancia del entorno amigable.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 32) / Tema 22 - Malos tratos.pdf (Pág. 15)",
+      "correctiveAction": "Recordar que la hospitalización pediátrica abarca de 0 a 18 años con enfoque biopsicosocial integral."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Entre las estrategias de humanización hospitalaria dirigidas al paciente pediátrico se incluye:",
+      "options": [
+        "La restricción de visitas familiares para evitar contagios.",
+        "El uso de espacios con decoración neutra, libre de estímulos.",
+        "La presencia de aulas hospitalarias que garanticen la continuidad educativa.",
+        "La sustitución de la escolarización por actividades exclusivamente lúdicas."
+      ],
+      "correct": 2,
+      "keyRule": "La humanización pediátrica incluye aulas/escuelas hospitalarias para garantizar la continuidad educativa, entornos amigables con colores y juegos, y el acompañamiento familiar.",
+      "justification": "El Tema 22 destaca dentro de la humanización y los derechos del menor hospitalizado la normalización de servicios mediante la escuela del hospital o aulas hospitalarias para garantizar la continuidad de la educación, junto con entornos amigables y presencia de padres o cuidadores.",
+      "distractors": "La humanización promueve el acompañamiento familiar (no la restricción), espacios coloridos y estimulantes (no neutros) y el mantenimiento de la escolarización reglada (no su sustitución exclusiva por juego).",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 33) / Tema 22 - Malos tratos.pdf (Pág. 15)",
+      "correctiveAction": "Asociar humanización pediátrica con aulas hospitalarias, acompañamiento familiar y entorno amigable."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Según la Carta Europea de los Derechos del Niño Hospitalizado, todo menor ingresado tiene derecho a:",
+      "options": [
+        "Mantener la escolarización durante su permanencia en el hospital.",
+        "Ser hospitalizado siempre en unidades de adultos a partir de los 16 años.",
+        "No recibir información sobre su enfermedad.",
+        "Estar acompañado únicamente en horario de visitas regulado."
+      ],
+      "correct": 0,
+      "keyRule": "La Carta Europea de los Derechos del Niño Hospitalizado (1986) reconoce expresamente que todo niño tiene derecho a continuar su formación escolar durante su permanencia en el hospital.",
+      "justification": "El Tema 22 (apartado 5.2) cita textualmente la Carta Europea de los Derechos del Niño Hospitalizado (1986): «todo niño tiene derecho a continuar su formación escolar durante su permanencia en el hospital».",
+      "distractors": "La Carta reconoce también el derecho a estar acompañado por sus padres el máximo tiempo posible (sin restringirse a horarios de visita), a recibir información adaptada a su edad y a ser ingresado junto a otros niños evitando unidades de adultos.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 34) / Tema 22 - Malos tratos.pdf (Pág. 15)",
+      "correctiveAction": "Repasar los derechos clave de la Carta Europea de los Derechos del Niño Hospitalizado (1986)."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Respecto a los fenómenos psicosociales de la hospitalización pediátrica, señale la opción correcta:",
+      "options": [
+        "Siempre generan un afrontamiento positivo en el menor.",
+        "Dependen exclusivamente del tipo de enfermedad.",
+        "Se ven modulados por la personalidad, red de apoyo y estilo comunicativo profesional.",
+        "No influyen en la evolución clínica del proceso."
+      ],
+      "correct": 2,
+      "keyRule": "El afrontamiento de la hospitalización pediátrica está modulado por factores internos (personalidad, edad), la red de apoyo social/familiar y el entorno asistencial (estilo comunicativo profesional).",
+      "justification": "El Tema 22 (apartado 6) explica que en el proceso de enfermedad y hospitalización influyen de forma determinante los aspectos internos (personalidad, estilos de afrontamiento, edad), la capacidad de acogida de la red social y de apoyo, y el entorno, especialmente el estilo comunicativo de los profesionales de la salud.",
+      "distractors": "La hospitalización puede generar estrés, incertidumbre o mecanismos de defensa desadaptativos (no siempre es positivo); no depende solo del tipo de enfermedad y sí influye en la evolución y adaptación clínica.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 35) / Tema 22 - Malos tratos.pdf (Pág. 17)",
+      "correctiveAction": "Identificar los tres grandes moduladores del afrontamiento: persona, red de apoyo y entorno/comunicación profesional."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "El maltrato infantil puede definirse como:",
+      "options": [
+        "Todo daño físico, psíquico o negligencia que afecte a un menor, independientemente de la intencionalidad.",
+        "Exclusivamente las agresiones físicas graves.",
+        "Las conductas negligentes sin repercusión clínica.",
+        "Únicamente las situaciones de violencia sexual."
+      ],
+      "correct": 0,
+      "keyRule": "El maltrato infantil abarca cualquier daño físico, emocional/psíquico, negligencia, abuso sexual o exposición a la violencia que afecte al menor o ponga en riesgo su salud/integridad.",
+      "justification": "De acuerdo con el protocolo sanitario de SACYL recogido en el Tema 22, el maltrato infantil incluye actos físicos, emocionales, negligencia, abuso sexual y exposición a la violencia (violencia de género o vicaria) que causen daño o pongan en riesgo al menor, incluyendo formas leves-moderadas y graves.",
+      "distractors": "Las opciones 2, 3 y 4 son restrictivas y excluyen tipos esenciales de maltrato (psíquico, negligencia, grados leves-moderados o exposición a violencia).",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 36) / Tema 22 - Malos tratos.pdf (Pág. 22)",
+      "correctiveAction": "Recordar la definición amplia de maltrato infantil y sus 5 tipologías en el protocolo SACYL."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "¿Cuál de las siguientes NO es una manifestación frecuente del maltrato infantil?:",
+      "options": [
+        "Retrasos injustificados en la búsqueda de atención sanitaria.",
+        "Lesiones repetidas o de evolución incongruente con la historia clínica.",
+        "Comunicación fluida y coherente entre progenitores y menor sobre lo ocurrido.",
+        "Alteraciones emocionales y conductuales en el niño."
+      ],
+      "correct": 2,
+      "keyRule": "Son signos de alarma de maltrato las incongruencias en el relato, los retrasos en acudir a consulta, las lesiones repetidas y las alteraciones emocionales/conductuales, nunca una comunicación fluida y coherente.",
+      "justification": "En la valoración del maltrato infantil, la discordancia o incoherencia entre las lesiones observadas y el relato clínico, la demora injustificada en buscar atención y las alteraciones conductuales/emocionales (retraimiento, miedo, ansiedad) son indicadores de sospecha. Por el contrario, una comunicación fluida y coherente entre progenitores y menor no es una manifestación de maltrato.",
+      "distractors": "Las opciones 1, 2 y 4 son manifestaciones e indicadores clásicos de sospecha de maltrato infantil.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 37) / Tema 22 - Malos tratos.pdf (Págs. 22-23)",
+      "correctiveAction": "Prestar atención a las palabras negativas ('NO') en el enunciado para descartar los indicadores reales de sospecha."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "La violencia vicaria se define como:",
+      "options": [
+        "La violencia ejercida contra el menor por cuidadores en contextos institucionales.",
+        "El maltrato infantil ejercido directamente por los progenitores.",
+        "El daño ocasionado a los hijos para perpetuar la violencia contra la madre.",
+        "La negligencia en la atención a las necesidades básicas del niño."
+      ],
+      "correct": 2,
+      "keyRule": "La violencia vicaria es el fenómeno por el que el maltratador en el ámbito de la violencia de género daña deliberadamente a los hijos para causar sufrimiento y perpetuar la violencia contra la madre.",
+      "justification": "Tal como recogen el Tema 22 (apartado 8, exposición a la violencia) y los simulacros resueltos, la violencia vicaria consiste en instrumentalizar y dañar a los hijos e hijas de la pareja para perpetuar el control, el sometimiento y el daño hacia la madre.",
+      "distractors": "La opción 1 alude al maltrato institucional; la opción 2 es una definición genérica de maltrato intrafamiliar sin el componente instrumental contra la madre; y la opción 4 define la negligencia.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 4, Preg. 38) / Tema 22 - Malos tratos.pdf (Pág. 22)",
+      "correctiveAction": "Distinguir violencia vicaria (dañar al hijo como instrumento contra la madre) del aprendizaje vicario (aprendizaje por observación)."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Dentro de los factores de riesgo para el maltrato infantil se encuentran:",
+      "options": [
+        "La red social de apoyo sólida.",
+        "La estabilidad económica familiar.",
+        "La presencia de violencia de género en el hogar.",
+        "La comunicación empática entre cuidadores."
+      ],
+      "correct": 2,
+      "keyRule": "La presencia de violencia de género en el hogar constituye un factor de riesgo y una forma de maltrato infantil por exposición a la violencia.",
+      "justification": "El protocolo sanitario de SACYL (Tema 22, pág. 22) incluye expresamente la exposición a la violencia de género y a la violencia vicaria como tipos y factores de riesgo de maltrato infantil, además de señalar condicionantes como la pobreza o la ausencia de apoyos familiares.",
+      "distractors": "Una red social de apoyo sólida, la estabilidad económica y la comunicación empática entre cuidadores actúan como factores protectores, no de riesgo.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 39) / Tema 22 - Malos tratos.pdf (Pág. 22)",
+      "correctiveAction": "Diferenciar factores de riesgo (violencia de género, pobreza, aislamiento) de factores protectores."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "En el proceso de entrevista clínica con sospecha de maltrato infantil, la actitud más adecuada será:",
+      "options": [
+        "Evitar la escucha activa para no condicionar al menor.",
+        "Mantener una comunicación empática, adaptada a la edad del niño.",
+        "Formular preguntas cerradas y directas.",
+        "Reprochar la conducta del supuesto agresor frente al menor."
+      ],
+      "correct": 1,
+      "keyRule": "Ante la sospecha de maltrato infantil, la entrevista debe realizarse en un entorno confidencial y privado, con comunicación empática, asertividad y escucha activa adaptada a la edad del menor.",
+      "justification": "El Tema 22 (apartado 8, Valoración) establece que en la entrevista con el menor se deben emplear herramientas de asertividad y establecer una alianza terapéutica y de confianza en un ambiente confidencial y privado, procurando que no esté el presunto agresor y transmitiendo al menor que no es culpable de lo que está pasando.",
+      "distractors": "Evitar la escucha activa o formular preguntas cerradas/sugestivas dificulta el relato espontáneo; reprochar la conducta del agresor frente al menor rompe el clima de seguridad y calma necesario.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 40) / Tema 22 - Malos tratos.pdf (Pág. 22)",
+      "correctiveAction": "Aplicar siempre: ambiente privado y seguro, sin presunto agresor, escucha activa, empatía y no forzar exploraciones."
+    }
+  ]
+}
