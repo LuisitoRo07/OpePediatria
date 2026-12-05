@@ -1,0 +1,1161 @@
+{
+  "metadata": {
+    "source": "Test endocrino.pdf (Preguntas 1 a 50)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Qué indica una edad ósea adelantada respecto a la edad cronológica?:",
+      "options": [
+        "Que el niño tiene deficiencia de hormona del crecimiento.",
+        "Que el niño podría estar entrando en pubertad precoz o tiene un crecimiento acelerado.",
+        "Que su alimentación es deficiente.",
+        "Que es necesario iniciar tratamiento con calcio."
+      ],
+      "correct": 1,
+      "keyRule": "Edad ósea adelantada = pubertad precoz o crecimiento acelerado (maduración esquelética temprana por esteroides sexuales).",
+      "justification": "Una edad ósea adelantada respecto a la cronológica (valorada mediante radiografía de muñeca izquierda frente a los atlas de Greulich y Pyle) sugiere pubertad precoz o crecimiento acelerado debido al estímulo temprano de las hormonas sexuales sobre la maduración ósea.",
+      "distractors": [
+        "A es falsa porque el déficit de GH cursa con retraso de la edad ósea.",
+        "C y D no guardan relación con el adelanto de la maduración esquelética."
+      ],
+      "source": "Test endocrino.pdf (P1)",
+      "correctiveAction": "Asociar edad ósea adelantada con pubertad precoz y edad ósea retrasada con déficit de GH o hipotiroidismo."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Qué prueba de laboratorio se utilizad en el cribado neonatal de la hiperplasia suprarrenal congénita?:",
+      "options": [
+        "Cortisol plasmático.",
+        "ACTH en sangre.",
+        "17-hidroxiprogesterona en sangre seca.",
+        "Sodio urinario."
+      ],
+      "correct": 2,
+      "keyRule": "Cribado neonatal HSC = 17-hidroxiprogesterona (17-OH-progesterona) en sangre seca (prueba del talón).",
+      "justification": "La hiperplasia suprarrenal congénita (más del 90 % por déficit de 21-hidroxilasa) produce acúmulo de precursores previos al bloqueo enzimático, por lo que su cribado neonatal en la prueba del talón mide la 17-hidroxiprogesterona en sangre seca.",
+      "distractors": [
+        "A, B y D no constituyen el marcador de cribado neonatal poblacional de la HSC."
+      ],
+      "source": "Test endocrino.pdf (P2)",
+      "correctiveAction": "Memorizar el marcador de cribado neonatal de la HSC: 17-OH-progesterona."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es una posible manifestación clínica de la forma clásica perdedora de sal en hiperplasia suprarrenal congénita?:",
+      "options": [
+        "Hipertensión arterial.",
+        "Deshidratación e hiponatremia.",
+        "Aumento de peso.",
+        "Hiperactividad."
+      ],
+      "correct": 1,
+      "keyRule": "HSC forma clásica pierde-sal (déficit de aldosterona y cortisol) → deshidratación, hiponatremia, hiperpotasemia e hipotensión.",
+      "justification": "En la forma clásica perdedora de sal de la HSC existe déficit grave de cortisol y aldosterona, lo que provoca incapacidad renal para reabsorber sodio, ocasionando pérdida de sal por la orina, hiponatremia, hiperpotasemia, deshidratación e hipotensión desde las primeras semanas de vida.",
+      "distractors": [
+        "A, C y D son opuestas al cuadro clínico (cursa con hipotensión, pérdida ponderal y decaimiento)."
+      ],
+      "source": "Test endocrino.pdf (P3)",
+      "correctiveAction": "Repasar las alteraciones hidroelectrolíticas de la crisis suprarrenal pierde-sal."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los signos físicos es característico del síndrome de Turner?:",
+      "options": [
+        "Macrocefalia.",
+        "Hipopigmentación.",
+        "Cuello alado (pterigium colli).",
+        "Escoliosis severa."
+      ],
+      "correct": 2,
+      "keyRule": "Síndrome de Turner (45,X) → talla baja, disgenesia ovárica, linfedema en dorso de manos/pies y cuello alado (pterigium colli).",
+      "justification": "El síndrome de Turner (monosomía 45,X en niñas) se caracteriza físicamente por talla baja, linfedema neonatal en dorso de pies y manos, implantación baja del cabello y cuello alado (pterigium colli), secundario a la reabsorción de higroma quístico fetal.",
+      "distractors": [
+        "A es típica de la acondroplasia; B y D no son rasgos cardinales del síndrome de Turner."
+      ],
+      "source": "Test endocrino.pdf (P4)",
+      "correctiveAction": "Repasar el fenotipo característico de los síndromes de Turner, Noonan y Klinefelter."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el perfil típico de presentación de la diabetes tipo 1 en niños y adolescentes?:",
+      "options": [
+        "Aumento de peso, fatiga e hipertensión.",
+        "Náuseas, vómitos y hepatomegalia.",
+        "Poliuria, polidipsia y pérdida de peso.",
+        "Hipoglucemias durante el ayuno nocturno."
+      ],
+      "correct": 2,
+      "keyRule": "Debut clínico de DM1 = las 4 'P': poliuria, polidipsia, polifagia y pérdida de peso.",
+      "justification": "La diabetes mellitus tipo 1 debuta de forma brusca en niños y adolescentes con la sintomatología clásica de hiperglucemia franca: poliuria (con glucosuria y diuresis osmótica), polidipsia, polifagia y pérdida de peso, acompañada de cansancio.",
+      "distractors": [
+        "A se asocia a síndrome metabólico/DM2; B y D no representan el perfil clásico de debut."
+      ],
+      "source": "Test endocrino.pdf (P5)",
+      "correctiveAction": "Recordar las 4 'P' del debut diabético infantil."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "En el estadio 2 de la diabetes tipo 1, ¿qué hallazgos se observan típicamente?:",
+      "options": [
+        "Glucemia normal.",
+        "Hipoglucemias exclusivamente.",
+        "Disglucemia sin síntomas clínicos.",
+        "Intolerancia al ayuno."
+      ],
+      "correct": 2,
+      "keyRule": "Estadios DM1: 1 (autoanticuerpos + normoglucemia) | 2 (autoanticuerpos + disglucemia asintomática) | 3 (debut clínico).",
+      "justification": "La etapa 2 de la diabetes tipo 1 es una fase preclínica en la que existen ≥ 2 autoanticuerpos contra células beta y alteración de la tolerancia a la glucosa (disglucemia), pero el paciente permanece asintomático.",
+      "distractors": [
+        "A corresponde al estadio 1; B y D no definen el estadio 2."
+      ],
+      "source": "Test endocrino.pdf (P6)",
+      "correctiveAction": "Diferenciar los 4 estadios evolutivos de la diabetes mellitus tipo 1."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "En niños, ¿qué indica el estadio Tanner 4?:",
+      "options": [
+        "Testículos de tamaño infantil.",
+        "Vello público fino y escaso.",
+        "Testículos y pene agrandados con vello público más abundante pero no en muslos.",
+        "Vello público distribuido en muslos y abdomen."
+      ],
+      "correct": 2,
+      "keyRule": "Tanner 4 en varones: aumento de longitud y grosor del pene/glande + vello tipo adulto en pubis/pliegues inguinales (sin muslos).",
+      "justification": "En el estadio 4 de Tanner en niños varones prosigue el desarrollo escrotal y testicular con agrandamiento del pene en longitud y diámetro (desarrollo del glande), y el vello púbico es de tipo adulto en menor cantidad extendiéndose hacia pliegues inguinales, sin alcanzar la cara interna de los muslos (Tanner 5).",
+      "distractors": [
+        "A corresponde a Tanner 1; B a Tanner 2; D a Tanner 5."
+      ],
+      "source": "Test endocrino.pdf (P7)",
+      "correctiveAction": "Repasar los 5 estadios de Tanner en niños y niñas."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Cuál es el rango objetivo de glucosa preprandial (antes de las comidas) recomendado por ISPAD 2024 para niños con diabetes tipo 1?:",
+      "options": [
+        "60-100 mg/dl.",
+        "70-145 mg/dl.",
+        "90-180 mg/dl.",
+        "50-130 mg/dl."
+      ],
+      "correct": 1,
+      "keyRule": "Objetivo glucémico preprandial en DM1 pediátrica (ISPAD) = 70-144/145 mg/dl (posprandial < 180 mg/dl).",
+      "justification": "Las recomendaciones clínicas establecen como rango objetivo de glucemia preprandial (antes de las comidas) valores entre 70 y 144–145 mg/dl, y posprandial por debajo de 180 mg/dl.",
+      "distractors": [
+        "A y D sitúan el límite inferior por debajo de 70 mg/dl (umbral de hipoglucemia); C corresponde al límite posprandial."
+      ],
+      "source": "Test endocrino.pdf (P8)",
+      "correctiveAction": "Memorizar objetivos glucémicos preprandiales (70-145 mg/dl) y posprandiales (< 180 mg/dl)."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Qué porcentaje de tiempo en rango (70-180 mg/dl) se considera un objetivo razonable para niños y adolescentes con diabetes tipo 1, según ISPAD 2024?:",
+      "options": [
+        "Mayor de 50 %.",
+        "Mayor de 60 %.",
+        "Mayor de 70 %.",
+        "Mayor de 80 %."
+      ],
+      "correct": 2,
+      "keyRule": "Tiempo en rango (TIR 70-180 mg/dl) objetivo en DM1 = > 70 % del tiempo.",
+      "justification": "Según el consenso internacional ISPAD 2024 para monitorización continua de glucosa, el Tiempo en Rango (TIR, 70-180 mg/dl) objetivo debe ser superior al 70 % del tiempo total.",
+      "distractors": [
+        "A y B quedan por debajo del objetivo mínimo de buen control; D excede el estándar general (> 70 %)."
+      ],
+      "source": "Test endocrino.pdf (P9)",
+      "correctiveAction": "Repasar métricas de MCG: TIR > 70 %, TAR < 25 %, TBR < 4 %."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Cuál es el límite de tiempo recomendado en hipoglucemia según las recomendaciones ISPAD 2024?:",
+      "options": [
+        "Menos del 8 %.",
+        "Menos del 4 %.",
+        "Menos del 10 %.",
+        "Menos del 2 %."
+      ],
+      "correct": 1,
+      "keyRule": "Tiempo por debajo del rango (< 70 mg/dl) recomendado por ISPAD 2024 = < 4 % (y < 1 % por debajo de 54 mg/dl).",
+      "justification": "Las métricas de buen control glucémico de la ISPAD 2024 fijan un tiempo en hipoglucemia (< 70 mg/dl) inferior al 4 % (con menos del 1 % por debajo de 54 mg/dl).",
+      "distractors": [
+        "A y C permiten una exposición excesiva a hipoglucemias; D es más restrictivo que el corte general de < 70 mg/dl."
+      ],
+      "source": "Test endocrino.pdf (P10)",
+      "correctiveAction": "Recordar límites de hipoglucemia en MCG: < 4 % (< 70 mg/dl) y < 1 % (< 54 mg/dl)."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Qué prueba de imagen está indicada en el estudio de un cribado positivo de hipotiroidismo congénito?:",
+      "options": [
+        "Densitometría ósea.",
+        "Gammagrafía.",
+        "Resonancia magnética.",
+        "Radiografía simple."
+      ],
+      "correct": 1,
+      "keyRule": "Cribado positivo de hipotiroidismo congénito → confirmación analítica + gammagrafía tiroidea (para ver tejido/ectopia).",
+      "justification": "Ante un cribado neonatal positivo de hipotiroidismo congénito, se confirma con analítica sérica (TSH y T4 libre) y se realiza una gammagrafía tiroidea para localizar la glándula y determinar si existe agenesia, disgenesia o ectopia.",
+      "distractors": [
+        "A, C y D no son las pruebas de imagen funcionales indicadas para localizar tejido tiroideo funcionante."
+      ],
+      "source": "Test endocrino.pdf (P11)",
+      "correctiveAction": "Asociar estudio etiológico de hipotiroidismo congénito con gammagrafía tiroidea."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el tratamiento del cretinismo cuando se diagnostica a tiempo?:",
+      "options": [
+        "Hidrocortisona.",
+        "Levotiroxina.",
+        "Hormona de crecimiento.",
+        "Incretinas."
+      ],
+      "correct": 1,
+      "keyRule": "Tratamiento del hipotiroidismo congénito (cretinismo) = Levotiroxina (T4 sintética) en ayunas.",
+      "justification": "El hipotiroidismo congénito no tratado precozmente provoca cretinismo (retraso mental irreversible y talla baja); su tratamiento es sustitutivo con levotiroxina oral administrada en ayunas para optimizar su absorción.",
+      "distractors": [
+        "A se usa en insuficiencia suprarrenal; C en déficit de GH; D en diabetes tipo 2."
+      ],
+      "source": "Test endocrino.pdf (P12)",
+      "correctiveAction": "Recordar levotiroxina en ayunas como tratamiento precoz del hipotiroidismo congénito."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Qué indica una cetonemia mayor de 1 mmol/L en una persona con diabetes tipo 1?:",
+      "options": [
+        "Buen control metabólico.",
+        "Riesgo de cetoacidosis.",
+        "Sobredosis de insulina.",
+        "Deshidratación leve."
+      ],
+      "correct": 1,
+      "keyRule": "Cetonemia normal < 0,6 mmol/L | ≥ 1 mmol/L = cetosis (leve 1–1,4; moderada 1,5–2,9; grave > 3) con riesgo de cetoacidosis.",
+      "justification": "Valores de cetonemia capilar inferiores a 0,6 mmol/L son normales; cifras superiores a 1 mmol/L indican cetosis establecida por déficit insulínico y conllevan riesgo de progresar a cetoacidosis diabética.",
+      "distractors": [
+        "A y C son falsas porque los cuerpos cetónicos se elevan por déficit de insulina; D es inespecífica."
+      ],
+      "source": "Test endocrino.pdf (P13)",
+      "correctiveAction": "Memorizar los rangos de cetonemia capilar (< 0,6 normal; 1-1,4 leve; 1,5-2,9 moderada; > 3 grave)."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Qué síntomas pueden acompañar a una acumulación de cuerpos cetónicos?:",
+      "options": [
+        "Sudoración, temblores y hambre.",
+        "Visión borrosa y pérdida auditiva.",
+        "Esteatorrea.",
+        "Dolor abdominal, náuseas y dolor abdominal."
+      ],
+      "correct": 3,
+      "keyRule": "Cetosis / acumulación de cuerpos cetónicos → dolor abdominal, náuseas, vómitos y aliento cetósico (olor afrutado).",
+      "justification": "La acumulación de cuerpos cetónicos (cetosis) produce típicamente molestias o dolor abdominal, náuseas, vómitos, malestar general y aliento cetósico.",
+      "distractors": [
+        "A corresponde a síntomas adrenérgicos de hipoglucemia; B y C no son manifestaciones típicas de cetosis."
+      ],
+      "source": "Test endocrino.pdf (P14)",
+      "correctiveAction": "Distinguir la clínica de hipoglucemia (temblor, sudoración) de la de cetosis (náuseas, dolor abdominal)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Qué es el efecto Somogyi?:",
+      "options": [
+        "Hiperglucemia matutina debido al exceso de carbohidrato en la cena.",
+        "Hipoglucemia matutina por intolerancia al ayuno.",
+        "Hiperglucemia rebote tras una hipoglucemia nocturna no detectada.",
+        "Disminución progresiva de insulina basal."
+      ],
+      "correct": 2,
+      "keyRule": "Efecto Somogyi = hiperglucemia matutina de rebote tras hipoglucemia nocturna inadvertida (por hormonas contrainsulares).",
+      "justification": "El fenómeno de Somogyi consiste en una hiperglucemia matutina de rebote provocada por la descarga de hormonas contrarreguladoras (cortisol, adrenalina) en respuesta a una hipoglucemia nocturna no percibida, habitualmente por exceso de insulina vespertina.",
+      "distractors": [
+        "A, B y D no describen el mecanismo de rebote contrainsular nocturno; el fenómeno del alba tampoco cursa con hipoglucemia previa."
+      ],
+      "source": "Test endocrino.pdf (P15)",
+      "correctiveAction": "Diferenciar fenómeno de Somogyi (con hipoglucemia nocturna) del fenómeno del Alba (sin hipoglucemia previa)."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de insulina se utiliza normalmente en las bombas de insulina?:",
+      "options": [
+        "Insulina premezclada.",
+        "Insulina de acción rápida o ultrarrápida.",
+        "Insulina regular.",
+        "Insulina lenta para la programación basal y rápida para los bolos."
+      ],
+      "correct": 1,
+      "keyRule": "Bombas de insulina (ISCI) = utilizan únicamente insulina de acción rápida o análogo ultrarrápido (tanto para basal como para bolos).",
+      "justification": "Los sistemas de infusión subcutánea continua de insulina (ISCI o bombas) emplean insulina de acción rápida o ultrarrápida de forma continua para cubrir tanto el ritmo basal programado como los bolos prandiales o correctores.",
+      "distractors": [
+        "A y D son incorrectas porque las bombas solo cargan un único reservorio con insulina rápida/ultrarrápida."
+      ],
+      "source": "Test endocrino.pdf (P16)",
+      "correctiveAction": "Recordar que las bombas ISCI infunden exclusivamente insulina rápida/ultrarrápida."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Qué caracteriza al estadio Tanner 2 en niñas?:",
+      "options": [
+        "Presencia de vello público tipo adulto.",
+        "Brote del botón mamario y vello público escaso.",
+        "Ausencia total de desarrollo mamario.",
+        "Menarquia establecida."
+      ],
+      "correct": 1,
+      "keyRule": "Tanner 2 en niñas = aparición del botón mamario (telarquia) + vello púbico escaso y lacio en labios mayores.",
+      "justification": "El estadio 2 de Tanner en niñas marca el inicio puberal con la aparición del botón mamario (areolas y pezones sobresalen como un cono) y vello púbico escaso, lacio y ligeramente pigmentado a lo largo de los labios mayores.",
+      "distractors": [
+        "A y D corresponden a estadios avanzados (Tanner 4-5); C corresponde al estadio 1."
+      ],
+      "source": "Test endocrino.pdf (P17)",
+      "correctiveAction": "Asociar Tanner 2 femenino con el botón mamario."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Cuál es el objetivo de HbA1c recomendado por ISPAD 2024 para niños y adolescentes con acceso a tecnologías avanzadas como monitoreo continuo de glucosa y sistemas automatizados de insulina?:",
+      "options": [
+        "Menor o igual a 7,5 %.",
+        "Menor o igual a 7 %.",
+        "Menor o igual a 6,5 %.",
+        "Menor o igual a 6 %."
+      ],
+      "correct": 2,
+      "keyRule": "ISPAD 2024 HbA1c: ≤ 6,5 % con tecnologías avanzadas (MCG/AID) | ≤ 7 % objetivo estándar general.",
+      "justification": "La ISPAD 2024 recomienda una HbA1c ≤ 6,5 % en niños y adolescentes que disponen de tecnologías avanzadas como monitorización continua de glucosa (MCG) y sistemas automatizados de administración de insulina (AID), frente al objetivo estándar ≤ 7 % cuando no se dispone de ellas.",
+      "distractors": [
+        "B es el objetivo estándar sin tecnologías avanzadas; A y D no se corresponden con las guías ISPAD 2024."
+      ],
+      "source": "Test endocrino.pdf (P18)",
+      "correctiveAction": "Distinguir objetivo HbA1c ISPAD 2024: ≤ 6,5 % (con MCG/AID) vs. ≤ 7 % (estándar)."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el cariotipo común en el síndrome de Klinefelter?:",
+      "options": [
+        "45X.",
+        "47XXY.",
+        "46XY.",
+        "47XYY."
+      ],
+      "correct": 1,
+      "keyRule": "Síndrome de Klinefelter = cariotipo 47,XXY (cromosoma X adicional en varones).",
+      "justification": "El síndrome de Klinefelter es una alteración genética en varones causada por la presencia de un cromosoma X adicional (47,XXY), cursando con talla alta, extremidades largas, hipogonadismo, ginecomastia e infertilidad.",
+      "distractors": [
+        "A corresponde al síndrome de Turner; C es el cariotipo masculino normal; D al síndrome 47,XYY."
+      ],
+      "source": "Test endocrino.pdf (P19)",
+      "correctiveAction": "Recordar cariotipo de Klinefelter (47,XXY) frente a Turner (45,X)."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Qué parámetros se utilizan para calcular el índice HOMA-IR?:",
+      "options": [
+        "Colesterol total y triglicéridos.",
+        "Hemoglobina glicosilada y edad.",
+        "Glucosa posprandial y circunferencia de cintura.",
+        "Insulina en ayunas y glucosa en ayunas."
+      ],
+      "correct": 3,
+      "keyRule": "HOMA-IR = (Insulina en ayunas × Glucemia en ayunas) / 405.",
+      "justification": "El índice HOMA-IR (Homeostasis Model Assessment) evalúa la resistencia a la insulina y la función beta pancreática mediante una fórmula que relaciona los valores de insulina en ayunas y glucosa en ayunas.",
+      "distractors": [
+        "A, B y C no forman parte de la fórmula del índice HOMA-IR."
+      ],
+      "source": "Test endocrino.pdf (P20)",
+      "correctiveAction": "Memorizar la fórmula y parámetros del índice HOMA-IR."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Qué valor de HOMA-IR suele sugerir resistencia a la insulina en niños o adolescentes?:",
+      "options": [
+        "Mayor de 0,5.",
+        "Mayor de 1.",
+        "Mayor de 2,5-3.",
+        "Mayor de 5."
+      ],
+      "correct": 2,
+      "keyRule": "HOMA-IR patológico: > 2,5 en prepúberes y > 3 en adolescentes.",
+      "justification": "Se considera un índice HOMA-IR elevado sugestivo de resistencia a la insulina cuando supera 2,5 en niños prepúberes y 3 en adolescentes.",
+      "distractors": [
+        "A y B están dentro de valores normales; D es un umbral excesivo."
+      ],
+      "source": "Test endocrino.pdf (P21)",
+      "correctiveAction": "Recordar puntos de corte HOMA-IR: > 2,5 (prepúber) y > 3 (adolescente)."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿A partir de qué edad se pueden aplicar los criterios diagnósticos de síndrome metabólico según la IDF?:",
+      "options": [
+        "Desde el nacimiento.",
+        "Desde los 5 años.",
+        "A partir de los 10 años.",
+        "Sólo después de la pubertad completa."
+      ],
+      "correct": 2,
+      "keyRule": "Síndrome metabólico IDF: NO se diagnostica en < 10 años; criterios aplicables a partir de los 10 años.",
+      "justification": "De acuerdo con la International Diabetes Federation (IDF) y las principales guías internacionales, no se diagnostica formalmente síndrome metabólico en menores de 10 años, aplicándose los criterios diagnósticos a partir de los 10 años.",
+      "distractors": [
+        "A y B son incorrectas por la transitoriedad metabólica en menores de 10 años; D retrasa innecesariamente la edad."
+      ],
+      "source": "Test endocrino.pdf (P22)",
+      "correctiveAction": "Recordar el umbral de los 10 años para el diagnóstico de síndrome metabólico IDF."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "La testosterona secretada en las células intersticiales de Leydig que actúan sobre las células de los tubos seminíferos, se considera una hormona:",
+      "options": [
+        "Autocrina.",
+        "Paracrina.",
+        "Sistémica.",
+        "Exocrina."
+      ],
+      "correct": 1,
+      "keyRule": "Actividad paracrina = hormona liberada por una célula que actúa sobre células vecinas próximas.",
+      "justification": "Cuando una hormona actúa localmente sobre células vecinas cercanas sin precisar distribución a distancia por la circulación general (como la testosterona de las células de Leydig sobre los túbulos seminíferos adyacentes), se denomina acción paracrina.",
+      "distractors": [
+        "A actúa sobre la propia célula productora; C actúa a distancia por sangre; D libera secreciones hacia superficies epiteliales."
+      ],
+      "source": "Test endocrino.pdf (P23)",
+      "correctiveAction": "Distinguir acción hormonal autocrina, paracrina y sistémica."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes hormonas no proviene de aminoácidos simples, no siendo ni peptídica ni proteica:",
+      "options": [
+        "Hormona del crecimiento.",
+        "Insulina.",
+        "Cortisol.",
+        "Melatonina."
+      ],
+      "correct": 2,
+      "keyRule": "Cortisol = hormona esteroidea (naturaleza lipídica derivada del colesterol), no peptídica ni derivada de aminoácidos.",
+      "justification": "El cortisol es una hormona esteroidea de naturaleza lipídica derivada del colesterol, mientras que la insulina y la hormona del crecimiento son peptídicas/proteicas y la melatonina deriva de aminoácidos simples.",
+      "distractors": [
+        "A y B son hormonas peptídicas/proteicas; D deriva de aminoácidos simples."
+      ],
+      "source": "Test endocrino.pdf (P24)",
+      "correctiveAction": "Repasar la clasificación química de las hormonas: esteroides, peptídicas, derivadas de aminoácidos y proteicas."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes determinaciones analíticas no se emplea habitualmente para identificar el carácter autoinmune de la diabetes:",
+      "options": [
+        "Anticuerpos antinucleares (ANA).",
+        "Anticuerpos antidescarboxilasa del ácido glutámico (GAD-65).",
+        "Transportador de zinc específico de las células (ZnT-8).",
+        "Anticuerpos antiinsulinas (IAA)."
+      ],
+      "correct": 0,
+      "keyRule": "Marcadores autoinmunes de DM1 = GAD-65, IAA, ICA-512/IA-2 y ZnT-8 (NO los ANA).",
+      "justification": "Para identificar el proceso autoinmunitario contra los islotes pancreáticos en la DM1 se emplean los autoanticuerpos GAD-65, IAA, ICA-512/IA-2 y ZnT-8; los anticuerpos antinucleares (ANA) se utilizan en enfermedades reumatológicas sistémicas, no como marcador de diabetes.",
+      "distractors": [
+        "B, C y D sí son autoanticuerpos específicos utilizados en el diagnóstico y cribado de la DM1."
+      ],
+      "source": "Test endocrino.pdf (P25)",
+      "correctiveAction": "Memorizar los 4 autoanticuerpos de la DM1: GAD-65, IAA, IA-2 y ZnT-8."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "La endocrinóloga que valora a nuestro paciente le pide \"péptido C\" en la analítica de mañana. La determinación analítica de la concentración de Péptido C en sangre o en orina se emplea para:",
+      "options": [
+        "Determinar la magnitud de la respuesta autoinmune en la diabetes tipo.",
+        "Calcular la cantidad de insulina endógena que se produce.",
+        "Establecer el nivel de insulinorresistencia en los tejidos.",
+        "Realizar un cálculo aproximado de la conversión de glucosa plasmática en glucógeno."
+      ],
+      "correct": 1,
+      "keyRule": "Péptido C = marcador de la producción de insulina endógena (se escinde de la proinsulina en proporción equimolar).",
+      "justification": "La proinsulina se divide en insulina y péptido C en cantidades equimolares; por ello, su determinación en sangre u orina indica la reserva o cantidad de insulina endógena que produce el páncreas (sin verse alterada por la insulina exógena).",
+      "distractors": [
+        "A se mide con autoanticuerpos; C se valora con el índice HOMA-IR; D es incorrecta."
+      ],
+      "source": "Test endocrino.pdf (P26)",
+      "correctiveAction": "Recordar la utilidad clínica del péptido C para valorar reserva pancreática de insulina endógena."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "Dentro de las manifestaciones agudas de la diabetes, sobre todo tipo 1, destaca la gran eliminación de orina que se produce como consecuencia de la hiperglucemia mantenida. Señale cuál es el valor glucémico que se considera \"umbral\" de glucosuria:",
+      "options": [
+        "250 mg/dL",
+        "300 mg/dL",
+        "180 mg/dL",
+        "140 mg/dL"
+      ],
+      "correct": 2,
+      "keyRule": "Umbral renal de glucosuria = 180 mg/dL.",
+      "justification": "Cuando la glucemia plasmática supera los 180 mg/dL, se rebasa la capacidad de reabsorción tubular renal de glucosa, apareciendo glucosuria y diuresis osmótica (poliuria).",
+      "distractors": [
+        "A, B y D no corresponden al umbral renal fisiológico de reabsorción de glucosa."
+      ],
+      "source": "Test endocrino.pdf (P27)",
+      "correctiveAction": "Memorizar el umbral renal de glucosuria: 180 mg/dL."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Alta",
+      "question": "La diabetes MODY (Maturity Onset Diabetes of the Youth) se produce por una alteración genética que afecta a la secreción de insulina. Dentro de los diferentes subtipos descritos de esta enfermedad, señale cuál es el más importante por prevalencia y por la morbilidad observada:",
+      "options": [
+        "MODY 1.",
+        "MODY 2.",
+        "MODY 3.",
+        "MODY 4."
+      ],
+      "correct": 2,
+      "keyRule": "MODY 3 (gen HNF1A) = 30-50 % de los casos + daño progresivo beta y mayor riesgo de complicaciones crónicas.",
+      "justification": "El subtipo MODY 3 (mutación del gen HNF1A) representa el 30-50 % de los casos de diabetes MODY y conlleva un daño progresivo de las células beta con riesgo aumentado de complicaciones crónicas (a diferencia de MODY 2, también muy prevalente pero leve y con escasas complicaciones).",
+      "distractors": [
+        "A supone solo el 10 %; B cursa con hiperglucemia leve asintomática y pocas complicaciones; D es mucho menos frecuente."
+      ],
+      "source": "Test endocrino.pdf (P28)",
+      "correctiveAction": "Diferenciar MODY 2 (leve, sin tratamiento farmacológico) de MODY 3 (prevalente y con riesgo de complicaciones)."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Alta",
+      "question": "Señale cuál de las siguientes afecciones puede favorecer el desarrollo de diabetes:",
+      "options": [
+        "Pubertad precoz.",
+        "Feocromocitoma.",
+        "Fibrosis quística.",
+        "Síndrome de Klinefelter."
+      ],
+      "correct": 2,
+      "keyRule": "Observación: en Tema endocrino.pdf p. 8 figuran fibrosis quística (DM pancreatogénica), feocromocitoma (endocrinopatía) y Klinefelter (síndrome genético).",
+      "justification": "Nota de verificación: en Tema endocrino.pdf (p. 8) aparecen tanto la fibrosis quística (causa más frecuente de diabetes pancreatogénica en pediatría por afectación del páncreas exocrino/endocrino) como el feocromocitoma (endocrinopatía) y el síndrome de Klinefelter (síndrome genético), por lo que el enunciado podría haber omitido un 'no' (en cuyo caso sería pubertad precoz). Se marca la opción 3 (Fibrosis quística) por ser la causa secundaria más característica en edad pediátrica.",
+      "distractors": [
+        "A (pubertad precoz) no figura entre las causas específicas de diabetes secundaria en el temario; B y D sí se citan junto con la opción C en el apartado de otros tipos específicos de diabetes."
+      ],
+      "source": "Test endocrino.pdf (P29)",
+      "correctiveAction": "Repasar el listado de 'Otros tipos específicos de diabetes' (monogénicas, páncreas exocrino/FQ, endocrinopatías y síndromes genéticos)."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "El síndrome metabólico (SM) es un desorden clínico que se caracteriza por la existencia de obesidad abdominal, hipertensión arterial, dislipidemia y resistencia a la insulina. Señale la respuesta correcta sobre este síndrome:",
+      "options": [
+        "Fue descrito por Reaven en 1988 por primera vez.",
+        "También se conoce como prediabetes.",
+        "Dentro de la dislipidemia destaca el aumento de LDL colesterol, sin afectación del HDL.",
+        "No se relaciona con el desarrollo de diabetes, pero sí con el desarrollo de enfermedad cardiovascular."
+      ],
+      "correct": 0,
+      "keyRule": "Síndrome metabólico: descrito por Reaven en 1988 (insulinorresistencia + HTA + hipertrigliceridemia + ↓ HDL).",
+      "justification": "El síndrome metabólico fue descrito por Gerald Reaven en 1988 como la asociación conjunta de insulinorresistencia con obesidad visceral, hiperinsulinismo, hipertensión arterial y dislipidemia (hipertrigliceridemia y descenso de HDL-colesterol).",
+      "distractors": [
+        "B es falsa porque prediabetes y SM son entidades distintas; C es falsa porque cursa con hipertrigliceridemia y disminución de HDL; D es falsa porque conlleva alto riesgo de DM2 y ECV."
+      ],
+      "source": "Test endocrino.pdf (P30)",
+      "correctiveAction": "Recordar los componentes del síndrome metabólico descrito por Reaven en 1988."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "Señale en cuál de los siguientes supuestos no es necesaria la repetición de la prueba de diagnóstico de la diabetes como medida confirmatoria:",
+      "options": [
+        "Glucemia basal ≥ 126 mg/dl (7,0 mmol/l).",
+        "Glucemia tras SOG ≥ 200 mg/dl (11,1 mmol/l).",
+        "HbA1c ≥ 6,5 %.",
+        "Glucemia al azar ≥ 200 mg/dl (11,1 mmol/l) y sintomatología clásica de hiperglucemia (poliuria, polidipsia, pérdida de peso)."
+      ],
+      "correct": 3,
+      "keyRule": "Diagnóstico DM sin segunda confirmación = glucemia al azar ≥ 200 mg/dl + síntomas clásicos de hiperglucemia.",
+      "justification": "En ausencia de hiperglucemia inequívoca con síntomas clásicos, los tres primeros criterios diagnósticos (glucemia basal ≥ 126, SOG ≥ 200 a las 2 h o HbA1c ≥ 6,5 %) deben confirmarse en una segunda ocasión. En cambio, una glucemia aleatoria ≥ 200 mg/dl acompañada de clínica clásica es diagnóstica por sí sola.",
+      "distractors": [
+        "A, B y C requieren confirmación en una segunda determinación si no hay sintomatología clínica florida."
+      ],
+      "source": "Test endocrino.pdf (P31)",
+      "correctiveAction": "Memorizar los 4 criterios diagnósticos de diabetes y cuándo precisan confirmación."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "Acude a nuestra consulta un paciente diabético tipo 1 refiriendo intenso malestar abdominal. La glucemia muestra un valor de 314 mg/dl y la cetonemia un valor de 1,7 mmol/L. Con estas referencias podemos concluir que:",
+      "options": [
+        "Presenta hiperglucemia con cetonemia normal.",
+        "Presenta hiperglucemia con cetosis.",
+        "Presenta hiperglucemia con cetoacidosis.",
+        "Presenta efecto Somogy."
+      ],
+      "correct": 1,
+      "keyRule": "Glucemia > 250 mg/dl + cetonemia 1,7 mmol/L (sin dato de pH < 7,25) = hiperglucemia con cetosis (moderada: 1,5–2,9).",
+      "justification": "Con una glucemia de 314 mg/dl (> 250 mg/dl) y una cetonemia capilar de 1,7 mmol/L (cetosis moderada: 1,5–2,9 mmol/L) junto con malestar abdominal, se concluye hiperglucemia con cetosis. Para diagnosticar cetoacidosis diabética se requiere además demostrar acidosis metabólica (pH < 7,25).",
+      "distractors": [
+        "A es falsa porque normal es < 0,6 mmol/L; C exige acidosis metabólica confirmada; D es hiperglucemia matutina de rebote."
+      ],
+      "source": "Test endocrino.pdf (P32)",
+      "correctiveAction": "Diferenciar cetosis simple/moderada de cetoacidosis diabética (requiere pH < 7,25)."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre las características de los sistemas de monitorización continua de glucosa intersticial:",
+      "options": [
+        "Las mediciones son seguras y no se ven interferidas por la toma de ningún fármaco.",
+        "Se recomienda calibrar los sensores con una medición capilar diaria.",
+        "La medición en glucosa intersticial puede variar respecto a la medición capilar sobre todo tras la ingesta o tras el ejercicio.",
+        "Todos los dispositivos de monitorización llevan integrados en una sola pieza desechable el sensor y el transmisor."
+      ],
+      "correct": 2,
+      "keyRule": "MCG mide glucosa intersticial → existe decalaje fisiológico respecto a la capilar en cambios rápidos (ingesta o ejercicio).",
+      "justification": "La glucosa intersticial no coincide exactamente en tiempo real con la glucemia capilar, produciéndose un pequeño decalaje que se acentúa en momentos de fluctuación rápida como tras las ingestas o durante el ejercicio físico.",
+      "distractors": [
+        "A es falsa porque fármacos como el paracetamol a dosis altas pueden interferir; B es falsa porque la mayoría actual no requiere calibración; D es falsa porque muchos separan sensor y transmisor."
+      ],
+      "source": "Test endocrino.pdf (P33)",
+      "correctiveAction": "Recordar el decalaje entre glucosa intersticial y capilar y la interferencia del paracetamol."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "Dentro de la dieta de intercambio de raciones, que quizá es una de las mejores estrategias de individualización de la ingesta en pacientes que padecen diabetes, el concepto ración se refiere a:",
+      "options": [
+        "Cantidad de un alimento que contiene 15 g de hidratos de carbono.",
+        "Cantidad de hidratos de carbono por 100 g de alimento.",
+        "Cantidad de un determinado alimento que contiene 10 g de hidratos de carbono.",
+        "Cantidad de hidratos de carbono que tiene un alimento de índice glucémico alto."
+      ],
+      "correct": 2,
+      "keyRule": "1 ración de HC (España) = cantidad de alimento que contiene 10 gramos de hidratos de carbono.",
+      "justification": "En el sistema de dieta por raciones utilizado en España, una ración equivale a la cantidad de un determinado alimento que aporta 10 gramos de hidratos de carbono (por ejemplo, dos yogures naturales sin azúcar).",
+      "distractors": [
+        "A corresponde a la regla del 15 para hipoglucemias o al sistema anglosajón (15 g); B y D son definiciones erróneas."
+      ],
+      "source": "Test endocrino.pdf (P34)",
+      "correctiveAction": "Diferenciar 1 ración de HC (10 g) de la regla del 15 en hipoglucemia (15 g)."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "Alba es una jugadora de baloncesto de 17 años con diagnóstico de diabetes de tipo 1 desde los 11. Entrena dos veces por semana y tiene partido habitualmente todos los sábados. Dentro de las condiciones idóneas a nivel glucémico para realizar ejercicio intenso, se incluye:",
+      "options": [
+        "Glucemia mayor de 250 con cetonemia entre 1-2 mmol/L.",
+        "Glucemia entre 70-145 mg/dL.",
+        "Glucemia mayor de 100 mg/dL.",
+        "Glucemia entre 120-180 mg/dL."
+      ],
+      "correct": 3,
+      "keyRule": "Ejercicio intenso en DM1: rango seguro ideal 120-180 mg/dL (por debajo de 100 requiere HC extra; > 250 con cetosis contraindicado).",
+      "justification": "Para realizar ejercicio intenso de forma segura sin riesgo de hipoglucemia ni de descompensación cetósica, el rango glucémico idóneo se sitúa entre 120 y 180 mg/dL (con glucemia < 100 mg/dL se recomienda ingerir HC extra y con > 250 mg/dL y cetosis está contraindicado).",
+      "distractors": [
+        "A contraindica el ejercicio por riesgo de cetoacidosis; B incluye valores < 100 mg/dL que precisan suplemento previo; C incluye hiperglucemias extremas > 250 mg/dL."
+      ],
+      "source": "Test endocrino.pdf (P35)",
+      "correctiveAction": "Repasar los umbrales glucémicos previos al ejercicio físico en DM1."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "Para el cálculo de la dosis de insulina necesaria para corregir un episodio de hiperglucemia en un paciente diabético, se empleará:",
+      "options": [
+        "Índice glucémico.",
+        "Factor de corrección.",
+        "Cociente ratio/ración.",
+        "Carga glucémica."
+      ],
+      "correct": 1,
+      "keyRule": "Corrección de hiperglucemia = Factor de sensibilidad / Factor de corrección (mg/dl que baja 1 UI de insulina rápida).",
+      "justification": "El factor de sensibilidad a la insulina (FSI) o factor de corrección indica cuántos mg/dl desciende la glucemia con cada unidad de insulina rápida o ultrarrápida, empleándose para calcular bolos correctores ante hiperglucemia.",
+      "distractors": [
+        "A y D miden la respuesta glucémica de los alimentos; C calcula la insulina necesaria para cubrir las raciones de HC ingeridas."
+      ],
+      "source": "Test endocrino.pdf (P36)",
+      "correctiveAction": "Distinguir factor de corrección (para hiperglucemia) de ratio insulina/HC (para raciones de comida)."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes preparados de insulina tiene un inicio de acción más corto o rápido:",
+      "options": [
+        "Glulisina.",
+        "Fast Aspart.",
+        "Lispro.",
+        "Detemir."
+      ],
+      "correct": 1,
+      "keyRule": "Fast Aspart (Fiasp) = inicio 5-10 min (más rápida que Aspart, Glulisina y Lispro: 10-15 min).",
+      "justification": "La insulina Fast Aspart (Fiasp) presenta el inicio de acción más corto (5-10 minutos), por delante de los análogos ultrarrápidos convencionales como Aspart, Glulisina y Lispro (10-15 minutos) y de las basales como Detemir (1-2 horas).",
+      "distractors": [
+        "A y C inician su acción a los 10-15 minutos; D es una insulina lenta basal (1-2 horas)."
+      ],
+      "source": "Test endocrino.pdf (P37)",
+      "correctiveAction": "Repasar la tabla de tiempos de inicio, pico y duración de las insulinas."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál es el pico de acción de la insulina glargina biosimilar 300 U/ml:",
+      "options": [
+        "1-2 horas.",
+        "2-4 horas.",
+        "12-18 horas.",
+        "No tiene pico."
+      ],
+      "correct": 3,
+      "keyRule": "Insulinas basales análogas lentas (Glargina 100/300 U/ml, Detemir, Degludec) = SIN pico de acción.",
+      "justification": "Las insulinas basales de acción prolongada como Glargina (tanto 100 U/ml como 300 U/ml), Detemir y Degludec presentan un perfil de liberación plano sin pico de acción, reduciendo el riesgo de hipoglucemias.",
+      "distractors": [
+        "A corresponde al pico de ultrarrápidas; B al de rápida regular; C es falso porque carece de pico."
+      ],
+      "source": "Test endocrino.pdf (P38)",
+      "correctiveAction": "Recordar que Glargina, Detemir y Degludec carecen de pico de acción."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "El principal efecto secundario referido por los pacientes que utilizan fármacos incretinmiméticos de tipo aGLP-1 para el control glucémico y para el control de peso, es:",
+      "options": [
+        "Aparición de episodios de hipoglucemia.",
+        "Presencia de náuseas y vómitos.",
+        "Dolor muscular y de articulaciones.",
+        "Hipertensión arterial."
+      ],
+      "correct": 1,
+      "keyRule": "Análogos de GLP-1 (aGLP-1) → retrasan vaciamiento gástrico; principal efecto adverso = náuseas y vómitos.",
+      "justification": "Los agonistas del receptor de GLP-1 (incretinmiméticos) actúan estimulando la secreción de insulina dependiente de glucosa y retrasando el vaciamiento gástrico, siendo sus efectos adversos más frecuentes de tipo gastrointestinal, principalmente náuseas y vómitos.",
+      "distractors": [
+        "A es infrecuente en monoterapia por su acción dependiente de glucosa; C y D no son los efectos principales."
+      ],
+      "source": "Test endocrino.pdf (P39)",
+      "correctiveAction": "Asociar fármacos aGLP-1 con efectos adversos gastrointestinales (náuseas/vómitos)."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "A nivel clínico, un episodio de hipoglucemia con valores medidos de 50 mg/dl y buen nivel de conciencia, se clasifica como:",
+      "options": [
+        "Nivel 1.",
+        "Nivel 2.",
+        "Nivel 3.",
+        "Con valores menores a 50 habrá siempre pérdida del nivel de conciencia."
+      ],
+      "correct": 1,
+      "keyRule": "Clasificación clínica hipoglucemia: Nivel 1 (54–<70 mg/dl) | Nivel 2 (< 54 mg/dl) | Nivel 3 (grave, requiere ayuda de terceros).",
+      "justification": "Clínicamente, la hipoglucemia se clasifica en Nivel 1 (< 70 y ≥ 54 mg/dl), Nivel 2 (< 54 mg/dl, clínicamente significativa, como 50 mg/dl sin pérdida de autonomía) y Nivel 3 (cuadro severo con alteración cognitiva/física que precisa asistencia de terceros independientemente del valor).",
+      "distractors": [
+        "A corresponde a 54-69 mg/dl; C exige necesidad de asistencia por terceros; D es falsa."
+      ],
+      "source": "Test endocrino.pdf (P40)",
+      "correctiveAction": "Memorizar los 3 niveles clínicos de hipoglucemia (70, 54 y ayuda de terceros)."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "El prognatismo es una manifestación característica de una de las siguientes enfermedades del sistema endocrino:",
+      "options": [
+        "Diabetes insípida.",
+        "Acromegalia.",
+        "Gigantismo hipofisario.",
+        "Panhipopituitarismo."
+      ],
+      "correct": 1,
+      "keyRule": "Exceso de GH en adultos (cartílagos cerrados) = Acromegalia → crecimiento acral, rasgos toscos y prognatismo.",
+      "justification": "La acromegalia se produce por hipersecreción de hormona del crecimiento (GH) en adultos tras el cierre de las placas epifisarias, provocando crecimiento desproporcionado de manos, pies, cráneo y mandíbula prominente (prognatismo).",
+      "distractors": [
+        "A y D no producen crecimiento óseo acral; C ocurre antes del cierre epifisario causando crecimiento longitudinal en talla."
+      ],
+      "source": "Test endocrino.pdf (P41)",
+      "correctiveAction": "Diferenciar gigantismo (niños, talla alta) de acromegalia (adultos, crecimiento acral y prognatismo)."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "La contracción muscular involuntaria de un lado de la cara tras la percusión digital del examinador sobre el recorrido del nervio facial en caso de hipocalcemia es conocida como:",
+      "options": [
+        "Signo positivo de Trousseau.",
+        "Signo positivo de Escherich.",
+        "Signo positivo de Chvostek.",
+        "Signo positivo de Babinsky."
+      ],
+      "correct": 2,
+      "keyRule": "Signo de Chvostek = espasmo facial al percutir el nervio facial (hipocalcemia) | Trousseau = espasmo carpopedal con manguito.",
+      "justification": "El signo de Chvostek consiste en la contracción involuntaria de los músculos faciales ipsilaterales al percutir el nervio facial en la región preauricular próxima al trago, siendo característico de hipocalcemia e hipoparatiroidismo.",
+      "distractors": [
+        "A es el espasmo carpopedal al insuflar el esfigmomanómetro 3 minutos; B y D no corresponden a este signo."
+      ],
+      "source": "Test endocrino.pdf (P42)",
+      "correctiveAction": "Distinguir signo de Chvostek (facial) de signo de Trousseau (mano/manguito)."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "Señale dónde se produce la hormona calcitonina que participa en la regulación del metabolismo del calcio y fósforo:",
+      "options": [
+        "Glándula tiroides.",
+        "Glándulas paratiroides.",
+        "Glándula suprarrenal.",
+        "Glándula pineal."
+      ],
+      "correct": 0,
+      "keyRule": "Calcitonina = producida por las células parafoliculares o células C de la glándula TIROIDES (hipocalcemiante).",
+      "justification": "La calcitonina es sintetizada y secretada por las células parafoliculares (o células C) situadas entre los folículos de la glándula tiroides, actuando como hormona hipocalcemiante antagonista de la PTH.",
+      "distractors": [
+        "B secreta paratohormona (PTH, hipercalcemiante); C y D producen otras hormonas (corticoides/catecolaminas y melatonina)."
+      ],
+      "source": "Test endocrino.pdf (P43)",
+      "correctiveAction": "No confundir calcitonina (tiroides, células C) con PTH (paratiroides)."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "La aparición de estrías rojo-violáceas, de aspecto \"vinoso\" en el abdomen prominente de un paciente, nos puede orientar hacia una de las siguientes afecciones:",
+      "options": [
+        "Hipotiroidismo.",
+        "Síndrome de Cushing.",
+        "Hipertiroidismo.",
+        "Enfermedad de Addison."
+      ],
+      "correct": 1,
+      "keyRule": "Síndrome de Cushing (hipercortisolismo) → obesidad centrípeta, cara de luna llena, cuello de búfalo y estrías rojo-violáceas.",
+      "justification": "La exposición prolongada a niveles excesivos de cortisol (síndrome de Cushing) produce obesidad troncular, facies de luna llena, debilidad muscular proximal y estrías abdominales anchas de color rojo-violáceo.",
+      "distractors": [
+        "A, C y D no producen estrías rojo-violáceas características del hipercortisolismo."
+      ],
+      "source": "Test endocrino.pdf (P44)",
+      "correctiveAction": "Asociar estrías rojo-violáceas y cara de luna llena con síndrome de Cushing."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "El sangrado masivo durante el parto y la disminución del aporte sanguíneo a la glándula hipófisis hipervascularizada por el embarazo, puede provocar:",
+      "options": [
+        "Síndrome de Cushing.",
+        "Enfermedad de Addison.",
+        "Síndrome de secreción inadecuada de hormona ADH.",
+        "Síndrome de Sheehan."
+      ],
+      "correct": 3,
+      "keyRule": "Hemorragia posparto masiva + isquemia/necrosis hipofisaria (panhipopituitarismo) = Síndrome de Sheehan.",
+      "justification": "El síndrome de Sheehan es un panhipopituitarismo secundario a isquemia y necrosis de la hipófisis (aumentada de tamaño y muy vascularizada en el embarazo) tras un sangrado masivo durante el parto, manifestándose con agalactia, fatiga y pérdida de vello púbico/axilar.",
+      "distractors": [
+        "A, B y C tienen etiologías suprarrenales o de exceso de ADH, no necrosis hipofisaria isquémica posparto."
+      ],
+      "source": "Test endocrino.pdf (P45)",
+      "correctiveAction": "Recordar el síndrome de Sheehan como necrosis hipofisaria posparto."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Qué evento define clínicamente la pubarquia?:",
+      "options": [
+        "Desarrollo de los genitales externos.",
+        "Aparición de vello púbico.",
+        "Desarrollo de las mamas.",
+        "Aumento de estatura."
+      ],
+      "correct": 1,
+      "keyRule": "Pubarquia = aparición de vello púbico | Telarquia = botón mamario | Menarquia = primera menstruación.",
+      "justification": "Clínicamente, la pubarquia se define como la aparición de vello púbico (relacionada con la adrenarquia o activación suprarrenal), diferenciándose de la telarquia (desarrollo mamario) y la menarquia (primera menstruación).",
+      "distractors": [
+        "C corresponde a la telarquia; A y D son cambios puberales generales pero no definen la pubarquia."
+      ],
+      "source": "Test endocrino.pdf (P46)",
+      "correctiveAction": "Repasar las definiciones de adrenarquia, pubarquia, telarquia y menarquia."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Qué intervención médica es reversible y puede usarse en menores en las primeras etapas de la pubertad en caso de disforia de género?:",
+      "options": [
+        "Terapia hormonal cruzada.",
+        "Bloqueadores de la pubertad.",
+        "Terapia con estrógenos.",
+        "Terapia con testosterona."
+      ],
+      "correct": 1,
+      "keyRule": "Disforia de género en Tanner 2-3 = bloqueadores de la pubertad (análogos de GnRH, efecto reversible).",
+      "justification": "En menores en etapas iniciales de la pubertad (Tanner 2-3) con disforia de género, el bloqueo hormonal mediante bloqueadores de la pubertad (análogos de GnRH) detiene temporalmente el desarrollo de caracteres sexuales secundarios de forma reversible.",
+      "distractors": [
+        "A, C y D corresponden a terapia hormonal afirmativa o cruzada (a partir de los 16 años, con efectos parcialmente reversibles)."
+      ],
+      "source": "Test endocrino.pdf (P47)",
+      "correctiveAction": "Distinguir bloqueo puberal reversible (Tanner 2-3) de terapia hormonal cruzada (≥ 16 años)."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el hallazgo más común en el cribado neonatal para sospechar hipotiroidismo congénito?:",
+      "options": [
+        "TSH baja.",
+        "TSH elevada.",
+        "T3 elevada.",
+        "T4 libre aumentada."
+      ],
+      "correct": 1,
+      "keyRule": "Cribado de hipotiroidismo congénito primario → TSH elevada (compensatoria ante T4 baja/nula).",
+      "justification": "En el hipotiroidismo congénito primario (95 % de los casos), la glándula tiroides no produce suficiente T4 y T3, por lo que la hipófisis aumenta de forma compensatoria la secreción de TSH, detectándose una TSH elevada en el cribado neonatal.",
+      "distractors": [
+        "A, C y D son incompatibles con hipotiroidismo congénito primario."
+      ],
+      "source": "Test endocrino.pdf (P48)",
+      "correctiveAction": "Asociar hipotiroidismo congénito primario con TSH elevada y T4 libre disminuida."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Media",
+      "question": "¿Qué prueba se utiliza para distinguir entre diabetes insípida central y nefrogénica?:",
+      "options": [
+        "Prueba de tolerancia oral a la glucosa.",
+        "Prueba de privación de agua seguida de administración de desmopresina.",
+        "Curva de secreción de cortisol.",
+        "Test de supresión con dexametasona."
+      ],
+      "correct": 1,
+      "keyRule": "Diabetes insípida central vs. nefrogénica = test de concentración (privación de agua) + administración de desmopresina.",
+      "justification": "El test de privación de agua (concentración urinaria) seguido de la administración de desmopresina (análogo de vasopresina/ADH) permite confirmar la diabetes insípida y diferenciar la forma central (responde concentrando la orina) de la nefrogénica (resistencia renal sin respuesta).",
+      "distractors": [
+        "A evalúa metabolismo glucídico; C y D evalúan patología suprarrenal/Cushing."
+      ],
+      "source": "Test endocrino.pdf (P49)",
+      "correctiveAction": "Recordar el test de privación de agua + desmopresina en el diagnóstico de diabetes insípida."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 18,
+      "topicName": "18. Endocrinología",
+      "difficulty": "Fácil",
+      "question": "¿A qué edad está recomendada la terapia hormonal cruzada?:",
+      "options": [
+        "A partir de los 10 años.",
+        "Sólo después de los 18 años.",
+        "A partir de los 16 años, pudiendo individualizarse en algunos casos.",
+        "A cualquier edad, tras la evaluación psicológica especializada."
+      ],
+      "correct": 2,
+      "keyRule": "Terapia hormonal cruzada (THC: estrógenos o testosterona) = recomendada a partir de los 16 años de forma general.",
+      "justification": "Según el temario de endocrinología, el tratamiento hormonal afirmativo o terapia hormonal cruzada (estrógenos o testosterona) se considera a partir de los 16 años de forma general, previa valoración por el equipo multidisciplinar.",
+      "distractors": [
+        "A, B y D no se ajustan al criterio de edad de los 16 años recogido en el protocolo."
+      ],
+      "source": "Test endocrino.pdf (P50)",
+      "correctiveAction": "Recordar la edad general de inicio de la terapia hormonal cruzada (16 años)."
+    }
+  ]
+}
