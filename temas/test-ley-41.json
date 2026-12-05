@@ -1,0 +1,430 @@
+{
+  "metadata": {
+    "source": "Test ley 41.pdf (Preguntas 1 a 20)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 20
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con la norma que regula la autonomía del paciente, un certificado médico es:",
+      "options": [
+        "La declaración escrita de un/a médico/a que dé fe del estado de salud de una persona en un determinado momento.",
+        "El documento emitido por el/la médico/a responsable en un centro sanitario al finalizar cada proceso asistencial de un/a paciente, que especifica los datos de éste/a, un resumen de su historial clínico, la actividad asistencial prestada, el diagnóstico y las recomendaciones terapéuticas.",
+        "El testimonio que realiza un médico/a sobre el estado de salud de un paciente.",
+        "El soporte de cualquier tipo o clase que contiene un conjunto de datos e informaciones de carácter asistencial."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 3 Ley 41/2002: certificado médico = declaración escrita de un médico que da fe del estado de salud de una persona en un determinado momento.",
+      "justification": "El artículo 3 de la Ley 41/2002 define expresamente el certificado médico como la declaración escrita de un médico que da fe del estado de salud de una persona en un determinado momento.",
+      "distractors": "La opción 2 define el informe de alta médica; la opción 3 es imprecisa (omite el carácter escrito y el momento determinado); la opción 4 define la documentación clínica.",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 1) / Legislación-ley41-2002.pdf (Pág. 3)",
+      "correctiveAction": "Repasar las definiciones legales del artículo 3 de la Ley 41/2002 (certificado médico, documentación clínica, historia clínica e informe de alta)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "¿Quién debe garantizar el cumplimiento del derecho a la información del paciente?:",
+      "options": [
+        "El médico responsable del paciente.",
+        "El personal de enfermería.",
+        "La dirección del centro sanitario.",
+        "Todos los anteriores."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 4.3 Ley 41/2002: el médico responsable del paciente garantiza el cumplimiento de su derecho a la información.",
+      "justification": "Según el artículo 4.3 de la Ley 41/2002, el médico responsable del paciente le garantiza el cumplimiento de su derecho a la información, sin perjuicio de la obligación de informar de los profesionales que le atiendan o le apliquen una técnica o procedimiento concreto.",
+      "distractors": "Aunque los profesionales que intervienen en el proceso asistencial (como enfermería) también asumen deberes de información en su ámbito, la función de garante general recae legalmente en el médico responsable.",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 2) / Legislación-ley41-2002.pdf (Pág. 3)",
+      "correctiveAction": "Distinguir entre el garante del derecho a la información (médico responsable) y los profesionales obligados a informar en sus técnicas concretas."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la excepción al derecho a la información sanitaria según la Ley 41/2002, de autonomía del paciente?:",
+      "options": [
+        "Cuando el paciente es menor de edad.",
+        "Cuando existe un estado de necesidad terapéutica.",
+        "Cuando el paciente tiene más de 65 años.",
+        "Cuando el procedimiento es de urgencia."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 5.4 Ley 41/2002: el derecho a la información sanitaria puede limitarse por la existencia acreditada de un estado de necesidad terapéutica.",
+      "justification": "El artículo 5.4 de la Ley 41/2002 establece que el derecho a la información sanitaria puede limitarse por la existencia acreditada de un estado de necesidad terapéutica, cuando por razones objetivas el conocimiento de su propia situación pueda perjudicar la salud del paciente de manera grave, dejando constancia razonada en la historia clínica y comunicándolo a las personas vinculadas.",
+      "distractors": "Los menores tienen derecho a recibir información adaptada a su madurez y edad; tener más de 65 años o tratarse de una urgencia no constituyen excepciones legales al derecho a la información.",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 3) / Legislación-ley41-2002.pdf (Pág. 3)",
+      "correctiveAction": "Memorizar el concepto y los requisitos de la necesidad terapéutica (constancia razonada en HC y comunicación a personas vinculadas)."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Respecto al consentimiento informado, señale la respuesta incorrecta:",
+      "options": [
+        "El consentimiento será verbal por regla general.",
+        "El consentimiento será por escrito en caso de intervención quirúrgica.",
+        "El consentimiento será por escrito en procedimientos diagnósticos y terapéuticos invasores.",
+        "El consentimiento será por escrito cuando se trate de un menor de edad, independientemente del procedimiento."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 8.2 Ley 41/2002: consentimiento escrito solo en intervención quirúrgica, procedimientos invasores o riesgos/inconvenientes notorios; no por el mero hecho de ser menor.",
+      "justification": "La opción 4 es incorrecta porque la forma escrita del consentimiento informado viene determinada por la naturaleza del procedimiento (intervención quirúrgica, procedimientos diagnósticos y terapéuticos invasores, o aplicación de procedimientos que supongan riesgos o inconvenientes de notoria y previsible repercusión negativa sobre la salud), y no por la minoría de edad del paciente.",
+      "distractors": "Las opciones 1, 2 y 3 reproducen literalmente la regla general verbal y los supuestos de forma escrita previstos en el artículo 8.2 de la Ley 41/2002.",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 4) / Legislación-ley41-2002.pdf (Pág. 4)",
+      "correctiveAction": "Recordar los tres supuestos exactos en los que el consentimiento informado debe prestarse por escrito."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "En relación con el consentimiento por representación, señale la opción incorrecta:",
+      "options": [
+        "Se otorgará cuando el paciente no sea capaz de tomar decisiones a criterio del médico responsable.",
+        "Se otorgará cuando el paciente tenga la capacidad modificada judicialmente y así conste en sentencia.",
+        "Se otorgará cuando el paciente menor de edad no sea capaz intelectual ni emocionalmente de comprender el alcance de la intervención.",
+        "Se otorgará siempre en el caso de menores de edad por sus representantes legales, salvo en el caso de interrupción voluntaria del embarazo o situaciones especiales determinadas por el médico responsable."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 9.4 Ley 41/2002: en menores emancipados o ≥ 16 años capaces de comprender no cabe representación; en grave riesgo consiente el representante legal oída la opinión del menor.",
+      "justification": "La opción 4 es incorrecta porque no se otorga «siempre» por los representantes legales en menores: cuando se trata de menores emancipados o mayores de 16 años (no incapacitados y capaces de comprender el alcance de la intervención) no cabe prestar el consentimiento por representación, salvo en actuaciones de grave riesgo para su vida o salud según criterio facultativo (en las que lo presta el representante legal, oída y tenida en cuenta la opinión del menor).",
+      "distractors": "Las opciones 1, 2 y 3 corresponden a los tres supuestos legales de consentimiento por representación recogidos en el artículo 9.3 de la Ley 41/2002.",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 5) / Legislación-ley41-2002.pdf (Pág. 4)",
+      "correctiveAction": "Repasar la mayoría de edad sanitaria (16 años) y la excepción de actuación de grave riesgo del artículo 9.4 de la Ley 41/2002."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "En relación con la historia clínica, señale la respuesta correcta:",
+      "options": [
+        "Los centros sanitarios tienen la obligación de conservar la documentación clínica durante un mínimo de diez años.",
+        "El acceso a la historia clínica con fines judiciales no tiene limitaciones.",
+        "Los profesionales sanitarios que desarrollan su actividad de manera individual son responsables de la gestión y custodia de la documentación asistencial que generen.",
+        "El personal de administración y gestión tiene acceso completo a la historia clínica."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 17.5 Ley 41/2002: los profesionales sanitarios que ejerzan de forma individual son responsables de la gestión y custodia de su documentación asistencial.",
+      "justification": "Según el artículo 17.5 de la Ley 41/2002, los profesionales sanitarios que desarrollen su actividad de manera individual son responsables de la gestión y de la custodia de la documentación asistencial que generen.",
+      "distractors": "La opción 1 es falsa (el plazo mínimo estatal de conservación es de 5 años, no 10); la opción 2 es falsa (el acceso judicial se limita a los fines específicos del caso preservando la identificación salvo autorización); la opción 4 es falsa (el personal de administración y gestión solo accede a los datos relacionados con sus propias funciones).",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 6) / Legislación-ley41-2002.pdf (Pág. 7)",
+      "correctiveAction": "Diferenciar los plazos de conservación (mínimo 5 años) y las reglas de acceso y custodia de la historia clínica."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "De acuerdo con lo previsto en la Ley 41/2002, de autonomía del paciente, sobre el contenido mínimo de la historia clínica, ¿cuál de los siguientes documentos sólo sería exigible en los procesos de hospitalización?:",
+      "options": [
+        "La anamnesis y la exploración física.",
+        "La evolución.",
+        "El informe de anatomía patológica.",
+        "La aplicación terapéutica de enfermería."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 15.2 Ley 41/2002: autorización de ingreso, informe de urgencia, consentimiento informado, anestesia, quirófano/parto, anatomía patológica, gráfico de constantes e informe clínico de alta solo son exigibles en hospitalización o cuando así se disponga.",
+      "justification": "Conforme al artículo 15.2 de la Ley 41/2002 y la plantilla oficial del test, el informe de anatomía patológica (apartado l) forma parte de los documentos del contenido mínimo de la historia clínica que solo son exigibles en procesos de hospitalización o cuando así se disponga.",
+      "distractors": "La anamnesis y exploración física, la evolución y la aplicación terapéutica de enfermería no figuran en el listado restrictivo del artículo 15.2 de la Ley 41/2002 (aunque en el manual autonómico aparezcan sombreados junto a cuidados de enfermería, la pregunta sigue el tenor literal de la Ley estatal).",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 7) / Legislación-ley41-2002.pdf (Pág. 6)",
+      "correctiveAction": "Memorizar los apartados exclusivos de hospitalización del art. 15.2 de la Ley 41/2002: b, c, i, j, k, l, ñ y o."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Según la Ley 41/2002, de autonomía del paciente, ¿cuál de las siguientes afirmaciones sobre el informe de alta médica es correcta?:",
+      "options": [
+        "Es un documento opcional que se emite solo a petición del paciente.",
+        "Solo debe especificar el diagnóstico y las recomendaciones terapéuticas.",
+        "Es el documento emitido por el médico responsable en un centro sanitario al finalizar cada proceso asistencial.",
+        "No es necesario entregarlo al paciente si este no lo solicita expresamente."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 3 y 20 Ley 41/2002: el informe de alta médica es emitido por el médico responsable al finalizar cada proceso asistencial y debe entregarse al paciente o persona vinculada.",
+      "justification": "El artículo 3 de la Ley 41/2002 define el informe de alta médica como el documento emitido por el médico responsable en un centro sanitario al finalizar cada proceso asistencial de un paciente, especificando sus datos, un resumen del historial clínico, la actividad asistencial prestada, el diagnóstico y las recomendaciones terapéuticas.",
+      "distractors": "Las opciones 1 y 4 son falsas porque todo paciente (o familiar/persona vinculada) tiene derecho a recibirlo al finalizar el proceso asistencial sin carácter opcional; la opción 2 es incompleta porque omite datos del paciente, resumen del historial y actividad asistencial prestada.",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 8) / Legislación-ley41-2002.pdf (Pág. 7)",
+      "correctiveAction": "Repasar la definición y contenido obligatorio del informe de alta médica."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Respecto al documento de instrucciones previas señale la opción incorrecta:",
+      "options": [
+        "Es el documento en el que se manifiesta de forma oral y anticipada la voluntad del paciente acerca de cuidados o tratamientos para hacer frente a situaciones en las que ya no pueda expresarla.",
+        "Se exige la mayoría de edad, ser capaz y otorgarlo de forma libre.",
+        "No puede ser contrario al ordenamiento jurídico.",
+        "Puede recoger el nombre de un representante que vele por su cumplimiento."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 11.1 Ley 41/2002: las instrucciones previas deben constar SIEMPRE por escrito (nunca de forma oral).",
+      "justification": "La opción 1 es incorrecta porque el artículo 11 de la Ley 41/2002 exige que el documento de instrucciones previas se manifieste por escrito (no de forma oral) por una persona mayor de edad, capaz y libre.",
+      "distractors": "Las opciones 2, 3 y 4 son requisitos y características verdaderas de las instrucciones previas (mayoría de edad/capacidad/libertad, respeto al ordenamiento jurídico y posible designación de representante).",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 9)",
+      "correctiveAction": "Recordar que las instrucciones previas requieren forma escrita, mayoría de edad y plena capacidad."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Según el protocolo mediante el que se determinan pautas básicas destinadas a asegurar y proteger el derecho a la intimidad del paciente por los alumnos y residentes en Ciencias de la Salud, ¿cuál es el número máximo de personas en formación que pueden estar presentes físicamente ante el paciente?:",
+      "options": [
+        "3.",
+        "5.",
+        "7.",
+        "No existe un límite establecido."
+      ],
+      "correct": 1,
+      "keyRule": "Orden SSI/81/2017: máximo 3 alumnos o 3 residentes por paciente, y máximo 5 personas en formación en total presentes físicamente ante el paciente.",
+      "justification": "El protocolo aprobado por la Orden SSI/81/2017 establece que, salvo supuestos especiales consentidos por el paciente, no deberán estar presentes más de 3 alumnos ni más de 3 residentes por paciente, y que el número máximo de personas en formación de presencia física ante el paciente (computando alumnos y residentes conjuntamente) no podrá exceder de 5.",
+      "distractors": "El número 3 corresponde al límite específico de alumnos o de residentes por separado, pero el máximo total de personas en formación ante el paciente es 5.",
+      "source": "Test ley 41.pdf (Pág. 2, Preg. 10) / Legislación-ley41-2002.pdf (Pág. 9)",
+      "correctiveAction": "Distinguir los límites de presencia física de la Orden SSI/81/2017: máx. 3 alumnos, máx. 3 residentes, máx. 5 en total."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "En relación con el consentimiento informado, señale la opción correcta:",
+      "options": [
+        "El consentimiento será verbal, por regla general.",
+        "El consentimiento será por escrito siempre que se trate de un procedimiento invasivo.",
+        "Una vez firmado el consentimiento, el paciente no puede revocarlo.",
+        "El consentimiento informado es un documento que exime de responsabilidad al profesional sanitario."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 8.2 y 8.5 Ley 41/2002: el consentimiento informado es verbal por regla general y puede revocarse libremente por escrito en cualquier momento.",
+      "justification": "El artículo 8.2 de la Ley 41/2002 dispone que el consentimiento será verbal por regla general, prestándose por escrito solo en los supuestos tasados por la ley.",
+      "distractors": "La opción 2 es imprecisa frente a la literalidad legal («procedimientos diagnósticos y terapéuticos invasores»); la opción 3 es falsa porque el paciente puede revocar libremente por escrito su consentimiento en cualquier momento; la opción 4 es falsa porque no exime de responsabilidad profesional.",
+      "source": "Test ley 41.pdf (Págs. 2-3, Preg. 11) / Legislación-ley41-2002.pdf (Pág. 4)",
+      "correctiveAction": "Repasar la regla general verbal y el derecho de revocación libre del consentimiento informado."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "En relación con la presencia de alumnos en los procesos asistenciales, señale la respuesta incorrecta:",
+      "options": [
+        "Los pacientes tienen derecho a saber que hay alumnos presentes en su proceso asistencial.",
+        "Durante los actos clínicos no deberán estar presentes más de 3 alumnos por paciente.",
+        "El número máximo de personas en formación de presencia física ante el paciente no podrá exceder de 5.",
+        "Los alumnos pueden acceder a la historia clínica completa del paciente como parte de su formación."
+      ],
+      "correct": 3,
+      "keyRule": "Orden SSI/81/2017: los alumnos solo pueden acceder a la historia clínica disociando los datos personales de los clínicos, salvo consentimiento expreso del paciente.",
+      "justification": "La opción 4 es incorrecta porque el protocolo de la Orden SSI/81/2017 establece que, con el fin de garantizar la intimidad y confidencialidad de los datos de salud, los alumnos solo podrán acceder a la historia clínica disociando previamente los datos clínicos de los personales (para garantizar el anonimato), salvo consentimiento expreso del propio paciente.",
+      "distractors": "Las opciones 1, 2 y 3 son pautas reales recogidas en la Orden SSI/81/2017 sobre información al paciente y límites numéricos de presencia física.",
+      "source": "Test ley 41.pdf (Pág. 3, Preg. 12) / Legislación-ley41-2002.pdf (Págs. 8-9)",
+      "correctiveAction": "Recordar la obligación de disociar datos personales para el acceso a la historia clínica por parte de alumnos."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "El consentimiento informado por regla general es oral, aunque existen excepciones, dentro de las cuales no se incluye:",
+      "options": [
+        "Intervención quirúrgica mayor.",
+        "Intervención quirúrgica menor.",
+        "Procedimientos en emergencias intrahospitalarias.",
+        "Procedimientos diagnósticos y terapéuticos invasores."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 8.2 y 9.2 Ley 41/2002: las intervenciones quirúrgicas y procedimientos diagnósticos/terapéuticos invasores requieren consentimiento escrito; en urgencia/emergencia vital sin posibilidad de autorización puede actuarse sin consentimiento previo.",
+      "justification": "Las excepciones legales que exigen consentimiento por escrito (art. 8.2) incluyen toda intervención quirúrgica y los procedimientos diagnósticos y terapéuticos invasores. En cambio, las situaciones de emergencia o riesgo inmediato grave para la integridad física o psíquica (art. 9.2.b) permiten realizar intervenciones clínicas indispensables sin contar con el consentimiento previo por escrito cuando no sea posible obtenerlo.",
+      "distractors": "Las opciones 1, 2 y 4 sí están incluidas dentro de los supuestos que exigen consentimiento informado por escrito.",
+      "source": "Test ley 41.pdf (Pág. 3, Preg. 13) / Legislación-ley41-2002.pdf (Pág. 4)",
+      "correctiveAction": "Relacionar los límites del consentimiento informado (urgencia vital/riesgo inmediato grave) con las excepciones a la forma escrita."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "Indique cuál de las siguientes respuestas es correcta:",
+      "options": [
+        "El personal de administración y gestión de los centros sanitarios no puede acceder a ningún dato de las historias clínicas.",
+        "El acceso a la historia clínica con fines de investigación obliga a preservar los datos de identificación personal del paciente separados de los de carácter clínico-asistencial, salvo que el propio paciente haya dado su consentimiento para no separarlos.",
+        "El derecho de acceso del paciente a la historia clínica no puede ejercerse por representación.",
+        "Todas las respuestas anteriores son falsas."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 16.3 Ley 41/2002: acceso a la HC con fines judiciales, epidemiológicos, salud pública, investigación o docencia obliga a preservar separados los datos identificativos de los clínico-asistenciales, salvo consentimiento del paciente.",
+      "justification": "El artículo 16.3 de la Ley 41/2002 establece que el acceso a la historia clínica con fines judiciales, epidemiológicos, de salud pública, de investigación o de docencia obliga a preservar los datos de identificación personal del paciente, separados de los de carácter clínico-asistencial, asegurando el anonimato, salvo que el propio paciente haya dado su consentimiento para no separarlos.",
+      "distractors": "La opción 1 es falsa (el personal de administración y gestión puede acceder a los datos relacionados con sus propias funciones); la opción 3 es falsa (el derecho de acceso sí puede ejercerse por representación debidamente acreditada); por ello la opción 4 es falsa.",
+      "source": "Test ley 41.pdf (Pág. 3, Preg. 14) / Legislación-ley41-2002.pdf (Págs. 6-7)",
+      "correctiveAction": "Repasar las condiciones de anonimización en el acceso no asistencial a la historia clínica (art. 16.3 Ley 41/2002)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "Según la Ley 41/2002, de autonomía del paciente, la integración de la documentación clínica se realizará, al menos, en el ámbito de:",
+      "options": [
+        "Cada zona básica de salud.",
+        "Cada centro.",
+        "El sistema sanitario de ámbito autonómico.",
+        "Ninguna respuesta es correcta."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 14.1 Ley 41/2002: la historia clínica se realizará con criterios de unidad y de integración en cada institución asistencial (cada centro).",
+      "justification": "El artículo 14.1 de la Ley 41/2002 establece que cada centro archivará las historias clínicas de sus pacientes, realizándose con criterios de unidad y de integración en cada institución asistencial como mínimo.",
+      "distractors": "Ni la zona básica de salud ni el ámbito autonómico son el ámbito mínimo estatal de integración fijado por la Ley 41/2002 (aunque en Castilla y León el Decreto 101/2005 persiga la historia clínica única autonómica).",
+      "source": "Test ley 41.pdf (Pág. 3, Preg. 15) / Legislación-ley41-2002.pdf (Págs. 6-7)",
+      "correctiveAction": "Diferenciar el ámbito mínimo de integración en la Ley 41/2002 (cada centro/institución asistencial) de los desarrollos autonómicos."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Respecto a los datos contenidos en la historia clínica, el personal de administración y gestión de los centros sanitarios:",
+      "options": [
+        "Tendrá libre acceso.",
+        "Necesita la autorización del paciente para poder acceder a su contenido.",
+        "Necesita la autorización del paciente y del médico responsable para poder acceder a su contenido.",
+        "Sólo podrá acceder a aquellos datos relacionados con sus propias funciones."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 16.4 Ley 41/2002: el personal de administración y gestión de los centros sanitarios solo puede acceder a los datos de la historia clínica relacionados con sus propias funciones.",
+      "justification": "El artículo 16.4 de la Ley 41/2002 dispone literalmente que el personal de administración y gestión de los centros sanitarios solo puede acceder a los datos de la historia clínica relacionados con sus propias funciones, quedando sujeto al deber de secreto.",
+      "distractors": "No tiene acceso libre (opción 1) ni requiere autorización previa del paciente o del médico para los datos estrictamente vinculados a sus funciones administrativas (opciones 2 y 3).",
+      "source": "Test ley 41.pdf (Pág. 3, Preg. 16) / Legislación-ley41-2002.pdf (Pág. 6)",
+      "correctiveAction": "Memorizar los niveles de acceso a la historia clínica según el perfil profesional (asistencial, inspección, administración y gestión)."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "El soporte de cualquier tipo o clase que contiene un conjunto de datos e informaciones de carácter asistencial se denomina:",
+      "options": [
+        "Documentación clínica.",
+        "Información clínica.",
+        "Historia clínica.",
+        "Informe clínico."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 3 Ley 41/2002: documentación clínica = soporte de cualquier tipo o clase que contiene un conjunto de datos e informaciones de carácter asistencial.",
+      "justification": "El artículo 3 de la Ley 41/2002 define la documentación clínica como el soporte de cualquier tipo o clase que contiene un conjunto de datos e informaciones de carácter asistencial.",
+      "distractors": "Información clínica es todo dato que permite ampliar conocimientos sobre el estado físico y la salud; historia clínica es el conjunto de documentos sobre la situación y evolución clínica del paciente a lo largo del proceso asistencial.",
+      "source": "Test ley 41.pdf (Pág. 3, Preg. 17) / Legislación-ley41-2002.pdf (Pág. 3)",
+      "correctiveAction": "Diferenciar con precisión documentación clínica (soporte), información clínica (dato) e historia clínica (conjunto de documentos)."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Respecto a los principios básicos recogidos en la Ley 41/2002 de autonomía del paciente, señale la respuesta correcta:",
+      "options": [
+        "La dignidad de la persona y el respeto a su autonomía son principios básicos, pero no la intimidad.",
+        "El consentimiento informado solo puede obtenerse de forma verbal.",
+        "El paciente tiene derecho a negarse al tratamiento en todos los casos sin excepción.",
+        "Todo profesional que interviene en la actividad asistencial está obligado tanto a la correcta prestación de técnicas como al cumplimiento de los deberes de información."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 2.6 Ley 41/2002: todo profesional asistencial está obligado a la correcta prestación técnica, al cumplimiento de deberes de información y documentación clínica, y al respeto de las decisiones del paciente.",
+      "justification": "El artículo 2.6 de la Ley 41/2002 establece como principio básico que todo profesional que interviene en la actividad asistencial está obligado no solo a la correcta prestación de sus técnicas, sino al cumplimiento de los deberes de información y de documentación clínica, y al respeto de las decisiones adoptadas libre y voluntariamente por el paciente.",
+      "distractors": "La opción 1 es falsa (la intimidad también es principio básico del art. 2.1); la opción 2 es falsa (se presta por escrito en los supuestos previstos en la Ley); la opción 3 es falsa (existen excepciones determinadas en la Ley, como riesgo para la salud pública o riesgo inmediato grave).",
+      "source": "Test ley 41.pdf (Pág. 3, Preg. 18) / Legislación-ley41-2002.pdf (Pág. 3)",
+      "correctiveAction": "Repasar los 7 principios básicos del artículo 2 de la Ley 41/2002."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Respecto al contenido y gestión de la historia clínica, señale la respuesta incorrecta:",
+      "options": [
+        "Los centros sanitarios deben conservar la documentación clínica en condiciones que garanticen su correcto mantenimiento y seguridad durante al menos 5 años desde la fecha de alta de cada proceso asistencial.",
+        "La cumplimentación de la hoja de evolución y planificación de cuidados de enfermería es opcional cuando el paciente permanece menos de 48 horas ingresado.",
+        "La historia clínica debe incorporar la información que se considere trascendental para el conocimiento veraz y actualizado del estado de salud del paciente.",
+        "Las enfermeras pueden acceder a la historia clínica como medio para garantizar una asistencia adecuada al paciente."
+      ],
+      "correct": 1,
+      "keyRule": "Ley 41/2002: no existe ninguna exención por ingreso menor de 48 horas para cumplimentar la hoja de evolución y planificación de cuidados de enfermería.",
+      "justification": "La opción 2 es incorrecta porque la normativa no contempla que la cumplimentación de la evolución y planificación de cuidados de enfermería sea opcional en ingresos inferiores a 48 horas; en todo episodio de hospitalización debe registrarse la evolución y planificación de cuidados de enfermería (con al menos una anotación por turno según la normativa autonómica).",
+      "distractors": "Las opciones 1, 3 y 4 son afirmaciones verdaderas y acordes con los artículos 15, 16 y 17 de la Ley 41/2002.",
+      "source": "Test ley 41.pdf (Pág. 3, Preg. 19) / Legislación-ley41-2002.pdf (Pág. 6)",
+      "correctiveAction": "Recordar la obligatoriedad de los registros de enfermería en todo proceso de hospitalización sin límite mínimo de horas."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "En el caso de acceso a la historia clínica de un paciente fallecido:",
+      "options": [
+        "Los familiares directos tienen acceso libre e ilimitado a toda la historia clínica del paciente fallecido.",
+        "Solo se facilitará el acceso a la historia clínica a personas vinculadas al paciente por razones familiares o de hecho, salvo que el fallecido lo hubiese prohibido expresamente.",
+        "El acceso de los familiares a la historia clínica requiere siempre autorización judicial, independientemente del grado de parentesco.",
+        "Los profesionales que atendieron al paciente pueden acceder libremente a la historia clínica después del fallecimiento para fines de investigación."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 18.4 Ley 41/2002: acceso a HC del fallecido solo a personas vinculadas por razones familiares o de hecho, salvo prohibición expresa del fallecido (y nunca a anotaciones subjetivas ni datos que afecten a la intimidad o a terceros).",
+      "justification": "El artículo 18.4 de la Ley 41/2002 establece que los centros sanitarios y los facultativos que ejerzan de forma individual solo facilitarán el acceso a la historia clínica de los pacientes fallecidos a las personas vinculadas a él por razones familiares o de hecho, salvo que el fallecido lo hubiese prohibido expresamente y así se acredite.",
+      "distractors": "La opción 1 es falsa porque no es ilimitado (excluye anotaciones subjetivas, intimidad del fallecido y perjuicio a terceros, además de respetar la prohibición expresa); la opción 3 es falsa porque no exige autorización judicial sistemática; la opción 4 es falsa porque el acceso con fines de investigación exige preservar el anonimato/disociación.",
+      "source": "Test ley 41.pdf (Pág. 3, Preg. 20) / Legislación-ley41-2002.pdf (Pág. 7)",
+      "correctiveAction": "Repasar los límites de acceso a la historia clínica de pacientes fallecidos (art. 18.4 Ley 41/2002)."
+    }
+  ]
+}

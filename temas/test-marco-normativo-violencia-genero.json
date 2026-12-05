@@ -1,0 +1,430 @@
+{
+  "metadata": {
+    "source": "Test marco normativo violencia genero.pdf (Preguntas 1 a 20)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 20
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "La Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género tiene por objeto actuar contra la violencia que se ejerce como manifestación de:",
+      "options": [
+        "La discriminación de los hombres sobre las mujeres.",
+        "La situación de desigualdad de los hombres sobre las mujeres.",
+        "Las relaciones de poder de los hombres sobre las mujeres.",
+        "Todas son correctas."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 1.1 LO 1/2004: violencia ejercida como manifestación de discriminación, situación de desigualdad y relaciones de poder de los hombres sobre las mujeres.",
+      "justification": "El artículo 1.1 de la Ley Orgánica 1/2004 establece que su objeto es actuar contra la violencia que, como manifestación de la discriminación, la situación de desigualdad y las relaciones de poder de los hombres sobre las mujeres, se ejerce sobre estas por quienes sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.",
+      "distractors": "Las opciones 1, 2 y 3 son parcialmente ciertas por separado, por lo que la respuesta completa es «Todas son correctas».",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 1) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 8)",
+      "correctiveAction": "Memorizar los tres elementos definitorios del art. 1.1 LO 1/2004: discriminación, desigualdad y relaciones de poder."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "La violencia de género a que se refiere la Ley Orgánica 1/2004 comprende:",
+      "options": [
+        "Únicamente actos de violencia física.",
+        "Únicamente actos de violencia psicológica.",
+        "Actos de violencia física y psicológica.",
+        "Ninguna es correcta."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 1.3 LO 1/2004: comprende todo acto de violencia física y psicológica (incluidas agresiones sexuales, amenazas, coacciones o privación arbitraria de libertad).",
+      "justification": "Según el artículo 1.3 de la Ley Orgánica 1/2004, la violencia de género comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad (además de la violencia vicaria sobre familiares o allegados menores de edad para causar daño a la mujer).",
+      "distractors": "Las opciones 1 y 2 son falsas porque restringen el concepto a un único tipo de violencia («únicamente»); la opción 4 es falsa porque la opción 3 sí recoge ambos ámbitos.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 2) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 8)",
+      "correctiveAction": "Recordar que la LO 1/2004 abarca tanto la violencia física como la psicológica."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "Impulsarán campañas de información y sensibilización específicas con el fin de prevenir la violencia de género:",
+      "options": [
+        "Los poderes públicos.",
+        "Los medios de comunicación públicos.",
+        "Las instituciones privadas.",
+        "Las organizaciones no gubernamentales."
+      ],
+      "correct": 0,
+      "keyRule": "Título I LO 1/2004: los poderes públicos, en el marco de sus competencias, impulsarán campañas específicas de información y sensibilización.",
+      "justification": "En el Título I (Medidas de sensibilización, prevención y detección) de la Ley Orgánica 1/2004 se establece que los poderes públicos, en el marco de sus competencias, impulsarán campañas de información y sensibilización específicas con el fin de prevenir la violencia de género.",
+      "distractors": "Los medios de comunicación, instituciones privadas y ONG no ostentan el mandato legal principal de impulsar estas campañas institucionales en el citado precepto.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 3) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 9)",
+      "correctiveAction": "Asociar las campañas específicas de prevención y sensibilización de la LO 1/2004 a los poderes públicos."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Media",
+      "question": "Las Administraciones sanitarias promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género en el seno de:",
+      "options": [
+        "El Consejo Interterritorial del Sistema Nacional de Salud.",
+        "La Comisión Nacional de Seguridad y Salud en el Trabajo.",
+        "Los Servicios de Salud del Estado.",
+        "La Dirección General de Salud Pública."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 15.1 LO 1/2004: las Administraciones sanitarias actúan en el seno del Consejo Interterritorial del Sistema Nacional de Salud (CISNS).",
+      "justification": "Conforme al artículo 15.1 de la Ley Orgánica 1/2004, las Administraciones sanitarias, en el seno del Consejo Interterritorial del Sistema Nacional de Salud, promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género.",
+      "distractors": "La CNSST pertenece al ámbito de prevención de riesgos laborales, y ni los «Servicios de Salud del Estado» ni la Dirección General de Salud Pública son el órgano de coordinación previsto en el art. 15.1.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 4) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 9)",
+      "correctiveAction": "Vincular la detección precoz sanitaria en la LO 1/2004 con el Consejo Interterritorial del SNS."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Media",
+      "question": "La Comisión contra la Violencia de Género del Consejo Interterritorial del Sistema Nacional de Salud emitirá un informe anual que será remitido a:",
+      "options": [
+        "El Instituto de la Mujer u órgano equivalente de cada Comunidad Autónoma y al Pleno del Consejo Interterritorial.",
+        "La Delegación Especial del Gobierno contra la Violencia sobre la Mujer y al Pleno del Consejo Interterritorial.",
+        "El Observatorio Estatal de la Violencia sobre la Mujer y a la Delegación Especial del Gobierno contra la Violencia sobre la Mujer.",
+        "El Observatorio Estatal de la Violencia sobre la Mujer y al Pleno del Consejo Interterritorial."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 16 LO 1/2004: la Comisión contra la Violencia de Género del CISNS remite su informe anual al Observatorio Estatal de la Violencia sobre la Mujer y al Pleno del Consejo Interterritorial.",
+      "justification": "Según el artículo 16 de la Ley Orgánica 1/2004, la Comisión contra la Violencia de Género constituida en el seno del Consejo Interterritorial del SNS emitirá un informe anual que será remitido al Observatorio Estatal de la Violencia sobre la Mujer y al Pleno del Consejo Interterritorial.",
+      "distractors": "Las opciones 1, 2 y 3 sustituyen uno de los dos destinatarios legales por el Instituto de la Mujer o la Delegación Especial del Gobierno.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 5) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 9)",
+      "correctiveAction": "Memorizar los dos destinatarios del informe anual de la Comisión contra la Violencia de Género del CISNS: Observatorio Estatal y Pleno del CISNS."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Media",
+      "question": "En relación con el derecho a la asistencia social integral de las mujeres víctimas de violencia de género, la atención multidisciplinar implicará especialmente (señale la incorrecta):",
+      "options": [
+        "Información a las víctimas.",
+        "Atención psicológica.",
+        "Apoyo social.",
+        "Atención médica."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 19.2 LO 1/2004: la atención multidisciplinar de la asistencia social integral incluye información, atención psicológica y apoyo social (la atención sanitaria se regula aparte en el art. 19 bis).",
+      "justification": "El artículo 19.2 de la Ley Orgánica 1/2004 enumera dentro de la atención multidisciplinar de los servicios sociales: información a las víctimas, atención psicológica, apoyo social, seguimiento de reclamaciones de derechos, apoyo educativo a la unidad familiar, formación preventiva en valores de igualdad y apoyo a la formación e inserción laboral. La atención médica/sanitaria no figura en esa lista, sino en el artículo 19 bis.",
+      "distractors": "Las opciones 1, 2 y 3 sí están recogidas expresamente en los apartados a), b) y c) del artículo 19.2.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 6) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 10)",
+      "correctiveAction": "Distinguir el contenido del art. 19.2 (asistencia social integral multidisciplinar) del art. 19 bis (atención sanitaria)."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "Las víctimas de violencia de género tienen derecho a recibir asesoramiento jurídico gratuito:",
+      "options": [
+        "En el mismo momento de la interposición de la denuncia.",
+        "En el momento inmediatamente previo a la interposición de la denuncia.",
+        "En el momento inmediatamente posterior a la interposición de la denuncia.",
+        "En cualquier momento."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 20.1 LO 1/2004: derecho a asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia.",
+      "justification": "El artículo 20.1 de la Ley Orgánica 1/2004 reconoce el derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, así como a la defensa y representación gratuitas por abogado y procurador en los procesos vinculados a la violencia padecida.",
+      "distractors": "Las opciones 1, 3 y 4 alteran el momento temporal exacto («inmediatamente previo») que fija literalmente la ley.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 7) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 11)",
+      "correctiveAction": "Fijar la expresión literal del art. 20.1: «momento inmediatamente previo a la interposición de la denuncia»."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Media",
+      "question": "El importe de la ayuda a las víctimas de violencia de género cuando se presuma que tendrá especiales dificultades para obtener un empleo será equivalente al de:",
+      "options": [
+        "4 meses de subsidio por desempleo.",
+        "6 meses de subsidio por desempleo.",
+        "9 meses de subsidio por desempleo.",
+        "12 meses de subsidio por desempleo."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 27.2 LO 1/2004: ayuda de pago único equivalente a 6 meses de subsidio por desempleo (12 meses si discapacidad >= 33 %).",
+      "justification": "De acuerdo con el artículo 27.2 de la Ley Orgánica 1/2004, cuando la víctima carezca de rentas superiores al 75 % del SMI y se presuma que tendrá especiales dificultades para obtener un empleo, recibirá una ayuda de pago único equivalente a 6 meses de subsidio por desempleo (elevándose a 12 meses si tiene reconocida discapacidad >= 33 %, o a 18/24 meses si existen responsabilidades familiares).",
+      "distractors": "4 y 9 meses no figuran en la escala del art. 27; 12 meses corresponde al supuesto específico con discapacidad >= 33 % sin responsabilidades familiares.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 8) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 12)",
+      "correctiveAction": "Repasar la escala completa de ayudas del art. 27 LO 1/2004: 6, 12, 18 y 24 meses."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Media",
+      "question": "Los poderes públicos elaborarán planes de colaboración que garanticen la ordenación de sus actuaciones en la prevención, asistencia y persecución de los actos de violencia de género, que deberán implicar a (señale la incorrecta):",
+      "options": [
+        "La Administración de Justicia.",
+        "Las Fuerzas y Cuerpos de Seguridad.",
+        "Las administraciones educativas.",
+        "Los servicios sociales y organismos de igualdad."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 32.1 LO 1/2004: los planes de colaboración implican a administraciones sanitarias, Administración de Justicia, Fuerzas y Cuerpos de Seguridad, y servicios sociales y organismos de igualdad.",
+      "justification": "El artículo 32.1 de la Ley Orgánica 1/2004 establece que los planes de colaboración deberán implicar a las administraciones sanitarias, la Administración de Justicia, las Fuerzas y Cuerpos de Seguridad y los servicios sociales y organismos de igualdad, sin mencionar en dicho precepto a las administraciones educativas.",
+      "distractors": "Las opciones 1, 2 y 4 sí están expresamente enumeradas en el artículo 32.1.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 9) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 13)",
+      "correctiveAction": "Recordar los cuatro ámbitos implicados en los planes de colaboración del art. 32 LO 1/2004 (sanidad, justicia, seguridad y servicios sociales/igualdad)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Difícil",
+      "question": "¿A quién le corresponde el asesoramiento, evaluación, colaboración institucional, elaboración de informes y estudios, y propuestas de actuación en materia de violencia de género?:",
+      "options": [
+        "A la Delegación Especial del Gobierno contra la Violencia sobre la Mujer.",
+        "Al Observatorio Estatal de Violencia sobre la Mujer.",
+        "Al Observatorio Regional de la Violencia de Género.",
+        "A las unidades especializadas en la prevención de la violencia de género de las Fuerzas y Cuerpos de Seguridad del Estado."
+      ],
+      "correct": 0,
+      "keyRule": "Plantilla oficial: opción 1 (Delegación Especial). Nota: en el art. 30 LO 1/2004 y pág. 13 del tema, estas funciones literales corresponden al Observatorio Estatal (opción 2).",
+      "justification": "La plantilla oficial de respuestas marca la opción 1 (Delegación Especial del Gobierno contra la Violencia sobre la Mujer). Observación de contraste con el temario: el artículo 30 de la LO 1/2004 (Tema 22, pág. 13) atribuye literalmente el asesoramiento, evaluación, colaboración institucional, elaboración de informes y estudios y propuestas de actuación al Observatorio Estatal de Violencia sobre la Mujer (opción 2), mientras que al art. 29 (Delegación Especial) le corresponde formular políticas públicas, elaborar la Macroencuesta y coordinar e impulsar actuaciones.",
+      "distractors": "Las opciones 3 y 4 no corresponden a los órganos estatales de análisis y tutela institucional de los arts. 29 y 30.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 10) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 13)",
+      "correctiveAction": "Diferenciar las funciones de la Delegación Especial (art. 29) y del Observatorio Estatal (art. 30) teniendo en cuenta la clave de plantilla del test."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "Se considera discriminación directa por razón de sexo la situación en que se encuentra una persona que:",
+      "options": [
+        "Sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera más favorable que otra en situación comparable.",
+        "Sea o haya sido tratada, en atención a su sexo, de manera más favorable que otra en situación comparable.",
+        "Sea o haya sido tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable.",
+        "Sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 6.1 LO 3/2007: discriminación directa por razón de sexo = sea, haya sido o pudiera ser tratada de manera menos favorable en situación comparable.",
+      "justification": "La Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, define la discriminación directa por razón de sexo como la situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable.",
+      "distractors": "Las opciones 1 y 2 hablan erróneamente de trato «más favorable»; la opción 3 omite la fórmula completa «o pudiera ser tratada».",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 11) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 7)",
+      "correctiveAction": "Memorizar la fórmula completa («sea, haya sido o pudiera ser tratada de manera menos favorable»)."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "Constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con:",
+      "options": [
+        "El embarazo.",
+        "La maternidad.",
+        "Las respuestas 1 y 2 son correctas.",
+        "Las respuestas 1 y 2 son incorrectas."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 8 LO 3/2007: todo trato desfavorable relacionado con el embarazo o la maternidad es discriminación directa por razón de sexo.",
+      "justification": "Según el artículo 8 de la Ley Orgánica 3/2007, constituye discriminación directa por razón de sexo todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad.",
+      "distractors": "Las opciones 1 y 2 son incompletas por separado y la opción 4 es falsa.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 2, Preg. 12) / Tema 22 - VIOLENCIA DE GENERO.pdf (Págs. 6-7)",
+      "correctiveAction": "Asociar embarazo y maternidad con discriminación directa (art. 8 LO 3/2007)."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Media",
+      "question": "Salvo en los procesos penales, en aquellos procedimientos en los que las alegaciones de la parte actora se fundamenten en actuaciones discriminatorias, por razón de sexo, corresponderá probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad a:",
+      "options": [
+        "La persona demandada.",
+        "La persona demandante.",
+        "El órgano judicial.",
+        "Ninguna es correcta."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 13 LO 3/2007: inversión de la carga de la prueba (salvo en procesos penales) → corresponde a la persona demandada.",
+      "justification": "El artículo 13 de la Ley Orgánica 3/2007 establece la inversión de la carga de la prueba en procedimientos no penales basados en discriminación por razón de sexo: corresponde a la persona demandada probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad.",
+      "distractors": "Ni la persona demandante ni el órgano judicial soportan esa carga probatoria en los procesos civiles, sociales o contencioso-administrativos (si bien esta regla no se aplica a los procesos penales).",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 3, Preg. 13) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 6)",
+      "correctiveAction": "Recordar que en discriminación por razón de sexo (salvo vía penal) prueba la ausencia de discriminación la persona demandada."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "¿Qué se entiende por \"composición equilibrada\" según la normativa en materia de igualdad entre mujeres y hombres?:",
+      "options": [
+        "La presencia de igual número de mujeres y hombres.",
+        "La presencia de mujeres y hombres de forma que, en el conjunto, las personas de cada sexo no superen el 60 % ni sean menos del 40 %.",
+        "La presencia de al menos un 30 % de personas del sexo menos representado.",
+        "La presencia de mujeres y hombres de forma que, en el conjunto, las personas de cada sexo no superen el 70 % ni sean menos del 30 %."
+      ],
+      "correct": 1,
+      "keyRule": "Principio de presencia o composición equilibrada (DA 1.ª LO 3/2007): cada sexo entre el 40 % y el 60 %.",
+      "justification": "La disposición adicional primera de la Ley Orgánica 3/2007 define la composición equilibrada como la presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo no superen el 60 % ni sean menos del 40 %.",
+      "distractors": "No exige paridad estricta 50/50 (opción 1) ni fija umbrales del 30 % o 70 % (opciones 3 y 4).",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 3, Preg. 14) / Tema 22 - VIOLENCIA DE GENERO.pdf (Págs. 6-7)",
+      "correctiveAction": "Fijar la horquilla 40 % - 60 % para el principio de presencia o composición equilibrada."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "Una persona es tratada desfavorablemente porque mantiene una relación familiar con otra que pertenece a un colectivo protegido por la Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación. Esta situación recibe la denominación de:",
+      "options": [
+        "Discriminación múltiple.",
+        "Discriminación indirecta.",
+        "Discriminación por asociación.",
+        "Discriminación interseccional."
+      ],
+      "correct": 2,
+      "keyRule": "Discriminación por asociación (Ley 15/2022): trato discriminatorio debido a la relación de una persona o grupo con otra sobre la que concurra una causa protegida.",
+      "justification": "Según los conceptos clave de la Ley 15/2022 recogidos en el tema, la discriminación por asociación se produce cuando una persona o grupo, debido a su relación con otra sobre la que concurra alguna de las causas de discriminación previstas, es objeto de un trato discriminatorio.",
+      "distractors": "La múltiple e interseccional implican concurrencia o interacción de dos o más causas en la propia persona; la indirecta deriva de una disposición o criterio aparentemente neutro.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 3, Preg. 15) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 3)",
+      "correctiveAction": "Diferenciar los tipos de discriminación de la Ley 15/2022: directa, indirecta, por asociación, por error, múltiple e interseccional."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "La vivencia interna e individual del sexo tal y como cada persona la siente y autodefine se denomina:",
+      "options": [
+        "Expresión de género.",
+        "Identidad sexual.",
+        "Orientación sexual.",
+        "Características sexuales."
+      ],
+      "correct": 1,
+      "keyRule": "Ley 4/2023: Identidad sexual = vivencia interna e individual del sexo tal y como cada persona la siente y autodefine.",
+      "justification": "La Ley 4/2023, de 28 de febrero, define la identidad sexual como la vivencia interna e individual del sexo tal y como cada persona la siente y autodefine, pudiendo o no corresponder con el sexo asignado al nacer.",
+      "distractors": "La expresión de género es la manifestación externa; la orientación sexual se refiere a la atracción física, sexual o afectiva; y las características sexuales aluden a rasgos biológicos/anatómicos.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 3, Preg. 16) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 7)",
+      "correctiveAction": "Distinguir identidad sexual (vivencia interna), expresión de género (manifestación externa) y orientación sexual (atracción)."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "La condición de las personas nacidas con características biológicas, anatómicas o fisiológicas que no se corresponden con las nociones socialmente establecidas de cuerpos masculinos o femeninos recibe el nombre de:",
+      "options": [
+        "Transexualidad.",
+        "Diversidad sexual.",
+        "Intersexualidad.",
+        "Expresión de género diversa."
+      ],
+      "correct": 2,
+      "keyRule": "Ley 4/2023: Intersexualidad = condición de personas nacidas con características biológicas, anatómicas o fisiológicas que no encajan en las nociones binarias tradicionales.",
+      "justification": "La Ley 4/2023 define la intersexualidad como la condición de aquellas personas nacidas con características biológicas, anatómicas o fisiológicas, una anatomía sexual, órganos reproductivos o patrones cromosómicos que no se corresponden con las nociones socialmente establecidas de cuerpos masculinos o femeninos.",
+      "distractors": "Transexualidad, diversidad sexual y expresión de género diversa no describen específicamente esa variación biológica congénita.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 3, Preg. 17) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 7)",
+      "correctiveAction": "Asociar las características biológicas/anatómicas no binarias de nacimiento con el concepto de intersexualidad."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "En relación con las políticas de igualdad y no discriminación en Castilla y León, señale la afirmación correcta:",
+      "options": [
+        "La Ley 1/2003 de Igualdad de Oportunidades entre Mujeres y Hombres en Castilla y León limita las actuaciones de igualdad al ámbito laboral.",
+        "El principio de transversalidad de género implica integrar la perspectiva de igualdad en la planificación, ejecución y evaluación de todas las políticas públicas.",
+        "Los Planes Generales de Igualdad son aprobados por las Corporaciones Locales.",
+        "La Comisión de Secretarios Generales es un órgano consultivo estatal."
+      ],
+      "correct": 1,
+      "keyRule": "Ley 1/2003 de CyL: el principio de transversalidad de género integra la perspectiva de igualdad en la planificación, ejecución y evaluación de todas las políticas públicas.",
+      "justification": "Según el tema (apartado 2, Ley 1/2003 de Igualdad de Oportunidades entre Mujeres y Hombres en Castilla y León), uno de sus pilares es el principio de transversalidad de género, según el cual la perspectiva de igualdad debe integrarse en la planificación, ejecución y evaluación de todas las políticas públicas.",
+      "distractors": "La Ley 1/2003 abarca los ámbitos social, económico, laboral, cultural y político (no solo laboral); los Planes Generales los aprueba la Junta de Castilla y León; y la Comisión de Secretarios Generales es un órgano colegiado de coordinación interdepartamental autonómica.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 3, Preg. 18) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 7)",
+      "correctiveAction": "Repasar la Ley 1/2003 de Castilla y León: transversalidad de género, clasificación de planes y Comisión de Secretarios Generales."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Media",
+      "question": "La discriminación interseccional se produce cuando:",
+      "options": [
+        "Concurren o interactúan diversas causas de discriminación generando una forma específica de discriminación.",
+        "Una persona es discriminada simultáneamente por dos o más causas previstas en la ley.",
+        "Una disposición aparentemente neutra ocasiona una desventaja particular.",
+        "Una persona es discriminada debido a su relación con otra que presenta una característica protegida."
+      ],
+      "correct": 0,
+      "keyRule": "Discriminación interseccional = concurren o interactúan diversas causas generando una forma específica de discriminación.",
+      "justification": "La Ley 15/2022 define la discriminación interseccional como aquella que se produce cuando concurren o interactúan diversas causas de las previstas en la ley, generando una forma específica de discriminación.",
+      "distractors": "La opción 2 define la discriminación múltiple; la opción 3, la discriminación indirecta; y la opción 4, la discriminación por asociación.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 3, Preg. 19) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 3)",
+      "correctiveAction": "Distinguir discriminación múltiple (simultánea/consecutiva por 2+ causas) de interseccional (interacción que genera una forma específica)."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "Fácil",
+      "question": "Las diferencias de trato orientadas a prevenir, eliminar o compensar cualquier forma de discriminación o desventaja reciben la denominación de:",
+      "options": [
+        "Ajustes razonables.",
+        "Acciones correctoras.",
+        "Medidas de reparación.",
+        "Medidas de acción positiva."
+      ],
+      "correct": 3,
+      "keyRule": "Medidas de acción positiva = diferencias de trato orientadas a prevenir, eliminar o compensar cualquier forma de discriminación o desventaja.",
+      "justification": "Tanto la Ley 15/2022 como el artículo 11 de la Ley Orgánica 3/2007 contemplan las medidas de acción positiva como diferencias de trato específicas, razonables y proporcionadas orientadas a prevenir, eliminar o compensar cualquier forma de discriminación o desigualdad de hecho mientras subsista la situación.",
+      "distractors": "Los ajustes razonables se refieren a adaptaciones físicas, sociales o actitudinales para la accesibilidad de personas con discapacidad; acciones correctoras y medidas de reparación no son la denominación normativa del enunciado.",
+      "source": "Test marco normativo violencia genero.pdf (Pág. 3, Preg. 20) / Tema 22 - VIOLENCIA DE GENERO.pdf (Pág. 6)",
+      "correctiveAction": "Asociar la compensación de desventajas de hecho con las medidas de acción positiva."
+    }
+  ]
+}

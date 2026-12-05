@@ -1,0 +1,640 @@
+{
+  "metadata": {
+    "source": "Test ley 7.pdf (Preguntas 1 a 30)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "Entre los principios y criterios de ordenación del régimen del personal estatutario de los servicios de salud, podemos citar:",
+      "options": [
+        "La responsabilidad en el ejercicio profesional y objetividad como garantías de la competencia y parcialidad en el desempeño de las funciones.",
+        "Igualdad, mérito, eficacia y publicidad en el acceso a la condición de personal estatutario.",
+        "Coordinación, cooperación y mutua información entre las Administraciones sanitarias públicas.",
+        "Estabilidad en el empleo y el mantenimiento de la condición de personal estatutario temporal."
+      ],
+      "correct": 2,
+      "keyRule": "Principios y criterios de ordenación estatutaria: coordinación, cooperación y mutua información entre Administraciones sanitarias; igualdad, mérito, capacidad y publicidad en el acceso; estabilidad en el empleo fijo.",
+      "justification": "Tanto el Estatuto Marco (Ley 55/2003, art. 4) como la Ley 2/2007 recogen entre los principios y criterios de ordenación del régimen estatutario la coordinación, cooperación y mutua información entre las Administraciones sanitarias públicas.",
+      "distractors": "La opción 1 sustituye erróneamente 'imparcialidad' por 'parcialidad'; la opción 2 sustituye 'capacidad' por 'eficacia'; la opción 4 habla del mantenimiento de la condición temporal en lugar del carácter estable del empleo estatutario fijo.",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 1) / Legislación - ley7-2007.pdf (Pág. 6)",
+      "correctiveAction": "Repasar los principios y criterios exactos de ordenación del régimen estatutario (igualdad, mérito, capacidad, publicidad, imparcialidad y coordinación)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "¿En qué capítulo del Estatuto Jurídico se trata del horario de trabajo?:",
+      "options": [
+        "Capítulo VII.",
+        "Capítulo VIII.",
+        "Capítulo IX.",
+        "En ninguno de los anteriores."
+      ],
+      "correct": 2,
+      "keyRule": "Ley 2/2007: Capítulo IX (arts. 60-67) = 'Tiempo de trabajo' (horario, jornadas, descansos, vacaciones y permisos).",
+      "justification": "El Capítulo IX de la Ley 2/2007, del Estatuto Jurídico del Personal Estatutario del Servicio de Salud de Castilla y León (artículos 60 a 67), se denomina 'Tiempo de trabajo' y regula lo relativo al horario de trabajo, jornadas, descansos, vacaciones y permisos.",
+      "distractors": "El Capítulo VII regula la adquisición y pérdida de la condición de personal estatutario fijo (arts. 50-53) y el Capítulo VIII regula el sistema retributivo (arts. 54-59).",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 2) / Legislación - ley7-2007.pdf (Pág. 5)",
+      "correctiveAction": "Memorizar la estructura en 16 capítulos de la Ley 2/2007 (especialmente Cap. VII adquisición/pérdida, VIII retribuciones, IX tiempo de trabajo, X situaciones)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes no es un derecho colectivo del personal estatutario?:",
+      "options": [
+        "A la reunión.",
+        "A la acción social.",
+        "A la libre sindicación.",
+        "Ninguno de los anteriores."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 8.m) Ley 2/2007: el derecho a la acción social es un derecho INDIVIDUAL (no colectivo).",
+      "justification": "El artículo 8.m) de la Ley 2/2007 clasifica el derecho a la acción social (en los términos y ámbitos subjetivos que se determinen en las normas, acuerdos o convenios aplicables) dentro de los derechos individuales del personal estatutario, no entre los derechos colectivos del artículo 9.",
+      "distractors": "El derecho a la reunión (art. 9.e) y el derecho a la libre sindicación (art. 9.a) son derechos colectivos recogidos expresamente en el artículo 9 de la Ley 2/2007.",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 3) / Legislación - ley7-2007.pdf (Pág. 6)",
+      "correctiveAction": "Recordar los 6 derechos colectivos del art. 9 (libre sindicación, actividad sindical, huelga, negociación colectiva, reunión y servicios de prevención/órganos representativos) para descartar por eliminación."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Atendiendo a la función desarrollada el personal estatutario se clasifica en:",
+      "options": [
+        "Fijo y temporal.",
+        "De formación universitaria y de formación profesional.",
+        "Del Servicio de Salud de Castilla y León y de la Administración General del Estado.",
+        "Sanitario y de gestión y servicios."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 17 Ley 2/2007: clasificación según la función desarrollada = personal estatutario sanitario y personal estatutario de gestión y servicios.",
+      "justification": "Según el artículo 17 de la Ley 2/2007, atendiendo a la función desarrollada, el personal estatutario se clasifica en personal estatutario sanitario y personal estatutario de gestión y servicios.",
+      "distractors": "La opción 1 responde al criterio de tipo de nombramiento (art. 19); la opción 2 responde al nivel del título exigido para el ingreso (art. 18); la opción 3 no es un criterio de clasificación del artículo 16.",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 4) / Legislación - ley7-2007.pdf (Pág. 7)",
+      "correctiveAction": "Distinguir los tres criterios de clasificación del Capítulo V: función desarrollada, nivel de titulación y tipo de nombramiento."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Atendiendo al tipo de nombramiento el personal estatutario se clasifica en:",
+      "options": [
+        "Fijo y temporal.",
+        "De formación universitaria y de formación profesional.",
+        "Del Servicio de Salud de Castilla y León y de la Administración General del Estado.",
+        "Sanitario y de gestión y servicios."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 19 Ley 2/2007: clasificación según el tipo de nombramiento = personal estatutario fijo y personal estatutario temporal.",
+      "justification": "De acuerdo con el artículo 19 de la Ley 2/2007, atendiendo al tipo de nombramiento, el personal estatutario ostenta la condición de personal estatutario fijo o de personal estatutario temporal.",
+      "distractors": "La opción 2 corresponde al nivel de titulación exigido (art. 18) y la opción 4 a la función desarrollada (art. 17).",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 5) / Legislación - ley7-2007.pdf (Pág. 8)",
+      "correctiveAction": "Asociar tipo de nombramiento con fijo/temporal y función desarrollada con sanitario/gestión y servicios."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "El Estatuto Jurídico del personal estatutario es:",
+      "options": [
+        "Un Decreto de la Junta de Castilla y León.",
+        "Una Ley de la Junta de Castilla y León.",
+        "Una Ley Orgánica sanitaria.",
+        "Una Ley Estatal."
+      ],
+      "correct": 1,
+      "keyRule": "El Estatuto Jurídico del Personal Estatutario de SACYL es la Ley 2/2007, de 7 de marzo, una ley autonómica de Castilla y León.",
+      "justification": "En el ámbito de la Comunidad Autónoma de Castilla y León, el desarrollo del Estatuto Marco (Ley 55/2003) se plasmó en la Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del Personal Estatutario del Servicio de Salud de Castilla y León (BOCyL de 14 de marzo de 2007), norma con rango de ley autonómica.",
+      "distractors": "No es un Decreto reglamentario, ni una Ley Orgánica ni una Ley Estatal (esa condición corresponde al Estatuto Marco, Ley 55/2003).",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 6) / Legislación - ley7-2007.pdf (Pág. 3)",
+      "correctiveAction": "Diferenciar la Ley estatal básica (Ley 55/2003, Estatuto Marco) de la Ley autonómica de desarrollo en CyL (Ley 2/2007, Estatuto Jurídico)."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "La selección del personal estatutario fijo se efectuará, con carácter periódico, a través de convocatoria pública y mediante procedimientos que garanticen los principios constitucionales de:",
+      "options": [
+        "Igualdad, mérito y capacidad, así como el de competencia.",
+        "Igualdad, mérito y capacidad, así como el de publicidad.",
+        "Igualdad, mérito y competencia, así como el de transparencia.",
+        "Igualdad, capacidad y competencia, así como el de transparencia."
+      ],
+      "correct": 0,
+      "keyRule": "Selección de personal estatutario fijo: principios constitucionales de igualdad, mérito y capacidad, así como el de competencia.",
+      "justification": "Tal como recoge el apartado de selección de personal del temario (Capítulo VI de la Ley 2/2007 / art. 29 Ley 55/2003), la selección del personal estatutario fijo se efectuará con carácter periódico mediante convocatoria pública y procedimientos que garanticen los principios constitucionales de igualdad, mérito y capacidad, así como el de competencia.",
+      "distractors": "Las opciones 2, 3 y 4 omiten alguno de los principios constitucionales básicos (capacidad o mérito) o sustituyen el principio específico de competencia.",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 7) / Legislación - ley7-2007.pdf (Pág. 10)",
+      "correctiveAction": "Memorizar la fórmula literal: 'igualdad, mérito y capacidad, así como el de competencia'."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "La renuncia del personal estatutario del Servicio de Salud de Castilla y León podrá solicitarse:",
+      "options": [
+        "1 mes antes a la fecha que se desea hacer efectiva.",
+        "20 días antes a la fecha que se desea hacer efectiva.",
+        "15 días antes a la fecha que se desea hacer efectiva.",
+        "El Estatuto Jurídico no regula nada al respecto."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 51 Ley 2/2007: la renuncia a la condición de personal estatutario fijo debe solicitarse con una antelación mínima de 15 días.",
+      "justification": "Según el artículo 51 de la Ley 2/2007 (en los términos del art. 22 de la Ley 55/2003), la renuncia es un acto voluntario que deberá ser solicitado por el interesado con una antelación mínima de 15 días a la fecha en que se desee hacer efectiva, debiendo ser aceptada dentro de ese plazo.",
+      "distractors": "Los plazos de 1 mes y 20 días son incorrectos, y el Estatuto Jurídico sí regula expresamente la renuncia en su Capítulo VII.",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 8) / Legislación - ley7-2007.pdf (Pág. 15)",
+      "correctiveAction": "Fijar el plazo mínimo de solicitud de renuncia voluntaria: 15 días de antelación."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Para perder la condición de personal estatutario del Servicio de Salud de Castilla y León por incapacidad, ésta debe ser:",
+      "options": [
+        "Total para la profesión habitual.",
+        "Absoluta para todo trabajo.",
+        "Gran invalidad.",
+        "Todas las respuestas son correctas."
+      ],
+      "correct": 3,
+      "keyRule": "La pérdida de la condición de personal estatutario por incapacidad permanente se produce cuando sea total para la profesión habitual, absoluta para todo trabajo o gran invalidez.",
+      "justification": "De acuerdo con la plantilla oficial y el régimen de extinción de la condición de personal estatutario fijo (art. 21.c y art. 24 de la Ley 55/2003, a la que remite el art. 51 de la Ley 2/2007), la incapacidad permanente que determina la pérdida de la condición de personal estatutario comprende los grados de total para la profesión habitual, absoluta para todo trabajo y gran invalidez.",
+      "distractors": "Ninguna de las tres modalidades aisladas es exclusiva; todas ellas conllevan la pérdida de la condición estatutaria (sin perjuicio de la recuperación posterior si cesa la incapacidad).",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 9)",
+      "correctiveAction": "Recordar los tres grados de incapacidad permanente que extinguen la condición estatutaria: total, absoluta y gran invalidez."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "Respecto a los órganos de selección de personal estatutario del Servicio de Salud de Castilla y León, señale la respuesta correcta:",
+      "options": [
+        "Al menos la mitad de sus componentes deberá poseer una titulación correspondiente al mismo área de conocimientos que la exigida para acceder a las pruebas selectivas.",
+        "Sus miembros deben ser empleados públicos de carácter fijo.",
+        "Entre sus miembros puede haber empleados públicos de carácter temporal.",
+        "Podrán estar formados mayoritariamente por empleados públicos de la categoría a que se refiera el proceso selectivo."
+      ],
+      "correct": 1,
+      "keyRule": "Órganos de selección: sus miembros deben ostentar la condición de empleados públicos de carácter fijo de cualquier Administración Pública.",
+      "justification": "Los miembros de los órganos de selección deben ostentar la condición de empleados públicos de carácter fijo de cualquier Administración Pública, en plaza o categoría para cuyo ingreso se requiera titulación igual o superior a la exigida a los candidatos.",
+      "distractors": "La opción 1 es falsa porque se exige 'al menos la mitad más uno' (no 'al menos la mitad'); la opción 3 es falsa porque no puede haber personal temporal; la opción 4 es falsa porque no podrán estar formados mayoritariamente por empleados de la categoría objeto del proceso.",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 10) / Legislación - ley7-2007.pdf (Pág. 11)",
+      "correctiveAction": "Repasar los 3 requisitos clave de los tribunales de selección: empleados públicos fijos, no mayoría de la misma categoría y titulación del mismo área en la mitad más uno."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el plazo de toma de posesión tras la publicación en el BOCyL de la correspondiente Orden de nombramiento?:",
+      "options": [
+        "El que se determine en la convocatoria.",
+        "20 días.",
+        "15 días.",
+        "Dos meses."
+      ],
+      "correct": 0,
+      "keyRule": "La toma de posesión se efectuará dentro del plazo determinado en la convocatoria.",
+      "justification": "Según el apartado de adjudicación de destinos y nombramientos de la Ley 2/2007, la toma de posesión se llevará a efecto dentro del plazo determinado en la convocatoria; quienes transcurrido dicho plazo no hayan tomado posesión perderán sus derechos salvo causa de fuerza mayor o imposibilidad apreciada.",
+      "distractors": "Los plazos fijos de 20 días, 15 días o dos meses no figuran establecidos con carácter general en la Ley 2/2007 para la toma de posesión de nuevo ingreso.",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 11) / Legislación - ley7-2007.pdf (Pág. 11)",
+      "correctiveAction": "Recordar que la Ley 2/2007 remite el plazo de toma de posesión al que se determine en cada convocatoria."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "El personal estatutario del Servicio de Salud de Castilla y León en situación de comisión de servicios:",
+      "options": [
+        "No tiene derecho a reserva de plaza.",
+        "No computa el tiempo en esa situación a efectos de antigüedad.",
+        "Está en situación de servicio activo.",
+        "En el caso de ocupar una plaza vacante no podrá estar en esa situación durante más de un año."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 46 Ley 2/2007: el personal en comisión de servicios mantiene la situación de servicio activo y la reserva de su plaza de origen (máximo 2 años en plaza vacante).",
+      "justification": "El artículo 46 de la Ley 2/2007 establece expresamente que el personal en comisión de servicios mantendrá la situación de servicio activo y la reserva de su plaza de origen.",
+      "distractors": "La opción 1 es falsa porque sí conserva la reserva de plaza de origen; la opción 2 es falsa porque está en servicio activo y computa a todos los efectos; la opción 4 es falsa porque el período máximo de duración en plaza vacante es de dos años (no un año).",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 12) / Legislación - ley7-2007.pdf (Pág. 14)",
+      "correctiveAction": "Diferenciar la duración máxima de la comisión de servicios en plaza vacante (2 años) de la atribución temporal de funciones (1 año prorrogable por otro)."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "El traslado forzoso con cambio de localidad del personal estatutario del Servicio de Salud de Castilla y León, como consecuencia de una sanción por falta muy grave, en el ámbito de la Atención Primaria:",
+      "options": [
+        "Implica siempre cambio efectivo de localidad.",
+        "Sólo conlleva cambio de Zona Básica de Salud.",
+        "Esa sanción sólo puede imponerse como consecuencia de faltas graves.",
+        "El régimen disciplinario no contempla este tipo de sanción."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 95.3 Ley 2/2007: en el ámbito de la Atención Primaria en Castilla y León, se entiende por localidad la Zona Básica de Salud.",
+      "justification": "De conformidad con el artículo 95.3 de la Ley 2/2007, en Castilla y León se entiende por localidad, en el ámbito de la Atención Primaria, la Zona Básica de Salud, por lo que la sanción de traslado forzoso con cambio de localidad por falta muy grave conlleva cambio de Zona Básica de Salud.",
+      "distractors": "La opción 1 es falsa por la equiparación legal a Zona Básica de Salud; la opción 3 es falsa porque el traslado con cambio de localidad solo se impone por faltas muy graves (por faltas graves es sin cambio de localidad); la opción 4 es falsa porque sí existe esa sanción.",
+      "source": "Test ley 7.pdf (Pág. 2, Preg. 13) / Legislación - ley7-2007.pdf (Pág. 24)",
+      "correctiveAction": "Memorizar la regla del art. 95.3 Ley 2/2007: en Atención Primaria de CyL, localidad = Zona Básica de Salud."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Las faltas graves prescriben:",
+      "options": [
+        "A los 2 años.",
+        "A los 6 años.",
+        "A los 6 meses.",
+        "A los 4 años."
+      ],
+      "correct": 0,
+      "keyRule": "Prescripción de faltas (y de sanciones): muy graves = 4 años; graves = 2 años; leves = 6 meses.",
+      "justification": "Según el artículo 72.6 de la Ley 55/2003 del Estatuto Marco (aplicable por remisión de la Ley 2/2007), las faltas disciplinarias graves prescriben a los 2 años desde su comisión.",
+      "distractors": "4 años corresponde a las faltas muy graves, 6 meses a las faltas leves y 6 años es el plazo máximo de la sanción de suspensión de funciones o inhabilitación tras separación del servicio.",
+      "source": "Test ley 7.pdf (Pág. 2-3, Preg. 14) / Legislación - ley7-2007.pdf (Pág. 24)",
+      "correctiveAction": "Fijar el cuadro de prescripción de faltas y sanciones: 4 años (muy graves), 2 años (graves) y 6 meses (leves)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "La suspensión provisional de funciones del personal estatutario del Servicio de Salud de Castilla y León podrá acordarse:",
+      "options": [
+        "Por haber cometido una falta grave o muy grave.",
+        "Durante la tramitación de un expediente disciplinario por falta grave o muy grave mediante resolución motivada.",
+        "Cuando se hubiera dictado un auto de procesamiento.",
+        "Son correctas las respuestas 2 y 3."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 75 Estatuto Marco: suspensión provisional como medida cautelar durante expediente disciplinario por falta grave/muy grave (máx. 6 meses) o expediente judicial (auto de procesamiento o apertura de juicio oral).",
+      "justification": "De acuerdo con el artículo 75 del Estatuto Marco (medidas provisionales), podrá acordarse mediante resolución motivada la suspensión provisional de funciones tanto durante la tramitación de un expediente disciplinario por falta grave o muy grave (opción 2) como cuando se hubiera dictado auto de procesamiento o de apertura de juicio oral en proceso penal (opción 3).",
+      "distractors": "La opción 1 alude a la suspensión firme como sanción tras resolución, no a la medida provisional cautelar.",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 15) / Legislación - ley7-2007.pdf (Pág. 25)",
+      "correctiveAction": "Distinguir entre suspensión firme (sanción/condena) y suspensión provisional (medida cautelar en expediente disciplinario grave/muy grave o proceso judicial)."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "El instrumento de ordenación que contiene la relación de plazas y puestos de trabajo correspondientes al personal estatutario de un centro o institución es:",
+      "options": [
+        "El reglamento de planificación de recursos humanos de Castilla y León.",
+        "La plantilla orgánica.",
+        "El registro de personal.",
+        "El Plan de Ordenación de Recursos Humanos."
+      ],
+      "correct": 1,
+      "keyRule": "Plantilla orgánica = instrumento de ordenación que contiene la relación de plazas y puestos de trabajo de cada centro o institución sanitaria.",
+      "justification": "La Ley 2/2007 define la plantilla orgánica como el instrumento de ordenación que contiene la relación de plazas y puestos de trabajo correspondientes al personal estatutario que, para cada centro o institución sanitaria, sea aprobada por el órgano competente del Servicio de Salud de Castilla y León.",
+      "distractors": "El Plan de Ordenación de Recursos Humanos es el instrumento básico de planificación estratégica global o de ámbito específico, no la relación concreta de plazas de un centro.",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 16) / Legislación - ley7-2007.pdf (Pág. 5)",
+      "correctiveAction": "Diferenciar Plan de Ordenación de RRHH (planificación básica) de plantilla orgánica (relación cifrada de plazas y puestos de un centro)."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "\"El incumplimiento injustificado de la jornada de trabajo que acumulado suponga más de 20 horas al mes\", se considera como:",
+      "options": [
+        "Falta leve.",
+        "Falta muy grave.",
+        "Falta grave.",
+        "No la contempla."
+      ],
+      "correct": 2,
+      "keyRule": "Falta grave: incumplimiento injustificado de la jornada de trabajo que acumulado suponga más de 20 horas al mes.",
+      "justification": "Dentro de la clasificación de faltas disciplinarias del artículo 72 de la Ley 55/2003 (recogida en el Capítulo XV de la Ley 2/2007), el incumplimiento injustificado de la jornada de trabajo que, acumulado, suponga más de 20 horas al mes está tipificado como falta grave (apartado i).",
+      "distractors": "Cuando el incumplimiento injustificado de horario o jornada no alcanza ese umbral ni constituye falta grave, se tipifica como falta leve.",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 17) / Legislación - ley7-2007.pdf (Pág. 23)",
+      "correctiveAction": "Memorizar los umbrales numéricos de faltas: > 20 h/mes (grave), > 3 días seguidos o 5 en 2 meses (grave), > 5 días seguidos o 7 en 2 meses (muy grave)."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "En las convocatorias para la selección de personal estatutario, se reservará un cupo no superior al 5 % de las plazas convocadas para ser cubiertas entre personas con discapacidad de grado:",
+      "options": [
+        "Superior al 33 %.",
+        "Igual o superior al 33 %.",
+        "Igual al 33 %.",
+        "Entre el 33 y el 65 %."
+      ],
+      "correct": 1,
+      "keyRule": "Cupo de reserva para discapacidad en convocatorias SACYL: no superior al 5 % (o porcentaje vigente) para grado igual o superior al 33 %.",
+      "justification": "La Ley 2/2007 dispone que se reservará un cupo de las plazas ofertadas para ser cubiertas por personas con un grado de discapacidad igual o superior al 33 %, en ningún caso superior al 5 % o al porcentaje vigente con carácter general para la Administración de la Comunidad de Castilla y León.",
+      "distractors": "La opción 1 excluye el 33 % exacto; la opción 3 excluye grados superiores; la opción 4 fija un tope máximo inexistente del 65 %.",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 18) / Legislación - ley7-2007.pdf (Pág. 10)",
+      "correctiveAction": "Recordar la fórmula exacta del cupo de discapacidad: grado igual o superior al 33 %."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta:",
+      "options": [
+        "La potestad disciplinaria corresponde al Servicio de Salud donde el interesado preste sus servicios.",
+        "Las faltas muy graves prescriben a los 6 meses de su comisión.",
+        "Las sanciones leves prescriben a los 4 meses desde que es firme la resolución sancionadora.",
+        "Nunca cabe, entre las sanciones, la separación del servicio."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 92 Ley 2/2007: el ejercicio de la facultad disciplinaria corresponde a los órganos del Servicio de Salud de Castilla y León donde el interesado preste servicios.",
+      "justification": "Es correcta la opción 1 porque el ejercicio de la potestad disciplinaria corresponde a los órganos del Servicio de Salud en el que el interesado preste sus servicios (art. 92 de la Ley 2/2007).",
+      "distractors": "La opción 2 es falsa (las faltas muy graves prescriben a los 4 años, no a los 6 meses); la opción 3 es falsa (las sanciones leves prescriben a los 6 meses, no a los 4 meses); la opción 4 es falsa (la separación del servicio sí existe para faltas muy graves).",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 19) / Legislación - ley7-2007.pdf (Págs. 22, 24-25)",
+      "correctiveAction": "Repasar la competencia disciplinaria y los plazos de prescripción de faltas y sanciones."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "El personal estatutario podrá ser destinado a centros o unidades ubicadas fuera del ámbito previsto en su nombramiento de conformidad con lo que dispongan las normas o los planes de ordenación de recursos humanos de su servicio de salud, negociadas en las mesas correspondientes, siempre mediante:",
+      "options": [
+        "Resolución motivada y con las garantías que en cada caso se dispongan.",
+        "Resolución justificada y con las garantías que en cada caso se dispongan.",
+        "Resolución aprobada por el órgano competente y con las medidas que en cada caso se dispongan.",
+        "Ninguna es correcta."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 41 Ley 2/2007 (traslado por razón del servicio): exige previa resolución motivada y las garantías que en cada caso se dispongan.",
+      "justification": "El artículo 41 de la Ley 2/2007 establece que el traslado por razón del servicio podrá darse previa resolución motivada y con las garantías que en cada caso se dispongan, destinando al personal a centros o unidades ubicadas fuera del ámbito previsto en su nombramiento conforme a las normas o planes de ordenación negociados en la Mesa Sectorial.",
+      "distractors": "Las opciones 2 y 3 modifican la redacción literal exigida por la ley ('resolución motivada' y 'garantías').",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 20) / Legislación - ley7-2007.pdf (Pág. 13)",
+      "correctiveAction": "Memorizar los requisitos del traslado por razón del servicio (art. 41): resolución motivada + garantías."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Cuando por necesidades del servicio y en los supuestos y bajo los requisitos que al efecto se establezcan en cada servicio de salud, se ofrezca al personal estatutario fijo el desempeño temporal, y con carácter voluntario, de funciones correspondientes a nombramientos de una categoría del mismo nivel de titulación o de nivel superior, siempre que ostente la titulación correspondiente, se denominará:",
+      "options": [
+        "Promoción interna provisional.",
+        "Promoción interna.",
+        "Promoción interna temporal.",
+        "Interinaje."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 45 Ley 2/2007: desempeño temporal y voluntario por personal estatutario fijo de funciones de categoría del mismo o superior nivel = promoción interna temporal.",
+      "justification": "La promoción interna temporal (art. 45 Ley 2/2007 / art. 35 Ley 55/2003) permite ofrecer al personal estatutario fijo, con carácter voluntario y por necesidades del servicio (vacante o ausencia con reserva), el desempeño temporal de funciones de una categoría del mismo o superior nivel de titulación, manteniendo la situación de servicio activo en el puesto de origen.",
+      "distractors": "La promoción interna definitiva (opción 2) supone acceso permanente tras proceso selectivo; 'promoción interna provisional' e 'interinaje' no corresponden a esta figura.",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 21) / Legislación - ley7-2007.pdf (Págs. 13-14)",
+      "correctiveAction": "Recordar que en la promoción interna temporal se perciben las retribuciones de la función desempeñada pero los trienios corresponden al puesto de origen."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "¿Cómo se define al personal nocturno?:",
+      "options": [
+        "El que realice normalmente, durante el periodo nocturno, una parte no inferior a 3 horas de su tiempo de trabajo diario.",
+        "El que pueda realizar durante el periodo nocturno un cuarto de su tiempo de trabajo anual.",
+        "El que realice las horas extraordinarias en horario nocturno.",
+        "El que realice normalmente, durante el periodo nocturno, una parte no inferior a 2 horas de su tiempo de trabajo diario."
+      ],
+      "correct": 0,
+      "keyRule": "Personal nocturno = quien realice normalmente en periodo nocturno una parte no inferior a 3 horas diarias (o pueda realizar un tercio de su tiempo de trabajo anual).",
+      "justification": "La Ley 2/2007 (Capítulo IX) define como personal nocturno al que realice normalmente, durante el período nocturno (mínimo 7 horas, incluyendo 00:00-05:00 h; en su defecto 23:00-06:00 h), una parte no inferior a 3 horas de su tiempo de trabajo diario, así como al que pueda realizar durante el período nocturno un tercio de su tiempo de trabajo anual.",
+      "distractors": "La opción 2 es falsa porque el umbral anual es un tercio (no un cuarto); la opción 4 es falsa porque el umbral diario es 3 horas (no 2 horas).",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 22) / Legislación - ley7-2007.pdf (Págs. 17-18)",
+      "correctiveAction": "Memorizar los umbrales de personal nocturno: ≥ 3 horas diarias o ≥ 1/3 del tiempo anual en período nocturno."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "El complemento destinado a retribuir las condiciones particulares de algunos puestos en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad, se denomina:",
+      "options": [
+        "Complemento de destino.",
+        "Complemento específico.",
+        "Complemento de productividad.",
+        "Complemento de atención continuada."
+      ],
+      "correct": 1,
+      "keyRule": "Complemento específico = retribuye las condiciones particulares del puesto (especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad).",
+      "justification": "Dentro de las retribuciones complementarias (Capítulo VIII de la Ley 2/2007 / art. 43 Ley 55/2003), el complemento específico es el destinado a retribuir las condiciones particulares de algunos puestos en atención a su especial dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad.",
+      "distractors": "El complemento de destino corresponde al nivel del puesto; el de productividad al especial rendimiento, interés o iniciativa; el de atención continuada a la prestación permanente y continuada (guardias, noches, festivos).",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 23) / Legislación - ley7-2007.pdf (Pág. 17)",
+      "correctiveAction": "Diferenciar la finalidad de cada retribución complementaria: destino (nivel), específico (condiciones particulares), productividad (rendimiento), atención continuada (guardias/turnicidad) y carrera (grado)."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "El reingreso al servicio activo del personal que no tenga reservada plaza se efectuará mediante su participación en un:",
+      "options": [
+        "Concurso de traslados.",
+        "Concurso libre.",
+        "Concurso-oposición.",
+        "Concurso de méritos."
+      ],
+      "correct": 0,
+      "keyRule": "Reingreso al servicio activo sin reserva de plaza: a través de procedimientos de movilidad voluntaria (concurso de traslados) o adscripción provisional en su servicio de salud.",
+      "justification": "El reingreso al servicio activo del personal estatutario sin reserva de plaza será posible en cualquier servicio de salud a través de los procedimientos de movilidad voluntaria (concurso de traslados), o con carácter provisional mediante adscripción provisional en el servicio de salud de procedencia (incluyéndose la plaza en la primera convocatoria de movilidad voluntaria).",
+      "distractors": "No se realiza mediante concurso libre ni concurso-oposición (que son sistemas de acceso inicial), sino mediante movilidad voluntaria (concurso de traslados).",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 24) / Legislación - ley7-2007.pdf (Págs. 19-20)",
+      "correctiveAction": "Asociar reingreso al servicio activo sin reserva de plaza con concurso de traslados (movilidad voluntaria) o adscripción provisional."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "¿Cuántos artículos tiene la Ley 2/2007, del Estatuto Jurídico del personal estatutario del Servicio de Salud de Castilla y León?:",
+      "options": [
+        "97.",
+        "77.",
+        "80.",
+        "55."
+      ],
+      "correct": 0,
+      "keyRule": "Estructura de la Ley 2/2007: 16 capítulos y 97 artículos.",
+      "justification": "La Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del Personal Estatutario del Servicio de Salud de Castilla y León, se estructura en 16 capítulos y 97 artículos (el Capítulo XVI abarca los artículos 96 y 97).",
+      "distractors": "77, 80 y 55 no corresponden al número total de artículos de la Ley 2/2007.",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 25) / Legislación - ley7-2007.pdf (Pág. 6)",
+      "correctiveAction": "Recordar la estructura básica de la Ley 2/2007: 16 capítulos y 97 artículos."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Los excesos de jornada sobre la duración máxima conjunta de la jornada tendrá un límite máximo de:",
+      "options": [
+        "150 horas al año.",
+        "120 horas al año.",
+        "48 horas al año.",
+        "72 horas al año."
+      ],
+      "correct": 0,
+      "keyRule": "Jornada especial voluntaria (exceso sobre las 48 h semanales de jornada ordinaria + complementaria): límite máximo de 150 horas al año.",
+      "justification": "Cuando razones organizativas o asistenciales lo justifiquen y previa oferta expresa del centro sanitario, podrá superarse la duración máxima conjunta de 48 horas semanales de promedio semestral; este exceso tiene carácter de jornada complementaria voluntaria (consentimiento escrito del trabajador) con un límite máximo de 150 horas al año.",
+      "distractors": "48 horas es el límite semanal promedio conjunto (ordinaria + complementaria), no el límite anual de exceso; 120 y 72 horas son incorrectas.",
+      "source": "Test ley 7.pdf (Pág. 3, Preg. 26) / Legislación - ley7-2007.pdf (Pág. 17)",
+      "correctiveAction": "Fijar los topes de jornada: 48 horas/semana de promedio semestral (ordinaria + complementaria) y 150 horas/año de jornada especial voluntaria."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Media",
+      "question": "La aceptación de cualquier tipo de contraprestación por los servicios prestados a los usuarios de los servicios de salud es una falta:",
+      "options": [
+        "Grave.",
+        "Semigrave.",
+        "Leve.",
+        "Muy grave."
+      ],
+      "correct": 0,
+      "keyRule": "Aceptación de cualquier contraprestación = falta GRAVE (art. 72.3.l); exigencia de cualquier compensación = falta MUY GRAVE (art. 72.2.q).",
+      "justification": "En el régimen disciplinario (art. 72 de la Ley 55/2003, recogido en la Ley 2/2007), la aceptación de cualquier tipo de contraprestación por los servicios prestados a los usuarios de los servicios de salud está tipificada como falta grave (apartado l).",
+      "distractors": "No existe la categoría 'semigrave'; la 'exigencia' de compensación sí es falta muy grave, mientras que la mera 'aceptación' es falta grave.",
+      "source": "Test ley 7.pdf (Pág. 4, Preg. 27) / Legislación - ley7-2007.pdf (Pág. 23)",
+      "correctiveAction": "Diferenciar la falta grave ('aceptación' de contraprestación) de la falta muy grave ('exigencia' de compensación)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "Se considera una falta leve:",
+      "options": [
+        "El acoso sexual, cuando supone agresión o chantaje.",
+        "La falta de obediencia a un superior.",
+        "El abuso de autoridad en el ejercicio de las funciones.",
+        "El descuido en el incumplimiento de las disposiciones expresas sobre seguridad y salud."
+      ],
+      "correct": 3,
+      "keyRule": "Falta leve: descuido en el incumplimiento de las disposiciones expresas sobre seguridad y salud.",
+      "justification": "Entre las siete faltas leves tipificadas en el artículo 72.4 del Estatuto Marco (Capítulo XV de la Ley 2/2007) figura expresamente 'el descuido en el cumplimiento de las disposiciones expresas sobre seguridad y salud' (apartado e).",
+      "distractors": "El acoso sexual con agresión o chantaje es falta muy grave; la falta de obediencia debida a los superiores y el abuso de autoridad en el ejercicio de las funciones son faltas graves.",
+      "source": "Test ley 7.pdf (Pág. 4, Preg. 28) / Legislación - ley7-2007.pdf (Págs. 23-24)",
+      "correctiveAction": "Repasar las 7 faltas leves del Estatuto Marco para distinguirlas de las graves (obediencia debida, abuso de autoridad) y muy graves (acoso con chantaje)."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "No se mantendrán en la situación de servicio activo quienes:",
+      "options": [
+        "Estén en comisión de servicios.",
+        "Disfruten de vacaciones o permisos.",
+        "Se encuentren en situación de incapacidad temporal o permisos reglamentarios.",
+        "Todos los anteriores se mantendrán en situación de servicio activo."
+      ],
+      "correct": 3,
+      "keyRule": "Se mantienen en servicio activo: quienes estén en comisión de servicios, disfruten de vacaciones o permisos, estén en incapacidad temporal, reciban encargo temporal de promoción interna temporal o estén en suspensión provisional de funciones (con limitación de derechos).",
+      "justification": "Según el Capítulo X (Situaciones administrativas) de la Ley 2/2007 y el artículo 63 del Estatuto Marco, se mantendrán en situación de servicio activo con los derechos correspondientes quienes estén en comisión de servicios, disfruten de vacaciones o permisos, o se encuentren en situación de incapacidad temporal.",
+      "distractors": "Ninguna de las situaciones de las opciones 1, 2 y 3 saca al trabajador de la situación administrativa de servicio activo.",
+      "source": "Test ley 7.pdf (Pág. 4, Preg. 29) / Legislación - ley7-2007.pdf (Pág. 18)",
+      "correctiveAction": "Repasar los supuestos asimilados a servicio activo en el Capítulo X."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 26,
+      "topicName": "26. Legislación nacional",
+      "difficulty": "Fácil",
+      "question": "El Estatuto Jurídico del personal estatutario del Servicio de Salud de Castilla y León establece como derechos individuales todos los siguientes excepto:",
+      "options": [
+        "Derecho a la libre sindicación.",
+        "Derecho a la estabilidad en el empleo y al ejercicio o desempeño efectivo de la profesión.",
+        "Derecho a la acción social en los términos y ámbitos subjetivos que se determinen en las normas, acuerdos o convenios aplicables.",
+        "Derecho a recibir asistencia y protección de las Administraciones Públicas y Servicios de Salud en el ejercicio de su profesión o en el desempeño de sus funciones."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 9.a) Ley 2/2007: el derecho a la libre sindicación es un derecho COLECTIVO, no individual.",
+      "justification": "El derecho a la libre sindicación está regulado en el artículo 9.a) de la Ley 2/2007 dentro de los derechos colectivos del personal estatutario, mientras que la estabilidad en el empleo (art. 8.a), la acción social (art. 8.m) y la asistencia y protección en el ejercicio profesional (art. 8.h) son derechos individuales del artículo 8.",
+      "distractors": "Las opciones 2, 3 y 4 pertenecen íntegramente al catálogo de derechos individuales del artículo 8 de la Ley 2/2007.",
+      "source": "Test ley 7.pdf (Pág. 4, Preg. 30) / Legislación - ley7-2007.pdf (Pág. 6)",
+      "correctiveAction": "Diferenciar derechos individuales (art. 8) de derechos colectivos (art. 9) en la Ley 2/2007."
+    }
+  ]
+}
