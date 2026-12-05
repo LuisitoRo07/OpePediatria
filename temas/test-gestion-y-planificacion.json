@@ -1,0 +1,1213 @@
+{
+  "metadata": {
+    "source": "Test gestión y planificación de los ss. sanitarios.pdf (Preguntas 1 a 50)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "La gestión por procesos en contraposición con la gestión tradicional destaca por:",
+      "options": [
+        "La orientación hacia tareas personales.",
+        "Hacer conocedora a cada persona del resultado final del proceso en el que interviene.",
+        "La verticalidad o jerarquización.",
+        "Focalizar a cada persona únicamente en la realización de su tarea."
+      ],
+      "correct": 1,
+      "keyRule": "Gestión por procesos = visión centrada en el paciente y resultado global, implicando a los profesionales en el resultado final del proceso.",
+      "justification": "A diferencia de la gestión tradicional o vertical (basada en la jerarquización y la realización aislada de tareas personales), la gestión por procesos implica a los profesionales en la gestión del proceso y hace conocedora a cada persona del resultado final del proceso asistencial en el que interviene.",
+      "distractors": [
+        "A, C y D describen características propias de la gestión asistencial tradicional o modelo vertical."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P1)",
+      "correctiveAction": "Diferenciar la gestión asistencial tradicional (vertical, por tareas) de la gestión por procesos (transversal, centrada en el usuario y en el resultado final)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En el ámbito de la gestión por procesos, un proceso clave es:",
+      "options": [
+        "El que afecta de modo directo a la prestación del servicio asistencial.",
+        "El conjunto y secuencia de actividades que desarrolla una organización para alcanzar la visión establecida.",
+        "El que permite la operatividad de la organización.",
+        "El que permite desarrollar e implantar la estrategia de la organización."
+      ],
+      "correct": 0,
+      "keyRule": "Procesos clave u operativos = afectan de modo directo a la prestación del servicio asistencial y a la satisfacción del cliente externo (paciente).",
+      "justification": "Dentro de la tipología de procesos, los procesos clave u operativos son aquellos que afectan de modo directo a la prestación del servicio asistencial y, por tanto, a la satisfacción del cliente externo/paciente (por ejemplo, urgencias, hospitalización o intervención quirúrgica).",
+      "distractors": [
+        "B define un proceso de manera genérica.",
+        "C corresponde a los procesos de soporte.",
+        "D corresponde a los procesos estratégicos."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P2)",
+      "correctiveAction": "Distinguir las tres tipologías de procesos: estratégicos, clave u operativos, y de soporte."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Las actividades que una institución sanitaria lleva a cabo para mantener la higiene adecuada de sus instalaciones constituyen un tipo de proceso que podemos identificar como:",
+      "options": [
+        "Estratégico.",
+        "Clave.",
+        "De soporte.",
+        "Transversal."
+      ],
+      "correct": 2,
+      "keyRule": "Procesos de soporte = permiten la operatividad de la organización sin intervenir directamente en la asistencia (limpieza, mantenimiento, nóminas, facturación).",
+      "justification": "Las actividades de mantenimiento e higiene de las instalaciones permiten el funcionamiento operativo de la institución sanitaria pero no constituyen la prestación asistencial directa al paciente, por lo que se clasifican como procesos de soporte.",
+      "distractors": [
+        "A permite desarrollar e implantar la estrategia institucional.",
+        "B afecta de forma directa a la prestación del servicio asistencial.",
+        "D no es una de las tres categorías básicas de procesos (estratégicos, clave y de soporte)."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P3)",
+      "correctiveAction": "Asociar limpieza, mantenimiento, facturación y sistemas de información con procesos de soporte."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "¿Cuál es el significado otorgado al símbolo del óvalo o elipse en un diagrama de flujo?:",
+      "options": [
+        "Decisión.",
+        "Arrancar y parar.",
+        "Flujo.",
+        "Documento."
+      ],
+      "correct": 1,
+      "keyRule": "Diagrama de flujo: óvalo/elipse = inicio y fin (arrancar y parar).",
+      "justification": "Según la plantilla oficial y la simbología estándar de diagramas de flujo, el óvalo o elipse representa el inicio o el final del proceso (arrancar y parar).",
+      "distractors": [
+        "A se representa mediante un rombo.",
+        "C se representa mediante flechas de dirección.",
+        "D tiene un símbolo específico de hoja con borde ondulado."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P4)",
+      "correctiveAction": "Repasar la simbología básica de los diagramas de flujo en gestión por procesos."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Qué es un sistema de salud?:",
+      "options": [
+        "El conjunto de elementos y factores que pueden condicionar satisfactoria o negativamente la salud humana.",
+        "La política sanitaria que se ejerce en una nación.",
+        "El conjunto de profesionales que desempeñan una función asistencial.",
+        "Las normas que rigen los derechos y deberes del usuario."
+      ],
+      "correct": 0,
+      "keyRule": "Sistema de salud = conjunto de elementos y factores (organizaciones, instituciones, recursos, normas y procedimientos) que condicionan la salud humana.",
+      "justification": "Un sistema de salud engloba todas las organizaciones, instituciones, recursos, normas y procedimientos —y en sentido amplio el conjunto de elementos y factores que pueden condicionar satisfactoria o negativamente la salud humana— cuyo objetivo es mejorar la salud.",
+      "distractors": [
+        "B, C y D representan visiones parciales (política sanitaria, recursos humanos o marco normativo)."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P5)",
+      "correctiveAction": "Diferenciar el concepto amplio de sistema de salud frente a sistema sanitario (estructuras organizativas, centros y servicios)."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Cómo se denomina el modelo de asistencia sanitaria organizado por el Estado y financiado, principalmente a través de las cuotas de los trabajadores y empresarios?:",
+      "options": [
+        "Seguro voluntario.",
+        "Seguro social.",
+        "Asistencia pública.",
+        "Sistema Nacional de Salud."
+      ],
+      "correct": 1,
+      "keyRule": "Modelo de Seguro Social (Bismarck) = financiado principalmente mediante cotizaciones/cuotas de trabajadores y empresarios.",
+      "justification": "El modelo de Seguro Social (o modelo Bismarck, originado con el Krankenkassen alemán en 1883) se caracteriza por estar organizado por el Estado con una concepción aseguradora financiada principalmente mediante cuotas de trabajadores y empresarios.",
+      "distractors": [
+        "A es un sistema de salud privado.",
+        "C se financia con fondos públicos para población sin recursos (beneficencia).",
+        "D (modelo Beveridge) se financia casi en su totalidad mediante impuestos generales."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P6)",
+      "correctiveAction": "Distinguir los modelos de sistemas de salud públicos: Seguro Social (Bismarck, cuotas) vs. Sistema Nacional de Salud (Beveridge, impuestos)."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En relación con los principios del sistema de salud, la provisión de servicios de salud que considera a la persona desde un punto de vista biopsicosocial, se refiere al concepto de:",
+      "options": [
+        "Atención integrada.",
+        "Atención integral.",
+        "Eficacia.",
+        "Equidad."
+      ],
+      "correct": 1,
+      "keyRule": "Atención integral = considera a la persona desde un punto de vista biopsicosocial; atención integrada = integra promoción, prevención, diagnóstico, tratamiento y rehabilitación.",
+      "justification": "Según los principios del sistema de salud y la plantilla oficial, la atención integral concibe a la persona como un todo desde un enfoque biopsicosocial.",
+      "distractors": [
+        "A integra las actividades de promoción, prevención, diagnóstico, tratamiento y rehabilitación.",
+        "C mide el cumplimiento de objetivos en condiciones ideales.",
+        "D implica igual prestación para igual necesidad."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P7)",
+      "correctiveAction": "No confundir atención integral (enfoque biopsicosocial) con atención integrada (continuidad de actividades asistenciales)."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "La planificación a largo plazo se define como:",
+      "options": [
+        "Planificación operacional.",
+        "Planificación táctica.",
+        "Planificación decisiva.",
+        "Planificación estratégica."
+      ],
+      "correct": 3,
+      "keyRule": "Planificación estratégica = largo plazo (toda la organización); táctica = medio plazo; operativa = corto plazo.",
+      "justification": "Dentro de la planificación orientada a problemas, la planificación estratégica es a largo plazo (5 o más años), abarca toda la organización, identifica prioridades y orienta actuaciones mediante planes de salud.",
+      "distractors": [
+        "A corresponde al corto plazo.",
+        "B corresponde al medio plazo.",
+        "C no es una categoría estándar de planificación sanitaria."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P8)",
+      "correctiveAction": "Recordar los tres horizontes de la planificación: estratégica (largo), táctica (medio) y operativa (corto)."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "El tipo de planificación que se centra en el desarrollo de objetivos y en la aplicación de protocolos se denomina:",
+      "options": [
+        "Planificación estratégica.",
+        "Planificación normativa.",
+        "Planificación táctica.",
+        "Planificación operativa."
+      ],
+      "correct": 3,
+      "keyRule": "Planificación operativa = corto plazo, puesta en marcha, ejecución de tareas y aplicación de protocolos/procedimientos.",
+      "justification": "Según la plantilla oficial y el temario, la planificación operativa es la puesta en marcha de acciones a corto plazo por equipos y profesionales, utilizando herramientas operativas como protocolos, guías de práctica clínica, vías clínicas y procedimientos de enfermería.",
+      "distractors": [
+        "A establece prioridades generales a largo plazo mediante planes.",
+        "B plasma la política general de la organización mediante leyes o normas.",
+        "C diseña objetivos y actividades a medio plazo mediante programas."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P9)",
+      "correctiveAction": "Asociar los protocolos y guías de práctica clínica como herramientas de planificación operativa."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con la teoría de Bradshaw, la necesidad que se define en relación con una situación ideal o norma establecida por expertos es:",
+      "options": [
+        "Necesidad sentida.",
+        "Necesidad profesional.",
+        "Necesidad expresada.",
+        "Necesidad normativa."
+      ],
+      "correct": 3,
+      "keyRule": "Taxonomía de Bradshaw: necesidad normativa = definida por expertos/profesionales según estándares ideales.",
+      "justification": "Jonathan Bradshaw definió la necesidad normativa como aquella que establecen los expertos o profesionales en función de sus propios estándares, comparándola con una situación ideal o norma establecida.",
+      "distractors": [
+        "A es la percibida o experimentada subjetivamente por el individuo.",
+        "B no forma parte de los cuatro tipos de Bradshaw.",
+        "C es la necesidad sentida puesta en acción mediante solicitud o demanda."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P10)",
+      "correctiveAction": "Repasar los cuatro tipos de necesidades de Bradshaw: normativa, sentida/percibida, expresada/demandada y comparativa."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Cuando en un instrumento de planificación sanitaria se atiende a las necesidades de la población a la que se va a prestar atención, en base a las peticiones concretas de asistencia por parte de los individuos, se está atendiendo a las necesidades:",
+      "options": [
+        "Expresadas.",
+        "Sentidas.",
+        "Normativas.",
+        "Percibidas."
+      ],
+      "correct": 0,
+      "keyRule": "Necesidad expresada o demandada = necesidad sentida puesta en acción mediante una solicitud o petición concreta de asistencia.",
+      "justification": "Según la clasificación de Bradshaw, la necesidad expresada (o demandada) es la demanda que hace la población de cuidados y servicios de salud, es decir, la necesidad sentida que se traduce en una petición o solicitud concreta.",
+      "distractors": [
+        "B y D son sinónimos que aluden a la percepción subjetiva previa a la solicitud.",
+        "C es la definida por expertos."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P11)",
+      "correctiveAction": "Asociar 'peticiones concretas de asistencia' con necesidad expresada o demandada."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes es un método cualitativo para la identificación de problemas?:",
+      "options": [
+        "Método HANLON.",
+        "Técnica de grupo nominal.",
+        "Hoja de verificación.",
+        "Encuestas."
+      ],
+      "correct": 1,
+      "keyRule": "Métodos cualitativos de identificación de problemas: Delphi, técnica de grupo nominal y brainstorming.",
+      "justification": "La técnica de grupo nominal es un método cualitativo de identificación de problemas consistente en una reunión estructurada de expertos para aportar ideas y alcanzar decisiones por consenso.",
+      "distractors": [
+        "A es un método cuantitativo de priorización/jerarquización.",
+        "C es un método cuantitativo de análisis de causas.",
+        "D es un método cuantitativo complementario a los indicadores."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P12)",
+      "correctiveAction": "Clasificar métodos cualitativos (Delphi, grupo nominal, brainstorming, grupo focal) frente a cuantitativos (indicadores, encuestas, Hanlon, Pareto)."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "En la gestión y administración de servicios existe un método que fue propuesto por Hanlon para la priorización de problemas. La fórmula propuesta en este método se compone de cuatro criterios, donde uno de ellos puede por sí solo hacer que el problema analizado obtenga un valor global de 0, teniendo en cuenta cómo funciona dicho criterio dentro de la fórmula y el rango de valor que puede tener. Señale cuál es este criterio del método Hanlon:",
+      "options": [
+        "Gravedad.",
+        "Efectividad.",
+        "Factibilidad.",
+        "Magnitud."
+      ],
+      "correct": 2,
+      "keyRule": "En Hanlon (M + G) x E x F, la Factibilidad (F, evaluada con el método PEARL: 0 o 1) actúa como factor multiplicador excluyente.",
+      "justification": "En la fórmula de Hanlon [(M + G) × E × F], la factibilidad de la intervención (F) se evalúa mediante los cinco criterios PEARL (pertinencia, viabilidad económica, aceptabilidad, disponibilidad de recursos y legalidad); si alguno es negativo (valor 0), el resultado global se multiplica por 0 y anula la prioridad del problema.",
+      "distractors": [
+        "A y D se suman entre sí dentro del paréntesis.",
+        "B (eficacia de la solución) puntúa entre 0,5 y 1,5, sin alcanzar el valor 0."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P13)",
+      "correctiveAction": "Recordar la fórmula de Hanlon y los rangos de sus cuatro criterios, especialmente el papel excluyente de la factibilidad (PEARL)."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Durante la priorización de una serie de problemas de cuidados que ha identificado durante los últimos meses en los pacientes hospitalizados en el centro donde trabaja, usted tiene los siguientes datos acerca de uno de estos problemas. Factibilidad de la intervención = 1, severidad = 3, magnitud = 5 y eficacia de la solución = 1,5. Señale la respuesta correcta que representa la aplicación del método Hanlon:",
+      "options": [
+        "(3 + 5 + 1) x 1,5.",
+        "(5 + 3) x 1,5 x 1.",
+        "5 + 3 x 1,5 x 1.",
+        "3 + 5 + 1 + 1,5."
+      ],
+      "correct": 1,
+      "keyRule": "Fórmula de Hanlon = (Magnitud + Gravedad/Severidad) × Eficacia × Factibilidad.",
+      "justification": "Aplicando la fórmula de Hanlon [(M + G) × E × F] con los datos del enunciado (M = 5, G/severidad = 3, E = 1,5, F = 1), la expresión correcta es (5 + 3) × 1,5 × 1.",
+      "distractors": [
+        "A suma incorrectamente la factibilidad dentro del paréntesis.",
+        "C omite los paréntesis alterando la prioridad de las operaciones.",
+        "D suma todos los criterios en lugar de multiplicar."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P14)",
+      "correctiveAction": "Practicar el cálculo directo con la fórmula de Hanlon: (M + G) × E × F."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "El método de jerarquización de problemas CENDES/OPS fue desarrollado entre 1961 y 1962 por la Universidad Central de Venezuela en colaboración con la Organización Panamericana de Salud. ¿En qué criterios de priorización se basa?:",
+      "options": [
+        "Magnitud del problema, severidad, eficacia de la solución y factibilidad.",
+        "Gravedad, extensión, vulnerabilidad, evolución y repercusión local del problema.",
+        "Gravedad del problema, trascendencia, vulnerabilidad y factibilidad.",
+        "Magnitud del problema, trascendencia, vulnerabilidad y relación coste/efectividad."
+      ],
+      "correct": 3,
+      "keyRule": "CENDES/OPS = (Magnitud × Trascendencia × Vulnerabilidad) / Coste-efectividad.",
+      "justification": "El método CENDES/OPS se basa en cuatro criterios de priorización: magnitud del problema (M), trascendencia (T), vulnerabilidad (V) y relación coste/efectividad (CE), según la fórmula (M × T × V) / CE.",
+      "distractors": [
+        "A corresponde a los criterios del método Hanlon.",
+        "B corresponde a los criterios del método GEVER.",
+        "C mezcla criterios de distintos métodos."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P15)",
+      "correctiveAction": "Memorizar los criterios de CENDES/OPS (M, T, V y coste/efectividad) frente a Hanlon y GEVER."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Qué método de identificación de problemas analiza los aspectos internos y externos, positivos y negativos, para poder adoptar una actuación en la planificación?:",
+      "options": [
+        "Philips 6-6.",
+        "Técnica Delphi.",
+        "DAFO.",
+        "Brainstorming."
+      ],
+      "correct": 2,
+      "keyRule": "DAFO = análisis interno (Debilidades y Fortalezas) y externo (Amenazas y Oportunidades), negativos y positivos.",
+      "justification": "La matriz DAFO (Debilidades, Amenazas, Fortalezas y Oportunidades) permite analizar de forma conjunta los factores internos (debilidades y fortalezas) y externos (amenazas y oportunidades), tanto negativos como positivos, para orientar la toma de decisiones.",
+      "distractors": [
+        "A, B y D son técnicas grupales o de consenso que no se estructuran como matriz de análisis interno/externo."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P16)",
+      "correctiveAction": "Diferenciar los cuatro cuadrantes del análisis DAFO (interno vs. externo, positivo vs. negativo)."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En relación con el análisis DAFO señale la respuesta correcta:",
+      "options": [
+        "En el acrónico DAFO, la O significa organizar.",
+        "En el acrónimo DAFO, la D significa decisiones.",
+        "Las amenazas (A) y las fortalezas (F) son los elementos negativos y positivos de origen interno.",
+        "En el acrónimo DAFO, la A significa amenazas, que son factores negativos de origen externo."
+      ],
+      "correct": 3,
+      "keyRule": "DAFO: Debilidades (interno, negativo), Amenazas (externo, negativo), Fortalezas (interno, positivo), Oportunidades (externo, positivo).",
+      "justification": "En el análisis DAFO, la letra A corresponde a las Amenazas, que constituyen factores negativos procedentes del entorno exterior de la organización.",
+      "distractors": [
+        "A es falsa: O significa Oportunidades.",
+        "B es falsa: D significa Debilidades.",
+        "C es falsa: las amenazas son de origen externo, no interno."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P17)",
+      "correctiveAction": "Asociar D-F con ámbito interno y A-O con ámbito externo."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "El análisis CAME es la herramienta que permite pasar a la acción todo lo visto previamente con un análisis DAFO. El análisis CAME nos permite continuar el trabajo y plantear la estrategia a seguir. En relación con las siglas CAME, ¿qué significa la C?:",
+      "options": [
+        "Comunicar.",
+        "Compartir.",
+        "Corregir.",
+        "Confrontar."
+      ],
+      "correct": 2,
+      "keyRule": "CAME = Corregir debilidades, Afrontar amenazas, Mantener fortalezas y Explotar oportunidades.",
+      "justification": "El análisis CAME traduce el diagnóstico DAFO en líneas de acción estratégica: Corregir las debilidades internas (C), Afrontar las amenazas externas (A), Mantener las fortalezas (M) y Explotar las oportunidades (E).",
+      "distractors": [
+        "A, B y D no corresponden a las siglas del análisis CAME."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P18)",
+      "correctiveAction": "Memorizar el significado de las cuatro letras de CAME y su correspondencia con DAFO."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿A qué autor se debe la creación del conocido como diagrama de espina de pescado?:",
+      "options": [
+        "Avedis Donabedian.",
+        "Kaoru Ishikawa.",
+        "Edwards Deming.",
+        "Andrew Shewhart."
+      ],
+      "correct": 1,
+      "keyRule": "Diagrama de causa-efecto o de espina de pescado = Kaoru Ishikawa (1943).",
+      "justification": "El diagrama de causa-efecto o de espina de pescado fue creado por el Dr. Kaoru Ishikawa en 1943 para representar gráficamente las causas principales y secundarias de un problema por categorías.",
+      "distractors": [
+        "A es referente en evaluación de calidad (estructura, proceso y resultado).",
+        "C y D se vinculan al ciclo de mejora continua PDCA."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P19)",
+      "correctiveAction": "Asociar Kaoru Ishikawa con el diagrama de espina de pescado y los círculos de calidad."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Qué autor enunció el principio que dice que el 80 % de las consecuencias proviene del 20 % de las causas?:",
+      "options": [
+        "Frederick Taylor.",
+        "Vilfredo Pareto.",
+        "Douglas McGregor.",
+        "David McClelland."
+      ],
+      "correct": 1,
+      "keyRule": "Regla 80/20 (20 % de causas producen el 80 % de consecuencias/problemas) = Diagrama de Pareto (Vilfredo Pareto).",
+      "justification": "El principio 80/20 fue enunciado por Vilfredo Pareto y se aplica en calidad mediante el diagrama de Pareto, un gráfico de barras que muestra que el 20 % de las causas es responsable del 80 % de los problemas.",
+      "distractors": [
+        "A, C y D son teóricos de la administración y la motivación laboral, no del principio 80/20."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P20)",
+      "correctiveAction": "Asociar a Vilfredo Pareto con la regla 80/20 en análisis cuantitativo de causas."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "Calidad de la atención sanitaria es aquella que se espera que pueda proporcionar al paciente el máximo y más completo bienestar después de valorar el balance de ganancias y pérdidas que pueden acompañar el proceso en todas partes. ¿A qué autor hace referencia esta definición?:",
+      "options": [
+        "OMS.",
+        "Donabedian.",
+        "Maxwell.",
+        "San Martín."
+      ],
+      "correct": 1,
+      "keyRule": "Definición de Avedis Donabedian = máximo y más completo bienestar tras valorar el balance de ganancias y pérdidas.",
+      "justification": "Avedis Donabedian definió la calidad de la atención sanitaria como aquella que se espera que pueda proporcionar al paciente el máximo y más completo bienestar después de valorar el balance de ganancias y pérdidas que pueden acompañar el proceso en todas partes.",
+      "distractors": [
+        "A define calidad como el grado en que los servicios de salud aumentan la probabilidad de resultados deseados.",
+        "C y D corresponden a otros autores clásicos de salud pública y calidad."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P21)",
+      "correctiveAction": "Distinguir las definiciones clásicas de calidad asistencial de Donabedian, OMS y Heather Palmer."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "Respecto a las diferentes definiciones de calidad, señale la opción incorrecta:",
+      "options": [
+        "La calidad directa mide los cambios que se han producido en la salud de los usuarios tras recibir una asistencia (mejoría o curación).",
+        "La calidad demostrada es la medida del producto sanitario según los parámetros establecidos y validados.",
+        "La calidad funcional es aquella que se relaciona con las características técnicas del producto o servicio. También implica calidad profesional.",
+        "La calidad indirecta mide los elementos de acción indirecta que inciden en las posibilidades de mejorar la salud (recursos/tratamientos)."
+      ],
+      "correct": 2,
+      "keyRule": "Características técnicas del producto/servicio y aspecto profesional = calidad TÉCNICA (no calidad funcional).",
+      "justification": "La opción 3 es incorrecta porque relaciona con la calidad funcional lo que en realidad define a la calidad técnica (características técnicas del producto o servicio y aspecto profesional). La calidad funcional hace referencia a la forma de prestar el servicio.",
+      "distractors": [
+        "A, B y D recogen definiciones correctas de calidad directa, demostrada e indirecta según el temario."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P22)",
+      "correctiveAction": "Diferenciar calidad técnica (científico-técnica) de calidad funcional (forma de prestar el servicio)."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En el ámbito de los servicios de salud, la calidad funcional hace referencia:",
+      "options": [
+        "A la imagen de la organización sanitaria dentro de la sociedad.",
+        "A la imagen de la organización sanitaria desde el punto de vista de su personal sanitario.",
+        "A la calidad directa, es decir, el resultado obtenido tras aplicar un servicio al cliente (paciente).",
+        "A cómo se presta el servicio al cliente (paciente) que depende de su juicio subjetivo."
+      ],
+      "correct": 3,
+      "keyRule": "Calidad funcional = cómo se presta el servicio al paciente (no sus aspectos técnicos), determinante de su satisfacción y juicio subjetivo.",
+      "justification": "En el temario, la calidad funcional se refiere a la forma de prestar un servicio y no a sus aspectos técnicos, resultando determinante para la satisfacción del cliente y dependiente de su juicio subjetivo.",
+      "distractors": [
+        "A y B aluden a la imagen corporativa.",
+        "C describe la calidad directa (resultados en salud)."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P23)",
+      "correctiveAction": "Asociar calidad funcional con el trato y la forma de prestar la asistencia."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En calidad, cuando una medida o procedimiento se planifica teniendo en cuenta las necesidades del paciente o de la población se denomina:",
+      "options": [
+        "Adecuación.",
+        "Accesibilidad.",
+        "Continuidad.",
+        "Adhesión."
+      ],
+      "correct": 0,
+      "keyRule": "Adecuación = correspondencia entre los productos/servicios sanitarios ofertados y las necesidades de los usuarios o población.",
+      "justification": "La adecuación es la dimensión de la calidad asistencial que mide la correspondencia entre las medidas o productos sanitarios ofertados y las necesidades del paciente o de la población.",
+      "distractors": [
+        "B se refiere a la facilidad para obtener la asistencia sin barreras.",
+        "C mide la coordinación y seguimiento sin interrupciones entre niveles.",
+        "D se refiere al grado de cumplimiento del usuario con las recomendaciones."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P24)",
+      "correctiveAction": "Repasar las dimensiones del componente institucional de la calidad (eficacia, efectividad, eficiencia, adecuación)."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes no es uno de los denominados por Donabedian siete pilares de la calidad en la salud?:",
+      "options": [
+        "Eficacia.",
+        "Optimización.",
+        "Accesibilidad.",
+        "Equidad."
+      ],
+      "correct": 2,
+      "keyRule": "Siete pilares de Donabedian: eficacia, efectividad, eficiencia, optimización, aceptabilidad, legitimidad y equidad (NO accesibilidad).",
+      "justification": "Donabedian definió siete pilares de la calidad de salud: eficacia, efectividad, eficiencia, optimización, aceptabilidad, legitimidad y equidad. La accesibilidad forma parte de las dimensiones de calidad de Vuori y de la JCAHCO, pero no de los siete pilares de Donabedian.",
+      "distractors": [
+        "A, B y D sí pertenecen a los siete pilares definidos por Donabedian."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P25)",
+      "correctiveAction": "Memorizar los 7 pilares de Donabedian y distinguirlos de las dimensiones de Vuori y JCAHCO."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Los tres elementos esenciales para la evaluación de la calidad asistencial, según Avedis Donabedian, son:",
+      "options": [
+        "Criterio, indicador y estándar.",
+        "Estructura, proceso y resultado.",
+        "Estructura, infraestructura y resultado.",
+        "Guía, protocolo y procedimiento."
+      ],
+      "correct": 1,
+      "keyRule": "Tríada evaluativa de Donabedian = Estructura, Proceso y Resultado.",
+      "justification": "Según Avedis Donabedian, la evaluación de la calidad asistencial debe abordar tres componentes esenciales: estructura (recursos y organización), proceso (actividad asistencial) y resultado (impacto en salud, satisfacción y costes).",
+      "distractors": [
+        "A son las herramientas de evaluación de la calidad.",
+        "C introduce 'infraestructura' en lugar de 'proceso'.",
+        "D son herramientas de planificación operativa."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P26)",
+      "correctiveAction": "No confundir los elementos a evaluar de Donabedian (estructura, proceso, resultado) con las herramientas (criterio, indicador, estándar)."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En la planta de cardiología de un hospital se pretende realizar un control de calidad sobre número de barreras para las camas de las que dispone para proteger a los enfermos de posibles caídas. ¿Cuál de los siguientes parámetros le parece más apropiado en relación con la situación descrita?:",
+      "options": [
+        "Indicador de proceso.",
+        "Estándar de calidad.",
+        "Indicador de resultado.",
+        "Indicador de estructura."
+      ],
+      "correct": 3,
+      "keyRule": "Indicador de estructura = mide la disponibilidad de recursos materiales, humanos y organizativos (ej. barandillas por cama).",
+      "justification": "El número de barreras disponibles para las camas mide un recurso material y de equipamiento de la unidad, por lo que constituye un indicador de estructura.",
+      "distractors": [
+        "A mide la actividad directa o indirecta realizada durante la atención.",
+        "B fija el nivel aceptable o exigible de cumplimiento de un criterio.",
+        "C mide el éxito o impacto final obtenido en el paciente (ej. tasa de caídas)."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P27)",
+      "correctiveAction": "Distinguir entre indicador de estructura (recursos), de proceso (actuaciones) y de resultado (efecto en el paciente)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "¿Qué es un estándar?:",
+      "options": [
+        "Es una declaración de expectativas que define la estructura y el proceso que hay que poner en práctica de manera sustancial en una organización para mejorar la calidad de la asistencia.",
+        "Son elementos del cuidado a los pacientes que lleva a cabo el personal de enfermería y permiten conseguir un resultado positivo.",
+        "Un método que se diseña para reducir al mínimo los errores que se originan en los cambios de tratamiento y planificación de cuidados a un paciente.",
+        "Un límite de adecuación de los cuidados."
+      ],
+      "correct": 0,
+      "keyRule": "Estándar = nivel/patrón exigible o declaración de expectativas que define estructura y proceso necesarios para mejorar la calidad asistencial.",
+      "justification": "De acuerdo con la plantilla oficial del test, un estándar es la declaración de expectativas que define la estructura y el proceso que deben implantarse de manera sustancial en una organización para mejorar la calidad de la asistencia.",
+      "distractors": [
+        "B, C y D no recogen la definición de estándar de calidad."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P28)",
+      "correctiveAction": "Repasar el concepto de estándar tanto como grado de cumplimiento exigible como declaración de expectativas organizativas."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En la evaluación de calidad de los procesos asistenciales, el grado de cumplimiento exigible a un criterio es:",
+      "options": [
+        "Una norma.",
+        "Un indicador.",
+        "Un fundamento.",
+        "Un estándar."
+      ],
+      "correct": 3,
+      "keyRule": "Estándar (o índice de cumplimiento) = nivel aceptable o grado de cumplimiento exigible a un criterio.",
+      "justification": "En evaluación de la calidad asistencial, el estándar es el nivel aceptable o exigible de cumplimiento de un criterio o actividad.",
+      "distractors": [
+        "A y C no son herramientas de la tríada evaluativa.",
+        "B es la herramienta para la medida cuantitativa de los criterios."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P29)",
+      "correctiveAction": "Diferenciar criterio (condición), indicador (medida cuantitativa) y estándar (grado exigible)."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Aquella condición o característica que debe cumplir la práctica asistencial para que pueda ser considerada de calidad se refiere al concepto de:",
+      "options": [
+        "Criterio de calidad.",
+        "Indicador de calidad.",
+        "Estándar de calidad.",
+        "Umbral de calidad."
+      ],
+      "correct": 0,
+      "keyRule": "Criterio de calidad = condición o característica que debe cumplir la práctica asistencial para ser considerada de calidad.",
+      "justification": "Un criterio de calidad se define literalmente como aquella condición o característica que debe cumplir la práctica asistencial para ser considerada de calidad.",
+      "distractors": [
+        "B es la medida cuantitativa del criterio.",
+        "C y D aluden al nivel o límite mínimo exigible de cumplimiento."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P30)",
+      "correctiveAction": "Consolidar la tríada de herramientas de evaluación: criterio, indicador y estándar."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "El benchmarking es un método de comparación de los procesos de una organización con los que realiza otra, escogida por ser representativa de las mejores de su clase. Entre sus características no se incluye:",
+      "options": [
+        "Es una metodología de trabajo para reducir costes.",
+        "Es un proceso continuo.",
+        "Un proceso de investigación que proporciona información valiosa para la toma de decisiones.",
+        "Requiere una estrategia clara y una planificación rigurosa."
+      ],
+      "correct": 0,
+      "keyRule": "Benchmarking = proceso continuo y sistemático de comparación con las mejores organizaciones para aprender y mejorar (no es una mera metodología para reducir costes).",
+      "justification": "El benchmarking es un proceso continuo, sistemático y planificado de investigación y comparación con las mejores prácticas de otras organizaciones para mejorar la calidad y apoyar la toma de decisiones, por lo que no se define como una metodología orientada simplemente a reducir costes.",
+      "distractors": [
+        "B, C y D sí son características propias del benchmarking."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P31)",
+      "correctiveAction": "Recordar la finalidad del benchmarking: aprendizaje continuo y mejora de procesos comparándose con los mejores."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "La etapa de la implantación de la solución definida, donde debe efectuarse el plan tal y como fue diseñado, corresponde con la fase del ciclo PDCA:",
+      "options": [
+        "Planificar.",
+        "Hacer.",
+        "Verificar.",
+        "Actuar."
+      ],
+      "correct": 1,
+      "keyRule": "Ciclo PDCA (Deming): Plan (planificar), Do (hacer/implantar), Check (verificar/comprobar), Act (actuar/estandarizar).",
+      "justification": "La fase 'Hacer' (Do) del ciclo PDCA consiste en implementar o poner en práctica las actividades planificadas tal y como fueron diseñadas, preferentemente a pequeña escala.",
+      "distractors": [
+        "A analiza datos y formula objetivos y actividades.",
+        "C analiza de forma preliminar los resultados.",
+        "D hace permanentes las mejoras o reinicia el ciclo con ajustes."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P32)",
+      "correctiveAction": "Repasar las cuatro fases del ciclo PDCA de Deming/Shewhart."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Cuáles son las fases del esquema lógico REDER?:",
+      "options": [
+        "Resultados, enfoques, desplegar, evaluar y revisar.",
+        "Referenciar, estudiar, diferenciar, explicar y revisar.",
+        "Referenciar, explicar, desarrollar, evaluar y revisar.",
+        "Revisar, definir y razonar."
+      ],
+      "correct": 0,
+      "keyRule": "Esquema lógico REDER (EFQM) = Resultados, Enfoques, Desplegar, Evaluar y Revisar.",
+      "justification": "El esquema lógico REDER propuesto por la EFQM como actualización del ciclo PDCA comprende cinco fases: establecer los Resultados (R), planificar y desarrollar los Enfoques (E), Desplegar los enfoques (D), y Evaluar (E) y Revisar (R).",
+      "distractors": [
+        "B, C y D no corresponden al acrónimo REDER."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P33)",
+      "correctiveAction": "Memorizar las siglas REDER: Resultados, Enfoques, Desplegar, Evaluar y Revisar."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Entre los principios de la excelencia en los que se basa el modelo de Excelencia EFQM, aquel que aporta un componente ético es:",
+      "options": [
+        "Responsabilidad social.",
+        "Desarrollo e implicación de las personas.",
+        "Orientación a resultados.",
+        "Desarrollo de alianzas."
+      ],
+      "correct": 0,
+      "keyRule": "Responsabilidad social = principio de excelencia del modelo EFQM que incorpora el componente ético y de compromiso con la comunidad.",
+      "justification": "Entre los ocho principios fundamentales del modelo EFQM clásico, la responsabilidad social aporta el componente ético, de transparencia y de compromiso sostenible con la sociedad.",
+      "distractors": [
+        "B, C y D se orientan a gestión del talento, logros y cooperación organizativa."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P34)",
+      "correctiveAction": "Asociar la responsabilidad social con el componente ético en el modelo EFQM."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta correcta en relación con el modelo EFQM 2020:",
+      "options": [
+        "Consta de 3 bloques y 7 criterios.",
+        "Consta de 2 bloques y 8 criterios.",
+        "Consta de 3 bloques y 9 criterios.",
+        "Consta de 7 bloques y 9 criterios."
+      ],
+      "correct": 0,
+      "keyRule": "EFQM 2020 = 3 bloques (Dirección, Ejecución y Resultados) y 7 criterios (frente a los 9 elementos del modelo anterior).",
+      "justification": "El modelo EFQM 2020 se estructura en torno al Círculo Dorado (Por qué, Cómo y Qué) en 3 bloques (Dirección, Ejecución y Resultados) y 7 criterios.",
+      "distractors": [
+        "B, C y D confunden el número de bloques o lo mezclan con los 9 criterios del modelo EFQM clásico."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P35)",
+      "correctiveAction": "Recordar la estructura del EFQM 2020: 3 bloques y 7 criterios."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "El modelo SERVQUAL es una herramienta que se utiliza para evaluar la satisfacción del cliente o 'calidad percibida'. Consta de un cuestionario mediante el que se evalúan cinco dimensiones. ¿Cuáles son esas dimensiones?:",
+      "options": [
+        "Elementos tangibles, fortalezas, debilidades, capacidad de respuesta y empatía.",
+        "Elementos tangibles, fiabilidad, capacidad de respuesta, seguridad y empatía.",
+        "Resultados, fortalezas, amenazas, seguridad y empatía.",
+        "Resultados, fiabilidad, capacidad de respuesta, oportunidades y empatía."
+      ],
+      "correct": 1,
+      "keyRule": "5 dimensiones de SERVQUAL (44 ítems) = elementos tangibles, fiabilidad, capacidad de respuesta, seguridad y empatía.",
+      "justification": "El cuestionario SERVQUAL (22 pares de ítems / 44 ítems) mide la brecha entre expectativas y percepciones evaluando cinco dimensiones: elementos tangibles, fiabilidad, capacidad de respuesta, seguridad y empatía.",
+      "distractors": [
+        "A, C y D mezclan términos del análisis DAFO (fortalezas, debilidades, amenazas, oportunidades) o de EFQM (resultados)."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P36)",
+      "correctiveAction": "Memorizar las 5 dimensiones de SERVQUAL y diferenciarlo de SERVQHOS (19 ítems hospitalario)."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Cómo se llaman los cuestionarios que miden las percepciones del paciente acerca de su estado de salud, sus síntomas, su nivel de autonomía o de capacidades, su bienestar o la calidad de vida relacionada con la salud?:",
+      "options": [
+        "PREM.",
+        "PROM.",
+        "PRIM.",
+        "ROM."
+      ],
+      "correct": 1,
+      "keyRule": "PROM = Patient-Reported Outcome Measures (resultados en salud/síntomas/calidad de vida); PREM = Patient-Reported Experience Measures (experiencia asistencial).",
+      "justification": "Los cuestionarios PROM (medidas de resultado informadas por el paciente) evalúan la percepción del paciente sobre su estado de salud, síntomas, autonomía, bienestar y calidad de vida relacionada con la salud, considerándose indicadores de resultado según Donabedian.",
+      "distractors": [
+        "A (PREM) evalúa la experiencia percibida del paciente sobre cómo recibe la atención sanitaria (indicador de proceso).",
+        "C y D no corresponden a estas medidas estandarizadas."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P37)",
+      "correctiveAction": "Diferenciar PROM (O = Outcome, resultados en salud) de PREM (E = Experience, experiencia con la atención)."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En el ámbito de la seguridad clínica, ¿a quiénes se consideran segundas víctimas?:",
+      "options": [
+        "A los familiares y allegados del paciente afectado.",
+        "A la organización sanitaria que puede sufrir una pérdida de prestigio y reputación como consecuencia de un evento relacionado con la seguridad del paciente.",
+        "A los profesionales sanitarios que participan en un evento adverso, un error médico o una lesión relacionada con el paciente no esperada.",
+        "Al conjunto de la sociedad que puede percibir que los servicios sanitarios no son seguros y, por tanto, generar falta de confianza y rechazo hacia la labor de las instituciones sanitarias y de sus profesionales."
+      ],
+      "correct": 2,
+      "keyRule": "Víctimas de eventos adversos: 1.ª = paciente y familia; 2.ª = profesionales sanitarios implicados; 3.ª = organización sanitaria.",
+      "justification": "Se denomina segunda víctima al profesional sanitario (y al equipo asistencial) que participa en un evento adverso o error inesperado y queda traumatizado o afectado emocionalmente por el suceso.",
+      "distractors": [
+        "A forma parte de la primera víctima junto con el paciente.",
+        "B corresponde a la tercera víctima.",
+        "D no se incluye en la clasificación clásica de las tres víctimas."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P38)",
+      "correctiveAction": "Recordar la tríada de víctimas en seguridad del paciente: 1.ª paciente/familia, 2.ª profesionales, 3.ª institución."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Aquel suceso imprevisto que causa la muerte, daño permanente o daño temporal grave al paciente, y que está derivado de la atención sanitaria, es la definición de:",
+      "options": [
+        "Incidente.",
+        "Accidente.",
+        "Suceso centinela.",
+        "Negligencia."
+      ],
+      "correct": 2,
+      "keyRule": "Suceso centinela = hecho inesperado derivado de la atención sanitaria que produce muerte o lesión física/psicológica grave (o riesgo de ellas).",
+      "justification": "Un suceso centinela es un incidente imprevisto derivado de la atención sanitaria que ocasiona la muerte, un daño permanente o un daño temporal grave al paciente, requiriendo investigación inmediata.",
+      "distractors": [
+        "A es una situación imprevista que no llega a causar daño.",
+        "B y D corresponden a otros conceptos generales o de responsabilidad."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P39)",
+      "correctiveAction": "Diferenciar suceso centinela, evento adverso, incidente sin daño y casi-error."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "La alteración del curso natural de la enfermedad de un paciente, derivada de la misma y no provocada por la actuación médica o de los demás profesionales sanitarios, se refiere al concepto de:",
+      "options": [
+        "Desviación.",
+        "Complicación del curso clínico.",
+        "Accidente.",
+        "Efecto adverso."
+      ],
+      "correct": 1,
+      "keyRule": "Complicación = alteración del curso natural derivada de la propia enfermedad; efecto adverso = daño derivado de la atención sanitaria.",
+      "justification": "Cuando la alteración o empeoramiento deriva de la propia evolución de la enfermedad y no de la asistencia sanitaria recibida, se denomina complicación del curso clínico.",
+      "distractors": [
+        "D se refiere al daño causado por la atención sanitaria, no por la propia enfermedad.",
+        "A y C no definen este concepto clínico."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P40)",
+      "correctiveAction": "Distinguir complicación (inherente a la enfermedad) de evento/efecto adverso (derivado de la asistencia)."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Usted, como enfermera de atención especializada, se dispone a administrar una dosis de un fármaco a un paciente y justo antes se da cuenta de que no es el paciente al que debe administrarle la medicación. Esta situación se considera:",
+      "options": [
+        "Casi-error.",
+        "Incidente sin daño.",
+        "Suceso adverso relacionado con el uso de medicamentos.",
+        "Efecto adverso."
+      ],
+      "correct": 0,
+      "keyRule": "Casi-error (near miss) = fallo detectado y evitado antes de llegar al paciente (el profesional evita el daño por poco).",
+      "justification": "Al detectar la equivocación justo antes de administrar el fármaco, el error no llega a producirse sobre el paciente, lo que define un casi-error.",
+      "distractors": [
+        "B ocurre cuando el incidente sí alcanza al paciente aunque no cause lesión.",
+        "C y D implican la aparición de daño en el paciente."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P41)",
+      "correctiveAction": "Diferenciar casi-error (no llega al paciente) de incidente sin daño (llega al paciente sin lesionarlo)."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Algunos de los enunciados citados a continuación son beneficios esperados del desarrollo de una cultura de seguridad en las instituciones sanitarias. Señale el enunciado incorrecto:",
+      "options": [
+        "La medición de actitudes en el trabajo y en el contexto general del trabajo es un paso necesario e importante en la mejora de dicha seguridad.",
+        "El aumento potencial en la recurrencia y la gravedad de incidentes de salud pública, a través de un descenso de notificación y aprendizaje organizativo.",
+        "La mejora en la gestión de recursos gracias a una evaluación eficaz del riesgo y al cambio de las prácticas en la atención sanitaria como consecuencia de los incidentes reflejados.",
+        "La reducción del daño físico y psicológico que los pacientes puedan sufrir gracias al trabajo realizado para prevenir errores, sobre todo facilitando el hablar de forma abierta cuando las cosas fallan."
+      ],
+      "correct": 1,
+      "keyRule": "La cultura de seguridad busca AUMENTAR la notificación y el aprendizaje organizativo para REDUCIR la recurrencia y gravedad de los incidentes.",
+      "justification": "Es incorrecta la opción 2 porque el desarrollo de una cultura de seguridad persigue precisamente lo contrario: fomentar la notificación no punitiva y el aprendizaje organizativo para reducir (no aumentar) la recurrencia y gravedad de los incidentes.",
+      "distractors": [
+        "A, C y D describen beneficios reales de implantar una cultura de seguridad."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P42)",
+      "correctiveAction": "Recordar los principios de la cultura de seguridad: enfoque no punitivo, notificación, aprendizaje organizativo y reducción de daños."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta correcta en relación con el Análisis Modal de Fallos y Efectos (AMFE):",
+      "options": [
+        "Es retrospectivo.",
+        "Es proactivo.",
+        "Se centra en un sólo evento.",
+        "Identifica las causas del evento."
+      ],
+      "correct": 1,
+      "keyRule": "AMFE = método PROACTIVO (prospectivo) centrado en todo el proceso; ACR = método REACTIVO (retrospectivo) centrado en un solo evento.",
+      "justification": "El Análisis Modal de Fallos y Efectos (AMFE) es un método proactivo y sistemático de evaluación de procesos orientado a identificar dónde y cómo podrían fallar antes de que ocurra un evento adverso.",
+      "distractors": [
+        "A, C y D corresponden al Análisis de Causa Raíz (ACR), que es retrospectivo y analiza las causas de un único evento ya ocurrido."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P43)",
+      "correctiveAction": "Comparar siempre AMFE (proactivo, todo el proceso, '¿y si...?') frente a ACR (reactivo, un evento, '¿por qué?')."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "En relación con la seguridad del paciente, ¿cuál de las siguientes es una herramienta de prevención secundaria?:",
+      "options": [
+        "Análisis de Causa Raíz (ACR).",
+        "Análisis Modal de Fallos y Efectos (AMFE).",
+        "Análisis de barreras.",
+        "Método IDEAS."
+      ],
+      "correct": 0,
+      "keyRule": "ACR = herramienta reactiva / de prevención secundaria (actúa tras producirse el incidente para evitar su repetición).",
+      "justification": "Según la plantilla oficial, el Análisis de Causa Raíz (ACR) actúa de forma retrospectiva tras ocurrir un evento adverso para identificar sus causas y aplicar medidas correctivas que eviten su repetición (prevención secundaria).",
+      "distractors": [
+        "B y C son métodos prospectivos o proactivos previos a la aparición del evento.",
+        "D es un método estandarizado de traspaso de información en la transferencia del paciente."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P44)",
+      "correctiveAction": "Asociar herramientas proactivas (AMFE, análisis de barreras) con prevención primaria y reactivas (ACR) con prevención secundaria."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "La técnica SBAR es una herramienta para estandarizar la comunicación entre los profesionales sanitarios. Es un modelo de comunicación estructurada cuyo fin es proporcionar información del paciente asegurando su correcta transferencia y, de esta forma, ofrecer al receptor una estructura para recordar detalles. Consiste en 4 pasos que ordenan la información que se va a transmitir. Señale qué pregunta hace referencia al \"assessment\":",
+      "options": [
+        "¿Qué circunstancias llevaron a esta situación?",
+        "¿Qué piensa que puede ocurrir?",
+        "¿Qué ocurre en este momento?",
+        "¿Qué debemos hacer para corregir el problema?"
+      ],
+      "correct": 1,
+      "keyRule": "SBAR: S (Situación: ¿qué ocurre?), B (Background: ¿qué circunstancias llevaron?), A (Assessment: ¿qué piensa que puede ocurrir?), R (Recommendation: ¿qué debemos hacer?).",
+      "justification": "En el modelo estructurado SBAR, el tercer paso —Assessment (evaluación)— responde a la pregunta '¿qué piensa que puede ocurrir?' tras exponer la situación y los antecedentes.",
+      "distractors": [
+        "A corresponde a Background (antecedentes).",
+        "C corresponde a Situation (situación).",
+        "D corresponde a Recommendation (recomendación)."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P45)",
+      "correctiveAction": "Asociar cada letra de SBAR (e ISBAR) con su pregunta clave en la transferencia clínica."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Qué modelo metodológico en relación con la seguridad del paciente introdujo Reason en 1990?:",
+      "options": [
+        "Modelo de las 5 categorías.",
+        "Modelo de la calidad total.",
+        "Modelo del queso suizo.",
+        "Método AMFE."
+      ],
+      "correct": 2,
+      "keyRule": "James Reason (1990) = Modelo del queso suizo (fallos latentes del sistema + fallos activos).",
+      "justification": "James Reason introdujo en 1990 el modelo del queso suizo, que explica los accidentes y eventos adversos como la alineación de brechas ('agujeros') en las sucesivas barreras defensivas del sistema, combinando fallos latentes organizativos y fallos activos.",
+      "distractors": [
+        "A, B y D no corresponden al modelo propuesto por Reason en 1990."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P46)",
+      "correctiveAction": "Asociar James Reason (1990) con el modelo del queso suizo y los cuatro dominios de fallo."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "Las reuniones periódicas que realizan los profesionales sanitarios con responsabilidad en materia de seguridad clínica para analizar los datos previamente recogidos, confirmar o descartar si existe un riesgo para los pacientes se denominan:",
+      "options": [
+        "Briefing.",
+        "Debriefing.",
+        "Sesiones de mejora.",
+        "Walkrounds."
+      ],
+      "correct": 1,
+      "keyRule": "Debriefing (plantilla oficial: opción 2) = reunión posterior para analizar datos recogidos, evaluar lo ocurrido y confirmar o descartar riesgos.",
+      "justification": "La plantilla oficial marca como correcta la opción 2 (Debriefing), entendida como la reunión periódica de análisis posterior sobre los datos recogidos para evaluar el desempeño y confirmar o descartar riesgos para la seguridad del paciente.",
+      "distractors": [
+        "A es una reunión breve previa a la actividad para planificar y anticipar riesgos.",
+        "C y D corresponden a sesiones de mejora continua o rondas directivas de seguridad."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P47)",
+      "correctiveAction": "Diferenciar briefing (previo) de debriefing (análisis posterior) y walkrounds (rondas de seguridad)."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "La medida del impacto que un procedimiento determinado tiene sobre la salud de la población se refiere al concepto de:",
+      "options": [
+        "Eficacia.",
+        "Efectividad.",
+        "Eficiencia.",
+        "Factibilidad."
+      ],
+      "correct": 1,
+      "keyRule": "Efectividad = grado en que la atención sanitaria produce en la población el beneficio real en condiciones habituales de aplicabilidad.",
+      "justification": "La efectividad mide el impacto real que un procedimiento o intervención tiene sobre la salud de la población en condiciones normales de la práctica clínica (a diferencia de la eficacia, medida en condiciones ideales).",
+      "distractors": [
+        "A mide el cumplimiento de objetivos en condiciones ideales (ensayo clínico).",
+        "C relaciona los resultados obtenidos con los recursos/costes empleados.",
+        "D valora la viabilidad de implantar una intervención."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P48)",
+      "correctiveAction": "Distinguir eficacia (ideal), efectividad (real/poblacional) y eficiencia (coste/beneficio)."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "El SINASP es el sistema de notificación y registro de incidentes y eventos desarrollado por el Ministerio de Sanidad como parte de la Estrategia de Seguridad del Paciente para el Sistema Nacional de Salud. De las siguientes, ¿cuál es una de sus características?:",
+      "options": [
+        "La notificación de incidentes es obligatoria.",
+        "Está disponible únicamente para hospitales del Sistema Nacional de Salud.",
+        "Tiene carácter no punitivo, es decir, el sistema y la información que recoge está totalmente separado de cualquier mecanismo de sanción, tanto a nivel del centro en el que esté disponible el sistema como fuera de él.",
+        "Todos los profesionales del centro en el que esté disponible el sistema podrán acceder a la información como parte esencial para lograr su implicación en la mejora de la seguridad del paciente."
+      ],
+      "correct": 2,
+      "keyRule": "SiNASP = voluntario, no punitivo, confidencial/anónimo, de análisis local y orientado al aprendizaje (no exclusivo de hospitales).",
+      "justification": "Una de las características esenciales del SiNASP es su carácter no punitivo: la información recogida está completamente separada de cualquier mecanismo sancionador dentro o fuera del centro, buscando el aprendizaje para la mejora.",
+      "distractors": [
+        "A es falsa porque la notificación en el SiNASP es voluntaria.",
+        "B es falsa porque también se utiliza en Atención Primaria y otros ámbitos.",
+        "D es falsa porque la información es confidencial y solo accesible a los gestores designados para su análisis."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P49)",
+      "correctiveAction": "Recordar los atributos del SiNASP (voluntario, no punitivo, confidencial, local) y su equivalente autonómico en SACYL (SISNOT)."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "El producto de los valores, actitudes, percepciones, competencias y patrones de conducta de individuos y grupos que determinan el compromiso, así como su estilo y habilidad respecto a la salud de la organización y la gestión de la seguridad es lo que se llama:",
+      "options": [
+        "Cultura organizacional.",
+        "Cultura de seguridad.",
+        "Cultura del riesgo.",
+        "Cultura asistencial."
+      ],
+      "correct": 1,
+      "keyRule": "Cultura de seguridad = producto de valores, actitudes, percepciones, competencias y conductas que determinan el compromiso con la gestión de la seguridad.",
+      "justification": "La cultura de seguridad se define como el producto de los valores, actitudes, percepciones, competencias y patrones de conducta individuales y grupales que determinan el compromiso, el estilo y la habilidad en la gestión de la seguridad de la organización sanitaria.",
+      "distractors": [
+        "A, C y D no corresponden a la definición específica de cultura de seguridad del paciente."
+      ],
+      "source": "Test gestión y planificación de los ss. sanitarios.pdf (P50)",
+      "correctiveAction": "Memorizar la definición literal de cultura de seguridad."
+    }
+  ]
+}

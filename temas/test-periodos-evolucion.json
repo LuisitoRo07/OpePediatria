@@ -1,0 +1,743 @@
+{
+  "metadata": {
+    "source": "Test períodos de evol.pdf (Preguntas 1 a 30)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes opciones muestra la concepción más conocida que se tenía de la infancia en la Antigüedad?:",
+      "options": [
+        "En la antigua China la infancia era considerada una etapa sin valor, centrada únicamente en la obediencia.",
+        "Los Vedas hindúes no hacen mención alguna al cuidado infantil ni a su higiene.",
+        "El papiro de Westcar incluye alusiones a la puericultura con el juego y la alimentación.",
+        "El Código de Hammurabi penalizaba a los niños huérfanos por ser vagabundos."
+      ],
+      "correct": 2,
+      "keyRule": "Papiro de Westcar = primer documento escrito sobre puericultura (juego, alimentación y vestido).",
+      "justification": "El Papiro de Westcar es considerado el primer documento escrito sobre puericultura, con referencias al juego, la alimentación, el vestido y pautas de comportamiento social.",
+      "distractors": [
+        "A es falsa: en la China antigua la infancia tenía una alta valoración.",
+        "B es falsa: en los Vedas hindúes sí aparecen cuidados relativos a la higiene de los niños.",
+        "D es falsa: el Código de Hammurabi incluía leyes que protegían a los huérfanos."
+      ],
+      "source": "Test períodos de evol.pdf (P1)",
+      "correctiveAction": "Asociar el Papiro de Westcar con el primer documento escrito sobre puericultura y el Código de Hammurabi con la protección de huérfanos."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué autor de la antigua Roma se le conoce por su obra \"Puericultura\" donde se detallan recomendaciones para el cuidado del recién nacido?:",
+      "options": [
+        "Hipócrates.",
+        "Sorano de Éfeso.",
+        "Galeno de Pérgamo.",
+        "Aulo Cornelio Celso."
+      ],
+      "correct": 1,
+      "keyRule": "Sorano de Éfeso (siglo II) = padre de la ginecología y obstetricia, autor de recomendaciones al recién nacido en 'Puericultura'.",
+      "justification": "Sorano de Éfeso, en el siglo II, considerado el padre de la ginecología y la obstetricia, detalló recomendaciones específicas para el cuidado del recién nacido en su obra 'Puericultura'.",
+      "distractors": [
+        "A y C escribieron sobre enfermedades infantiles, pero no la obra 'Puericultura'.",
+        "D escribió 'De Medicina' en el siglo I con cuidados sobre el parto y el recién nacido."
+      ],
+      "source": "Test períodos de evol.pdf (P2)",
+      "correctiveAction": "Diferenciar a Sorano de Éfeso ('Puericultura', s. II) de Aulo Cornelio Celso ('De Medicina', s. I)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes opciones presenta un hito histórico dentro de la pediatría durante la Edad Media y el Renacimiento?:",
+      "options": [
+        "En la Edad Media el bautismo infantil temprano se practicaba principalmente por razones higiénicas y médicas.",
+        "Gerónimo Soriano escribió en 1600 una obra considerada precursora de la pediatría en España.",
+        "Paolo Bagellardo fue autor del primer tratado en lengua inglesa sobre enfermedades infantiles.",
+        "En el Renacimiento los cuidados infantiles se extendieron gracias a las reformas religiosas."
+      ],
+      "correct": 1,
+      "keyRule": "Gerónimo Soriano (1600) = 'Método y orden de curar las enfermedades de los niños', primer tratado pediátrico sistematizado en España.",
+      "justification": "El libro 'Método y orden de curar las enfermedades de los niños', escrito en 1600 por Gerónimo Soriano, es considerado el primer tratado pediátrico sistematizado y precursor de los cuidados pediátricos en España.",
+      "distractors": [
+        "A es falsa: el bautismo temprano se practicaba por concepciones cristianas de protección espiritual.",
+        "C es falsa: Paolo Bagellardo escribió el primer libro impreso dedicado a la pediatría en 1472 (en latín); el primer tratado en lengua inglesa fue de Thomas Phaire en 1545.",
+        "D no se corresponde con el temario histórico."
+      ],
+      "source": "Test períodos de evol.pdf (P3)",
+      "correctiveAction": "Memorizar los hitos de 1472 (Paolo Bagellardo), 1545 (Thomas Phaire, lengua inglesa) y 1600 (Gerónimo Soriano, España)."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿En qué siglo se comenzaron a encontrar especificaciones sobre los cuidados infantiles al reconocerse las necesidades fisiológicas distintas de los niños respecto a los adultos?:",
+      "options": [
+        "Siglo XVIII.",
+        "Siglo XVI.",
+        "Siglo XVII.",
+        "Siglo XIX."
+      ],
+      "correct": 0,
+      "keyRule": "Siglo XVIII = inicio de las especificaciones de cuidados infantiles al reconocer necesidades fisiológicas distintas al adulto.",
+      "justification": "El nacimiento de la pediatría se sitúa en el siglo XVIII, momento en que se comienzan a especificar los cuidados infantiles tras descubrir que lactantes, niños y adolescentes tenían necesidades fisiológicas y problemas de salud diferentes a los adultos.",
+      "distractors": [
+        "B y C son anteriores al nacimiento diferenciado de la pediatría.",
+        "D corresponde al desarrollo de la pediatría como especialidad médica con base científica y creación de hospitales infantiles."
+      ],
+      "source": "Test períodos de evol.pdf (P4)",
+      "correctiveAction": "Situar el origen de los cuidados infantiles diferenciados en el siglo XVIII."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "El siglo XVIII fue un siglo fundamental para los cuidados infantiles ya que:",
+      "options": [
+        "Edward Jenner descubrió la vacuna contra la poliomielitis lo que permitió erradicarla a finales del siglo XVIII.",
+        "Armstrong impulsó la atención pediátrica comunitaria al crear un dispensario para niños pobres en Londres.",
+        "John Fothergill investigó la varicela y propuso su descripción clínica moderna.",
+        "La Revolución Francesa provocó una disminución drástica de los estudios sobre enfermedades infantiles por la inestabilidad políticas."
+      ],
+      "correct": 1,
+      "keyRule": "George Armstrong (siglo XVIII) = dispensario pediátrico para niños pobres en Londres, precursor de la pediatría social.",
+      "justification": "Armstrong fundó un dispensario pediátrico para niños pobres en Londres en el siglo XVIII, por lo que se le considera precursor de la pediatría social y potenciador de la atención pediátrica comunitaria.",
+      "distractors": [
+        "A es falsa: Edward Jenner descubrió en 1796 la primera vacuna contra la viruela, no contra la poliomielitis.",
+        "C es falsa: John Fothergill estudió la repercusión de la difteria (quien estudió el sarampión fue Home).",
+        "D es falsa: con la Revolución Francesa (1789) se tomó mayor conciencia y se crearon los primeros hospicios en Francia."
+      ],
+      "source": "Test períodos de evol.pdf (P5)",
+      "correctiveAction": "Repasar los autores del siglo XVIII: Jenner (viruela), Armstrong (dispensario Londres) y Fothergill (difteria)."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué autor es conocido como el padre de la higiene pública y contribuyó a la prevención de enfermedades infantiles?:",
+      "options": [
+        "C. W. Hufeland.",
+        "Jean-Jacques Rousseau.",
+        "Rosen von Rosenstein.",
+        "Johan Peter Frank."
+      ],
+      "correct": 3,
+      "keyRule": "Johan Peter Frank = padre de la higiene pública.",
+      "justification": "En el siglo XVIII destacó Johan Peter Frank en Europa, conocido como el padre de la higiene pública, promoviendo la prevención y las medidas sociales sobre la infancia.",
+      "distractors": [
+        "A destacó en Alemania en el mismo periodo, pero el título de padre de la higiene pública corresponde a Johan Peter Frank.",
+        "B destacó en Francia con su obra 'Emilio' sobre la naturaleza infantil.",
+        "C (Rosen von Rosenstein, 1752) es considerado el fundador de la pediatría moderna."
+      ],
+      "source": "Test períodos de evol.pdf (P6)",
+      "correctiveAction": "Asociar Johan Peter Frank con la higiene pública y Rosen von Rosenstein con la pediatría moderna."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿A qué autor relacionado con el mundo sanitario se le asocia el desarrollo de las primeras incubadoras, contribuyendo de una forma excepcional al campo de la nueva ciencia denominada neonatología?:",
+      "options": [
+        "Abraham Jacobi.",
+        "Étienne Stéphane Tarnier.",
+        "C. W. Hufeland.",
+        "Harald Hirschsprung."
+      ],
+      "correct": 1,
+      "keyRule": "Étienne Stéphane Tarnier (junto a Budin, 1878) = desarrollo de las primeras incubadoras y padres de la neonatología.",
+      "justification": "En 1878, Étienne Stéphane Tarnier y Pierre Budin desarrollaron las primeras incubadoras, siendo considerados los padres de la neonatología.",
+      "distractors": [
+        "A (Abraham Jacobi, 1890) es considerado el padre de la pediatría moderna en EE. UU.",
+        "C pertenece al siglo XVIII-XIX en Alemania.",
+        "D presidió la Primera Conferencia Pediátrica Internacional en Copenhague en 1884."
+      ],
+      "source": "Test períodos de evol.pdf (P7)",
+      "correctiveAction": "Recordar 1878: Tarnier y Budin como padres de la neonatología e impulsores de la incubadora."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes hechos está relacionado con los inicios de la neonatología?:",
+      "options": [
+        "La fundación del Instituto de Diaconisas de Kaiserswerth en 1836.",
+        "La publicación del tratado de Freud sobre psicoanálisis infantil.",
+        "El uso de incubadoras desarrollado por Tarnier y Budin en 1878.",
+        "La construcción del hospital de la Charité de Berlín en 1830."
+      ],
+      "correct": 2,
+      "keyRule": "Inicios de la neonatología = uso de incubadoras desarrollado por Tarnier y Budin en 1878.",
+      "justification": "El hito fundacional de la neonatología recogido en el temario es el uso y desarrollo de las incubadoras por Tarnier y Budin en 1878.",
+      "distractors": [
+        "A se relaciona con la formación enfermera de Florence Nightingale, no con la neonatología.",
+        "B y D no constituyen el hito de origen de la neonatología."
+      ],
+      "source": "Test períodos de evol.pdf (P8)",
+      "correctiveAction": "Vincular 1878 (Tarnier y Budin, incubadoras) con el nacimiento de la neonatología."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué pediatra británico de principios del siglo XX es reconocido como el padre de la pediatría británica moderna y además describió la artritis idiopática juvenil que lleva su nombre?:",
+      "options": [
+        "Garrod.",
+        "Still.",
+        "Jacobi.",
+        "Nightingale."
+      ],
+      "correct": 1,
+      "keyRule": "George Frederic Still (1909) = padre de la pediatría británica moderna (enfermedad de Still).",
+      "justification": "En 1909, Still es reconocido como el padre de la pediatría británica moderna y dio nombre a la forma sistémica de la artritis idiopática juvenil (enfermedad de Still).",
+      "distractors": [
+        "A y D no corresponden a ese título pediátrico.",
+        "C (Abraham Jacobi) es el padre de la pediatría moderna en Estados Unidos."
+      ],
+      "source": "Test períodos de evol.pdf (P9)",
+      "correctiveAction": "Distinguir Still (pediatría británica, 1909) de Jacobi (pediatría moderna americana, 1890)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué signo patognomónico del sarampión fue descrito por el pediatra neoyorquino Henry Koplik en 1896?:",
+      "options": [
+        "Fiebre alta.",
+        "Exantema maculopapular que comienza en la cara.",
+        "Manchas blanquecinas en base eritematosa en la mucosa bucal.",
+        "Tos seca y persistente de varios días se evolución."
+      ],
+      "correct": 2,
+      "keyRule": "Manchas de Koplik (1896) = manchas blanquecinas sobre base eritematosa en mucosa bucal, signo patognomónico del sarampión.",
+      "justification": "Las manchas de Koplik, descritas en 1896, son pequeñas manchas blanquecinas sobre una base eritematosa en la mucosa yugal/bucal que constituyen un signo patognomónico del sarampión.",
+      "distractors": [
+        "A, B y D son síntomas clínicos del sarampión, pero no el signo patognomónico descrito por Koplik."
+      ],
+      "source": "Test períodos de evol.pdf (P10)",
+      "correctiveAction": "Recordar la descripción clínica exacta de las manchas de Koplik en el sarampión."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Quién fue el primer director del Hospital del Niño Jesús de Madrid y es considerado un pionero de la pediatría española?:",
+      "options": [
+        "Francisco Criado Aguilar.",
+        "María de Maeztu.",
+        "Dolores Aleu Riera.",
+        "Mariano Benavente."
+      ],
+      "correct": 3,
+      "keyRule": "Mariano Benavente = fundador de la especialidad de pediatría en España y primer director del Hospital del Niño Jesús de Madrid (1877).",
+      "justification": "Mariano Benavente fue el primer director del Hospital del Niño Jesús de Madrid (primer hospital infantil de España, fundado en 1877) y es considerado el fundador de la especialidad de pediatría en España.",
+      "distractors": [
+        "A creó la primera cátedra de 'Enfermedades de la Infancia y su Clínica' en la Universidad Central de Madrid en 1886.",
+        "B fue figura clave en la mejora de la educación y bienestar infantil a principios del s. XX.",
+        "C fue una de las primeras mujeres médicas en España, no directora del Niño Jesús."
+      ],
+      "source": "Test períodos de evol.pdf (P11)",
+      "correctiveAction": "Asociar Mariano Benavente con la fundación de la pediatría española y el Hospital del Niño Jesús."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué institución importante, fundada en España en 1923, tuvo como objetivo principal la formación especializada de profesionales dedicados a la atención y el cuidado infantil para reducir las altas tasas de mortalidad infantil de la época?:",
+      "options": [
+        "El Hospital del Niño Jesús de Madrid.",
+        "La Escuela Nacional de Puericultura.",
+        "La primera cátedra de \"Enfermedades de la Infancia y su Clínica\" de la Universidad Central de Madrid.",
+        "Los primeros \"jardines de infancia\" fundados en 1878."
+      ],
+      "correct": 1,
+      "keyRule": "1923 = fundación de la Escuela Nacional de Puericultura en España.",
+      "justification": "En 1923 se fundó en Madrid la Escuela Nacional de Puericultura, institución clave para formar a médicos puericultores y enfermeras visitadoras puericultoras con el fin de reducir la mortalidad infantil.",
+      "distractors": [
+        "A se fundó en 1877.",
+        "C se creó en 1886 por Francisco Criado Aguilar.",
+        "D surgieron en 1878."
+      ],
+      "source": "Test períodos de evol.pdf (P12)",
+      "correctiveAction": "Memorizar la fecha clave de 1923: Escuela Nacional de Puericultura."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes opciones sobre la pediatría española de principios del siglo XX es correcta?:",
+      "options": [
+        "La Ley Tolosa Latour regulaba aspectos como la lactancia mercenaria, la situación de los niños mendigos y la supervisión de instituciones infantiles.",
+        "La Ley Tolosa Latour de 1904 fue la primera en establecer la obligatoriedad del control de vacunación infantil en las casas cuna y orfanatos.",
+        "Los \"Consultorios de Niños de Pecho\" y las iniciativas \"Gota de Leche\" se desarrollaron por primera vez en 1924 como parte de las funciones de la Maternidad de O'Donnell.",
+        "Manuel Tolosa Latour fue un reconocido obstetra que fundó la Escuela de Matronas en la Maternidad de Santa Cristina."
+      ],
+      "correct": 0,
+      "keyRule": "Ley Tolosa Latour (1904) = protección < 10 años, niños mendigos, vigilancia de casas cuna/orfanatos y lactancia mercenaria.",
+      "justification": "La Ley de Protección a la Infancia de 1904 (Ley Tolosa Latour) dictaminaba medidas de protección a menores de 10 años, el control de los 'niños mendigos', la vigilancia de casas de acogida, casas-cuna y orfanatos, y la regulación de la 'lactancia mercenaria'.",
+      "distractors": [
+        "B es falsa porque no se centraba en vacunación obligatoria sino en protección social, mendicidad, acogida y lactancia mercenaria.",
+        "C es falsa: los Consultorios de Niños de Pecho y Gota de Leche se abrieron en 1903.",
+        "D es falsa: Manuel Tolosa Latour fue pediatra (considerado padre de la pediatría española); la Maternidad de O'Donnell o Santa Cristina se inauguró en 1924."
+      ],
+      "source": "Test períodos de evol.pdf (P13)",
+      "correctiveAction": "Repasar el contenido exacto de la Ley Tolosa Latour (1904) y la cronología 1903-1924."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes opciones refleja correctamente el contexto y propósito de los \"Consultorios de Niños de Pecho\" y las iniciativas \"Gota de Leche\" durante la primera mitad del siglo XX en España?:",
+      "options": [
+        "Fueron creados exclusivamente durante la II República Española y tenían como objetivo sustituir la lactancia materna por leche en polvo fortificada.",
+        "Surgieron a principios del siglo XX durante el reinado de Alfonso XIII y continuaron funcionando durante la Guerra Civil, promoviendo la higiene, alimentación infantil y educación materna.",
+        "Su actividad se concentró en el periodo franquista y estaban centrados únicamente en la atención médica del lactante en hospitales.",
+        "Fueron ideados por María Montessori en España como extensión de su método educativo basado en la observación y la autonomía infantil."
+      ],
+      "correct": 1,
+      "keyRule": "Consultorios de Niños de Pecho y Gota de Leche (1903) = reinado de Alfonso XIII hasta Guerra Civil/posguerra; higiene, leche higienizada y educación materna.",
+      "justification": "Estas instituciones se formaron a principios del siglo XX (1903) durante el reinado de Alfonso XIII, continuaron su actividad durante la II República, la Guerra Civil y el primer franquismo, promoviendo la alimentación sana, leche higienizada cuando faltaba lactancia materna, higiene y enseñanza a las madres.",
+      "distractors": [
+        "A y C restringen erróneamente su cronología y propósito.",
+        "D es falsa: fueron impulsados por Manuel Tolosa Latour, Avelino González Fernández, Manuel Bueno Fajardo y Nieves González Barrio, entre otros."
+      ],
+      "source": "Test períodos de evol.pdf (P14)",
+      "correctiveAction": "Recordar la continuidad histórica de las Gotas de Leche desde 1903 (Alfonso XIII) y su labor de higiene y educación materna."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué iniciativa pionera en la formación médica pediátrica se fundó en España en 1923, bajo el impulso del profesor Enrique Suñer, con el objetivo principal de combatir la elevada mortalidad infantil de la época?:",
+      "options": [
+        "Los Consultorios de Niños de Pecho.",
+        "El Hospital del Niño Jesús de Madrid.",
+        "La Escuela Nacional de Puericultura.",
+        "La traducción de tratados pediátricos franceses como los de Gaston Variot y Bouchut."
+      ],
+      "correct": 2,
+      "keyRule": "Enrique Suñer (1923, Madrid) = impulsor de la Escuela Nacional de Puericultura.",
+      "justification": "En 1923 se creó en Madrid, a iniciativa del profesor Enrique Suñer, la Escuela Nacional de Puericultura, primera escuela oficial médica organizada en España para formar médicos puericultores y enfermeras visitadoras puericultoras.",
+      "distractors": [
+        "A corresponde a 1903.",
+        "B corresponde a 1877.",
+        "D corresponde a traducciones de obras francesas de principios de siglo (ej. 1903)."
+      ],
+      "source": "Test períodos de evol.pdf (P15)",
+      "correctiveAction": "Asociar Enrique Suñer con la fundación de la Escuela Nacional de Puericultura en 1923."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué avance médico fundamental, ocurrido durante las décadas previas a la Segunda Guerra Mundial, contribuyó significativamente al control de las enfermedades infecciosas en la infancia y a la mejora de las cifras de mortalidad infantil, marcando un punto de inflexión en la pediatría?:",
+      "options": [
+        "El descubrimiento de los antibióticos y la administración preventiva de vacunas.",
+        "El desarrollo de las gráficas de crecimiento y la antropometría infantil.",
+        "La publicación de tratados médicos pediátricos de autores franceses y alemanes.",
+        "Los estudios de Thomas Morgan Rotch sobre la alimentación infantil con fórmulas lácteas adaptadas."
+      ],
+      "correct": 0,
+      "keyRule": "Control de enfermedades infecciosas y mortalidad infantil = descubrimiento de antibióticos y vacunación preventiva.",
+      "justification": "Según el temario, las enfermedades infecciosas comenzaron a controlarse mejorando las cifras de mortalidad infantil gracias al descubrimiento de los antibióticos y la administración preventiva de las vacunas (haciendo que patologías como la poliomielitis y la tuberculosis dejaran de ser tan letales).",
+      "distractors": [
+        "B, C y D fueron avances relevantes en puericultura y fisiología del crecimiento, pero el descenso drástico de la mortalidad infecciosa se debió a antibióticos y vacunas."
+      ],
+      "source": "Test períodos de evol.pdf (P16)",
+      "correctiveAction": "Identificar antibióticos y vacunas como el punto de inflexión frente a la mortalidad infecciosa infantil."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué ley importante relacionada con la salud infantil y maternal se aprobó en España durante los años 40 del siglo XX?:",
+      "options": [
+        "La Declaración de Ginebra.",
+        "La Ley de Sanidad Infantil y Maternal.",
+        "La Convención de los Derechos del Niño.",
+        "La Ley del Seguro Obligatorio de Enfermedad."
+      ],
+      "correct": 1,
+      "keyRule": "1941 = Ley de Sanidad Infantil y Maternal en España.",
+      "justification": "En los años 40, concretamente en 1941, se aprobó en España la Ley de Sanidad Infantil y Maternal.",
+      "distractors": [
+        "A fue aprobada por la Sociedad de Naciones en 1924.",
+        "C se firmó en 1989.",
+        "D (SOE) se instauró un año después (1942), aunque no es específicamente la ley de sanidad infantil y maternal."
+      ],
+      "source": "Test períodos de evol.pdf (P17)",
+      "correctiveAction": "Distinguir 1941 (Ley de Sanidad Infantil y Maternal) de 1942 (Seguro Obligatorio de Enfermedad)."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes acontecimientos relacionados con la pediatría ocurrió en la década de 1950 y tuvo repercusión directa en la valoración clínica inmediata del recién nacido?:",
+      "options": [
+        "La introducción del título de ATS en España como categoría profesional para enfermería pediátrica.",
+        "El inicio de las campañas masivas de vacunación contra la poliomielitis, difteria y tuberculosis en Europa Occidental.",
+        "La descripción quirúrgica de la tetralogía de Fallot por Helen Taussig en colaboración con Alfred Blalock.",
+        "La creación del test de Virginia Apgar para evaluar la adaptación neonatal a la vida extrauterina."
+      ],
+      "correct": 3,
+      "keyRule": "1952 = Virginia Apgar crea el test de Apgar para valorar la adaptación neonatal a la vida extrauterina.",
+      "justification": "En 1952, la pediatra y anestesista Virginia Apgar creó en Estados Unidos su test para valorar de forma inmediata la adaptación del recién nacido a la vida extrauterina.",
+      "distractors": [
+        "A no tuvo repercusión directa en la valoración clínica inmediata del neonato (y la especialidad ATS de Pediatría es de 1964).",
+        "B es una medida preventiva poblacional.",
+        "C ocurrió en 1944."
+      ],
+      "source": "Test períodos de evol.pdf (P18)",
+      "correctiveAction": "Recordar 1952 (Virginia Apgar) y 1944 (Taussig-Blalock, tetralogía de Fallot)."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué acontecimiento en la atención pediátrica especializada en España, ocurrido a finales de la década de 1970, formalizó a nivel ministerial la existencia de la especialidad médica de pediatría?:",
+      "options": [
+        "La fundación de la Clínica Infantil La Paz en 1965.",
+        "El Reconocimiento oficial de la especialidad de Pediatría Médica por el Ministerio de Educación y Ciencia en 1977.",
+        "La creación de la primera UCI pediátrica en el Hospital Valle Hebrón en 1968.",
+        "La promulgación del RD 137/1984 que creó las Estructuras Básicas de Salud."
+      ],
+      "correct": 1,
+      "keyRule": "1977 = Reconocimiento oficial de la especialidad de Pediatría Médica por el Ministerio de Educación y Ciencia.",
+      "justification": "A finales de la década de 1970 (1977) se produjo el reconocimiento oficial de la especialidad de Pediatría Médica por el Ministerio de Educación y Ciencia, regulándose al año siguiente por el RD 2015/1978.",
+      "distractors": [
+        "A (1965) y C (1968) pertenecen a la década de 1960.",
+        "D pertenece a 1984."
+      ],
+      "source": "Test períodos de evol.pdf (P19)",
+      "correctiveAction": "Memorizar el hito de 1977: reconocimiento oficial de la especialidad de Pediatría Médica."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "La implementación de pediatras en los Equipos de Atención Primaria en España fue un proceso progresivo que tuvo un punto de inflexión positivo con la creación de las Estructuras Básicas de Salud. ¿Qué evento internacional previo influyó significativamente en la importancia otorgada al desarrollo de la atención pediátrica en este nivel asistencial en España?:",
+      "options": [
+        "La fundación del Hospital de La Paz como centro de referencia nacional.",
+        "El establecimiento de la especialidad de Pediatría y Puericultura para Ayudantes Técnicos Sanitarios mediante el Decreto 3524/1964.",
+        "La publicación del manifiesto de López-Piñero y Brines sobre la importancia del siglo XX para la pediatría.",
+        "La Conferencia de Alma-Ata de 1978."
+      ],
+      "correct": 3,
+      "keyRule": "Desarrollo de la pediatría en Atención Primaria = impulsado por la Conferencia de Alma-Ata de 1978.",
+      "justification": "El temario señala expresamente que en España se siguió un modelo de especialista pediátrico en Atención Primaria cuyo desarrollo fue muy importante desde la Conferencia de Alma-Ata de 1978, culminando con el RD 137/1984 de Estructuras Básicas de Salud.",
+      "distractors": [
+        "A, B y C son acontecimientos nacionales previos no vinculados a la conferencia internacional sobre Atención Primaria."
+      ],
+      "source": "Test períodos de evol.pdf (P20)",
+      "correctiveAction": "Asociar Atención Primaria pediátrica con la Conferencia de Alma-Ata (1978) y el RD 137/1984."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué filósofo de la Ilustración concibió al niño recién nacido como una \"tabla rasa\", influyendo en la idea de que la educación moldeaba al individuo desde sus inicios?:",
+      "options": [
+        "Jean Jacques Rousseau.",
+        "Charles Dickens.",
+        "Robert Owen.",
+        "John Locke."
+      ],
+      "correct": 3,
+      "keyRule": "John Locke = concibió al recién nacido como una 'tabla rasa' preparada para aprender mediante la educación.",
+      "justification": "John Locke, filósofo de la Ilustración (siglo XVII), concibió al ser humano recién nacido como una 'tabla rasa' preparada para aprender mediante la educación apropiada a su nivel.",
+      "distractors": [
+        "A (Rousseau) escribió 'Emilio' defendiendo la naturaleza propia benévola del niño.",
+        "B denunció el trabajo infantil en sus novelas del s. XIX.",
+        "C promovió escuelas para hijos de obreros en Escocia (1816)."
+      ],
+      "source": "Test períodos de evol.pdf (P21)",
+      "correctiveAction": "Asociar 'tabla rasa' a John Locke."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 3,
+      "topicName": "3. Recién Nacido",
+      "difficulty": "Fácil",
+      "question": "¿Qué factor histórico del siglo XIX provocó inicialmente un retroceso en la concepción de la infancia como una etapa que requería protección y cuidados específicos, aunque paradójicamente condujo a una mayor conciencia social y a la elaboración de las primeras leyes de protección infantil?:",
+      "options": [
+        "El auge de las primeras escuelas de educación infantil promovidas por figuras como Robert Owen.",
+        "La llegada de la Revolución Industrial y la incorporación masiva de niños al trabajo en fábricas y minas.",
+        "La influencia de las obras literarias de autores como Charles Dickens que describían la infancia vulnerable.",
+        "La promulgación de las primeras leyes que reconocían los derechos de los niños, especialmente contra el trabajo infantil."
+      ],
+      "correct": 1,
+      "keyRule": "Revolución Industrial (s. XIX) = retroceso por trabajo infantil en fábricas y minas, que despertó conciencia social y primeras leyes.",
+      "justification": "Durante el siglo XIX, la llegada de la Revolución Industrial supuso un retroceso al incorporar masivamente a los niños al trabajo en fábricas y minas en condiciones muy duras, lo que generó conciencia social y dio lugar a las primeras leyes de protección.",
+      "distractors": [
+        "A, C y D fueron respuestas o consecuencias sociales posteriores al problema generado por la Revolución Industrial."
+      ],
+      "source": "Test períodos de evol.pdf (P22)",
+      "correctiveAction": "Recordar el doble efecto histórico de la Revolución Industrial sobre la infancia en el siglo XIX."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 25,
+      "topicName": "25. Adolescencia",
+      "difficulty": "Media",
+      "question": "El consumo de tabaco por parte de los adolescentes en Castilla-León demuestra que:",
+      "options": [
+        "La mitad de los adolescentes que fuman consume entre 2 y 5 cigarrillos al día.",
+        "Casi la totalidad de los adolescentes declaran no haber fumado tabaco nunca.",
+        "Hay más chicas que no han fumado nunca que chicos.",
+        "El 10 % de los adolescentes han dado caladas sueltas a cigarrillos de tabaco."
+      ],
+      "correct": 0,
+      "keyRule": "Tabaco en adolescentes de CyL: 82,7 % nunca ha fumado; la mitad (50,8 %) de los fumadores consume 2-5 cigarrillos/día.",
+      "justification": "Según los datos de Castilla y León recogidos en el temario, la mitad (50,8 %) de los adolescentes fumadores actuales consume entre 2 y 5 cigarrillos al día.",
+      "distractors": [
+        "B es imprecisa (82,7 % nunca ha fumado, no 'casi la totalidad').",
+        "C es falsa: hay más chicos que no han fumado nunca (84,7 %) que chicas (80,6 %).",
+        "D es falsa: el 28,1 % consume un cigarrillo o caladas sueltas."
+      ],
+      "source": "Test períodos de evol.pdf (P23)",
+      "correctiveAction": "Repasar las cifras de consumo de tabaco en adolescentes de Castilla y León (82,7 % no fumadores; 50,8 % consume 2-5 cig/día)."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 25,
+      "topicName": "25. Adolescencia",
+      "difficulty": "Fácil",
+      "question": "¿Qué problema de salud infantil, no infeccioso, comenzó a prevalecer significativamente en los siglos XX y XXI?:",
+      "options": [
+        "Sífilis congénita.",
+        "Tuberculosis.",
+        "Gastroenteritis.",
+        "Obesidad infantil."
+      ],
+      "correct": 3,
+      "keyRule": "Siglos XX y XXI = descenso infecciosas y aumento de enfermedades crónicas no infecciosas (asma, alergias, obesidad infantil, DM1, salud mental).",
+      "justification": "En los siglos XX y XXI, tras controlarse las infecciones con vacunas y antibióticos, pasan a prevalecer problemas crónicos no infecciosos como el asma, alergias, diabetes tipo 1, problemas de salud mental y, de forma endémica, la obesidad infantil.",
+      "distractors": [
+        "A, B y C son patologías infecciosas prevalentes en etapas históricas anteriores (Edad Media y Renacimiento)."
+      ],
+      "source": "Test períodos de evol.pdf (P24)",
+      "correctiveAction": "Diferenciar la epidemiología pediátrica histórica (infecciosa) de la actual (crónica, obesidad y salud mental)."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 25,
+      "topicName": "25. Adolescencia",
+      "difficulty": "Media",
+      "question": "Sobre el juego con dinero en internet que los adolescentes declaran haber realizado en Castilla León es cierto que:",
+      "options": [
+        "El 3,8 % declara haber jugado en los 30 días anteriores a la encuesta.",
+        "El 10 % lo ha hecho de forma presencial, no por internet.",
+        "Las chicas han jugado más que los chicos.",
+        "Más de la cuarta parte han empezado a jugar antes de los 12 años."
+      ],
+      "correct": 0,
+      "keyRule": "Juego con dinero en adolescentes CyL: 3,8 % online y 7,3 % presencial en los últimos 30 días.",
+      "justification": "El temario recoge que el 3,8 % de los adolescentes encuestados en Castilla y León declara haber jugado con dinero en internet en los 30 días anteriores a la encuesta.",
+      "distractors": [
+        "B es falsa: el juego presencial fue del 7,3 % (y el 1,8 % en ambas modalidades).",
+        "C es falsa: jugaron más los chicos que las chicas.",
+        "D es falsa: más de la cuarta parte comenzó antes de los 13 años (no de los 12)."
+      ],
+      "source": "Test períodos de evol.pdf (P25)",
+      "correctiveAction": "Memorizar los datos clave sobre juego en adolescentes de CyL (3,8 % online, 7,3 % presencial, inicio < 13 años)."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 25,
+      "topicName": "25. Adolescencia",
+      "difficulty": "Media",
+      "question": "Según la clasificación del Ciclo Familiar de la OMS, ¿en qué etapa se encuentra una familia desde el nacimiento del primer hijo hasta el nacimiento del último?:",
+      "options": [
+        "Extensión.",
+        "Formación.",
+        "Extensión completa.",
+        "Contracción familiar."
+      ],
+      "correct": 0,
+      "keyRule": "Ciclo Familiar OMS: Formación → Extensión (1.er hijo hasta último hijo) → Extensión completa (último hijo hasta 1.ª emancipación).",
+      "justification": "En el ciclo familiar de la OMS, la etapa de 'Extensión' comienza cuando nace el primer hijo y abarca el nacimiento de los hijos posteriores; la 'Extensión completa' se alcanza al nacer el último hijo y perdura hasta que alguno abandona el hogar.",
+      "distractors": [
+        "B abarca desde la constitución de la pareja hasta el nacimiento del primer hijo.",
+        "C comienza cuando nace el último hijo y dura hasta que algún hijo abandona el hogar.",
+        "D comienza cuando el núcleo familiar empieza a reducirse hasta que el último hijo se independiza."
+      ],
+      "source": "Test períodos de evol.pdf (P26)",
+      "correctiveAction": "Repasar las 6 etapas del Ciclo Familiar de la OMS (Formación, Extensión, Extensión completa, Contracción, Contracción completa y Disolución)."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 25,
+      "topicName": "25. Adolescencia",
+      "difficulty": "Media",
+      "question": "Según la simbología utilizada para representar las relaciones familiares, ¿qué indica una línea horizontal doble que conecta a dos personas?:",
+      "options": [
+        "Matrimonio o unión.",
+        "Separación o ruptura de pareja.",
+        "Relación conflictiva.",
+        "Relación muy cercana o emocional fuerte."
+      ],
+      "correct": 3,
+      "keyRule": "Genograma: línea horizontal doble = relación muy cercana o unión emocional fuerte.",
+      "justification": "En la simbología del genograma familiar, la línea horizontal doble representa una relación muy cercana o de unión emocional fuerte.",
+      "distractors": [
+        "A se representa con una línea horizontal simple.",
+        "B se representa con una línea horizontal con una barra inclinada.",
+        "C se representa con una línea tórpida o sinuosa (en zigzag)."
+      ],
+      "source": "Test períodos de evol.pdf (P27)",
+      "correctiveAction": "Repasar las líneas de relación en el genograma (simple, doble, triple, con 1 barra, con 2 barras y sinuosa)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 25,
+      "topicName": "25. Adolescencia",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes principios fundamentales de la Atención Centrada en la Familia enfatiza la importancia de adaptar las intervenciones a la singularidad de cada hogar, respetando su cultura y valores?:",
+      "options": [
+        "Reconocimiento de la familia como experta en sus necesidades.",
+        "Intervención personalizada y flexible.",
+        "Colaboración entre profesionales y familias.",
+        "Potenciación de las capacidades familiares."
+      ],
+      "correct": 1,
+      "keyRule": "Intervención personalizada y flexible = adaptar las acciones a la realidad, cultura, valores éticos/religiosos y circunstancias de cada familia.",
+      "justification": "El principio de 'Intervención personalizada y flexible' establece que las acciones se adaptan a la realidad y dinámica de cada familia respetando su cultura, valores éticos y religiosos y sus circunstancias.",
+      "distractors": [
+        "A implica priorizar fuerzas y participación activa de la familia en la toma de decisiones.",
+        "C se refiere a la relación de confianza y respeto mutuo evitando imponer soluciones externas.",
+        "D consiste en empoderar a la familia en lugar de sustituirla."
+      ],
+      "source": "Test períodos de evol.pdf (P28)",
+      "correctiveAction": "Distinguir los 5 principios de la Atención Centrada en la Familia."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 25,
+      "topicName": "25. Adolescencia",
+      "difficulty": "Media",
+      "question": "Los jóvenes de Castilla-León que han consumido drogas distintas del alcohol y el tabaco declaran que:",
+      "options": [
+        "La sustancia más consumida es el hachís.",
+        "El 25 % de los jóvenes dicen haber probado en los últimos 30 días algún tipo de drogas distintas del alcohol y tabaco.",
+        "Respecto a speed/anfetaminas, el consumo es mayor en el medio urbano.",
+        "Los tranquilizantes/somníferos sin receta son consumidas exclusivamente los chicos."
+      ],
+      "correct": 0,
+      "keyRule": "Otras drogas en jóvenes de CyL (4,6 % últimos 30 días): la sustancia más consumida es el hachís.",
+      "justification": "Entre los jóvenes de Castilla y León que consumen sustancias distintas del alcohol y el tabaco (4,6 % en los últimos 30 días), la sustancia más consumida es el hachís, seguido del speed/anfetaminas.",
+      "distractors": [
+        "B es falsa: el porcentaje es del 4,6 %, no del 25 %.",
+        "C es falsa: el consumo de speed/anfetaminas es mayor en el medio rural y entre chicas.",
+        "D es falsa: los tranquilizantes/somníferos sin receta los consumen exclusivamente las chicas (principalmente del medio rural)."
+      ],
+      "source": "Test períodos de evol.pdf (P29)",
+      "correctiveAction": "Repasar las estadísticas de consumo de drogas ilegales y psicofármacos en jóvenes de CyL."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 25,
+      "topicName": "25. Adolescencia",
+      "difficulty": "Media",
+      "question": "¿Cuál fue la principal contribución de los estudios liderados por Lauren Shields en la década del 2000 al modelo de Cuidados Centrados en la Familia en el ámbito pediátrico hospitalario?:",
+      "options": [
+        "La definición de los elementos clave del modelo, como el reconocimiento de la familia como constante en la vida del niño y la colaboración familia-profesionales.",
+        "La formalización del concepto de Cuidados Centrados en la Familia y su reconocimiento en estudios pediátricos y de intervención temprana.",
+        "La evaluación sistemática de los efectos de la implementación del modelo en los resultados de salud de los niños hospitalizados.",
+        "El reconocimiento de la necesidad de adaptar el modelo a diferentes culturas y tipos de familias, enfatizando la colaboración activa en la toma de decisiones clínicas."
+      ],
+      "correct": 2,
+      "keyRule": "Lauren Shields (2007, 2012) = evaluación de los efectos del Modelo de Cuidados Centrados en la Familia en niños hospitalizados.",
+      "justification": "Lauren Shields (2007 y 2012) evaluó de forma sistemática los efectos de la implementación del Modelo de Cuidados Centrados en la Familia en niños hospitalizados, subrayando la importancia de involucrar a la familia para mejorar los resultados de salud.",
+      "distractors": [
+        "A y B corresponden a los aportes de la década de los 90 (como Shelton y Stepanek, 1994).",
+        "D corresponde a la evolución más reciente del modelo (adaptación cultural y pandemia COVID-19)."
+      ],
+      "source": "Test períodos de evol.pdf (P30)",
+      "correctiveAction": "Distinguir la evolución cronológica del MCCF: años 90 (Shelton y Stepanek, 1994) vs década de 2000 (Lauren Shields, evaluación de eficacia)."
+    }
+  ]
+}

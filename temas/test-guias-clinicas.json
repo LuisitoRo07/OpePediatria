@@ -1,0 +1,481 @@
+{
+  "metadata": {
+    "source": "Test Guías clínicas.pdf (Preguntas 1 a 20)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 20
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Los planes de la Gerencia de Salud de Castilla y León habitualmente tienen una duración media de:",
+      "options": [
+        "Entre 6 y 12 meses.",
+        "Entre 1 y 2 años.",
+        "Entre 2 y 4 años.",
+        "Entre 5 y 10 años."
+      ],
+      "correct": 2,
+      "keyRule": "Planes de la Gerencia de Salud de Castilla y León = duración media habitual de 2 a 4 años.",
+      "justification": "Según el temario de Programas de Salud y Guías de Práctica Clínica de SACYL, los planes son el instrumento estratégico básico de planificación y coordinación autonómica y su duración media varía habitualmente entre 2 y 4 años.",
+      "distractors": [
+        "A, B y D recogen periodos inferiores o superiores a la media habitual de 2 a 4 años."
+      ],
+      "source": "Test Guías clínicas.pdf (P1)",
+      "correctiveAction": "Recordar la duración media habitual de los planes de salud autonómicos (2 a 4 años)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de las siguientes manifestaciones no se relaciona con los trastornos del espectro alcohólico fetal:",
+      "options": [
+        "Macrocefalia.",
+        "Retraso en el crecimiento.",
+        "TDAH.",
+        "Problemas de memoria."
+      ],
+      "correct": 0,
+      "keyRule": "TEAF (trastorno del espectro alcohólico fetal) cursa con MICROCEFALIA, NO macrocefalia.",
+      "justification": "El consumo de alcohol durante el embarazo puede provocar trastornos del espectro alcohólico fetal (TEAF) con retraso en el crecimiento, deficiencias cognitivas y conductuales (como problemas de memoria o TDAH) y microcefalia (cabeza pequeña), por lo que la macrocefalia no se relaciona con el cuadro.",
+      "distractors": [
+        "B, C y D sí forman parte de las manifestaciones clínicas del espectro alcohólico fetal."
+      ],
+      "source": "Test Guías clínicas.pdf (P2)",
+      "correctiveAction": "Asociar el TEAF con microcefalia, retraso del crecimiento y alteraciones neuroconductuales."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Según datos de la Unión Europea, indique cuál de los siguientes tipos de cáncer no se relaciona mayoritariamente con el consumo de alcohol:",
+      "options": [
+        "Mama.",
+        "Cavidad oral.",
+        "Colorrectal.",
+        "Próstata."
+      ],
+      "correct": 3,
+      "keyRule": "Cánceres mayoritariamente provocados por alcohol en la UE = colorrectal, mama y cavidad oral (NO próstata).",
+      "justification": "Según los datos recogidos en el programa de prevención del consumo de alcohol, la mayoría de los casos de cáncer provocados en la Unión Europea por el alcohol son colorrectales, de mama y de cavidad oral, no figurando el cáncer de próstata.",
+      "distractors": [
+        "A, B y C son los tres tipos de cáncer relacionados mayoritariamente con el consumo de alcohol en la UE."
+      ],
+      "source": "Test Guías clínicas.pdf (P3)",
+      "correctiveAction": "Memorizar los tres cánceres más asociados al alcohol en la UE: colorrectal, mama y cavidad oral."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Indique el gen responsable del cáncer de mama y ovario hereditario:",
+      "options": [
+        "PTEN.",
+        "BRCA.",
+        "APC.",
+        "Todos los anteriores."
+      ],
+      "correct": 1,
+      "keyRule": "Cáncer de mama y ovario hereditario (CMOH) = mutaciones en los genes BRCA 1 y 2.",
+      "justification": "Dentro del Programa de Consejo Genético en Cáncer Hereditario de Castilla y León, la determinación genética del cáncer de mama y ovario hereditario (CMOH) se centra en las mutaciones de los genes BRCA 1 y 2.",
+      "distractors": [
+        "A (PTEN) se asocia al síndrome de Cowden y C (APC) a la poliposis adenomatosa familiar (cáncer colorrectal hereditario)."
+      ],
+      "source": "Test Guías clínicas.pdf (P4)",
+      "correctiveAction": "Relacionar BRCA 1 y 2 con el cáncer de mama y ovario hereditario."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "El programa de cribado de cáncer de mama en Castilla y León se realiza en el periodo de edad:",
+      "options": [
+        "45-74 años.",
+        "50-69 años.",
+        "50-74 años.",
+        "45-69 años."
+      ],
+      "correct": 0,
+      "keyRule": "Cribado cáncer de mama en CyL = 45 a 74 años (mamografía bilateral cada 2 años).",
+      "justification": "El Programa de Detección Precoz de Cáncer de Mama en Castilla y León contempla la realización de mamografía bilateral cada 2 años en mujeres con edades comprendidas entre los 45 y los 74 años.",
+      "distractors": [
+        "B, C y D reflejan horquillas de edad anteriores o correspondientes a otros programas (50-74 años es el cribado colorrectal)."
+      ],
+      "source": "Test Guías clínicas.pdf (P5)",
+      "correctiveAction": "Diferenciar los tramos de edad en CyL: mama (45-74 años) y colorrectal (50-74 años)."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "El programa de cribado de cáncer colorrectal en Castilla y León se realiza en el periodo de edad:",
+      "options": [
+        "45-74 años.",
+        "50-69 años.",
+        "50-74 años.",
+        "45-69 años."
+      ],
+      "correct": 2,
+      "keyRule": "Cribado cáncer colorrectal en CyL = 50 a 74 años (sangre oculta en heces bianual si negativo).",
+      "justification": "El Programa de Detección Precoz de Cáncer Colorrectal en Castilla y León se realiza mediante determinación de sangre oculta en heces (bianual si el resultado es negativo) en población de 50 a 74 años.",
+      "distractors": [
+        "A corresponde al cribado de cáncer de mama en CyL; B y D corresponden a tramos antiguos o inexactos."
+      ],
+      "source": "Test Guías clínicas.pdf (P6)",
+      "correctiveAction": "Recordar la franja de 50 a 74 años para el cribado colorrectal en Castilla y León."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "La cirugía destructiva de lesiones superficiales en Atención Primaria utiliza:",
+      "options": [
+        "Electrobisturí.",
+        "Nitrógeno líquido a -195 °C.",
+        "Escisión superficial con bisturí y sutura posterior.",
+        "No existe tal cirugía."
+      ],
+      "correct": 1,
+      "keyRule": "Cirugía destructiva de lesiones superficiales en AP = crioterapia (nitrógeno líquido a -195 °C) y electrocirugía.",
+      "justification": "La Guía de práctica clínica de cirugía menor en Atención Primaria describe explícitamente la cirugía destructiva de lesiones superficiales mediante crioterapia utilizando nitrógeno líquido a -195 °C (junto con la electrocirugía).",
+      "distractors": [
+        "A alude al término electrobisturí cuando el temario cita electrocirugía (y el dato exacto destacado es nitrógeno líquido a -195 °C).",
+        "C corresponde a exéresis quirúrgica (escisión), no a cirugía destructiva.",
+        "D es falsa."
+      ],
+      "source": "Test Guías clínicas.pdf (P7)",
+      "correctiveAction": "Asociar la crioterapia en cirugía menor de AP con nitrógeno líquido a -195 °C."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Tras la administración de la vacuna hiposensibilizante frente a alérgenos, se recomienda que el paciente permanezca en el centro bajo vigilancia al menos:",
+      "options": [
+        "Cinco minutos.",
+        "Diez minutos.",
+        "Quince minutos.",
+        "Treinta minutos."
+      ],
+      "correct": 3,
+      "keyRule": "Vigilancia tras inmunoterapia/vacuna con extractos de alérgenos = al menos 30 minutos.",
+      "justification": "Según las instrucciones de administración de vacunas con extractos de alérgenos de las guías de SACYL, el paciente debe permanecer en zona de vigilancia al menos 30 minutos tras la inyección para detectar reacciones adversas inmediatas.",
+      "distractors": [
+        "A, B y C establecen tiempos insuficientes para vigilar reacciones anafilácticas tras inmunoterapia alergénica."
+      ],
+      "source": "Test Guías clínicas.pdf (P8)",
+      "correctiveAction": "Recordar los 30 minutos mínimos de vigilancia tras vacunas hiposensibilizantes."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre el programa de detección precoz de hipercolesterolemia familiar:",
+      "options": [
+        "No incluye recomendaciones higiénico-dietéticas y se centra exclusivamente en el tratamiento con fármacos.",
+        "El tratamiento con estatinas no logra disminuir el riesgo cardiovascular a los niveles de la población general.",
+        "El objetivo de LDL serán cifras menores a 100 mg/dl en niños y adultos con enfermedad.",
+        "Todas las respuestas anteriores son incorrectas."
+      ],
+      "correct": 3,
+      "keyRule": "Hipercolesterolemia familiar: dieta + estatinas (igualan riesgo al general) | Objetivos cLDL: < 130 niños, < 100 adultos, < 70 enfermedad coronaria/diabetes.",
+      "justification": "Todas las afirmaciones anteriores son incorrectas porque: el programa sí incluye recomendaciones higiénico-dietéticas junto con fármacos; el tratamiento crónico con estatinas ha disminuido el riesgo cardiovascular hasta los niveles de la población general; y los objetivos de cLDL son < 130 mg/dl en niños y adultos jóvenes, < 100 mg/dl en adultos y < 70 mg/dl en adultos con enfermedad coronaria o diabetes.",
+      "distractors": [
+        "A niega las medidas higiénico-dietéticas.",
+        "B niega la eficacia demostrada de las estatinas.",
+        "C mezcla los umbrales de cLDL de niños (< 130 mg/dl) y adultos con enfermedad (< 70 mg/dl)."
+      ],
+      "source": "Test Guías clínicas.pdf (P9)",
+      "correctiveAction": "Memorizar los tres objetivos de cLDL en hipercolesterolemia familiar (< 130, < 100 y < 70 mg/dl)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En el código Infarto de Castilla y León se incluyen intervenciones para conseguir asistencia sanitaria de calidad en pacientes que presentan tiempo de inicio de los síntomas menor a:",
+      "options": [
+        "Dos horas.",
+        "Cuatro horas.",
+        "Doce horas.",
+        "Veinticuatro horas."
+      ],
+      "correct": 2,
+      "keyRule": "Código Infarto de Castilla y León (IAMCEST) = tiempo de inicio de síntomas < 12 horas.",
+      "justification": "El Código Infarto de Castilla y León contempla la asistencia de calidad con tratamiento de reperfusión de la arteria responsable del infarto en pacientes con síndrome coronario agudo con elevación del ST (IAMCEST) y tiempo de evolución inferior a 12 horas.",
+      "distractors": [
+        "A y B corresponden a ventanas más cortas (como los 120 minutos de demora máxima de traslado para ICP primaria o 4,5 h del ictus).",
+        "D excede la ventana estándar de reperfusión del Código Infarto."
+      ],
+      "source": "Test Guías clínicas.pdf (P10)",
+      "correctiveAction": "Recordar la ventana de < 12 horas en el Código Infarto de Castilla y León."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "La degeneración conjuntival más frecuente, con acumulaciones blanco-amarillentas por degeneración de las fibras elásticas subconjuntivales, se denomina:",
+      "options": [
+        "Pterigion.",
+        "Xantelasma.",
+        "Gerontoxón.",
+        "Pinguécula."
+      ],
+      "correct": 3,
+      "keyRule": "Pinguécula = degeneración conjuntival más frecuente (acúmulos blanco-amarillentos de fibras elásticas subconjuntivales).",
+      "justification": "Según el Manual de Urgencias Oftalmológicas en Atención Primaria (SACYL), la pinguécula o pingueculitis es la degeneración conjuntival más frecuente, caracterizada por acumulaciones blanco-amarillentas secundarias a la degeneración de fibras elásticas subconjuntivales relacionada con la luz solar.",
+      "distractors": [
+        "A es un crecimiento fibrovascular triangular de la conjuntiva bulbar que invade la córnea.",
+        "B es un depósito lipídico palpebral.",
+        "C es el arco senil corneal."
+      ],
+      "source": "Test Guías clínicas.pdf (P11)",
+      "correctiveAction": "Distinguir pinguécula (degeneración elástica subconjuntival) de pterigion (crecimiento fibrovascular sobre la córnea)."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Según el protocolo de Urticaria Crónica Espontánea, los habones pruriginosos y evanescentes desaparecen sin dejar lesión residual en un máximo de:",
+      "options": [
+        "24 horas.",
+        "12 horas.",
+        "6 horas.",
+        "2 horas."
+      ],
+      "correct": 0,
+      "keyRule": "Habones en urticaria = pruriginosos y evanescentes, desaparecen entre 30 min y 24 h sin lesión residual.",
+      "justification": "El Protocolo de Urticaria Crónica Espontánea establece que los habones son lesiones pruriginosas y evanescentes que desaparecen entre 30 minutos y un máximo de 24 horas sin dejar lesión residual (a diferencia de la vasculitis, donde persisten > 24 h).",
+      "distractors": [
+        "B, C y D acortan el límite máximo de 24 horas."
+      ],
+      "source": "Test Guías clínicas.pdf (P12)",
+      "correctiveAction": "Recordar la regla de las 24 horas para distinguir habones urticariales de vasculitis urticariforme."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Aunque la retirada de sutura se individualizará, generalmente en el caso de sutura de cuero cabelludo será en:",
+      "options": [
+        "10 días.",
+        "7 días.",
+        "12 días.",
+        "15 días."
+      ],
+      "correct": 1,
+      "keyRule": "Retirada de sutura en cuero cabelludo = 7 días (cara: 4-5 días; tronco: 8-10; MMSS: 10-12; MMII: 10-14).",
+      "justification": "La Guía de práctica clínica de cirugía menor en Atención Primaria indica que la retirada de suturas en el cuero cabelludo se realiza generalmente a los 7 días.",
+      "distractors": [
+        "A y C corresponden a tronco (8-10 días) o miembros superiores (10-12 días).",
+        "D supera incluso el plazo de miembros inferiores (10-14 días)."
+      ],
+      "source": "Test Guías clínicas.pdf (P13)",
+      "correctiveAction": "Memorizar los plazos de retirada de suturas por localización anatómica."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de los siguientes objetos de prueba no se emplea para determinar la agudeza visual:",
+      "options": [
+        "Snellen.",
+        "Pigassou.",
+        "Allen.",
+        "Trousseau."
+      ],
+      "correct": 3,
+      "keyRule": "Optotipos de agudeza visual = Snellen, Landolt, Pigassou, Allen (NO Trousseau).",
+      "justification": "En el Manual de Urgencias Oftalmológicas de SACYL se citan como optotipos más comunes para determinar la agudeza visual los de Snellen, Landolt, Pigassou y Allen. Trousseau corresponde a un signo clínico de hipocalcemia (tetania latente), no a un optotipo.",
+      "distractors": [
+        "A, B y C sí son optotipos utilizados para valorar la agudeza visual en adultos y niños."
+      ],
+      "source": "Test Guías clínicas.pdf (P14)",
+      "correctiveAction": "Identificar los optotipos pediátricos y de adultos (Snellen, Landolt, Pigassou, Allen)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "La inflamación crónica secundaria a la retención de lípidos en una o más glándulas de Meibomio se conoce como:",
+      "options": [
+        "Orzuelo.",
+        "Chalazion.",
+        "Dacriocistitis.",
+        "Pterigion."
+      ],
+      "correct": 1,
+      "keyRule": "Chalazion = inflamación crónica granulomatosa por retención prolongada de lípidos en glándulas de Meibomio.",
+      "justification": "El chalazion es una inflamación crónica granulomatosa secundaria a la retención prolongada de lípidos en una o más glándulas de Meibomio.",
+      "distractors": [
+        "A es una infección aguda de una glándula palpebral con absceso doloroso.",
+        "C es la inflamación del saco lagrimal.",
+        "D es un crecimiento fibrovascular conjuntival."
+      ],
+      "source": "Test Guías clínicas.pdf (P15)",
+      "correctiveAction": "Diferenciar chalazion (crónico, no infeccioso, retención lipídica) de orzuelo (infección aguda)."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "El Servicio de Información Telefónica sobre Teratógenos Español está dirigido a:",
+      "options": [
+        "Mujeres embarazadas o en posibilidad de estarlo.",
+        "Profesionales sanitarios.",
+        "Población general.",
+        "Farmacéuticos y médicos."
+      ],
+      "correct": 1,
+      "keyRule": "SITE (Servicio de Información Telefónica sobre Teratógenos Español) = dirigido a profesionales de la salud.",
+      "justification": "Según el temario de Programas de Salud de SACYL, el Servicio de Información Telefónica sobre Teratógenos Español (SITE) está dirigido específicamente a profesionales de la salud para minimizar el riesgo de defectos congénitos.",
+      "distractors": [
+        "A y C corresponden al servicio equivalente orientado a embarazadas/población general (SITTE), no al SITE profesional.",
+        "D restringe erróneamente el colectivo profesional."
+      ],
+      "source": "Test Guías clínicas.pdf (P16)",
+      "correctiveAction": "Recordar que el SITE atiende a profesionales sanitarios."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "El ángulo de administración de vacunas con extractos de alérgenos será:",
+      "options": [
+        "90°.",
+        "60°.",
+        "45°.",
+        "15°."
+      ],
+      "correct": 2,
+      "keyRule": "Administración subcutánea de vacunas con extractos de alérgenos = ángulo de 45° (cara posteroexterna del brazo).",
+      "justification": "El protocolo de administración de vacunas con extractos de alérgenos indica extraer la dosis con jeringa de 1 ml con aguja subcutánea, administrarla en la cara posteroexterna del brazo (pliegue tricipital) con un ángulo de 45° y esperar 5 segundos antes de retirar la aguja.",
+      "distractors": [
+        "A corresponde a vía intramuscular; B no es un ángulo estándar de punción; D corresponde a vía intradérmica."
+      ],
+      "source": "Test Guías clínicas.pdf (P17)",
+      "correctiveAction": "Recordar la técnica de inmunoterapia alergénica: vía subcutánea a 45°, espera de 5 s y presión sin masaje."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "La urticaria se puede clasificar según su duración y según el factor desencadenante. En caso de clasificación temporal afirmaremos que es crónica cuando existen síntomas diarios o casi diarios durante:",
+      "options": [
+        "Dos o más semanas.",
+        "Cuatro o más semanas.",
+        "Seis o más semanas.",
+        "Doce o más semanas."
+      ],
+      "correct": 2,
+      "keyRule": "Urticaria aguda < 6 semanas | Urticaria crónica ≥ 6 semanas.",
+      "justification": "Según la clasificación temporal del Protocolo de Urticaria Crónica Espontánea, la urticaria se considera aguda cuando dura menos de 6 semanas y crónica cuando tiene una duración igual o mayor a 6 semanas.",
+      "distractors": [
+        "A, B y D establecen duraciones inferiores o superiores al punto de corte de 6 semanas."
+      ],
+      "source": "Test Guías clínicas.pdf (P18)",
+      "correctiveAction": "Memorizar el punto de corte temporal de la urticaria crónica: 6 o más semanas."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "Según el programa de atención precoz y cribado de hipoacusia infantil de Castilla y León, la primera prueba se puede realizar a partir de:",
+      "options": [
+        "6 horas de vida.",
+        "24 horas de vida.",
+        "48 horas de vida.",
+        "72 horas de vida."
+      ],
+      "correct": 0,
+      "keyRule": "Cribado hipoacusia infantil CyL (PEATC-A): puede realizarse desde las 6 horas de vida (preferible al alta ~48 h).",
+      "justification": "El Programa de detección precoz y atención integral a la hipoacusia infantil de Castilla y León indica que la primera prueba de cribado (PEATC-A) se puede realizar a partir de las 6 horas de vida, aunque es preferible efectuarla próxima al alta hospitalaria (~48 horas).",
+      "distractors": [
+        "C indica el momento preferible próximo al alta (~48 h), pero el límite mínimo a partir del cual se puede realizar es a las 6 horas de vida."
+      ],
+      "source": "Test Guías clínicas.pdf (P19)",
+      "correctiveAction": "Diferenciar el momento mínimo (a partir de 6 h de vida) del momento preferible (~48 h) en el cribado auditivo."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Indique cuál de los siguientes centros hospitalarios no aparece en el Código Ictus de Castilla y León:",
+      "options": [
+        "Hospital con equipo de ictus.",
+        "Centro primario de ictus.",
+        "Centro secundario de ictus.",
+        "Centro terciario de ictus."
+      ],
+      "correct": 2,
+      "keyRule": "Código Ictus CyL clasifica los centros en: Hospital con Equipo de Ictus, Centro Primario y Centro Terciario (NO existe Centro Secundario).",
+      "justification": "El Código Ictus de Castilla y León clasifica los centros hospitalarios en tres niveles: Hospital con Equipo de Ictus (nivel más básico), Centro Primario de Ictus (nivel intermedio) y Centro Terciario de Ictus (nivel de mayor complejidad), por lo que no existe la categoría de Centro secundario de ictus.",
+      "distractors": [
+        "A, B y D sí son las tres categorías hospitalarias oficiales del Código Ictus de Castilla y León."
+      ],
+      "source": "Test Guías clínicas.pdf (P20)",
+      "correctiveAction": "Recordar los tres niveles hospitalarios del Código Ictus CyL: Equipo de Ictus, Primario y Terciario."
+    }
+  ]
+}

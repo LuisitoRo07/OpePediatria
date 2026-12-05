@@ -1,0 +1,1224 @@
+{
+  "metadata": {
+    "source": "Test oncohematología.pdf (Preguntas 1 a 50)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 50
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "Los genes que en condiciones de normalidad son capaces de regular la detención del proceso de división celular para mantener el equilibrio en los tejidos, se conocen como:",
+      "options": [
+        "Genes reguladores de la apoptosis.",
+        "Antioncogenes.",
+        "Oncogenes.",
+        "Protooncogenes."
+      ],
+      "correct": 1,
+      "keyRule": "Antioncogenes (genes supresores de tumores) = frenan la división y maduración celular cuando se ha completado.",
+      "justification": "Los antioncogenes o genes supresores de tumores son los encargados de frenar la división y maduración celular cuando el proceso se ha completado adecuadamente, manteniendo el equilibrio tisular.",
+      "distractors": [
+        "A regula la muerte celular programada cuando no se puede reparar el ADN.",
+        "C son protooncogenes mutados que aceleran de forma anómala la multiplicación celular.",
+        "D estimulan y regulan positivamente la división y maduración celular normal."
+      ],
+      "source": "Test oncohematología.pdf (P1)",
+      "correctiveAction": "Diferenciar protooncogenes (regulan división), antioncogenes/supresores (frenan división) y oncogenes (mutados)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "La lesión premaligna más importante a nivel celular se denomina:",
+      "options": [
+        "Metaplasia.",
+        "Displasia.",
+        "Anaplasia.",
+        "Hiperplasia."
+      ],
+      "correct": 1,
+      "keyRule": "Displasia = lesión premaligna con alteraciones estructurales que puede progresar a neoplasia.",
+      "justification": "La displasia consiste en la presencia de células maduras con alteraciones estructurales en un tejido; constituye la lesión premaligna más importante porque puede progresar a neoplasia si no se elimina.",
+      "distractors": [
+        "A es una sustitución celular reversible que puede evolucionar a displasia.",
+        "C indica malignidad manifiesta con pérdida de diferenciación y multiplicación descontrolada.",
+        "D es un aumento benigno del número de células de estructura normal."
+      ],
+      "source": "Test oncohematología.pdf (P2)",
+      "correctiveAction": "Distinguir metaplasia (reversible), displasia (premaligna) y anaplasia (maligna)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "La presencia de subíndice X en la letra T del sistema más empleado de estadificación del cáncer, puede indicar:",
+      "options": [
+        "No ha sido posible encontrar el tumor primario.",
+        "No ha sido posible medir el tumor primario.",
+        "Ha sido posible establecer la extensión a otros tejidos del tumor primario.",
+        "No existe dicho subíndice."
+      ],
+      "correct": 1,
+      "keyRule": "Subíndice X en TNM (TX) = desconocimiento o imposibilidad de medir/evaluar el tumor primario por falta de pruebas.",
+      "justification": "En el sistema de estadificación TNM, el subíndice 'x' (TX, NX, MX) indica desconocimiento actual por falta de pruebas, es decir, que no ha sido posible medir o evaluar el tumor primario.",
+      "distractors": [
+        "A corresponde al concepto de T0 (sin evidencia de tumor primario).",
+        "C corresponde a las categorías T1-T4.",
+        "D es falsa porque el subíndice X sí existe en el sistema TNM."
+      ],
+      "source": "Test oncohematología.pdf (P3)",
+      "correctiveAction": "Repasar el significado de los subíndices X y 0 en la clasificación TNM."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta que describe un cáncer in situ:",
+      "options": [
+        "Cáncer limitado al lugar donde comenzó el proceso de malignidad celular, sin signos de diseminación.",
+        "Presencia de células anormales sin diseminación a tejidos cercanos.",
+        "Cáncer diseminado a los ganglios linfáticos adyacentes o locales.",
+        "Cáncer localizado en un determinado momento."
+      ],
+      "correct": 0,
+      "keyRule": "Cáncer in situ = cáncer muy localizado en su lugar de origen, sin signos de diseminación.",
+      "justification": "El término 'in situ' describe un cáncer muy localizado en el lugar donde comenzó la malignización celular, sin signos de invasión ni diseminación.",
+      "distractors": [
+        "B es imprecisa porque no especifica que se trate de un proceso maligno limitado a su origen.",
+        "C describe afectación ganglionar regional (N1-N3).",
+        "D es una definición vaga sin criterio anatómico de diseminación."
+      ],
+      "source": "Test oncohematología.pdf (P4)",
+      "correctiveAction": "Asociar el término 'in situ' con tumor maligno localizado sin diseminación."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre la escala de gradación de mucositis de la OMS en pacientes oncológicos tratados con radioterapia y/o quimioterapia:",
+      "options": [
+        "Clasifica la lesión desde 1 hasta 5.",
+        "En el grado 1 existirá eritema siempre.",
+        "El único grado de la clasificación en el que el/la paciente puede ingerir sólidos es el 2.",
+        "En caso de incapacidad para tragar se suele optar por la alimentación temporal por vía parenteral."
+      ],
+      "correct": 3,
+      "keyRule": "Mucositis OMS (grados 0-4): Grado 4 impide la alimentación oral → nutrición parenteral temporal.",
+      "justification": "En la escala de mucositis de la OMS (grados 0 a 4), cuando existe gran eritema y ulceración que impiden la alimentación por vía oral (grado 4), se suele recurrir de forma temporal a la alimentación por vía parenteral.",
+      "distractors": [
+        "A es falsa porque la escala OMS puntúa de 0 a 4.",
+        "B es falsa porque en el grado 1 hay dolor oral con o sin eritema.",
+        "C es falsa porque en los grados 0, 1 y 2 se pueden ingerir sólidos (en el grado 3 solo líquidos)."
+      ],
+      "source": "Test oncohematología.pdf (P5)",
+      "correctiveAction": "Memorizar los grados 0-4 de mucositis de la OMS y la capacidad de ingesta en cada nivel."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "Se hablará de radioterapia adyuvante cuando:",
+      "options": [
+        "Se aplique a pacientes sin posibilidad de curación de su proceso, con el objetivo de atenuar la intensidad de los síntomas, y mejorar la calidad de vida.",
+        "El paciente es tratado con la segunda línea de tratamiento para ese tumor según la evidencia científica existente.",
+        "Se aplique a pacientes tratados previamente con cirugía, con el objetivo de eliminar las células residuales.",
+        "El paciente es tratado con radioterapia para disminuir el tamaño del tumor, y hacerlo técnicamente resecable con cirugía."
+      ],
+      "correct": 2,
+      "keyRule": "Radioterapia adyuvante = tras cirugía o quimioterapia para consolidar y eliminar células residuales.",
+      "justification": "La radioterapia adyuvante se administra después de la cirugía o la quimioterapia con el objetivo de consolidar el tratamiento previo y eliminar posibles células tumorales residuales.",
+      "distractors": [
+        "A define la radioterapia paliativa.",
+        "B no corresponde a la definición de adyuvancia.",
+        "D define la radioterapia neoadyuvante."
+      ],
+      "source": "Test oncohematología.pdf (P6)",
+      "correctiveAction": "Distinguir radioterapia neoadyuvante (antes), adyuvante (después), concomitante y paliativa."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes fármacos empleados para el tratamiento del cáncer por vía endovenosa, altera las proteínas de las células tumorales creando falsos enlaces tipo alquilo, que impiden la replicación del ADN:",
+      "options": [
+        "Doxorrubicina.",
+        "Metotrexato.",
+        "Busulfán.",
+        "Cisplatino."
+      ],
+      "correct": 2,
+      "keyRule": "Busulfán = agente alquilante (alquilsulfonato) que crea falsos enlaces alquilo e impide la replicación del ADN.",
+      "justification": "El busulfán pertenece al grupo de los agentes alquilantes (alquilsulfonatos), que alteran proteínas creando falsos enlaces con grupos alquilo e impiden la replicación del ADN en células en reposo y en división.",
+      "distractors": [
+        "A es un antibiótico citostático del grupo de las antraciclinas.",
+        "B es un antimetabolito (análogo del ácido fólico).",
+        "D es un complejo de platino."
+      ],
+      "source": "Test oncohematología.pdf (P7)",
+      "correctiveAction": "Repasar los grupos de citostáticos: alquilantes (busulfán), antimetabolitos, platinos y antraciclinas."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "El Mesna en solución inyectable a concentración de 100 mg/ml se emplea:",
+      "options": [
+        "Desintoxicante a nivel urotelial.",
+        "Prevención de toxicidad neoplásica por cisplatino.",
+        "Antídoto en intoxicación de metotrexato.",
+        "Inhibidor de la mitosis celular tumoral."
+      ],
+      "correct": 0,
+      "keyRule": "MESNA = protector/desintoxicante urotelial frente a la cistitis hemorrágica por ciclofosfamida o ifosfamida.",
+      "justification": "El MESNA actúa como desintoxicante urotelial al inhibir el metabolito residual responsable de la irritación vesical, previniendo la cistitis hemorrágica asociada al grupo de las '-fosfamidas' (ciclofosfamida e ifosfamida).",
+      "distractors": [
+        "B es falsa porque frente al cisplatino se emplea hidratación intensa.",
+        "C corresponde al ácido folínico (leucovorina).",
+        "D corresponde a alcaloides de la vinca y taxanos."
+      ],
+      "source": "Test oncohematología.pdf (P8)",
+      "correctiveAction": "Asociar MESNA con prevención de cistitis hemorrágica por ciclofosfamida/ifosfamida."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Alta",
+      "question": "Señale cuál de los siguientes fármacos pertenece al denominado grupo de las antraciclinas:",
+      "options": [
+        "Placlitaxel.",
+        "Dacarbacina.",
+        "Mecloretamina.",
+        "Amsacrina."
+      ],
+      "correct": 3,
+      "keyRule": "Antraciclinas: doxorrubicina, daunorrubicina, epirrubicina, idarrubicina, valrubicina, amsacrina y mitoxantrona.",
+      "justification": "Según la clasificación del temario, dentro del grupo de antibióticos citostáticos tipo antraciclinas se incluyen doxorrubicina, daunorrubicina, epirrubicina, idarrubicina, valrubicina, amsacrina y mitoxantrona.",
+      "distractors": [
+        "A es un taxoide (producto de origen natural).",
+        "B es una tetrazina-triazeno (agente alquilante).",
+        "C es una mostaza nitrogenada (agente alquilante)."
+      ],
+      "source": "Test oncohematología.pdf (P9)",
+      "correctiveAction": "Memorizar los fármacos incluidos en el grupo de las antraciclinas (incluida amsacrina)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "El filgastrim, fármaco comúnmente autoadministrado por vía subcutánea por los pacientes oncológicos en tratamiento quimioterápico, tiene como objetivo terapéutico:",
+      "options": [
+        "Prevenir o atenuar la intensidad de las náuseas y vómitos.",
+        "Aumentar el apetito y estado de ánimo, como pilar fundamental de supervivencia.",
+        "Estimular la producción de defensas.",
+        "Evitar la cistitis hemorrágica."
+      ],
+      "correct": 2,
+      "keyRule": "Filgrastim (G-CSF) = factor estimulante de colonias de granulocitos para combatir leucopenia/neutropenia.",
+      "justification": "El filgrastim es un factor estimulante de granulocitos (G-CSF) que se emplea en el tratamiento o profilaxis de la leucopenia/neutropenia inducida por quimioterapia para estimular la producción de defensas.",
+      "distractors": [
+        "A corresponde a los antieméticos (setrones, NK-1, corticoides).",
+        "B no es una indicación del filgrastim.",
+        "D corresponde al MESNA."
+      ],
+      "source": "Test oncohematología.pdf (P10)",
+      "correctiveAction": "Asociar filgrastim (G-CSF) con la recuperación de neutrófilos tras quimioterapia o movilización en TPH."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Las recomendaciones de la SEOM (Sociedad Española de Oncología Médica) sobre vacunación en pacientes tratados con quimioterapia, no incluyen:",
+      "options": [
+        "Evitar siempre las vacunas de virus vivos atenuados.",
+        "Si se va a vacunar antes del tratamiento, se recomienda hacerlo al menos 2 semanas antes en caso de vacunas inactivadas, y evitar en todos los casos las vacunas atenuadas.",
+        "Si se va a vacunar al completar la quimioterapia, se hará al menos 1 mes después en caso de vacunas inactivadas, y 3-6 meses con vacunas atenuadas.",
+        "Las vacunas de neumococo, herpes, gripe y hepatitis se administrarán al menos 2 semanas antes del inicio del tratamiento antineoplásico intravenoso."
+      ],
+      "correct": 2,
+      "keyRule": "SEOM post-quimioterapia: inactivadas a los 3-6 meses (aconsejable 6 m) y atenuadas a los 6-12 meses (aconsejable 12 m).",
+      "justification": "Según las recomendaciones de la SEOM recogidas en el temario, tras completar la quimioterapia las vacunas inactivadas deben administrarse a los 3-6 meses (aconsejable 6 meses) y las atenuadas a los 6-12 meses (aconsejable 12 meses), por lo que la opción 3 (1 mes y 3-6 meses) es incorrecta.",
+      "distractors": [
+        "A, B y D reflejan pautas generales de precaución previas o durante el tratamiento (aunque el temario precisa ≥ 4 semanas antes para atenuadas previas)."
+      ],
+      "source": "Test oncohematología.pdf (P11)",
+      "correctiveAction": "Memorizar los plazos SEOM: previo (≥ 2 sem inactivas / ≥ 4 sem atenuadas) y posterior (3-6 m inactivas / 6-12 m atenuadas)."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes citostáticos empleados en pacientes oncológicos, provoca con frecuencia estreñimiento:",
+      "options": [
+        "Cisplatino.",
+        "Carmustina.",
+        "Ciclofosfamida.",
+        "Vindesina."
+      ],
+      "correct": 3,
+      "keyRule": "Alcaloides de la vinca (vincristina, vindesina, vinorelbina, vinblastina) → neurotoxicidad y estreñimiento.",
+      "justification": "La vindesina es un alcaloide de la vinca; este grupo de citostáticos produce de forma característica neurotoxicidad y estreñimiento (pudiendo llegar a causar íleo paralítico).",
+      "distractors": [
+        "A es un complejo de platino (nefrotoxicidad y ototoxicidad).",
+        "B es una nitrosourea alquilante.",
+        "C es una mostaza nitrogenada (cistitis hemorrágica)."
+      ],
+      "source": "Test oncohematología.pdf (P12)",
+      "correctiveAction": "Relacionar los alcaloides de la vinca (vincristina, vindesina, vinorelbina, vinblastina) con estreñimiento y neurotoxicidad."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de los siguientes alimentos está desaconsejado para pacientes con disfagia provocada por mucositis y esofagitis relacionada con el tratamiento quimioterápico:",
+      "options": [
+        "Puré de calabaza.",
+        "Sopa de fideos.",
+        "Puré enriquecido con clara de huevo.",
+        "Pudin."
+      ],
+      "correct": 1,
+      "keyRule": "Disfagia por mucositis: evitar alimentos con dos texturas (sopas con pasta/fideos, arroz con leche, yogures con fruta).",
+      "justification": "En pacientes con disfagia por mucositis y esofagitis se recomienda elegir texturas blandas homogéneas (purés, cremas, pudín, clara de huevo) y evitar alimentos con dos texturas, como las sopas con pasta o fideos, por el riesgo de atragantamiento y aspiración.",
+      "distractors": [
+        "A, C y D son alimentos de textura blanda y homogénea recomendados en el temario."
+      ],
+      "source": "Test oncohematología.pdf (P13)",
+      "correctiveAction": "Recordar la contraindicación de alimentos de doble textura en disfagia."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "El Instituto Nacional de Seguridad y Salud ocupacional de EE.UU. acuñó en 2004 el término \"medicamentos peligrosos\" por primera vez, publicando una lista en la que hay:",
+      "options": [
+        "Tres niveles de peligrosidad.",
+        "Dos niveles de peligrosidad.",
+        "Cuatro niveles de peligrosidad.",
+        "Cinco niveles de peligrosidad."
+      ],
+      "correct": 1,
+      "keyRule": "NIOSH (2004) clasifica los medicamentos peligrosos en 2 grupos/niveles de peligrosidad.",
+      "justification": "La NIOSH (National Institute for Occupational Safety and Health) acuñó en 2004 el término 'medicamentos peligrosos' y los clasifica en dos grupos (Grupo 1: con MSHI o carcinógenos IARC/NTP; Grupo 2: cumplen al menos un criterio de toxicidad NIOSH sin MSHI ni confirmación carcinogénica IARC/NTP).",
+      "distractors": [
+        "A, C y D no corresponden a los dos grupos descritos en el temario para la clasificación NIOSH."
+      ],
+      "source": "Test oncohematología.pdf (P14)",
+      "correctiveAction": "Recordar que la clasificación NIOSH del temario divide los medicamentos peligrosos en 2 grupos."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "La reconstitución de los fármacos antineoplásicos en el hospital, para administrar a pacientes oncológicos se debe realizar específicamente en:",
+      "options": [
+        "Cabina de seguridad biológica.",
+        "Cabina de seguridad biológica en sala blanca.",
+        "Cabina de seguridad biológica en hospital de día.",
+        "Cabina de seguridad biológica en sala con ventilación natural."
+      ],
+      "correct": 1,
+      "keyRule": "Preparación centralizada de citostáticos parenterales = Cabina de Seguridad Biológica (CSB tipo IIB) dentro de sala blanca.",
+      "justification": "La preparación de citostáticos parenterales se realiza de forma centralizada en el Servicio de Farmacia, en Cabinas de Seguridad Biológica (CSB) de tipo IIB situadas dentro de la 'sala blanca'.",
+      "distractors": [
+        "A es incompleta al omitir la sala blanca.",
+        "C y D describen ubicaciones inadecuadas y carentes de la contención ambiental requerida."
+      ],
+      "source": "Test oncohematología.pdf (P15)",
+      "correctiveAction": "Asociar preparación de citostáticos con CSB tipo IIB en sala blanca."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "En la canalización de una vía venosa periférica para la administración del primer ciclo de quimioterapia a un paciente con diagnóstico reciente de cáncer de pulmón, se optará como primera opción por venas situadas en:",
+      "options": [
+        "Dorso de la mano por fácil accesibilidad y menor tamaño.",
+        "Flexura antecubital, con preferencia por vena basílica.",
+        "Antebrazo.",
+        "Venas por encima de la flexura por ser de mayor calibre."
+      ],
+      "correct": 2,
+      "keyRule": "Orden de preferencia de vía periférica para citostáticos: 1. Antebrazo → 2. Dorso de mano → 3. Muñeca → 4. Fosa antecubital.",
+      "justification": "En la administración de citostáticos por vía periférica, el orden de preferencia anatómica es: 1. Antebrazo, 2. Dorso de la mano, 3. Muñeca y 4. Fosa antecubital.",
+      "distractors": [
+        "A es la segunda opción.",
+        "B es la cuarta (última) opción por el riesgo de lesión en flexura.",
+        "D no figura como primera elección periférica."
+      ],
+      "source": "Test oncohematología.pdf (P16)",
+      "correctiveAction": "Memorizar el orden de preferencia venosa periférica en quimioterapia: antebrazo > dorso mano > muñeca > fosa antecubital."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "En función del daño que puedan provocar en caso de extravasación, los fármacos citostáticos administrados por vía parenteral se clasificarán:",
+      "options": [
+        "No irritantes, irritantes y vesicantes.",
+        "Inocuos, irritantes, vesicantes y necrotizantes.",
+        "No irritantes, irritantes de bajo riesgo, irritantes de alto riesgo y vesicantes.",
+        "No irritantes ni vesicantes, vesicantes de bajo riesgo y vesicantes de alto riesgo."
+      ],
+      "correct": 2,
+      "keyRule": "Clasificación por daño de extravasación: No irritantes (NI), Irritantes de bajo riesgo (IBR), Irritantes de alto riesgo (IAR) y Vesicantes (V).",
+      "justification": "Los fármacos citostáticos se clasifican según su capacidad de daño tisular tras extravasación en cuatro categorías: no irritantes (NI), irritantes de bajo riesgo (IBR), irritantes de alto riesgo (IAR) y vesicantes (V).",
+      "distractors": [
+        "A, B y D omiten la distinción entre irritantes de bajo y alto riesgo o introducen categorías inexistentes."
+      ],
+      "source": "Test oncohematología.pdf (P17)",
+      "correctiveAction": "Recordar los 4 grupos de citostáticos según riesgo de extravasación."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de los siguientes fármacos citostáticos se considera vesicante, y en caso de extravasación accidental podría provocar daño importante en los tejidos afectados:",
+      "options": [
+        "Ciclofosfamida.",
+        "Busulfán.",
+        "Vincristina.",
+        "Metotrexato."
+      ],
+      "correct": 2,
+      "keyRule": "Vesicantes = alcaloides de la vinca (vincristina, vinblastina, vinorelbina) y antibióticos antitumorales.",
+      "justification": "La vincristina (alcaloide de la vinca) es un citostático vesicante capaz de provocar necrosis tisular local o extensa con pérdida del grosor cutáneo y estructuras subyacentes en caso de extravasación.",
+      "distractors": [
+        "A y D se clasifican como fármacos no irritantes (NI).",
+        "B no figura entre los vesicantes típicos."
+      ],
+      "source": "Test oncohematología.pdf (P18)",
+      "correctiveAction": "Identificar alcaloides de la vinca y antraciclinas como principales vesicantes."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "El antídoto específico empleado en caso de extravasación de alcaloides de la vinca, como la vincristina o la vinorelbina, tras administración endovenosa, será:",
+      "options": [
+        "Dimetilsulfóxido al 99 % sobre compresa y aplicación en la zona de extravasación.",
+        "Administración de corticoide tópico en la zona.",
+        "Administración subcutánea de hialuronidasa alrededor del área de extravasación.",
+        "Administración subcutánea de tiosulfato sódico 1/6 M en el área de extravasación."
+      ],
+      "correct": 2,
+      "keyRule": "Antídoto alcaloides de la vinca = Hialuronidasa subcutánea alrededor del área + calor seco local.",
+      "justification": "En la extravasación de alcaloides de la vinca (vincristina, vinorelbina) y taxanos se administra hialuronidasa por vía subcutánea mediante punciones alrededor del área extravasada, potenciando su acción con calor seco local.",
+      "distractors": [
+        "A (DMSO 99 %) se emplea con antibióticos extravasados (no liposomales), 5-FU y cisplatino.",
+        "B está contraindicado en alcaloides de la vinca y epipodofilotoxinas.",
+        "D (tiosulfato sódico 1/6 M) inactiva mecloretamina y cisplatino."
+      ],
+      "source": "Test oncohematología.pdf (P19)",
+      "correctiveAction": "Emparejar cada antídoto de extravasación con su grupo de citostáticos."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Alta",
+      "question": "Señale con cuál de los siguientes fármacos empleados como tratamiento antitumoral es necesario aplicar frío en caso de extravasación:",
+      "options": [
+        "Oxaliplatino.",
+        "Docetaxel.",
+        "Vinorelbina.",
+        "Ciclofosfamida."
+      ],
+      "correct": 3,
+      "keyRule": "Extravasación con CALOR local = alcaloides de la vinca, taxoides (docetaxel) y oxaliplatino; por descarte en el temario, ciclofosfamida.",
+      "justification": "Según el temario, ante la extravasación de alcaloides de la vinca (vinorelbina), taxoides (docetaxel) y oxaliplatino debe aplicarse calor local (nunca frío), por lo que de las opciones dadas la única en la que no está indicado el calor sino medidas físicas generales/frío si procede es la ciclofosfamida.",
+      "distractors": [
+        "A (oxaliplatino) requiere calor moderado seco.",
+        "B (docetaxel, taxoide) requiere calor local según el temario.",
+        "C (vinorelbina, alcaloide de la vinca) requiere calor seco local."
+      ],
+      "source": "Test oncohematología.pdf (P20)",
+      "correctiveAction": "Recordar la tríada de calor local en extravasación del temario: alcaloides de la vinca, taxoides y oxaliplatino."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes características no se corresponde con la escala de Zubrod empleada en pacientes oncológicos:",
+      "options": [
+        "Escala positiva para evaluar actividad cotidiana del paciente oncológico.",
+        "El rango de evaluación o puntuación se sitúa entre 0 y 5.",
+        "Las puntuaciones de 3 o mayores indican mal pronóstico de supervivencia del paciente.",
+        "Tiene equivalencia exacta con la escala de Karnofsky, siendo su versión abreviada."
+      ],
+      "correct": 0,
+      "keyRule": "Escala ECOG / WHO / Zubrod: 0 = asintomático, 5 = fallecido → escala negativa (mayor puntuación = peor estado).",
+      "justification": "La escala ECOG (o test de Zubrod) valora la capacidad funcional de 0 (paciente totalmente asintomático) a 5 (paciente fallecido), por lo que NO es una escala positiva, sino negativa (a mayor puntuación, peor estado funcional). Puntuaciones ≥ 2 limitan la indicación de quimioterapia.",
+      "distractors": [
+        "B es correcta (rango de 0 a 5).",
+        "C es correcta (≥ 3 indica gran limitación en cama/silla > 50 % del día y mal pronóstico).",
+        "D hace referencia a la correspondencia clínica habitual con Karnofsky, aunque Karnofsky use 11 tramos (100 a 0)."
+      ],
+      "source": "Test oncohematología.pdf (P21)",
+      "correctiveAction": "Recordar el sentido de puntuación de ECOG/Zubrod (0 óptimo, 5 fallecido) frente a Karnofsky/Lansky (100 óptimo, 0 fallecido)."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "G.M.A. es una paciente de 62 años con cáncer colorrectal que fue sometida a tratamiento quirúrgico más quimioterapia adyuvante, sin conseguir una respuesta satisfactoria. No es capaz de trabajar debido a la presencia de sintomatología incapacitante, que le obliga a permanecer en cama varias horas al día, además del periodo nocturno, sin superar el 50 % del periodo diurno. Es capaz de ducharse, moverse y alimentarse por sí misma. Señale cómo valoraremos la situación de GMA:",
+      "options": [
+        "Puntuación escala ECOG = 1 y/o escala Karnofsky = 10-20.",
+        "Puntuación escala ECOG = 2 y/o escala Karnofsky = 30-40.",
+        "Puntuación escala ECOG = 3 y/o escala Karnofsky = 40-50.",
+        "Puntuación escala ECOG = 4 y/o escala Karnofsky = 30-40."
+      ],
+      "correct": 1,
+      "keyRule": "ECOG 2 = capaz de autocuidado, incapaz de trabajar, encamado < 50 % de las horas de vigilia.",
+      "justification": "La descripción clínica (incapaz de trabajar, capaz de autocuidado básico y encamada menos del 50 % del periodo diurno) corresponde exactamente al grado ECOG = 2 (en ECOG 3 permanece en cama o silla más del 50 % del día, y en ECOG 4 está totalmente encamada).",
+      "distractors": [
+        "A (ECOG 1) conserva actividad ambulatoria para trabajos ligeros.",
+        "C (ECOG 3) implica permanecer en cama/silla > 50 % del día.",
+        "D (ECOG 4) implica incapacidad total para el autocuidado y encamamiento continuo."
+      ],
+      "source": "Test oncohematología.pdf (P22)",
+      "correctiveAction": "Memorizar los criterios de cada grado ECOG (0-5), especialmente el corte del 50 % diurno entre ECOG 2 y 3."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "La Sociedad Española de Nutrición Básica Adaptada propone la realización de una de las siguientes dietas para combatir anorexia y caquexia en pacientes oncológicos. Señálela:",
+      "options": [
+        "Dieta DASH.",
+        "Dieta mediterránea.",
+        "Alimentación Básica Adaptada.",
+        "Dieta del plato."
+      ],
+      "correct": 2,
+      "keyRule": "Anorexia/caquexia oncológica = Alimentación Básica Adaptada (ABA).",
+      "justification": "La Alimentación Básica Adaptada (ABA) consiste en alimentos modificados en textura, sabor y densidad nutricional para adaptarse a las necesidades de pacientes con anorexia, disfagia o caquexia oncológica.",
+      "distractors": [
+        "A está orientada al control de la hipertensión arterial.",
+        "B y D son patrones nutricionales generales para población sana."
+      ],
+      "source": "Test oncohematología.pdf (P23)",
+      "correctiveAction": "Asociar la Alimentación Básica Adaptada con anorexia y caquexia en el paciente oncológico."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de las siguientes alteraciones no se observa en el síndrome de lisis tumoral que puede aparecer tras el inicio del tratamiento quimioterápico en algunos pacientes oncológicos:",
+      "options": [
+        "Hiperuricemia.",
+        "Hiperfosfatemia.",
+        "Hipercaliemia.",
+        "Hipercalcemia."
+      ],
+      "correct": 3,
+      "keyRule": "Síndrome de lisis tumoral: ↑ ácido úrico, ↑ fósforo, ↑ potasio y ↓ calcio (HIPOCALCEMIA).",
+      "justification": "La lisis tumoral masiva libera contenido intracelular provocando hiperuricemia, hiperfosfatemia e hipercaliemia (hiperpotasemia), acompañadas de hipocalcemia secundaria (por precipitación con el fósforo) y fallo renal agudo, nunca hipercalcemia.",
+      "distractors": [
+        "A, B y C son las tres elevaciones metabólicas características del síndrome de lisis tumoral."
+      ],
+      "source": "Test oncohematología.pdf (P24)",
+      "correctiveAction": "Recordar la tétrada del síndrome de lisis tumoral: hiperuricemia, hiperfosfatemia, hiperpotasemia e hipocalcemia."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "La definición más aceptada actualmente de fiebre neutropénica en el paciente oncológico es:",
+      "options": [
+        "Recuento de neutrófilos inferior a 500 por mm³ en caso de febrícula o fiebre.",
+        "Presencia de temperatura superior a 38 °C en medición única con recuento leucocitario total menor a 5.000 por mm³.",
+        "Temperatura mayor de 38 °C durante una hora con neutrófilos por debajo de 500 por mm³, o menor de 1.000 si es esperable una bajada de 500 en las siguientes 48 horas.",
+        "Temperatura superior a 38 °C en medición única o continuada en presencia de neutropenia de cualquier grado."
+      ],
+      "correct": 2,
+      "keyRule": "Fiebre neutropénica = T.ª > 38 °C ≥ 1 h (o ≥ 38,3 °C aislada) + neutrófilos < 500/mm³ (o < 1.000 si se espera caída < 500 en 48 h).",
+      "justification": "El temario define la fiebre neutropénica como temperatura oral superior a 38 °C (> 38 °C durante una hora o ≥ 38,3 °C en determinación aislada) junto con neutrófilos < 500/mm³ (o < 1.000/mm³ si es esperable que desciendan por debajo de 500 en las siguientes 48 horas).",
+      "distractors": [
+        "A incluye febrícula sin umbral térmico definido.",
+        "B emplea leucocitos totales < 5.000 en lugar de neutrófilos < 500.",
+        "D acepta neutropenia de cualquier grado."
+      ],
+      "source": "Test oncohematología.pdf (P25)",
+      "correctiveAction": "Memorizar los criterios exactos de fiebre neutropénica (> 38 °C 1 h / ≥ 38,3 °C + < 500 neutrófilos)."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes medicamentos no se emplea habitualmente para combatir las náuseas y vómitos en el paciente oncológico:",
+      "options": [
+        "Clorpromazina.",
+        "Haloperidol.",
+        "Dexametasona.",
+        "Domperidona."
+      ],
+      "correct": 3,
+      "keyRule": "Antiemesis en quimioterapia: setrones, inhibidores NK-1, corticoides (dexametasona) y antidopaminérgicos (metoclopramida, haloperidol, fenotiazinas).",
+      "justification": "Las guías de antiemesis en quimioterapia recogidas en el temario combinan setrones, inhibidores NK-1, corticoides (dexametasona) y antagonistas dopaminérgicos (metoclopramida, haloperidol y fenotiazinas como la clorpromazina), sin incluir la domperidona.",
+      "distractors": [
+        "A (fenotiazina), B (antagonista dopaminérgico) y C (corticoide) sí se recogen en las pautas antieméticas."
+      ],
+      "source": "Test oncohematología.pdf (P26)",
+      "correctiveAction": "Repasar los grupos antieméticos empleados en quimioterapia."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "Dentro de las recomendaciones dietéticas para combatir la diarrea tras el tratamiento quimioterápico, no se incluye:",
+      "options": [
+        "Fruta en almíbar.",
+        "Manzana rallada.",
+        "Fruta hervida.",
+        "Fruta entera."
+      ],
+      "correct": 3,
+      "keyRule": "Diarrea posquimioterapia: dieta astringente pobre en fibra insoluble (evitar fruta entera cruda con piel).",
+      "justification": "En las medidas dietéticas frente a la diarrea posquimioterapia se indica evitar alimentos ricos en fibra y seguir una dieta astringente; por ello se desaconseja la fruta entera cruda, admitiéndose opciones astringentes o cocinadas como manzana rallada, fruta hervida o en almíbar.",
+      "distractors": [
+        "A, B y C reducen el aporte de fibra insoluble irritante y se toleran en dieta astringente."
+      ],
+      "source": "Test oncohematología.pdf (P27)",
+      "correctiveAction": "Recordar las pautas dietéticas astringentes en la diarrea por citostáticos."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Se considera una recomendación adecuada ante la presencia de disgeusia relacionada con el tratamiento quimioterápico:",
+      "options": [
+        "No enmascarar sabores.",
+        "Utilizar especias para potenciar los sabores.",
+        "La ingesta de proteínas se hará basándose fundamentalmente en carnes rojas.",
+        "Aumentar la ingesta de huevos y lácteos."
+      ],
+      "correct": 1,
+      "keyRule": "Disgeusia por quimioterapia: evitar carnes rojas (sabor metálico), usar cubiertos de plástico y aderezar/especiar suavemente.",
+      "justification": "Ante la disgeusia ('sabor metálico') se recomienda aderezar los alimentos con salsas suaves, dulces o especias suaves para potenciar o modificar el sabor percibido como desagradable, evitando las carnes rojas (ricas en hierro) y los alimentos de olor fuerte.",
+      "distractors": [
+        "A es contraria porque se busca enmascarar o cambiar el sabor metálico.",
+        "C es falsa porque deben evitarse las carnes rojas y sustituirse por ave.",
+        "D no es una indicación específica para la disgeusia."
+      ],
+      "source": "Test oncohematología.pdf (P28)",
+      "correctiveAction": "Repasar los cuidados nutricionales ante la disgeusia en el paciente oncológico."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "El tumor más prevalente en niños es:",
+      "options": [
+        "Leucemia mieloide crónica.",
+        "Leucemia mieloide aguda.",
+        "Leucemia linfoide aguda.",
+        "Leucemia linfoide crónica."
+      ],
+      "correct": 2,
+      "keyRule": "Cáncer infantil más frecuente = Leucemias (28 %), y dentro de ellas la Leucemia Linfoblástica/Linfoide Aguda (75-80 %).",
+      "justification": "Las leucemias representan el 28 % del cáncer pediátrico en España y la leucemia linfoblástica (linfoide) aguda (LLA) supone el 75-80 % de todas las leucemias infantiles, siendo el tumor más prevalente en niños.",
+      "distractors": [
+        "A (LMC) es extremadamente rara en pediatría y se asocia al cromosoma Filadelfia en adolescentes.",
+        "B (LMA) supone solo el 15-20 % de las leucemias infantiles.",
+        "D es propia de adultos mayores."
+      ],
+      "source": "Test oncohematología.pdf (P29)",
+      "correctiveAction": "Memorizar el ranking epidemiológico RETI-SEHOP: LLA > tumores SNC > linfomas."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "La presencia de células en un tejido que pierde su capacidad para diferenciarse y se multiplican descontroladamente, recibe el nombre de:",
+      "options": [
+        "Displasia.",
+        "Anaplasia.",
+        "Metaplasia.",
+        "Hipertrofia."
+      ],
+      "correct": 1,
+      "keyRule": "Anaplasia = pérdida de diferenciación celular + multiplicación descontrolada (malignidad manifiesta).",
+      "justification": "La anaplasia se define literalmente como la presencia de células en un tejido que pierden su capacidad para diferenciarse (típicamente presentan núcleos grandes) y se multiplican descontroladamente.",
+      "distractors": [
+        "A presenta alteraciones estructurales en células aún maduras.",
+        "C es un cambio reversible de un tipo celular maduro por otro.",
+        "D es un aumento del tamaño celular sin multiplicación descontrolada."
+      ],
+      "source": "Test oncohematología.pdf (P30)",
+      "correctiveAction": "Repasar las definiciones de hipertrofia, hiperplasia, metaplasia, displasia y anaplasia."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "Se considera la principal causa del cáncer infantil:",
+      "options": [
+        "Mutaciones genéticas de novo.",
+        "Mutaciones hereditarias.",
+        "Exposición a carcinógenos perinatales.",
+        "Infecciones."
+      ],
+      "correct": 0,
+      "keyRule": "Etiología principal del cáncer infantil = mutaciones genéticas adquiridas al azar ('de novo'), no hereditarias.",
+      "justification": "La mayoría de los tumores en pediatría se originan por mutaciones genéticas adquiridas al azar ('de novo') en el ADN durante la replicación celular espontánea, sin causa ambiental ni relación hereditaria.",
+      "distractors": [
+        "B solo explica un 5-10 % de los casos (síndromes hereditarios como Down, Li-Fraumeni, Fanconi).",
+        "C y D tienen un impacto muy bajo o excepcional en la oncogénesis pediátrica."
+      ],
+      "source": "Test oncohematología.pdf (P31)",
+      "correctiveAction": "Distinguir mutaciones de novo (causa principal) de síndromes hereditarios (5-10 %)."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "La presencia de leucoria se relaciona con:",
+      "options": [
+        "Presencia de tumor en el sistema nervioso central.",
+        "Linfoma de Burkit.",
+        "Retinoblastoma.",
+        "Linfoma no Hodking."
+      ],
+      "correct": 2,
+      "keyRule": "Leucocoria (reflejo pupilar blanco) = signo de alarma característico de retinoblastoma.",
+      "justification": "La leucocoria (reflejo pupilar blanco en lugar del reflejo rojo normal) es un signo de alarma oftalmológico estrechamente relacionado con el retinoblastoma.",
+      "distractors": [
+        "A cursa con cefalea persistente matutina/nocturna, vómitos, alteración de pares craneales o aumento del perímetro cefálico.",
+        "B y D cursan típicamente con adenopatías, disnea, síndrome de vena cava superior o masa abdominal."
+      ],
+      "source": "Test oncohematología.pdf (P32)",
+      "correctiveAction": "Asociar leucocoria con retinoblastoma en la exploración del lactante y niño."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "El síndrome de vena cava superior en el niño es un signo de alarma ya que se relaciona con:",
+      "options": [
+        "Linfoma Hodking.",
+        "Neuroblastoma.",
+        "Leucemia linfoblástica aguda.",
+        "Linfoma no Hodking."
+      ],
+      "correct": 3,
+      "keyRule": "Linfoma no Hodgkin pediátrico → progresión rápida con disnea, síndrome de vena cava superior o distensión abdominal.",
+      "justification": "El temario señala que el linfoma no Hodgkin presenta una progresión más rápida que el de Hodgkin, manifestándose con síntomas compresivos como disnea, síndrome de vena cava superior o distensión abdominal.",
+      "distractors": [
+        "A suele presentarse de forma más prolongada con adenopatías cervicales o supraclaviculares indoloras.",
+        "B y C no se asocian como rasgo distintivo prioritario en ese epígrafe frente al linfoma no Hodgkin."
+      ],
+      "source": "Test oncohematología.pdf (P33)",
+      "correctiveAction": "Diferenciar la presentación clínica del linfoma de Hodgkin vs. linfoma no Hodgkin."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "La reducción parcial del volumen tumoral cuando la resección no puede ser completa, no es factible, facilitando el efecto de un segundo tratamiento, como por ejemplo quimioterapia, recibe el nombre de:",
+      "options": [
+        "Radical.",
+        "Concomitante.",
+        "Paliativa.",
+        "Debulking."
+      ],
+      "correct": 3,
+      "keyRule": "Cirugía citorreductora o debulking = resección parcial del volumen tumoral para facilitar quimio/radioterapia posterior.",
+      "justification": "La cirugía citorreductora o 'debulking' busca la reducción parcial del volumen tumoral cuando la resección completa no es factible, mejorando la eficacia de la quimioterapia o radioterapia adyuvante.",
+      "distractors": [
+        "A persigue la extirpación total con márgenes libres.",
+        "B se refiere a tratamientos aplicados simultáneamente.",
+        "C busca únicamente controlar síntomas en tumores irresecables."
+      ],
+      "source": "Test oncohematología.pdf (P34)",
+      "correctiveAction": "Asociar el término debulking con cirugía citorreductora."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Entre los efectos secundarios de la radioterapia en el niño a nivel del sistema nervioso central destaca:",
+      "options": [
+        "Retinopatía.",
+        "Retraso pondoestatural.",
+        "Panhipopituitarismo.",
+        "Enteritis rádica."
+      ],
+      "correct": 2,
+      "keyRule": "Radioterapia sobre SNC en el niño → daño del eje hipotálamo-hipofisario (panhipopituitarismo / trastornos endocrinos).",
+      "justification": "La irradiación del sistema nervioso central en población pediátrica afecta frecuentemente al eje hipotálamo-hipofisario, provocando trastornos endocrinos múltiples (déficit de GH, tirotropina, gonadotropinas) que pueden evolucionar a panhipopituitarismo.",
+      "distractors": [
+        "A es típica de la irradiación ocular directa o retinoblastoma.",
+        "B puede ser consecuencia secundaria, pero el efecto endocrino central característico es el panhipopituitarismo.",
+        "D es secundaria a radioterapia abdominal o pélvica."
+      ],
+      "source": "Test oncohematología.pdf (P35)",
+      "correctiveAction": "Relacionar secuelas endocrinas (panhipopituitarismo) con radioterapia del SNC."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Para la administración de citostáticos en atención primaria, se debe tener en cuenta:",
+      "options": [
+        "Citar a la mayor cantidad de pacientes con estos tratamientos el mismo día.",
+        "Utilizar el vial multidosis para minimizar los residuos contaminantes.",
+        "Preferentemente el lunes, para evitar el contacto con múltiples patógenos.",
+        "Utilizar mascarilla quirúrgica, bata y doble guante."
+      ],
+      "correct": 0,
+      "keyRule": "Citostáticos en Atención Primaria: citar juntos el mismo día/hora (preferentemente viernes a última hora) + mascarilla FFP2.",
+      "justification": "En Atención Primaria se recomienda programar la cita de todos los pacientes que recibirán tratamiento citostático (como metotrexato IM) el mismo día y a la misma hora para facilitar las medidas preventivas y la gestión eficiente de residuos.",
+      "distractors": [
+        "B es incorrecta porque deben emplearse jeringas precargadas individuales.",
+        "C es falsa porque el temario recomienda citar preferentemente los viernes a última hora de la mañana.",
+        "D es falsa porque se requiere mascarilla respiratoria FFP2 (no quirúrgica) y gafas antisalpicadura."
+      ],
+      "source": "Test oncohematología.pdf (P36)",
+      "correctiveAction": "Repasar las recomendaciones de seguridad en administración de citostáticos en Atención Primaria."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "El reservorio a través del cual se administra quimioterapia intratecal recibe el nombre:",
+      "options": [
+        "Hubber.",
+        "Ommaya.",
+        "Hickman.",
+        "PICC."
+      ],
+      "correct": 1,
+      "keyRule": "Reservorio intraventricular/intratecal para quimioterapia en SNC = Reservorio de Ommaya.",
+      "justification": "El reservorio de Ommaya es un dispositivo subcutáneo craneal conectado a un catéter intraventricular que permite la administración repetida de quimioterapia intratecal directamente en el líquido cefalorraquídeo.",
+      "distractors": [
+        "A (aguja Huber) es la aguja especial no cortante para puncionar reservorios venosos subcutáneos.",
+        "C es un catéter venoso central tunelizado.",
+        "D es un catéter central de inserción periférica."
+      ],
+      "source": "Test oncohematología.pdf (P37)",
+      "correctiveAction": "Distinguir reservorio de Ommaya (intratecal) de Port-a-Cath/Hickman/PICC (vasculares)."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Según el protocolo FEMORA para la administración de citostáticos, es incorrecto:",
+      "options": [
+        "Se pueden administrar dos fármacos por la misma vía siempre que sean compatibles.",
+        "Se debe comprobar la integridad de la vía administrando 1-2 cm de sangre.",
+        "Los fármacos citotóxicos siempre se perfunden en \"Y\" a través de conexión lateral.",
+        "Resetear la bomba a cero antes de infundir cualquier fármaco."
+      ],
+      "correct": 1,
+      "keyRule": "Comprobación de vía en protocolo citostáticos: administrar 5-10 ml de suero fisiológico/glucosado y EXTRAER 1-2 ml de sangre.",
+      "justification": "El procedimiento establece que una vez canalizada la vía se comprueba su integridad y flujo administrando 5-10 ml de suero fisiológico o solución compatible y extrayendo una pequeña cantidad de sangre (1 o 2 cm), nunca administrando sangre.",
+      "distractors": [
+        "A, C y D se ajustan a las normas de perfusión y reseteo de bomba recogidas en el protocolo."
+      ],
+      "source": "Test oncohematología.pdf (P38)",
+      "correctiveAction": "Prestar atención al verbo: extraer 1-2 ml de sangre tras lavar con 5-10 ml de suero."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre el cuestionario PEDSQL:",
+      "options": [
+        "Es una escala multidimensional.",
+        "Consta de 24 ítems.",
+        "Tiene en cuenta la dimensión escolar.",
+        "Tiene un módulo específico para el cáncer."
+      ],
+      "correct": 1,
+      "keyRule": "PedsQL Cancer Module 3.0 = 27 ítems (8 dominios) | Escala KINDL = 24 ítems (6 dimensiones).",
+      "justification": "El Cuestionario sobre Calidad de Vida Pediátrica (PedsQL, módulo específico de cáncer) consta de 27 ítems distribuidos en 8 dominios, mientras que los 24 ítems corresponden a la escala KINDL/Kiddy-KINDL.",
+      "distractors": [
+        "A, C y D son características reales del cuestionario PedsQL."
+      ],
+      "source": "Test oncohematología.pdf (P39)",
+      "correctiveAction": "Diferenciar PedsQL (27 ítems, 8 dominios) de KINDL (24 ítems, 6 dimensiones)."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 11,
+      "topicName": "11. Oncología",
+      "difficulty": "Fácil",
+      "question": "El antídoto específico de los alcaloides de la vinca es:",
+      "options": [
+        "Mesna.",
+        "Dimetil-sulfuro.",
+        "Corticoide.",
+        "Hialuronidasa."
+      ],
+      "correct": 3,
+      "keyRule": "Alcaloides de la vinca → antídoto específico: Hialuronidasa subcutánea.",
+      "justification": "La hialuronidasa es la enzima que degrada el ácido hialurónico del tejido conectivo y facilita la reabsorción del fármaco extravasado en los alcaloides de la vinca y taxanos.",
+      "distractors": [
+        "A previene la cistitis hemorrágica por ciclofosfamida/ifosfamida.",
+        "B (DMSO) se emplea en antraciclinas no liposomales, 5-FU y cisplatino.",
+        "C está contraindicado en alcaloides de la vinca."
+      ],
+      "source": "Test oncohematología.pdf (P40)",
+      "correctiveAction": "Asociar hialuronidasa con extravasación de alcaloides de la vinca."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Fácil",
+      "question": "La hemoglobina fetal desaparece totalmente:",
+      "options": [
+        "Dos meses de vida.",
+        "Dos semanas de vida.",
+        "Cuatro meses de vida.",
+        "Seis meses de vida."
+      ],
+      "correct": 3,
+      "keyRule": "Hemoglobina fetal (HbF) desaparece a los 6 meses de vida.",
+      "justification": "El temario establece explícitamente que la hemoglobina fetal (HbF), que posee mayor afinidad por el oxígeno durante la vida intrauterina, desaparece a los 6 meses de vida siendo sustituida por la hemoglobina adulta (HbA).",
+      "distractors": [
+        "A, B y C son plazos inferiores a los 6 meses señalados en el manual."
+      ],
+      "source": "Test oncohematología.pdf (P41)",
+      "correctiveAction": "Memorizar los 6 meses de vida como momento de desaparición de la HbF."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Media",
+      "question": "Según los últimos datos de la Organización Mundial de la Salud (OMS), los niveles umbrales diagnóstico de anemia en un niño de 6-23 meses se sitúan en:",
+      "options": [
+        "< 11,5 g/L.",
+        "< 10,5 g/L.",
+        "< 120 g/L.",
+        "< 11 g/L."
+      ],
+      "correct": 1,
+      "keyRule": "Umbral OMS de anemia (6-23 meses) = < 10,5 g/dL (recogido literalmente como < 10,5 g/L en el manual).",
+      "justification": "Según los últimos datos de la OMS recogidos en el temario, el umbral diagnóstico de anemia en niños de 6 a 23 meses se sitúa por debajo de 10,5 (10,5 g/dL, transcrito literalmente en el manual y el test como '< 10,5 g/L').",
+      "distractors": [
+        "A corresponde a niños de 5 a 11 años (< 11,5).",
+        "C corresponde a adolescentes de 12 a 14 años (< 120 g/L).",
+        "D corresponde a niños de 24 a 59 meses (< 11)."
+      ],
+      "source": "Test oncohematología.pdf (P42)",
+      "correctiveAction": "Memorizar los umbrales OMS de anemia por edad: 6-23 m (< 10,5), 24-59 m (< 11), 5-11 a (< 11,5), 12-14 a (< 12)."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Fácil",
+      "question": "No es una característica de una crisis drepanocítica:",
+      "options": [
+        "Dolor isquémico por bloqueo vascular.",
+        "Dolor articular.",
+        "Disminución de los reticulocitos circulantes.",
+        "Orina color coñac."
+      ],
+      "correct": 2,
+      "keyRule": "Crisis drepanocítica = anemia hemolítica con perfil hiperregenerativo (reticulocitosis, NO disminución de reticulocitos).",
+      "justification": "La anemia drepanocítica es una anemia hemolítica corpuscular que cursa con un perfil hiperregenerativo (elevación marcada de los reticulocitos circulantes para compensar la destrucción eritrocitaria), nunca con disminución de reticulocitos.",
+      "distractors": [
+        "A y B son manifestaciones típicas de la crisis vasooclusiva.",
+        "D (coluria/orina oscura) se produce por eliminación de productos de degradación de la hemoglobina tras hemólisis."
+      ],
+      "source": "Test oncohematología.pdf (P43)",
+      "correctiveAction": "Diferenciar anemias regenerativas/hemolíticas (reticulocitos altos) de arregenerativas (reticulocitos bajos)."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Fácil",
+      "question": "Los restos de glóbulos rojos circulantes por la sangre secundario a una ruptura aumentada de glóbulos rojos, recibe el nombre de:",
+      "options": [
+        "Haptaglobina.",
+        "Esquistocitos.",
+        "Fragmentocitos.",
+        "Opción 2 y 3 correctas."
+      ],
+      "correct": 3,
+      "keyRule": "Restos de hematíes rotos en hemólisis mecánica/microangiopática = Esquistocitos o fragmentocitos.",
+      "justification": "Los fragmentos irregulares de hematíes rotos circulantes en sangre secundarios a hemólisis por daño mecánico o microangiopatías reciben el nombre de esquistocitos (también denominados fragmentocitos), por lo que las opciones 2 y 3 son correctas.",
+      "distractors": [
+        "A (haptoglobina) es la proteína plasmática transportadora que disminuye o se consume en la hemólisis."
+      ],
+      "source": "Test oncohematología.pdf (P44)",
+      "correctiveAction": "Asociar esquistocitos/fragmentocitos con hemólisis mecánica y descenso de haptoglobina."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre la anemia ferropénica:",
+      "options": [
+        "Es la menos frecuente en la población pediátrica.",
+        "Se debe valorar por la disminución de la ferropenia.",
+        "Puede ser secundaria al bajo consumo lácteos.",
+        "El tratamiento precisa suplementos de vitaminas del grupo B."
+      ],
+      "correct": 1,
+      "keyRule": "Anemia ferropénica = la más frecuente en pediatría; se valora mediante descenso de ferritina/sideremia (errata literal 'ferropenia' en el test).",
+      "justification": "Por exclusión directa del temario, la opción 2 es la respuesta prevista (con errata tipográfica literal en el enunciado: 'ferropenia' en lugar de 'ferritina', marcador que refleja los depósitos tisulares de hierro). La anemia ferropénica es la más frecuente en niños, se asocia al exceso de lácteos (no a su bajo consumo) y se trata con hierro oral.",
+      "distractors": [
+        "A es falsa porque es la anemia más frecuente en pediatría.",
+        "C es falsa porque el factor de riesgo dietético entre 12-48 meses es el exceso de lácteos.",
+        "D corresponde a las anemias megaloblásticas (vitamina B12 y ácido fólico)."
+      ],
+      "source": "Test oncohematología.pdf (P45)",
+      "correctiveAction": "Repasar parámetros del metabolismo del hierro (sideremia, transferrina y ferritina) y factores de riesgo dietéticos."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta incorrecta sobre la transfusión de eritrocitos en población pediátrica:",
+      "options": [
+        "La dosis estándar es de 10-20 ml/kg.",
+        "El tiempo máximo de transfusión será de 6 horas.",
+        "En caso de alto riesgo de sobrecarga se puede reducir el ritmo de infusión a 1 ml/kg/hora.",
+        "El ritmo de infusión habitual será de 2-5 ml/kg/hora."
+      ],
+      "correct": 1,
+      "keyRule": "Transfusión de concentrado de hematíes: tiempo ideal 1-2 h, tiempo MÁXIMO 4 horas (por riesgo de contaminación bacteriana).",
+      "justification": "El tiempo ideal de transfusión de un concentrado de hematíes es de 1-2 horas y nunca debe superar un máximo de 4 horas por riesgo de contaminación bacteriana, por lo que afirmar que el tiempo máximo es de 6 horas es incorrecto.",
+      "distractors": [
+        "A, C y D reproducen exactamente las dosis (10-20 ml/kg) y ritmos (2-5 ml/kg/h; 1 ml/kg/h si sobrecarga) del temario."
+      ],
+      "source": "Test oncohematología.pdf (P46)",
+      "correctiveAction": "Memorizar el tiempo máximo transfusional (4 horas) y la dosis pediátrica estándar (10-20 ml/kg)."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Fácil",
+      "question": "La aparición de síntomas clínicos en un lactante con β-talasemia mayor no suele producirse hasta los 4-6 meses de vida. ¿A qué factor fisiológico se debe este \"periodo ventana\" asintomático?:",
+      "options": [
+        "Al efecto protector de la lactancia materna exclusiva.",
+        "A los altos niveles de hemoglobina fetal (HbF) que posee el recién nacido.",
+        "A la inmadurez del bazo que impide la destrucción eritrocitaria.",
+        "A las altas reservas de hierro transferidas por la madre en el tercer trimestre."
+      ],
+      "correct": 1,
+      "keyRule": "Periodo ventana en β-talasemia y drepanocitosis (hasta los 3-6 meses) = protección por niveles altos de HbF.",
+      "justification": "Las enfermedades genéticas que afectan a la cadena beta de la hemoglobina adulta (como la β-talasemia mayor y la drepanocitosis) no dan síntomas al nacer porque los niveles elevados de hemoglobina fetal (HbF, formada por cadenas alfa y gamma) protegen al lactante hasta que cae de forma natural entre los 3 y 6 meses.",
+      "distractors": [
+        "A, C y D no explican la ausencia de defectos en la síntesis de cadenas beta durante los primeros meses."
+      ],
+      "source": "Test oncohematología.pdf (P47)",
+      "correctiveAction": "Relacionar el recambio HbF → HbA a los 3-6 meses con el debut clínico de β-talasemia y drepanocitosis."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Fácil",
+      "question": "En la valoración de enfermería de un lactante de 18 meses con sospecha de anemia ferropénica severa, ¿cuál de las siguientes manifestaciones clínicas se considera un signo de afectación neurológica o conductual por déficit crónico de hierro?:",
+      "options": [
+        "Hepatoesplenomegalia masiva.",
+        "Ictericia en escleróticas y mucosas.",
+        "Pica (ingestión de sustancias no nutritivas como tierra o hielo).",
+        "Coluria y heces acólicas."
+      ],
+      "correct": 2,
+      "keyRule": "Anemia ferropénica crónica → alteración neuroconductual característica: pica (pagofagia, geofagia).",
+      "justification": "La pica (ingestión compulsiva de sustancias no nutritivas como tierra o hielo) es una manifestación neuroconductual característica del déficit crónico y severo de hierro en la infancia.",
+      "distractors": [
+        "A y B son signos característicos de anemias hemolíticas.",
+        "D orienta hacia colestasis u obstrucción biliar."
+      ],
+      "source": "Test oncohematología.pdf (P48)",
+      "correctiveAction": "Identificar la pica como manifestación neurológica/conductual del déficit crónico de hierro."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Fácil",
+      "question": "A los 15 minutos de iniciar la transfusión de un concentrado de hematíes, un paciente pediátrico comienza a presentar fiebre súbita, escalofríos, taquicardia y dolor lumbar agudo. Ante la sospecha de una reacción transfusional hemolítica aguda, ¿cuál debe ser la PRIMERA intervención de enfermería?:",
+      "options": [
+        "Disminuir el ritmo de la perfusión a la mitad y administrar paracetamol intravenoso.",
+        "Avisar de urgencia al pediatra para que prescriba corticoides antes de parar la sangre.",
+        "Extraer hemocultivos y muestras de sangre del brazo contralateral sin interrumpir la transfusión.",
+        "Detener inmediatamente la transfusión, desconectar el equipo y mantener la vía permeable con suero fisiológico al 0,9 %."
+      ],
+      "correct": 3,
+      "keyRule": "Sospecha de reacción hemolítica aguda → 1.º PARAR la transfusión inmediatamente + mantener vía con SSF 0,9 % + avisar.",
+      "justification": "Ante signos de alarma de reacción transfusional hemolítica aguda (fiebre, escalofríos, taquicardia, dolor lumbar), la primera actuación prioritaria es detener inmediatamente la transfusión, desconectar el equipo (conservando bolsa y sistema para estudio) y mantener la vía permeable con suero fisiológico al 0,9 %.",
+      "distractors": [
+        "A, B y C mantienen la infusión del componente incompatible, agravando el riesgo vital."
+      ],
+      "source": "Test oncohematología.pdf (P49)",
+      "correctiveAction": "Memorizar la secuencia de actuación ante una reacción transfusional aguda: parar, SSF 0,9 %, monitorizar y avisar."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 10,
+      "topicName": "10. Hematología",
+      "difficulty": "Fácil",
+      "question": "Durante la transfusión de plaquetas a un paciente pediátrico, este presenta eritema generalizado, prurito intenso y aparición de habones (urticaria), pero mantiene constantes vitales estables, sin fiebre ni dificultad respiratoria. ¿De qué tipo de reacción transfusional estamos hablando?:",
+      "options": [
+        "Reacción hemolítica intravascular aguda.",
+        "Reacción alérgica leve (urticariforme).",
+        "Reacción febril no hemolítica.",
+        "TRALI (Lesión Pulmonar Aguda Producida por Transfusión)."
+      ],
+      "correct": 1,
+      "keyRule": "Eritema + prurito + habones (urticaria) con constantes estables y sin fiebre ni disnea = Reacción alérgica leve.",
+      "justification": "La aparición aislada de eritema, prurito y habones (urticaria) con estabilidad hemodinámica y ausencia de fiebre o broncoespasmo caracteriza la reacción alérgica leve (urticariforme), debida habitualmente a proteínas plasmáticas o conservantes de la bolsa.",
+      "distractors": [
+        "A cursa con fiebre, escalofríos, dolor lumbar, hipotensión y hemoglobinuria.",
+        "C cursa con fiebre sin clínica urticariforme.",
+        "D cursa con insuficiencia respiratoria aguda y edema pulmonar no cardiogénico."
+      ],
+      "source": "Test oncohematología.pdf (P50)",
+      "correctiveAction": "Diferenciar las reacciones transfusionales agudas (hemolítica, febril no hemolítica, alérgica y TRALI)."
+    }
+  ]
+}

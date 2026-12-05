@@ -1,0 +1,484 @@
+{
+  "metadata": {
+    "source": "Test informática.pdf (Preguntas 1 a 20)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 20
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En relación con los sistemas de información sanitarios, señale la respuesta correcta:",
+      "options": [
+        "Un sistema de información sanitaria recoge datos clínicos individuales sin incluir información administrativa.",
+        "Un sistema integrado de información sanitaria combina personas, métodos y recursos para gestionar datos sobre salud y utilización de servicios.",
+        "Los sistemas de información sanitaria no intervienen en la planificación de recursos, solo en la asistencia directa.",
+        "En Atención Primaria no se consideran necesarios los sistemas de información para la toma de decisiones."
+      ],
+      "correct": 1,
+      "keyRule": "Sistema Integrado de Información Sanitaria (SIS) = combinación de recursos humanos, métodos, materiales y servicios para recoger, procesar, analizar y transmitir datos sobre salud y uso de servicios.",
+      "justification": "Los Sistemas Integrados de Información Sanitaria (SIS) combinan recursos humanos, métodos, materiales y servicios orientados a recoger, procesar, analizar y transmitir datos sobre la salud de la población, sus determinantes, los recursos disponibles y su utilización en la prestación de servicios.",
+      "distractors": [
+        "A es falsa porque un SIS integra datos clínicos, poblacionales y administrativos.",
+        "C y D son falsas porque los SIS son clave tanto en la planificación y gestión de recursos como en la toma de decisiones en Atención Primaria."
+      ],
+      "source": "Test informática.pdf (P1)",
+      "correctiveAction": "Repasar la definición y funciones de los Sistemas Integrados de Información Sanitaria (SIS)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En relación con el sistema MEDORA4 de SACYL, ¿cuál de las siguientes afirmaciones es INCORRECTA?:",
+      "options": [
+        "Es el sistema de información utilizado en los centros de salud para gestionar la atención en Atención Primaria.",
+        "Permite registrar y consultar la historia clínica del paciente de forma electrónica.",
+        "Solo puede ser utilizado por los médicos, no por el personal de enfermería.",
+        "Se conecta con otros módulos corporativos como laboratorio, receta electrónica o sistema de citaciones."
+      ],
+      "correct": 2,
+      "keyRule": "MEDORA4 (SACYL) = HCE corporativa de Atención Primaria utilizada por todo el personal sanitario (incluyendo enfermería) y administrativo autorizado.",
+      "justification": "Es incorrecta la opción 3 porque Medora es la herramienta corporativa de Historia Clínica Electrónica de Atención Primaria en SACYL y constituye el punto de acceso principal tanto para el personal médico como para el personal de enfermería (que realiza allí sus registros asistenciales, hoja de consulta diaria y HSAP) y administrativo.",
+      "distractors": [
+        "A, B y D son afirmaciones verdaderas sobre el funcionamiento e interoperabilidad de Medora4 en SACYL."
+      ],
+      "source": "Test informática.pdf (P2)",
+      "correctiveAction": "Recordar que Medora4 integra la información médica y de enfermería en Atención Primaria de SACYL."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Señale la afirmación correcta respecto al Conjunto Mínimo Básico de Datos (CMBD):",
+      "options": [
+        "El CMBD se cumplimenta exclusivamente en Atención Primaria.",
+        "El CMBD recoge un conjunto estándar de variables del episodio al alta hospitalaria.",
+        "El CMBD no incluye diagnósticos ni procedimientos, solo datos administrativos.",
+        "El CMBD no está regulado a nivel estatal, cada hospital decide sus ítems."
+      ],
+      "correct": 1,
+      "keyRule": "CMBD = conjunto estándar de variables obtenidas al alta hospitalaria (Atención Especializada), regulado a nivel estatal (RAE-CMBD, RD 69/2015).",
+      "justification": "El Conjunto Mínimo Básico de Datos (CMBD) es un sistema de registro de Atención Especializada que recoge un conjunto estándar de variables obtenidas en el momento del alta hospitalaria (y en el RAE-CMBD incluye también actividad ambulatoria, hospital de día y hospitalización a domicilio).",
+      "distractors": [
+        "A es falsa porque pertenece a Atención Especializada, no a Atención Primaria.",
+        "C es falsa porque incluye diagnósticos principales y secundarios (CIE-10-ES) y procedimientos realizados.",
+        "D es falsa porque está regulado a nivel estatal por el Real Decreto 69/2015 (31 ítems mínimos comunes, ampliados a 42 en Castilla y León por el Decreto 28/2007)."
+      ],
+      "source": "Test informática.pdf (P3)",
+      "correctiveAction": "Repasar la definición, ámbito y regulación estatal/autonómica del CMBD y RAE-CMBD."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "En el contexto del SACYL, ¿cuál de los siguientes sistemas se utiliza como sistema de información hospitalaria?:",
+      "options": [
+        "ICCA.",
+        "e-SIAP.",
+        "Receta XXI.",
+        "CIAP."
+      ],
+      "correct": 0,
+      "keyRule": "En SACYL, ICCA (IntelliSpace Critical Care and Anesthesia) es el sistema de información hospitalaria para unidades de críticos (UCI, REA y grandes quemados).",
+      "justification": "Dentro del entorno hospitalario de SACYL, ICCA (IntelliSpace Critical Care and Anesthesia) es el aplicativo corporativo utilizado en las unidades de atención a pacientes críticos (UCI, Reanimación y Quemados) para integrar la monitorización continua y la historia clínica crítica, aunque opera de forma independiente respecto a Jimena.",
+      "distractors": [
+        "B y C corresponden a otros servicios de salud autonómicos o sistemas no hospitalarios de SACYL (en SACYL la receta electrónica es un módulo común Medora-Jimena).",
+        "D (CIAP) es una clasificación internacional de problemas de salud en Atención Primaria, no un sistema de información hospitalaria."
+      ],
+      "source": "Test informática.pdf (P4)",
+      "correctiveAction": "Distinguir los aplicativos corporativos de SACYL: Medora/ESHE y BISION (Primaria) frente a Jimena, Gacela, H-CIS, SICLINICA e ICCA (Especializada)."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Señale la opción incorrecta respecto a la Historia Clínica en Atención Primaria:",
+      "options": [
+        "Tiene carácter longitudinal y acompaña al paciente durante toda su vida.",
+        "Integra información de enfermedades crónicas, vacunas, hábitos de vida y visitas sucesivas.",
+        "Solo incluye la información del último episodio asistencial, descartando los anteriores.",
+        "Puede denominarse Historia de Salud de Atención Primaria (HSAP), aunque esta no es una denominación oficial."
+      ],
+      "correct": 2,
+      "keyRule": "Historia Clínica en Atención Primaria = carácter longitudinal y continuo (NO se limita al último episodio asistencial).",
+      "justification": "Es incorrecta la opción 3 porque en Atención Primaria la historia clínica tiene carácter longitudinal, acompañando al paciente a lo largo de toda su vida e integrando de forma continua datos sobre enfermedades crónicas, vacunas, hábitos de vida, educación sanitaria, pruebas y visitas sucesivas (a diferencia de la organización por episodios típica de Atención Especializada).",
+      "distractors": [
+        "A, B y D son afirmaciones correctas sobre la historia clínica en Atención Primaria y su denominación habitual como HSAP."
+      ],
+      "source": "Test informática.pdf (P5)",
+      "correctiveAction": "Diferenciar el carácter longitudinal de la HCE en Atención Primaria frente al enfoque por episodios de Atención Especializada."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En relación con la Historia Clínica en Atención Especializada, señale la respuesta correcta:",
+      "options": [
+        "Se organiza fundamentalmente por episodios asistenciales (ingresos, urgencias, consultas externas).",
+        "Solo contiene información médica, nunca registros de enfermería.",
+        "No incluye consentimientos informados ni solicitudes de pruebas.",
+        "Termina siempre con un informe de enfermería, pero no incluye informe médico de alta."
+      ],
+      "correct": 0,
+      "keyRule": "Historia Clínica en Atención Especializada = organizada por episodios asistenciales (ingresos, consultas externas, cirugías, urgencias).",
+      "justification": "En Atención Especializada la historia clínica se centra en episodios asistenciales concretos (ingresos hospitalarios, urgencias, consultas externas, cirugías y hospital de día), lo que facilita el análisis y la gestión de cada proceso asistencial.",
+      "distractors": [
+        "B es falsa porque integra el dossier de enfermería (valoración inicial, planes de cuidados, evolución, tratamientos y gráfica).",
+        "C es falsa porque el consentimiento informado y las solicitudes/informes de pruebas forman parte de la historia clínica.",
+        "D es falsa porque al finalizar un episodio de hospitalización debe emitirse el informe clínico de alta médica además del informe de enfermería al alta."
+      ],
+      "source": "Test informática.pdf (P6)",
+      "correctiveAction": "Repasar la estructura por episodios de la historia clínica hospitalaria y sus documentos mínimos."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "Respecto al Registro de Actividades de Enfermería-Sistema Ponderado (RAESP), ¿cuál de las siguientes afirmaciones es correcta?:",
+      "options": [
+        "Solo contempla actividades administrativas, no cuidados directos ni indirectos.",
+        "Fue desarrollado en el marco del proyecto SIGNO II para estimar la carga de trabajo enfermera.",
+        "Clasifica exclusivamente la actividad de los médicos en las unidades de hospitalización.",
+        "Incluye tiempos de desplazamiento y mantenimiento como variables principales."
+      ],
+      "correct": 1,
+      "keyRule": "RAESP = derivado del proyecto SIGNO II (INSALUD, 1992) para estimar el coste del cuidado y visibilizar la carga asistencial enfermera (cuidados directos e indirectos).",
+      "justification": "El Registro de Actividades de Enfermería-Sistema Ponderado (RAESP) surgió a partir del proyecto SIGNO II (impulsado en 1992 por el INSALUD) con el objetivo de estandarizar las actividades enfermeras, medir el tiempo empleado en ellas, estimar el coste del cuidado y visibilizar la carga asistencial comparando unidades y centros.",
+      "distractors": [
+        "A es falsa porque clasifica cuidados directos e indirectos y excluye precisamente las actividades administrativas.",
+        "C es falsa porque evalúa la práctica enfermera, no la médica.",
+        "D es falsa porque el sistema excluye expresamente tiempos de desplazamiento, mantenimiento y tareas administrativas."
+      ],
+      "source": "Test informática.pdf (P7)",
+      "correctiveAction": "Repasar el proyecto SIGNO II y el modelo RAESP (cuidados directos, indirectos y actividades excluidas)."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Señale la opción INCORRECTA sobre los registros específicos en Atención Primaria:",
+      "options": [
+        "El registro de actividades permite conocer la demanda asistencial y la carga de trabajo.",
+        "El registro de población adscrita ayuda a planificar programas de salud comunitaria.",
+        "El registro de morbilidad se centra en motivos de consulta y diagnósticos frecuentes.",
+        "Los registros específicos solo tienen utilidad legal y no sirven para planificar ni evaluar la atención."
+      ],
+      "correct": 3,
+      "keyRule": "Registros específicos en AP = sirven para analizar la actividad asistencial, conocer la población, apoyar la toma de decisiones y diseñar políticas de salud.",
+      "justification": "Es incorrecta la opción 4 porque los sistemas de registros específicos en Atención Primaria (actividades, población adscrita, morbilidad y programas concretos) sirven precisamente para analizar la actividad asistencial, evaluar la calidad y los resultados de las intervenciones y planificar programas y políticas de salud basadas en evidencias.",
+      "distractors": [
+        "A, B y C describen correctamente la función de cada tipo de registro específico en Atención Primaria."
+      ],
+      "source": "Test informática.pdf (P8)",
+      "correctiveAction": "Repasar los cuatro tipos de registros específicos de Atención Primaria y su utilidad en planificación."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En cuanto a la estructura SOAP utilizada en los registros de enfermería de Atención Primaria, ¿cuál de las siguientes asociaciones es correcta?:",
+      "options": [
+        "S = Signos, O = Síntomas, A = Alta, P = Prescripción.",
+        "S = Subjetivo, O = Objetivo, A = Análisis, P = Plan.",
+        "S = Solicitud, O = Observaciones, A = Alta, P = Procedimientos.",
+        "S = Síntomas, O = Organización, A = Atención, P = Programas."
+      ],
+      "correct": 1,
+      "keyRule": "Estructura SOAP = Subjetivo (síntomas/percepciones), Objetivo (signos/datos medidos), Análisis (interpretación/diagnóstico) y Plan (actividades/cuidados).",
+      "justification": "Las anotaciones de evolución en la HSAP siguen la estructura SOAP: Subjetivo (información aportada por el paciente, síntomas o percepciones), Objetivo (datos observados y medidos por los profesionales), Análisis (interpretación clínica y diagnóstico enfermero) y Plan (intervenciones de promoción, prevención, tratamiento, rehabilitación o educación sanitaria).",
+      "distractors": [
+        "A, C y D asignan significados incorrectos al acrónimo SOAP."
+      ],
+      "source": "Test informática.pdf (P9)",
+      "correctiveAction": "Memorizar el significado y contenido de cada apartado de la estructura SOAP."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "Señale la opción correcta en relación con el Informe de Enfermería al alta hospitalaria:",
+      "options": [
+        "Solo tiene valor informativo para el paciente y no se utiliza en Atención Primaria.",
+        "Debe incluir motivo de ingreso, diagnósticos de enfermería, cuidados realizados y recomendaciones al alta.",
+        "No es necesario reflejar los problemas de salud no resueltos, solo los resueltos.",
+        "Generalmente no se entrega copia al paciente, solo se archiva en la historia clínica."
+      ],
+      "correct": 1,
+      "keyRule": "Informe de Enfermería al alta = motivo de ingreso, diagnósticos enfermeros/problemas de colaboración, cuidados realizados, evolución (resueltos y pendientes) y recomendaciones.",
+      "justification": "El Informe de Enfermería al alta hospitalaria resume la atención prestada y garantiza la continuidad asistencial; debe incluir el motivo de ingreso y diagnóstico médico, los diagnósticos de enfermería y problemas de colaboración, los cuidados proporcionados, la evolución (indicando qué problemas se han resuelto y cuáles requieren seguimiento) y las recomendaciones para el domicilio o centro de salud.",
+      "distractors": [
+        "A es falsa porque una de sus copias se remite específicamente a la enfermera de Atención Primaria para continuar los cuidados.",
+        "C es falsa porque debe reflejar tanto los problemas resueltos como los que requieren seguimiento.",
+        "D es falsa porque se emite habitualmente en tres copias: una para la historia clínica, otra para el paciente y otra para Atención Primaria."
+      ],
+      "source": "Test informática.pdf (P10)",
+      "correctiveAction": "Repasar el contenido mínimo y los tres destinatarios/objetivos del Informe de Enfermería al alta."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "En relación con las clasificaciones internacionales de problemas de salud, ¿cuál de las siguientes afirmaciones es INCORRECTA?:",
+      "options": [
+        "La CIE-10-ES es la adaptación española de la CIE-10 para el Sistema Nacional de Salud.",
+        "La CIAP está diseñada para recoger motivos de consulta y procesos en Atención Primaria.",
+        "NANDA-I proporciona una terminología estandarizada para diagnósticos enfermeros.",
+        "La CIE-10-ES y la CIAP son exactamente la misma clasificación con distinta denominación."
+      ],
+      "correct": 3,
+      "keyRule": "CIE-10-ES (OMS, 21 capítulos, uso en AP y Especializada) ≠ CIAP (WONCA, 17 secciones y 7 componentes, complementaria en AP).",
+      "justification": "Es incorrecta la opción 4 porque la CIE-10-ES (Clasificación Internacional de Enfermedades de la OMS, con 21 capítulos) y la CIAP (Clasificación Internacional de Atención Primaria promovida por la WONCA, con 17 secciones y 7 componentes) son sistemas distintos y complementarios en Atención Primaria.",
+      "distractors": [
+        "A, B y C describen correctamente la CIE-10-ES, la CIAP y la taxonomía NANDA-I."
+      ],
+      "source": "Test informática.pdf (P11)",
+      "correctiveAction": "Distinguir entre CIE-10-ES (OMS), CIAP (WONCA) y NANDA-I/NOC/NIC/CIPE (CIE)."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes opciones es correcta respecto al acceso a la historia clínica según la Ley 41/2002?:",
+      "options": [
+        "Cualquier profesional sanitario puede acceder a cualquier historia clínica sin justificación.",
+        "Solo el médico responsable puede acceder, nunca el personal de enfermería.",
+        "Los profesionales de enfermería pueden acceder a la historia clínica cuando participan en la atención del paciente.",
+        "El paciente no tiene derecho a acceder a su propia historia clínica."
+      ],
+      "correct": 2,
+      "keyRule": "Acceso asistencial a la HCE = restringido a los profesionales implicados en la atención directa del paciente, quedando todos los accesos registrados.",
+      "justification": "Según la Ley 41/2002 (y el Decreto 101/2005 en Castilla y León), el acceso a la historia clínica con fines asistenciales corresponde a los profesionales sanitarios implicados directamente en el diagnóstico, tratamiento y cuidados del paciente, entre ellos los profesionales de enfermería, bajo deber de confidencialidad y con registro de trazabilidad.",
+      "distractors": [
+        "A es falsa porque el acceso injustificado vulnera la confidencialidad y está prohibido.",
+        "B es falsa porque enfermería tiene acceso pleno cuando participa en la asistencia al paciente.",
+        "D es falsa porque el paciente tiene reconocido el derecho de acceso y obtención de copias de su historia clínica."
+      ],
+      "source": "Test informática.pdf (P12)",
+      "correctiveAction": "Repasar las normas de acceso asistencial a la historia clínica en la Ley 41/2002 y Decreto 101/2005."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes características diferencia fundamentalmente a un sistema de información sanitaria de un registro sanitario en el SACYL?:",
+      "options": [
+        "El sistema de información sanitaria se centra exclusivamente en datos clínicos individuales.",
+        "El registro sanitario integra datos poblacionales, clínicos y administrativos para la coordinación general.",
+        "El sistema de información sanitaria tiene un enfoque amplio, integrando datos poblacionales, clínicos y administrativos.",
+        "El registro sanitario coordina los servicios de salud en todo el territorio."
+      ],
+      "correct": 2,
+      "keyRule": "SIS = enfoque amplio (datos poblacionales, clínicos y administrativos para planificar y coordinar); Registro sanitario = específico para recopilar datos concretos de pacientes o grupos.",
+      "justification": "La principal diferencia recogida en el temario es que los Sistemas Integrados de Información Sanitaria (SIS) tienen un enfoque amplio, integrando datos a nivel poblacional, clínico y administrativo para planificar y coordinar servicios de salud en general, mientras que el registro sanitario es más específico.",
+      "distractors": [
+        "A atribuye al SIS la característica propia de un registro.",
+        "B y D atribuyen al registro sanitario las funciones globales del SIS."
+      ],
+      "source": "Test informática.pdf (P13)",
+      "correctiveAction": "Repasar el cuadro comparativo entre Sistemas de Información Sanitaria (SIS) y Registro Sanitario."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "¿Cuál es la diferencia principal entre un sistema de información sanitaria (SIS) y un registro sanitario en SACYL?:",
+      "options": [
+        "El SIS almacena únicamente datos demográficos.",
+        "El registro sanitario se utiliza para compartir datos entre hospitales únicamente.",
+        "El SIS integra datos poblacionales y clínicos en la planificación global, mientras que el registro recoge datos concretos de pacientes o grupos para la atención clínica directa.",
+        "El registro sanitario solo recopila información administrativa, no clínica."
+      ],
+      "correct": 2,
+      "keyRule": "SIS = planificación y coordinación global (poblacional + clínico + administrativo); Registro sanitario = recopilación estructurada de datos concretos útiles para la atención clínica directa o proyectos específicos.",
+      "justification": "Mientras el SIS integra información poblacional, clínica y administrativa para la planificación y coordinación general de los servicios sanitarios, un registro sanitario es un sistema estructurado más específico centrado en recopilar datos concretos sobre un paciente o grupo, útiles para la atención clínica directa o proyectos concretos.",
+      "distractors": [
+        "A, B y D restringen erróneamente la naturaleza y ámbito de aplicación del SIS o del registro sanitario."
+      ],
+      "source": "Test informática.pdf (P14)",
+      "correctiveAction": "Consolidar la distinción entre SIS (ejemplo: Medora) y Registro Sanitario (ejemplo: Registro de Población Adscrita)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Media",
+      "question": "¿Qué componentes estructuran la Historia Clínica Electrónica (HCE) en Atención Primaria para garantizar la continuidad asistencial en SACYL?:",
+      "options": [
+        "Solo registro de datos farmacológicos y laboratorio.",
+        "Registro de actividades, registro de población adscrita, registro de morbilidad y registros específicos, todos accesibles e interoperables mediante MEDORA4/ESHE.",
+        "Exclusivamente el informe estadístico mensual del centro.",
+        "Registro de actividades en papel sin copia digital."
+      ],
+      "correct": 1,
+      "keyRule": "Sistemas de Información en AP (SACYL) = HCE (Medora4/ESHE) + Sistemas de Registros Específicos (actividades, población adscrita, morbilidad y registros específicos).",
+      "justification": "En Atención Primaria de SACYL, los sistemas de información se estructuran en la Historia Clínica Electrónica (gestionada en Medora4 / futuro ESHE) junto con los cuatro sistemas de registros específicos: registro de actividades, registro de población adscrita, registro de morbilidad y registros específicos de programas de salud.",
+      "distractors": [
+        "A y C reducen el sistema a una sola parte parcial de la información.",
+        "D es falsa porque la gestión asistencial actual es electrónica mediante Medora4/ESHE (con versión offline para el ámbito rural)."
+      ],
+      "source": "Test informática.pdf (P15)",
+      "correctiveAction": "Repasar la estructura de los sistemas de información en Atención Primaria (HCE + 4 tipos de registros específicos)."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la finalidad principal del Conjunto Mínimo Básico de Datos (CMBD) hospitalario en la gestión sanitaria?:",
+      "options": [
+        "Mejorar la relación médico-paciente.",
+        "Recoger variables estandarizadas al alta hospitalaria para analizar calidad, eficiencia y resultados de la atención hospitalaria, apoyando la comparación y planificación sanitaria.",
+        "Registrar únicamente las altas administrativas.",
+        "Coordinar exclusivamente la asistencia quirúrgica."
+      ],
+      "correct": 1,
+      "keyRule": "Finalidad del CMBD = evaluar calidad y eficiencia hospitalaria, realizar estudios epidemiológicos, planificar recursos y generar estadísticas comparables.",
+      "justification": "El CMBD recoge un conjunto estándar de variables clínicas, demográficas y administrativas al alta hospitalaria con el fin de evaluar la calidad y eficiencia de los servicios hospitalarios, realizar estudios epidemiológicos, planificar recursos, diseñar políticas basadas en evidencias y comparar indicadores entre centros.",
+      "distractors": [
+        "A, C y D no reflejan la finalidad analítica, epidemiológica y de planificación sanitaria del CMBD."
+      ],
+      "source": "Test informática.pdf (P16)",
+      "correctiveAction": "Repasar las cuatro utilidades principales del CMBD en Atención Especializada."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Qué sistema de clasificación internacional está destinado específicamente al registro de problemas de salud en Atención Primaria?:",
+      "options": [
+        "CIE-10 únicamente.",
+        "CIAP, complementada con CIE-10 en el SNS y NANDA-I/CIPE en enfermería.",
+        "SNOMED CT exclusivamente.",
+        "ICD-O para tumores únicamente."
+      ],
+      "correct": 1,
+      "keyRule": "Atención Primaria = CIAP (WONCA) como sistema específico complementario a la CIE-10-ES del SNS, junto con NANDA-I/CIPE en enfermería.",
+      "justification": "En Atención Primaria se emplea de forma específica a nivel internacional la Clasificación Internacional de Atención Primaria (CIAP, promovida por la WONCA), que en España complementa a la CIE-10-ES utilizada tanto en centros de salud como en hospitales, empleándose NANDA-I/CIPE para registrar la actividad enfermera.",
+      "distractors": [
+        "A, C y D excluyen la clasificación específica de Atención Primaria (CIAP) o restringen el registro a otros ámbitos."
+      ],
+      "source": "Test informática.pdf (P17)",
+      "correctiveAction": "Asociar CIAP (WONCA) con Atención Primaria, CIE-10-ES con el SNS y NANDA-I/CIPE con enfermería."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes es un objetivo fundamental del Informe de Enfermería al alta hospitalaria?:",
+      "options": [
+        "Resumir diagnósticos médicos exclusivamente.",
+        "Garantizar la continuidad de los cuidados, proporcionando información clave sobre la atención y recomendaciones tras el alta al paciente y a Atención Primaria.",
+        "Registrar únicamente la fecha de alta.",
+        "Comunicar datos administrativos al Ministerio de Sanidad."
+      ],
+      "correct": 1,
+      "keyRule": "Tres objetivos del Informe de Enfermería al alta: registro asistencial y continuidad, información al paciente y comunicación con Atención Primaria.",
+      "justification": "El Informe de Enfermería al alta tiene como objetivos principales garantizar el registro asistencial y la continuidad de los cuidados tras el alta, informar al paciente con pautas claras para su domicilio y facilitar la comunicación con la enfermera de Atención Primaria.",
+      "distractors": [
+        "A, C y D ignoran la función asistencial, educativa y de coordinación interniveles del informe enfermero al alta."
+      ],
+      "source": "Test informática.pdf (P18)",
+      "correctiveAction": "Recordar los tres objetivos del Informe de Enfermería al alta hospitalaria."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes elementos NO forma parte del conjunto documental específico de enfermería en hospitalización según SACYL?:",
+      "options": [
+        "Hoja de valoración inicial.",
+        "Planes de cuidados y hoja de evolución.",
+        "Informe clínico de alta hospitalaria exclusivo del médico.",
+        "Gráfica de constantes y hoja de tratamientos."
+      ],
+      "correct": 2,
+      "keyRule": "Dossier de Enfermería en hospitalización = inicio (valoración inicial, plan de cuidados), continuidad (hojas de evolución, tratamientos, gráfica de constantes) y fin (informe de enfermería al alta).",
+      "justification": "El conjunto documental específico de enfermería en hospitalización (Dossier de Enfermería) comprende la hoja de valoración inicial, la hoja de planes de cuidados, las hojas de evolución, las hojas de tratamiento, la gráfica de constantes y el informe de enfermería al alta; no incluye el informe clínico de alta médica, que corresponde cumplimentar al médico responsable.",
+      "distractors": [
+        "A, B y D sí forman parte del Dossier de Enfermería en Atención Especializada."
+      ],
+      "source": "Test informática.pdf (P19)",
+      "correctiveAction": "Repasar los documentos que integran el Dossier de Enfermería en hospitalización organizados en sus tres momentos clave."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 1,
+      "topicName": "1. Informática",
+      "difficulty": "Fácil",
+      "question": "¿Para qué se utiliza la estructura SOAP en los registros de enfermería de Atención Primaria?:",
+      "options": [
+        "Para la gestión administrativa del centro.",
+        "Para estructurar las anotaciones asistenciales en registros subjetivos, objetivos, análisis profesional y plan de cuidados.",
+        "Para definir la clasificación de intervenciones quirúrgicas.",
+        "Para la planificación de los recursos tecnológicos."
+      ],
+      "correct": 1,
+      "keyRule": "SOAP = método ordenado y homogéneo para estructurar las anotaciones de evolución en la HSAP (Subjetivo, Objetivo, Análisis y Plan).",
+      "justification": "En el registro en la Historia de Salud de Atención Primaria (HSAP), la estructura SOAP se emplea para organizar las anotaciones de evolución clínica de enfermería de forma ordenada y homogénea en datos subjetivos (S), datos objetivos (O), análisis profesional/diagnóstico (A) y plan de cuidados (P).",
+      "distractors": [
+        "A, C y D no guardan relación con el propósito clínico de la estructura SOAP."
+      ],
+      "source": "Test informática.pdf (P20)",
+      "correctiveAction": "Asociar la estructura SOAP con las anotaciones de evolución de enfermería en la HSAP."
+    }
+  ]
+}

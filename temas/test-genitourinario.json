@@ -1,0 +1,960 @@
+{
+  "metadata": {
+    "source": "Test genitourinario.pdf (Preguntas 1 a 40)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 40
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "En relación con la insuficiencia renal aguda prerrenal, seleccione la causa más frecuente entre las siguientes opciones:",
+      "options": [
+        "Grandes quemados.",
+        "Cálculo vesical.",
+        "Necrosis tubular aguda.",
+        "Glomerulonefritis."
+      ],
+      "correct": 0,
+      "keyRule": "IRA prerrenal (funcional) = hipoperfusión renal por hipovolemia (deshidratación, hemorragias, grandes quemados).",
+      "justification": "La insuficiencia renal aguda prerrenal o funcional es el tipo más frecuente y se produce por hipoperfusión renal secundaria a hipovolemia (como deshidratación por pérdidas digestivas, hemorragias o grandes quemados) o bajo gasto cardíaco.",
+      "distractors": [
+        "B causa IRA postrenal u obstructiva.",
+        "C y D son causas de IRA parenquimatosa o intrínseca."
+      ],
+      "source": "Test genitourinario.pdf (P1)",
+      "correctiveAction": "Clasificar las causas de IRA en prerrenal (hipovolemia/hipoperfusión), parenquimatosa y postrenal."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Indique cuál de los siguientes cálculos son los más frecuentes en un niño con nefrolitiasis:",
+      "options": [
+        "Cálculos de oxalatos.",
+        "Cálculos de cistina.",
+        "Cálculos de ácido úrico.",
+        "Cálculos de oxalato cálcico."
+      ],
+      "correct": 3,
+      "keyRule": "Cálculos urinarios más frecuentes = oxalato cálcico y estruvita.",
+      "justification": "Según el temario, los cálculos urinarios más frecuentes en pediatría son los de oxalato cálcico (radiopacos, de color amarillo-marrón) y los de estruvita.",
+      "distractors": [
+        "A es una denominación genérica menos específica que oxalato cálcico.",
+        "B y C tienen menor frecuencia en la población pediátrica."
+      ],
+      "source": "Test genitourinario.pdf (P2)",
+      "correctiveAction": "Recordar que los cálculos más frecuentes son de oxalato cálcico y estruvita."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Dentro de las complicaciones a vigilar en el paciente durante la sesión de hemodiálisis, una de las principales sabemos que es:",
+      "options": [
+        "Hipotensión arterial.",
+        "Hipotermia.",
+        "Hiperglucemia.",
+        "Hipernatremia."
+      ],
+      "correct": 0,
+      "keyRule": "Complicación más frecuente durante la hemodiálisis = hipotensión arterial.",
+      "justification": "La hipotensión arterial es la complicación clínica más frecuente durante la hemodiálisis, relacionada con la ultrafiltración/eliminación de líquidos o con el aumento de la temperatura del líquido dializador.",
+      "distractors": [
+        "B, C y D no constituyen la complicación clínica principal de la sesión de hemodiálisis."
+      ],
+      "source": "Test genitourinario.pdf (P3)",
+      "correctiveAction": "Repasar las complicaciones clínicas intradiálisis y el manejo de la hipotensión arterial."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes enunciados no se refiere a la incontinencia urinaria diurna?:",
+      "options": [
+        "Puede ser de tipo secundaria.",
+        "Se asocia a factores emocionales.",
+        "Puede ser primaria, cuando nunca se ha logrado control urinario completo.",
+        "Es la forma más frecuente de incontinencia urinaria en pediatría."
+      ],
+      "correct": 3,
+      "keyRule": "Forma más frecuente de incontinencia urinaria en pediatría = enuresis nocturna (no la diurna).",
+      "justification": "La forma más frecuente de incontinencia urinaria en pediatría es la enuresis nocturna (especialmente la monosintomática, que afecta al 15-20 % de los niños de 5 años), mientras que la incontinencia urinaria diurna tiene una prevalencia menor (alrededor del 5 % a los 7 años).",
+      "distractors": [
+        "A, B y C son afirmaciones correctas sobre la incontinencia urinaria diurna."
+      ],
+      "source": "Test genitourinario.pdf (P4)",
+      "correctiveAction": "Distinguir la epidemiología de la enuresis nocturna frente a la incontinencia urinaria diurna."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Según lo que usted conoce sobre una sonda vesical de Foley, ¿cuál es la opción incorrecta?:",
+      "options": [
+        "La complicación más frecuente es la bacteriuria.",
+        "La incontinencia urinaria diurna se considera en principio, una contraindicación.",
+        "La sonda se puede retirar con el balón parcialmente desinflado.",
+        "Coincidiendo con el aseo del paciente, no podemos movilizar la sonda hacia dentro y hacia fuera."
+      ],
+      "correct": 2,
+      "keyRule": "Para retirar una sonda de Foley el balón debe desinflarse COMPLETAMENTE (nunca parcialmente).",
+      "justification": "Es incorrecta la opción 3 porque para retirar una sonda vesical de Foley es imprescindible desinflar por completo el balón de fijación; retirarla con el balón parcialmente desinflado puede provocar traumatismo y lesión uretral.",
+      "distractors": [
+        "A es verdadera (la bacteriuria asociada al catéter es la complicación más frecuente).",
+        "B refleja que en incontinencia se priorizan medidas no invasivas o colectores/autosondaje.",
+        "D es verdadera según las recomendaciones de mantenimiento de sonda vesical."
+      ],
+      "source": "Test genitourinario.pdf (P5)",
+      "correctiveAction": "Recordar los cuidados de inserción, mantenimiento y retirada segura de la sonda Foley."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "Respecto a la diálisis peritoneal continua ambulatoria no es cierto que:",
+      "options": [
+        "El líquido se cambia mediante cicladora entre 3-5 veces al día.",
+        "El volumen de infusión se calcula según peso corporal (30-50 ml/kg por intercambio).",
+        "Durante el día, el líquido permanecerá entre 4-6 horas.",
+        "Durante la noche, el líquido permanecerá entre 8-10 horas."
+      ],
+      "correct": 0,
+      "keyRule": "DPCA (continua ambulatoria) = intercambios manuales sin cicladora | DPA (automatizada) = con cicladora nocturna.",
+      "justification": "La diálisis peritoneal continua ambulatoria (DPCA) se realiza de forma manual (sin cicladora), efectuando 3-5 intercambios al día con permanencias diurnas de 4-6 horas y nocturna de 8-10 horas; el uso de cicladora corresponde a la diálisis peritoneal automatizada (DPA).",
+      "distractors": [
+        "B, C y D describen correctamente los volúmenes y tiempos de permanencia de la DPCA."
+      ],
+      "source": "Test genitourinario.pdf (P6)",
+      "correctiveAction": "Diferenciar la DPCA (manual diurna) de la DPA (automatizada con cicladora)."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre la presencia de proteínas en la orina:",
+      "options": [
+        "La excreción normal de proteínas totales es < 30 mg/24h en niños mayores.",
+        "En niños mayores proteinuria leve significativa que es < 150 mg/g/24h.",
+        "Las proteínas tienen un efecto tóxico renal indirecto.",
+        "El índice albúmina-creatinina de 300 mg/gramos se define como macroalbuminuria."
+      ],
+      "correct": 3,
+      "keyRule": "Índice albúmina/creatinina de 300 mg/g = macroalbuminuria | Proteinuria normal < 150 mg/24 h.",
+      "justification": "El cociente albúmina urinaria (mg) / creatinina en orina (g) de 300 mg/g define la macroalbuminuria. En niños mayores la proteinuria normal es < 150 mg/24 h (significativa > 150 mg/24 h) y las proteínas ejercen un efecto tóxico renal de manera directa.",
+      "distractors": [
+        "A es falsa porque el límite normal en niños mayores es < 150 mg/24 h.",
+        "B es falsa porque la proteinuria significativa es > 150 mg/24 h.",
+        "C es falsa porque el efecto tóxico renal de las proteínas es directo."
+      ],
+      "source": "Test genitourinario.pdf (P7)",
+      "correctiveAction": "Memorizar los puntos de corte de proteinuria normal, significativa y macroalbuminuria."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "Para evaluar la función renal, podemos obtener en análisis de sangre la urea. Señale la opción incorrecta:",
+      "options": [
+        "Es generada a partir de la degradación de las proteínas de la dieta.",
+        "Si disminuye la diuresis, disminuirá la reabsorción.",
+        "Si aumenta, está relacionado con un mal funcionamiento hepático.",
+        "Es la forma no tóxica del amoníaco."
+      ],
+      "correct": 1,
+      "keyRule": "En situaciones de menor diuresis, AUMENTA la reabsorción tubular de urea (y su concentración en sangre).",
+      "justification": "Es incorrecta la opción 2 porque la urea acompaña al agua en el túbulo renal, de modo que cuando disminuye la diuresis aumenta su reabsorción y se eleva su concentración sanguínea. (Nota: el temario cita textualmente el mal funcionamiento hepático entre las causas de variación recogidas en la opción 3).",
+      "distractors": [
+        "A y D corresponden a la definición bioquímica de la urea en el temario.",
+        "C reproduce literalmente la enumeración recogida en el epígrafe de urea del temario."
+      ],
+      "source": "Test genitourinario.pdf (P8)",
+      "correctiveAction": "Recordar que la oliguria aumenta la reabsorción de urea y eleva el cociente BUN/creatinina."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de los siguientes ítems no se trata de una valoración postdiálisis:",
+      "options": [
+        "Valoración neurológica.",
+        "Valoración del peso ganado desde la última sesión.",
+        "Recordarle que debe permanecer 5 minutos sentado.",
+        "Pesar al paciente antes de irse."
+      ],
+      "correct": 1,
+      "keyRule": "Peso ganado desde la última sesión = valoración PREDIÁLISIS | Pesar antes de irse = POSTDIÁLISIS.",
+      "justification": "La valoración del peso ganado desde la última sesión pertenece a la valoración prediálisis (junto con constantes, síntomas y acceso vascular), mientras que en la valoración postdiálisis se realiza valoración neurológica, control de constantes, reposo sentado de 5 minutos para prevenir hipotensión y pesaje antes del alta.",
+      "distractors": [
+        "A, C y D forman parte de los cuidados y valoración postdiálisis."
+      ],
+      "source": "Test genitourinario.pdf (P9)",
+      "correctiveAction": "Diferenciar los ítems de valoración prediálisis, intradiálisis y postdiálisis."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "¿Cuál es la recomendación más adecuada en cuanto a la dieta en hemodiálisis?:",
+      "options": [
+        "Evitar las grasas de origen vegetal.",
+        "Consumo de proteínas de 1-1,2 g/kg peso/día.",
+        "Aporte de hidratos de carbono de absorción rápida.",
+        "Restringir siempre los alimentos ricos en fósforo."
+      ],
+      "correct": 1,
+      "keyRule": "Dieta en hemodiálisis: proteínas 1-1,2 g/kg/día (compensar pérdidas en dializador) + HC lentos + grasas vegetales.",
+      "justification": "En hemodiálisis se recomienda aumentar el aporte proteico a 1-1,2 g/kg/día (de alto valor biológico) para compensar la pérdida de aminoácidos a través del dializador.",
+      "distractors": [
+        "A es falsa porque se recomiendan grasas de origen vegetal como el aceite de oliva.",
+        "C es falsa porque se recomiendan hidratos de carbono de absorción lenta.",
+        "D es falsa porque los alimentos ricos en fósforo coinciden con los proteicos y su restricción debe individualizarse añadiendo quelantes."
+      ],
+      "source": "Test genitourinario.pdf (P10)",
+      "correctiveAction": "Repasar las recomendaciones nutricionales específicas del paciente en hemodiálisis."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "En la enfermedad renal crónica, ¿qué puede provocar más frecuentemente la retención de productos nitrogenados?:",
+      "options": [
+        "Estreñimiento.",
+        "Hipogonadismo hipergonadotropo.",
+        "Hipertensión arterial.",
+        "Náuseas y vómitos."
+      ],
+      "correct": 3,
+      "keyRule": "Retención de productos nitrogenados en ERC → anorexia, náuseas y vómitos (y gingivitis/fetor urémico).",
+      "justification": "En las alteraciones digestivas de la ERC, la retención de productos nitrogenados facilita con mayor frecuencia la aparición de anorexia, náuseas y vómitos (con riesgo de desnutrición).",
+      "distractors": [
+        "A se relaciona más con dieta pobre en fibra, restricción hídrica y fármacos.",
+        "B y C responden a alteraciones hormonales e hipervolemia/SRAA."
+      ],
+      "source": "Test genitourinario.pdf (P11)",
+      "correctiveAction": "Asociar la uremia/retención nitrogenada con anorexia, náuseas, vómitos y fetor urémico."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Indique cuál de los siguientes cambios de color en la orina corresponde con la porfiria:",
+      "options": [
+        "Orina naranja-rojiza.",
+        "Orina negra.",
+        "Orina rojo púrpura.",
+        "Orina colúrica."
+      ],
+      "correct": 2,
+      "keyRule": "Porfiria = orina color rojo púrpura | Rifampicina = naranja-rojiza | Melanoma = negra.",
+      "justification": "La orina de color rojo púrpura es característica de la porfiria, trastorno causado por déficit de enzimas implicadas en la biosíntesis del grupo hemo.",
+      "distractors": [
+        "A aparece por fármacos como la rifampicina.",
+        "B se asocia a melanomas.",
+        "D se observa en patologías de la vía biliar y hepática."
+      ],
+      "source": "Test genitourinario.pdf (P12)",
+      "correctiveAction": "Repasar los cambios de coloración urinaria y su etiología característica."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "En relación con el síndrome nefrítico, señale la característica incorrecta:",
+      "options": [
+        "Se relaciona con glomerulonefritis aguda postinfecciosa.",
+        "Hipertensión arterial.",
+        "Hematuria.",
+        "Proteinuria grave."
+      ],
+      "correct": 3,
+      "keyRule": "Síndrome nefrítico = hematuria + HTA + IRA + proteinuria LEVE (< 2 g/24 h) | Síndrome nefrótico = proteinuria GRAVE.",
+      "justification": "En el síndrome nefrítico la proteinuria es leve (< 2 g/24 h), nunca tan intensa como en el síndrome nefrótico, donde la proteinuria grave (> 40 mg/h/m² o > 3,5 g/24 h) es el criterio definitorio.",
+      "distractors": [
+        "A, B y C son manifestaciones características del síndrome nefrítico."
+      ],
+      "source": "Test genitourinario.pdf (P13)",
+      "correctiveAction": "Diferenciar el perfil del síndrome nefrítico (hematuria, HTA, proteinuria leve) del nefrótico."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "En relación con las litiasis urinarias de ácido úrico, indique la respuesta correcta:",
+      "options": [
+        "Es el tipo de cálculo más frecuente.",
+        "Se producen por pH mayor a 5,5.",
+        "Son radiotransparentes.",
+        "Una de sus causas es el uso de fármacos uricosúricos."
+      ],
+      "correct": 2,
+      "keyRule": "Cálculos de ácido úrico = radiotransparentes (se ven en eco/urografía, no en Rx simple) + pH ácido (< 5,5).",
+      "justification": "Los cálculos de ácido úrico son de color amarillo-naranja y radiotransparentes, por lo que no se visualizan en radiografía simple y se diagnostican mediante ecografía o urografía. (Observación del temario: la opción 4 sobre fármacos uricosúricos como salicilatos a altas dosis también figura mencionada en el párrafo correspondiente).",
+      "distractors": [
+        "A es falsa porque los más frecuentes son de oxalato cálcico y estruvita.",
+        "B es falsa porque se forman en orinas ácidas con pH menor de 5,5."
+      ],
+      "source": "Test genitourinario.pdf (P14)",
+      "correctiveAction": "Distinguir cálculos radiopacos (oxalato cálcico) de radiotransparentes (ácido úrico)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Indique la respuesta incorrecta sobre en quién existe riesgo de infección del tracto urinario complicada:",
+      "options": [
+        "Niños sin anomalías urinarias congénitas.",
+        "Inmunodeprimidos.",
+        "Insuficiencia renal.",
+        "Reflujo vesicoureteral."
+      ],
+      "correct": 0,
+      "keyRule": "ITU no complicada = anatomía urinaria normal y sin factores de riesgo | Complicada = anomalías congénitas, RVU, ERC, inmunodepresión.",
+      "justification": "Las infecciones urinarias en niños con anatomía urinaria normal y sin factores de riesgo se clasifican como ITU no complicadas, mientras que la presencia de anomalías urinarias congénitas, RVU, enfermedad renal crónica o inmunodepresión define la ITU complicada.",
+      "distractors": [
+        "B, C y D sí constituyen factores de riesgo de ITU complicada."
+      ],
+      "source": "Test genitourinario.pdf (P15)",
+      "correctiveAction": "Recordar los criterios de clasificación entre ITU no complicada e ITU complicada."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Indique la respuesta incorrecta con respecto a la clasificación de los absorbentes en incontinencia urinaria:",
+      "options": [
+        "Talla.",
+        "Forma.",
+        "Frecuencia de cambio.",
+        "Capacidad de absorción."
+      ],
+      "correct": 2,
+      "keyRule": "Clasificación de absorbentes = capacidad de absorción, talla (cintura/edad) y tipo/forma.",
+      "justification": "Los absorbentes en incontinencia urinaria se clasifican según su capacidad de absorción (goteo, día, noche y súper-noche), su talla (extrapequeña a extragrande) y su tipo o forma (rectangular, anatómico, anatómico elástico y pants/braga), no por la frecuencia de cambio.",
+      "distractors": [
+        "A, B y D son los tres criterios oficiales de clasificación recogidos en el temario."
+      ],
+      "source": "Test genitourinario.pdf (P16)",
+      "correctiveAction": "Repasar los criterios de clasificación y selección de absorbentes en pediatría."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "Las técnicas de punción de la fístula arteriovenosa son:",
+      "options": [
+        "Técnica de zona específica de punción y técnica del ojal.",
+        "Técnica de dacrón y técnica del ojal.",
+        "Técnica radio-cefálica y técnica de zona específica de punción.",
+        "Técnica zona específica de punción, técnica de rosario y técnica del ojal."
+      ],
+      "correct": 3,
+      "keyRule": "Técnicas de punción de FAVI = zona específica (área), rosario (escalera de cuerda) y ojal (buttonhole).",
+      "justification": "Las tres técnicas reconocidas para la punción de la fístula arteriovenosa en hemodiálisis son la punción en zona específica, la técnica en rosario o escalera de cuerda y la técnica del ojal (buttonhole).",
+      "distractors": [
+        "A es incompleta al omitir la técnica de rosario.",
+        "B y C mezclan materiales o localizaciones anatómicas (dacrón, radio-cefálica) que no son técnicas de punción."
+      ],
+      "source": "Test genitourinario.pdf (P17)",
+      "correctiveAction": "Memorizar las tres técnicas de punción de FAVI: zona específica, rosario y ojal."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Indique cuál de las siguientes destaca como el factor pronóstico modificable más potente de progresión de la enfermedad renal crónica:",
+      "options": [
+        "Desequilibrio hidroelectrolítico.",
+        "Proteinuria.",
+        "Anomalías en técnicas de imagen.",
+        "Trasplante renal."
+      ],
+      "correct": 1,
+      "keyRule": "Factor pronóstico modificable más potente de progresión de ERC = proteinuria.",
+      "justification": "La clasificación KDIGO incorpora las categorías de albuminuria porque la proteinuria destaca como el factor pronóstico modificable más potente de progresión de la enfermedad renal crónica.",
+      "distractors": [
+        "A, C y D no representan el factor pronóstico modificable principal de progresión según KDIGO."
+      ],
+      "source": "Test genitourinario.pdf (P18)",
+      "correctiveAction": "Asociar la proteinuria persistente como el principal factor pronóstico modificable en la ERC."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "En la enfermedad renal crónica avanzada, en los trastornos electrolíticos es cierto que aparece:",
+      "options": [
+        "Hipopotasemia.",
+        "Hipercalcemia.",
+        "Hipernatremia.",
+        "Hiperfosfatemia."
+      ],
+      "correct": 3,
+      "keyRule": "ERC avanzada (FG < 30 ml/min) = hiperpotasemia, hiperfosfatemia, hipocalcemia y acidosis metabólica.",
+      "justification": "En la ERC avanzada (FG < 30 ml/min), la incapacidad del riñón para excretar fosfatos provoca hiperfosfatemia (que a su vez reduce el calcio sérico causando hipocalcemia), acompañada de hiperpotasemia y acidosis metabólica.",
+      "distractors": [
+        "A y B son opuestas a lo esperado (cursa con hiperpotasemia e hipocalcemia).",
+        "C es menos característica que la hiponatremia dilucional por oliguria en fases avanzadas."
+      ],
+      "source": "Test genitourinario.pdf (P19)",
+      "correctiveAction": "Repasar el perfil hidroelectrolítico clásico de la ERC avanzada."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Indique la causa más frecuente de la enfermedad renal crónica en la infancia:",
+      "options": [
+        "Hipertensión arterial.",
+        "Alteraciones congénitas del riñón.",
+        "Glomerulonefritis.",
+        "Infección del tracto urinario."
+      ],
+      "correct": 1,
+      "keyRule": "Causa más frecuente de ERC en la infancia = alteraciones congénitas del riñón y vías urinarias (CAKUT).",
+      "justification": "En la infancia, la ERC se debe principalmente a alteraciones congénitas del riñón y de las vías urinarias (hipoplasia/displasia renal aislada o asociada a RVU u obstrucciones), seguidas por patologías hereditarias y glomerulopatías adquiridas.",
+      "distractors": [
+        "A, C y D no son la etiología principal de ERC en la edad pediátrica."
+      ],
+      "source": "Test genitourinario.pdf (P20)",
+      "correctiveAction": "Recordar que las anomalías congénitas nefrourológicas son la primera causa de ERC infantil."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes es un hallazgo temprano en un paciente en diálisis peritoneal, con una peritonitis?:",
+      "options": [
+        "Sangrado al colocar un nuevo catéter.",
+        "Líquido peritoneal de color pajizo.",
+        "El líquido peritoneal con más de 100 leucocitos/mililitro.",
+        "Fuga pericatéter."
+      ],
+      "correct": 2,
+      "keyRule": "Peritonitis en diálisis peritoneal = líquido turbio con > 100 leucocitos/µL (ml en enunciado).",
+      "justification": "El hallazgo diagnóstico temprano de peritonitis en diálisis peritoneal es la turbidez del efluente con un recuento celular superior a 100 leucocitos/µL (ml en el texto del test), con predominio de polimorfonucleares.",
+      "distractors": [
+        "B describe el aspecto normal transparente y pajizo del líquido peritoneal.",
+        "A y D son complicaciones mecánicas o de inserción, no signos de peritonitis."
+      ],
+      "source": "Test genitourinario.pdf (P21)",
+      "correctiveAction": "Recordar el criterio diagnóstico de peritonitis en diálisis peritoneal (> 100 leucocitos)."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de los siguientes es el acceso vascular de elección para hemodiálisis con previsión a largo plazo en niño mayor:",
+      "options": [
+        "Catéter en la vena femoral.",
+        "Catéter Palindrome®.",
+        "Fístulas arteriovenosa interna protésica.",
+        "Fístula arteriovenosa interna."
+      ],
+      "correct": 3,
+      "keyRule": "Acceso vascular de elección a largo plazo en hemodiálisis = fístula arteriovenosa interna (FAVI) nativa.",
+      "justification": "La fístula arteriovenosa interna (FAVI) nativa es el acceso vascular de elección para hemodiálisis a largo plazo siempre que el árbol vascular del niño mayor lo permita, por su mayor permeabilidad y menor tasa de complicaciones infecciosas y trombóticas.",
+      "distractors": [
+        "A es un acceso temporal de urgencia.",
+        "B y C se reservan cuando no es posible realizar una FAVI nativa."
+      ],
+      "source": "Test genitourinario.pdf (P22)",
+      "correctiveAction": "Priorizar la FAVI nativa como acceso vascular de primera elección en hemodiálisis."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál se considera una indicación para entrar en diálisis?:",
+      "options": [
+        "Filtrado glomerular menor de 15 ml/min/1,73 m².",
+        "Hiperkalemia leve.",
+        "Sobrecarga de volumen controlable.",
+        "Presión arterial de 140/90 mmHg sin iniciar tratamiento farmacológico."
+      ],
+      "correct": 0,
+      "keyRule": "Indicación de terapia renal sustitutiva = FG < 10-15 ml/min/1,73 m² o descompensación refractaria.",
+      "justification": "Se indica el inicio del tratamiento renal sustitutivo cuando el filtrado glomerular es inferior a 10-15 ml/min/1,73 m², o antes si existe imposibilidad de control del medio interno (hiperpotasemia grave, sobrecarga hídrica refractaria, uremia sintomática) con tratamiento conservador.",
+      "distractors": [
+        "B, C y D son situaciones controlables con tratamiento médico conservador."
+      ],
+      "source": "Test genitourinario.pdf (P23)",
+      "correctiveAction": "Memorizar el umbral de FG (< 15 ml/min/1,73 m²) para iniciar tratamiento renal sustitutivo."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "En un niño mayor que ha sufrido una pielonefritis aguda, ¿cuál de los siguientes enunciados es el correcto?:",
+      "options": [
+        "No requiere tratamiento antibiótico si es inmunocompetente.",
+        "Suele presentar náuseas y puño percusión positiva.",
+        "Es una infección exclusivamente en la vejiga.",
+        "La fiebre invalida el diagnóstico."
+      ],
+      "correct": 1,
+      "keyRule": "Pielonefritis aguda = infección de vía urinaria alta (pelvis y parénquima renal) con fiebre, dolor lumbar, puño-percusión positiva y náuseas/vómitos.",
+      "justification": "La pielonefritis aguda es una infección de vía urinaria alta que en niños mayores cursa típicamente con fiebre, dolor en fosa renal, puño-percusión positiva, náuseas y vómitos, requiriendo tratamiento antibiótico.",
+      "distractors": [
+        "A es falsa porque precisa antibioterapia.",
+        "C define la cistitis.",
+        "D es falsa porque la fiebre es un síntoma cardinal."
+      ],
+      "source": "Test genitourinario.pdf (P24)",
+      "correctiveAction": "Diferenciar la clínica de cistitis (vía baja) frente a pielonefritis (vía alta)."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta con relación a las infecciones de tracto urinario (ITU):",
+      "options": [
+        "La bacteriuria es siempre indicativa de infección.",
+        "El microorganismo más frecuente es la Cándida spp.",
+        "La bacteriuria asintomática se trata en todos los casos.",
+        "En la ITU neonatal destaca el fallo de ganancia de peso."
+      ],
+      "correct": 3,
+      "keyRule": "ITU en neonatos/lactantes: síntomas inespecíficos (fiebre, irritabilidad, vómitos y fallo de ganancia ponderal).",
+      "justification": "En recién nacidos y niños pequeños los signos de ITU son inespecíficos, destacando la fiebre, irritabilidad, vómitos y falta de ganancia de peso en lugar de síntomas miccionales clásicos como disuria o urgencia.",
+      "distractors": [
+        "A es falsa porque la presencia de bacterias (bacteriuria) no siempre indica infección.",
+        "B es falsa porque el agente más frecuente es Escherichia coli.",
+        "C es falsa porque la bacteriuria asintomática no se trata de forma sistemática."
+      ],
+      "source": "Test genitourinario.pdf (P25)",
+      "correctiveAction": "Recordar la presentación clínica inespecífica de la ITU neonatal."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Señale la opción correcta acerca del tratamiento farmacológico de primera elección en el cólico nefrítico:",
+      "options": [
+        "Paracetamol.",
+        "AINE (antiinflamatorios no esteroideos).",
+        "Relajantes musculares.",
+        "Morfina."
+      ],
+      "correct": 1,
+      "keyRule": "Tratamiento farmacológico de primera elección en cólico nefrítico = AINE.",
+      "justification": "En el tratamiento del cólico nefrítico por litiasis urinaria, los antiinflamatorios no esteroideos (AINE) son los fármacos de primera elección, reservándose la morfina para casos seleccionados bajo supervisión.",
+      "distractors": [
+        "A, C y D no constituyen la primera línea farmacológica frente a los AINE."
+      ],
+      "source": "Test genitourinario.pdf (P26)",
+      "correctiveAction": "Asociar AINE como primera línea en el cólico nefrítico."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "¿Qué tipo de alimentos habría que evitar para la prevención de cálculos de oxalatos?:",
+      "options": [
+        "Remolacha.",
+        "Marisco.",
+        "Alcohol.",
+        "Vísceras."
+      ],
+      "correct": 0,
+      "keyRule": "Alimentos ricos en oxalato a evitar = espinacas, remolacha, chocolate, nueces, patatas, legumbres y aguacates.",
+      "justification": "Para prevenir los cálculos de oxalato se deben evitar alimentos ricos en oxalatos como espinacas, remolacha, chocolate, nueces, patatas, legumbres y aguacates.",
+      "distractors": [
+        "B, C y D son alimentos ricos en purinas que deben evitarse en cálculos de ácido úrico."
+      ],
+      "source": "Test genitourinario.pdf (P27)",
+      "correctiveAction": "Diferenciar los alimentos ricos en oxalatos frente a los ricos en purinas."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "Indique en cuál de las siguientes técnicas de depuración continuas (TDC), se combina difusión y convección, y precisa de reinyección:",
+      "options": [
+        "Hemodiafiltración veno-venosa continua (HDFVVC).",
+        "Hemodiálisis extendida.",
+        "Hemofiltración veno-venosa continua (HFVC).",
+        "Ultrafiltración."
+      ],
+      "correct": 0,
+      "keyRule": "HDFVVC = combina difusión (dializado) + convección (ultrafiltración) con líquido de reinyección/sustitución.",
+      "justification": "La hemodiafiltración veno-venosa continua (HDFVVC) combina ambos principios físicos —difusión y convección— mediante el uso simultáneo de líquido de diálisis y líquido de sustitución o reinyección.",
+      "distractors": [
+        "C (HFVC) se basa únicamente en convección.",
+        "B y D no combinan ambos mecanismos con reinyección continua."
+      ],
+      "source": "Test genitourinario.pdf (P28)",
+      "correctiveAction": "Distinguir las técnicas continuas de depuración extrarrenal según su mecanismo físico."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "¿Con cuál de las siguientes causas se relaciona la aparición de calambres musculares en hemodiálisis?:",
+      "options": [
+        "Depleción brusca de agua y sodio.",
+        "Dolor precordial.",
+        "Administración de sodio.",
+        "Reacciones de hipersensibilidad."
+      ],
+      "correct": 0,
+      "keyRule": "Calambres musculares en hemodiálisis = depleción brusca de agua y sodio, isquemia tisular o cambios de pH.",
+      "justification": "Los calambres musculares dolorosos (sobre todo en extremidades inferiores) durante la hemodiálisis se producen por la depleción brusca de agua y sodio, isquemia de los tejidos o alteraciones del pH sanguíneo.",
+      "distractors": [
+        "B y D son complicaciones clínicas independientes.",
+        "C es parte del tratamiento de los calambres, no su causa."
+      ],
+      "source": "Test genitourinario.pdf (P29)",
+      "correctiveAction": "Recordar la causa y el manejo (corregir hipotensión y aumentar sodio) de los calambres intradiálisis."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Señale la opción correcta sobre la sonda vesical de Foley:",
+      "options": [
+        "Solo se comercializa de material látex.",
+        "No tiene balón de fijación.",
+        "Tiene una única luz.",
+        "Tiene la punta redondeada y orificios laterales."
+      ],
+      "correct": 3,
+      "keyRule": "Sonda de Foley = látex o silicona, 2 o 3 luces, balón de fijación, punta redondeada y orificios laterales.",
+      "justification": "La sonda de Foley posee punta redondeada con orificios laterales, balón de fijación (inflado con agua bidestilada), dos o tres luces y se fabrica en látex o silicona (preferida en niños).",
+      "distractors": [
+        "A es falsa porque también se comercializa en silicona (preferida en pediatría).",
+        "B y C son falsas porque posee balón de fijación y dos o tres luces."
+      ],
+      "source": "Test genitourinario.pdf (P30)",
+      "correctiveAction": "Repasar las características de las sondas vesicales (Foley, Robinson, Nelaton, Pezzer, Malecot)."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "En relación a la técnica de sondaje vesical en la niña, señale la respuesta incorrecta:",
+      "options": [
+        "El inflado del balón se realiza con agua bidestilada.",
+        "La higiene genital se hará siempre en dirección ascendente.",
+        "Lo primero será realizar un lavado de manos, y puesta de guantes no estériles.",
+        "Podemos usar un lubricante urológico."
+      ],
+      "correct": 1,
+      "keyRule": "Higiene genital en sondaje vesical femenino = dirección DESCENDENTE (de arriba abajo) y de dentro hacia afuera.",
+      "justification": "Es incorrecta la opción 2 porque en la niña la higiene genital debe realizarse siempre en dirección descendente (de arriba abajo) y de dentro hacia afuera, limpiando primero labios mayores y después menores, para evitar arrastrar microorganismos hacia la uretra.",
+      "distractors": [
+        "A, C y D corresponden a pasos correctos de la técnica descrita en el temario."
+      ],
+      "source": "Test genitourinario.pdf (P31)",
+      "correctiveAction": "Recordar el sentido correcto de la higiene genital previa al sondaje vesical femenino."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Según las recomendaciones desde el Ministerio de Sanidad para la prevención de la infección urinaria asociada al sondaje vesical, no destaca:",
+      "options": [
+        "No recomendar sondas impregnadas en antibióticos.",
+        "Mantener siempre un sistema cerrado.",
+        "El uso de un catéter de más calibre posible.",
+        "Valorar la opción de un sondaje intermitente o colectores externos."
+      ],
+      "correct": 2,
+      "keyRule": "Prevención ITU asociada a sonda = usar el catéter de MENOR calibre posible (no el de más calibre).",
+      "justification": "Las recomendaciones del Ministerio de Sanidad indican utilizar el catéter de menor calibre posible para evitar traumatismo uretral, además de mantener sistema cerrado, valorar sondaje intermitente o colectores externos y no recomendar sondas impregnadas en antibióticos.",
+      "distractors": [
+        "A, B y D son recomendaciones explícitas recogidas en el temario."
+      ],
+      "source": "Test genitourinario.pdf (P32)",
+      "correctiveAction": "Memorizar las medidas del Ministerio de Sanidad / ITU Zero para prevención de ITU asociada a sonda."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta correcta sobre las derivaciones urinarias:",
+      "options": [
+        "En la derivación continente heterotópica la orina se elimina por la uretra.",
+        "Las derivaciones urinarias se llevan a cabo exclusivamente en insuficiencia renal terminal.",
+        "En la derivación continente ortotópica la orina se elimina por la piel.",
+        "Las derivaciones urinarias se pueden clasificar según sean continentes o no continentes."
+      ],
+      "correct": 3,
+      "keyRule": "Derivaciones urinarias: continentes vs no continentes, y ortotópicas (por uretra) vs heterotópicas (piel o intestino).",
+      "justification": "Las derivaciones urinarias se clasifican según sean continentes o no continentes y ortotópicas o heterotópicas, estando indicadas en tumores, traumatismos, vejiga neurógena, uropatías obstructivas o malformaciones congénitas.",
+      "distractors": [
+        "A y C invierten los conceptos de ortotópica (uretra) y heterotópica (vías alternativas).",
+        "B es falsa porque tienen múltiples indicaciones urológicas distintas de la ERC terminal."
+      ],
+      "source": "Test genitourinario.pdf (P33)",
+      "correctiveAction": "Distinguir los tipos de derivaciones urinarias según continencia y vía de salida."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes es la definición de una derivación urinaria tipo Bricker?:",
+      "options": [
+        "Se realiza una ureteroileostomía.",
+        "Es una uretrostomía.",
+        "Se realiza una ureterostomía cutánea.",
+        "Es una cistostomía."
+      ],
+      "correct": 0,
+      "keyRule": "Derivación tipo Bricker = ureteroileostomía (no continente heterotópica mediante conducto ileal y estoma).",
+      "justification": "La derivación urinaria tipo Bricker es una ureteroileostomía no continente heterotópica en la que se aísla un segmento de íleon donde se abocan los uréteres, exteriorizando el extremo distal a la piel en un estoma mucocutáneo.",
+      "distractors": [
+        "B, C y D corresponden a otras derivaciones anatómicas distintas."
+      ],
+      "source": "Test genitourinario.pdf (P34)",
+      "correctiveAction": "Asociar Bricker con ureteroileostomía (conducto ileal no continente)."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes no es una recomendación en una neovejiga ortotópica?:",
+      "options": [
+        "Puede necesitar la maniobra de Credé.",
+        "En muchos pacientes hay que realizar un sondaje intermitente.",
+        "Están desaconsejados los ejercicios de suelo pélvico.",
+        "A veces precisa lavado de la sonda vesical."
+      ],
+      "correct": 2,
+      "keyRule": "Neovejiga ortotópica: SÍ se aconsejan ejercicios de suelo pélvico para mejorar la continencia.",
+      "justification": "En los pacientes con neovejiga ortotópica (ureteroileouretrostomía) se aconseja realizar ejercicios de suelo pélvico para mejorar la continencia urinaria, además de poder precisar maniobra de Credé, sondaje intermitente y lavados vesicales por el moco intestinal.",
+      "distractors": [
+        "A, B y D son recomendaciones reales recogidas en el temario."
+      ],
+      "source": "Test genitourinario.pdf (P35)",
+      "correctiveAction": "Repasar los cuidados y educación sanitaria de la neovejiga ortotópica."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "En relación con la formación de la orina, señale cuál de las siguientes afirmaciones es incorrecta:",
+      "options": [
+        "La filtración glomerular es el paso de líquidos desde el capilar glomerular a la nefrona.",
+        "La orina que producimos contiene mayoritariamente agua.",
+        "En el recién nacido, la tasa de filtración glomerular es de 80 ml/min/1,73 m².",
+        "La filtración glomerular en niño mayor tiene un valor en torno a 120 ml/minuto/1,73 m²."
+      ],
+      "correct": 2,
+      "keyRule": "TFG al nacimiento ≈ 20 ml/min/1,73 m² (alcanza ~120 ml/min/1,73 m² hacia los 1-2 años).",
+      "justification": "Es incorrecta la opción 3 porque en el recién nacido la tasa de filtración glomerular (TFG) es reducida, de aproximadamente 20 ml/min/1,73 m² al nacimiento, y aumenta progresivamente hasta alcanzar valores cercanos al adulto (120 ml/min/1,73 m²) hacia los 2 años de edad.",
+      "distractors": [
+        "A, B y D son afirmaciones verdaderas sobre la fisiología renal."
+      ],
+      "source": "Test genitourinario.pdf (P36)",
+      "correctiveAction": "Memorizar los valores de TFG en el recién nacido (~20 ml/min/1,73 m²) frente al adulto/niño mayor (~120)."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es una característica de la aspiración suprapúbica para un urocultivo?:",
+      "options": [
+        "Es una técnica no estéril.",
+        "Es la forma más utilizada para el urocultivo.",
+        "Se punciona la vejiga con técnica transcutánea.",
+        "A partir de 100.000 colonias/mililitro el resultado es positivo."
+      ],
+      "correct": 2,
+      "keyRule": "Punción suprapúbica = técnica estéril transcutánea; cualquier recuento bacteriano es positivo.",
+      "justification": "La aspiración o punción suprapúbica consiste en puncionar la vejiga directamente con técnica transcutánea estéril para obtener orina sin contaminación.",
+      "distractors": [
+        "A es falsa porque es una técnica estéril.",
+        "B es falsa porque la forma más utilizada es el chorro medio/bote colector.",
+        "D es falsa porque en punción suprapúbica cualquier recuento de bacterias se considera positivo."
+      ],
+      "source": "Test genitourinario.pdf (P37)",
+      "correctiveAction": "Diferenciar los métodos de recogida de urocultivo y sus puntos de corte de positividad."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Señale la que corresponde con la definición de tenesmo vesical:",
+      "options": [
+        "Sensación dolorosa al orinar.",
+        "Sensación persistente de ganas de orinar.",
+        "Quemazón coincidiendo al orinar.",
+        "Aumento del número de micciones."
+      ],
+      "correct": 1,
+      "keyRule": "Tenesmo vesical = sensación persistente de ganas de orinar | Polaquiuria = aumento del número de micciones.",
+      "justification": "El tenesmo vesical se define como la sensación persistente de ganas de orinar, habitualmente tras haber finalizado la micción.",
+      "distractors": [
+        "A y C corresponden a la definición de disuria.",
+        "D corresponde a la definición de polaquiuria."
+      ],
+      "source": "Test genitourinario.pdf (P38)",
+      "correctiveAction": "Repasar la terminología semiológica urinaria (disuria, polaquiuria, urgencia, tenesmo)."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Fácil",
+      "question": "Cuando hablamos de obstrucción, nos estamos refiriendo a una insuficiencia renal aguda de tipo:",
+      "options": [
+        "IRA de tipo intrínseca.",
+        "IRA de tipo postrenal.",
+        "IRA de tipo parenquimatosa.",
+        "IRA de tipo funcional."
+      ],
+      "correct": 1,
+      "keyRule": "Obstrucción de la vía urinaria = IRA postrenal u obstructiva.",
+      "justification": "La insuficiencia renal aguda postrenal u obstructiva se produce cuando existe una obstrucción de la vía urinaria al flujo de orina (cálculos, coágulos, válvulas de uretra posterior), provocando aumento retrógrado de la presión hacia el riñón.",
+      "distractors": [
+        "A y C se refieren a lesión directa del parénquima renal.",
+        "D corresponde a la IRA prerrenal por hipoperfusión."
+      ],
+      "source": "Test genitourinario.pdf (P39)",
+      "correctiveAction": "Asociar obstrucción del flujo urinario con IRA postrenal."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 22,
+      "topicName": "22. Urología",
+      "difficulty": "Media",
+      "question": "En cuanto a los cuidados de la fístula arteriovenosa interna nativa (FAVIn), se encuentra:",
+      "options": [
+        "Las primeras punciones no se hacen antes de los 35-40 días tras su realización.",
+        "La espera dependerá solo del estado vascular.",
+        "Puede valorarse canulación temprana (2-4 semanas).",
+        "La espera es para permitir su maduración."
+      ],
+      "correct": 3,
+      "keyRule": "FAVI nativa: requiere tiempo de espera tras su creación para permitir su maduración (arterialización venosa).",
+      "justification": "Tras la realización de una fístula arteriovenosa interna nativa es necesario respetar un periodo de espera para permitir su maduración (dilatación y engrosamiento de la pared venosa) antes de iniciar las punciones.",
+      "distractors": [
+        "B es falsa porque no depende únicamente del estado vascular previo sino del desarrollo/maduración posterior y valoración clínica/ecográfica.",
+        "C aplica habitualmente a accesos protésicos de punción temprana, no a la FAVIn estándar."
+      ],
+      "source": "Test genitourinario.pdf (P40)",
+      "correctiveAction": "Recordar la necesidad de maduración de la FAVI nativa antes de su punción."
+    }
+  ]
+}
