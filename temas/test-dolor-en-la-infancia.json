@@ -1,0 +1,1688 @@
+{
+  "metadata": {
+    "source": "Test dolor en la infancia.pdf (Parte 1: Preguntas 1 a 35)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 35
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "¿A cuál de las siguientes personas se le considera \"madre\" de los cuidados paliativos?:",
+      "options": [
+        "Henderson.",
+        "Saunders.",
+        "Ross.",
+        "Orem."
+      ],
+      "correct": 1,
+      "keyRule": "Cicely Saunders = madre de los cuidados paliativos (fundadora del St Christopher's Hospice en 1967).",
+      "justification": "Cicely Saunders impulsó el movimiento Hospice moderno en Inglaterra y fundó en 1967 el St Christopher's Hospice, por lo que es considerada la \"madre\" de los cuidados paliativos.",
+      "distractors": [
+        "A y D son teóricas de la enfermería (necesidades humanas y autocuidado).",
+        "C (Elisabeth Kübler-Ross) es referente en las etapas del duelo, no la fundadora del movimiento Hospice."
+      ],
+      "source": "Test dolor en la infancia.pdf (P1)",
+      "correctiveAction": "Asociar Cicely Saunders con la fundación del movimiento Hospice y Balfour Mount con el término 'cuidados paliativos'."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Aquellos cuidados totales, activos y continuados para mejorar los síntomas de una determinada enfermedad, que se llevan a cabo junto con los cuidados curativos reciben el nombre de:",
+      "options": [
+        "Cuidados terminales.",
+        "Cuidados de soporte.",
+        "Cuidados paliativos.",
+        "Cuidados centrados en el paciente."
+      ],
+      "correct": 1,
+      "keyRule": "Cuidados de soporte = cuidados totales, activos y continuados junto con tratamiento con intención curativa.",
+      "justification": "Los cuidados continuos o de soporte son cuidados totales, activos y continuados destinados a mejorar los síntomas y la calidad de vida de forma complementaria al tratamiento con intención curativa.",
+      "distractors": [
+        "A se restringe a la fase terminal.",
+        "C se aplica a personas sin respuesta al tratamiento curativo o de forma integral cuando la expectativa médica no es la curación.",
+        "D es un enfoque general de atención."
+      ],
+      "source": "Test dolor en la infancia.pdf (P2)",
+      "correctiveAction": "Diferenciar cuidados de soporte (junto a tratamiento curativo) de cuidados paliativos y situación terminal."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Los cuidados paliativos pediátricos son definidos por la OMS, en 1998, y en su definición cabe destacar:",
+      "options": [
+        "Las unidades de cuidados paliativos pediátricos dependen de la especialidad de la patología que afecta al menor.",
+        "Deben comenzar cuando se diagnostica la enfermedad amenazante para la vida.",
+        "En caso de patologías graves, pero de corta duración, no es necesario aplicar este tipo de cuidados.",
+        "Se distinguen cuatro grupos de enfermedades donde englobar este tipo de pacientes pediátricos."
+      ],
+      "correct": 1,
+      "keyRule": "OMS 1998: los cuidados paliativos pediátricos comienzan al diagnóstico de la enfermedad amenazante para la vida.",
+      "justification": "Según la definición de la OMS (1998), los cuidados paliativos pediátricos comienzan cuando se diagnostica una enfermedad amenazante para la vida y prosiguen al margen de si el menor recibe o no tratamiento específico de la propia enfermedad.",
+      "distractors": [
+        "A es falsa porque son multidisciplinares y transversales.",
+        "C es falsa porque aplican desde el diagnóstico de enfermedad amenazante.",
+        "D es falsa porque la clasificación ACT modificada distingue 5 grupos en pediatría."
+      ],
+      "source": "Test dolor en la infancia.pdf (P3)",
+      "correctiveAction": "Repasar las características de la definición de cuidados paliativos pediátricos de la OMS (1998)."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "No es una característica del paciente pediátrico en situación terminal:",
+      "options": [
+        "La trayectoria clínica suele ser de larga evolución.",
+        "El curso es variable y a la vez predecible tras las sucesivas crisis de empeoramiento.",
+        "Progresivamente irán teniendo menor reserva funcional y peor respuesta a los tratamientos.",
+        "Tras cada episodio irán teniendo mayor deterioro."
+      ],
+      "correct": 1,
+      "keyRule": "Trayectoria pediátrica paliativa = larga evolución, variable e IMPREDECIBLE.",
+      "justification": "A diferencia del adulto, la trayectoria clínica del paciente pediátrico en situación terminal suele ser de larga evolución, variable e impredecible (no predecible), alternando crisis de empeoramiento con menor reserva funcional tras cada episodio.",
+      "distractors": [
+        "A, C y D sí describen fielmente la evolución clínica del paciente pediátrico en situación terminal."
+      ],
+      "source": "Test dolor en la infancia.pdf (P4)",
+      "correctiveAction": "Recordar que la trayectoria clínica en paliativos pediátricos es variable e impredecible."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "El momento en el que se identifica un cambio de tendencia en el estado del paciente, caracterizado por una aceleración en el empeoramiento clínico, recibe el nombre de:",
+      "options": [
+        "Punto de inflexión.",
+        "Punto de no retorno.",
+        "Punto catastrófico.",
+        "Punto terminal."
+      ],
+      "correct": 0,
+      "keyRule": "Punto de inflexión = cambio de tendencia con aceleración del empeoramiento clínico que obliga a adecuar medidas.",
+      "justification": "El punto de inflexión es el momento clave en la trayectoria clínica en que se identifica un cambio de tendencia con aceleración del empeoramiento, disminución de intervalos libres de síntomas y necesidad de reorientar los objetivos hacia una adecuación dinámica de las medidas (ADM).",
+      "distractors": [
+        "B, C y D no son los términos utilizados en la trayectoria clínica de los cuidados paliativos pediátricos."
+      ],
+      "source": "Test dolor en la infancia.pdf (P5)",
+      "correctiveAction": "Asociar el punto de inflexión con el inicio de la adecuación dinámica de las medidas (ADM)."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "No es una bandera roja para tener en cuenta en el paciente paliativo pediátrico:",
+      "options": [
+        "Aparición de úlceras por presión recurrente y difícil de tratar.",
+        "Deformidades ortopédicas progresivas y graves.",
+        "Pérdida progresiva de peso, a pesar de las intervenciones específicas.",
+        "Necesidad de uso de mórficos del tercer nivel para el alivio del dolor."
+      ],
+      "correct": 3,
+      "keyRule": "Banderas rojas en paliativos pediátricos: pérdida de peso, UPP recurrentes, infecciones/ingresos agrupados y deformidades ortopédicas graves.",
+      "justification": "Las banderas rojas recogidas en el temario incluyen la pérdida progresiva de peso pese a intervenciones específicas, aparición de úlceras por presión recurrentes y difíciles de curar, agrupación de infecciones respiratorias/ingresos y deformidades ortopédicas progresivas graves; no figura el uso de mórficos del tercer escalón.",
+      "distractors": [
+        "A, B y C son banderas rojas explícitas de empeoramiento clínico en el paciente paliativo pediátrico."
+      ],
+      "source": "Test dolor en la infancia.pdf (P6)",
+      "correctiveAction": "Memorizar las cuatro banderas rojas clínicas del paciente paliativo pediátrico."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes opciones describe mejor el significado de \"adecuación dinámica de las medidas\" en el entorno clínico pediátrico y paliativo?:",
+      "options": [
+        "Consiste en mantener el plan terapéutico previamente establecido mientras siga existiendo alguna posibilidad de beneficio clínico, revisando solamente en caso de deterioro grave e irreversible.",
+        "Es un proceso en el que las medidas seleccionadas inicialmente se aplican de forma uniforme, siendo modificadas únicamente si hay consenso unánime entre el equipo clínico y la familia sobre una nueva orientación de objetivos.",
+        "Implica la revisión y ajuste continuo de los tratamientos, adaptando las intervenciones clínicas a los cambios en la situación clínica y los objetivos del paciente.",
+        "Supone únicamente la suspensión de todo tratamiento cuando un paciente entra en situación terminal."
+      ],
+      "correct": 2,
+      "keyRule": "Adecuación dinámica de las medidas (ADM) = revisión y ajuste continuo de los tratamientos según la evolución clínica y personal.",
+      "justification": "La adecuación dinámica de las medidas (ADM) tras el punto de inflexión consiste en adaptar de forma continua los objetivos y tratamientos a la situación clínica cambiante y a las necesidades del paciente y su familia.",
+      "distractors": [
+        "A y B describen planteamientos rígidos contrarios al carácter dinámico de la ADM.",
+        "D es falsa porque no consiste solo en suspender tratamientos sino en reorientarlos hacia el confort."
+      ],
+      "source": "Test dolor en la infancia.pdf (P7)",
+      "correctiveAction": "Comprender la ADM como un proceso continuo de reevaluación y ajuste proporcional de objetivos."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes opciones corresponde al Grupo 4 de la clasificación ACT modificada de pacientes tributarios de cuidados paliativos pediátricos?:",
+      "options": [
+        "Pacientes con enfermedades en las que existen tratamientos curativos posibles, aunque pueden fallar.",
+        "Pacientes con enfermedades en las que la muerte prematura es inevitable, aunque pueden atravesar largos periodos con tratamiento intensivo.",
+        "Pacientes con enfermedades progresivas sin posibilidad de curación, cuyo tratamiento es exclusivamente paliativo.",
+        "Pacientes con enfermedades no progresivas pero irreversibles, que presentan necesidades de cuidados complejos y posibilidad de muerte prematura."
+      ],
+      "correct": 3,
+      "keyRule": "ACT Grupo 4 = procesos irreversibles pero NO progresivos, con discapacidad grave y necesidades complejas.",
+      "justification": "En la clasificación ACT modificada (GO-PPaCS), el Grupo 4 engloba procesos irreversibles pero no progresivos, con discapacidad grave, gran vulnerabilidad a complicaciones y posibilidad de muerte prematura (como parálisis cerebral grave o síndromes polimalformativos).",
+      "distractors": [
+        "A corresponde al Grupo 1.",
+        "B corresponde al Grupo 2.",
+        "C corresponde al Grupo 3."
+      ],
+      "source": "Test dolor en la infancia.pdf (P8)",
+      "correctiveAction": "Repasar la descripción y ejemplos de los 5 grupos de la clasificación ACT modificada."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes enfermedades corresponde al Grupo 4 de la clasificación ACT modificada para cuidados paliativos pediátricos?:",
+      "options": [
+        "Fibrosis quística.",
+        "Leucemia linfoblástica aguda refractaria.",
+        "Parálisis cerebral infantil grave.",
+        "Mucopolisacaridosis tipo II."
+      ],
+      "correct": 2,
+      "keyRule": "Ejemplo clásico de Grupo 4 ACT = Parálisis cerebral infantil grave y síndromes polimalformativos.",
+      "justification": "La parálisis cerebral infantil grave es el ejemplo prototípico del Grupo 4 de la clasificación ACT modificada (enfermedades irreversibles no progresivas con discapacidad grave y necesidades complejas).",
+      "distractors": [
+        "A (fibrosis quística) pertenece al Grupo 2.",
+        "B (cáncer) pertenece al Grupo 1.",
+        "D (metabolopatía progresiva) pertenece al Grupo 3."
+      ],
+      "source": "Test dolor en la infancia.pdf (P9)",
+      "correctiveAction": "Memorizar los ejemplos tipo de cada grupo ACT (1: cáncer; 2: FQ/Duchenne; 3: metabolopatías; 4: PCI grave; 5: neonatos/perinatal)."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "¿A qué grupo de la clasificación ACT modificada corresponde un paciente pediátrico diagnosticado de leucemia linfoblástica aguda en tratamiento oncológico curativo?:",
+      "options": [
+        "Grupo 1: enfermedad que amenaza la vida y para la que existe tratamiento curativo posible, aunque puede fracasar.",
+        "Grupo 2: enfermedad en la que la muerte prematura es inevitable, con periodos prolongados de normalidad.",
+        "Grupo 3: enfermedad progresiva sin posibilidad de curación, únicamente paliativa.",
+        "Grupo 4: enfermedad no progresiva, pero irreversible, con necesidades complejas."
+      ],
+      "correct": 0,
+      "keyRule": "Cáncer en tratamiento curativo (con posibilidad de fracaso) = Grupo 1 ACT.",
+      "justification": "El Grupo 1 de la clasificación ACT modificada incluye enfermedades amenazantes para la vida con posibilidad de tratamiento curativo que puede fracasar, siendo ejemplo típico el cáncer infantil como la leucemia linfoblástica aguda.",
+      "distractors": [
+        "B, C y D corresponden a enfermedades sin curación posible, progresivas o secuelares no progresivas."
+      ],
+      "source": "Test dolor en la infancia.pdf (P10)",
+      "correctiveAction": "Asociar patologías oncológicas y cardiopatías congénitas con el Grupo 1 ACT."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Respecto al Grupo 5 de la clasificación ACT modificada para cuidados paliativos pediátricos, ¿cuál de las siguientes condiciones corresponde a este grupo?:",
+      "options": [
+        "Miopatía de Duchenne.",
+        "Parálisis cerebral infantil hemipléjica.",
+        "Prematuridad extrema con complicaciones respiratorias y neurológicas severas.",
+        "Leucemia linfoblástica aguda refractaria."
+      ],
+      "correct": 2,
+      "keyRule": "Grupo 5 ACT = neonatos y no nacidos con muy mal pronóstico o enfermedades incurables en periodo perinatal.",
+      "justification": "El Grupo 5 de la clasificación ACT modificada (GO-PPaCS) comprende a neonatos y no nacidos con muy mal pronóstico, potencialmente no supervivientes al parto o con enfermedades incurables en periodo perinatal, como la prematuridad extrema grave, trisomías 13/18 o anencefalia.",
+      "distractors": [
+        "A corresponde al Grupo 2.",
+        "B corresponde al Grupo 4 (en sus formas graves).",
+        "D corresponde al Grupo 1."
+      ],
+      "source": "Test dolor en la infancia.pdf (P11)",
+      "correctiveAction": "Recordar que el Grupo 5 añadido en la ACT modificada corresponde al ámbito perinatal y neonatal."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre los cuidados paliativos pediátricos:",
+      "options": [
+        "En el nivel uno se acepta la irreversibilidad del proceso y pasan al tercer nivel de asistencia.",
+        "En el segundo nivel la atención es prestada por profesionales con formación específica en atención paliativa.",
+        "El tercer nivel se destina a situaciones muy complejas.",
+        "Sólo en el tercer nivel, la dedicación de los profesionales es exclusiva en cuidados paliativos."
+      ],
+      "correct": 0,
+      "keyRule": "Nivel 1 (enfoque paliativo) = todos los profesionales proporcionan cuidados en cualquier ámbito, no deriva automáticamente al nivel 3.",
+      "justification": "Es incorrecta la opción 1 porque en el primer nivel (enfoque paliativo) todos los profesionales sanitarios aceptan la irreversibilidad del proceso y proporcionan los cuidados necesarios para el bienestar en cualquier ámbito asistencial; no implica el paso directo al tercer nivel, que se reserva exclusivamente para situaciones muy complejas.",
+      "distractors": [
+        "B, C y D describen correctamente los niveles 2 y 3 de atención en cuidados paliativos pediátricos."
+      ],
+      "source": "Test dolor en la infancia.pdf (P12)",
+      "correctiveAction": "Repasar las funciones de los tres niveles asistenciales en cuidados paliativos pediátricos."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones expresa la principal diferencia conceptual entre los cuidados paliativos y los cuidados de soporte en el paciente pediátrico?:",
+      "options": [
+        "Los cuidados de soporte se centran únicamente en el control de síntomas físicos, mientras que los cuidados paliativos incluyen el abordaje integral de necesidades físicas, psicoemocionales, sociales y espirituales, adaptándose a cualquier fase de la enfermedad.",
+        "Los cuidados paliativos solo se aplican cuando el paciente entra en fase terminal, mientras que los cuidados de soporte pueden iniciarse antes.",
+        "Los cuidados paliativos buscan acortar la supervivencia para evitar el sufrimiento, mientras que los cuidados de soporte prolongan la vida.",
+        "No existe diferencia, ambos términos se consideran sinónimos en la clínica pediátrica."
+      ],
+      "correct": 0,
+      "keyRule": "Cuidados paliativos = abordaje integral (físico, psicoemocional, social y espiritual) desde el diagnóstico; no solo fase terminal ni acortan la vida.",
+      "justification": "Entre las opciones propuestas, la 1 es la única válida al reflejar el abordaje integral multidimensional de los cuidados paliativos frente a los cuidados de soporte orientados al alivio sintomático durante el tratamiento activo.",
+      "distractors": [
+        "B es falsa porque los cuidados paliativos pediátricos comienzan al diagnóstico, no solo en fase terminal.",
+        "C es falsa porque los cuidados paliativos ni acortan ni alargan artificialmente la vida.",
+        "D es falsa porque existen matices conceptuales según la intención terapéutica concomitante."
+      ],
+      "source": "Test dolor en la infancia.pdf (P13)",
+      "correctiveAction": "Distinguir claramente el alcance temporal e integral de los cuidados paliativos frente a los cuidados de soporte."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Difícil",
+      "question": "Señale la respuesta incorrecta sobre la predicción clínica de supervivencia:",
+      "options": [
+        "Uno de los mecanismos más utilizados y validos es la experiencia clínica del profesional.",
+        "La predicción temporal tiende a sobreestimar la supervivencia 2-5 veces.",
+        "La predicción probabilística se realiza principalmente con la mediana de supervivencia por enfermedad.",
+        "La pregunta sorpresa es un método validado y de gran fiabilidad."
+      ],
+      "correct": 2,
+      "keyRule": "Predicción probabilística = estimación de la probabilidad de sobrevivir un tiempo determinado (la de mejor correlación clínica).",
+      "justification": "Según el temario, la predicción probabilística consiste en estimar la probabilidad de que un paciente sobreviva un tiempo determinado (siendo la que mejor correlación guarda con el resultado final), y no se define como el uso principal de la mediana de supervivencia por enfermedad.",
+      "distractors": [
+        "A y B figuran literalmente en el apartado de Predicción Clínica de Supervivencia.",
+        "D recoge la pregunta sorpresa integrada en instrumentos validados como NECPAL."
+      ],
+      "source": "Test dolor en la infancia.pdf (P14)",
+      "correctiveAction": "Repasar los cuatro métodos de predicción clínica de supervivencia (experiencia clínica, probabilística, temporal y pregunta sorpresa)."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "La predicción clínica de supervivencia es mucho más compleja en la población pediátrica debido a todo lo siguiente, excepto:",
+      "options": [
+        "Heterogenicidad diagnóstica.",
+        "Amplia dispersión de trayectorias.",
+        "Evolución similar en estadios finales.",
+        "Falta de herramientas validadas en esta población."
+      ],
+      "correct": 2,
+      "keyRule": "Complejidad de la PCS en pediatría: heterogeneidad diagnóstica, diferencias evolutivas, dispersión de trayectorias y falta de herramienta validada.",
+      "justification": "La predicción clínica de supervivencia en pediatría es más compleja precisamente por la heterogeneidad diagnóstica, las diferencias evolutivas, la amplia dispersión de trayectorias clínicas y la ausencia de una herramienta universalmente validada, no existiendo una evolución similar en estadios finales.",
+      "distractors": [
+        "A, B y D son causas reales de la mayor complejidad pronóstica en pediatría."
+      ],
+      "source": "Test dolor en la infancia.pdf (P15)",
+      "correctiveAction": "Recordar los factores que dificultan el pronóstico de supervivencia en paliativos pediátricos."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale cual es el único instrumento multidimensional validado diseñado para evaluar síntomas en pacientes pediátricos con cáncer:",
+      "options": [
+        "Índice Karnofsky.",
+        "Edmonton Symptom Assessment System.",
+        "Test Zubrod.",
+        "Memorial Symptom Assessment Scale (MSAS)."
+      ],
+      "correct": 3,
+      "keyRule": "Evaluación multidimensional de síntomas en cáncer pediátrico = Memorial Symptom Assessment Scale (MSAS: MSAS-Child y MSAS-Teen).",
+      "justification": "La Memorial Symptom Assessment Scale (MSAS), con versiones adaptadas MSAS-Child (7-12 años) y MSAS-Teen (adolescentes), es el instrumento multidimensional validado y recomendado en pediatría para evaluar la frecuencia, gravedad y malestar de los síntomas en pacientes con cáncer.",
+      "distractors": [
+        "A y C valoran funcionalidad/estado general, no multidimensionalidad sintomática.",
+        "B (ESAS) es un instrumento originalmente de adultos."
+      ],
+      "source": "Test dolor en la infancia.pdf (P16)",
+      "correctiveAction": "Asociar MSAS (MSAS-Child y MSAS-Teen) con la valoración multidimensional de síntomas en oncología pediátrica."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Entre las cinco preguntas sistemáticas para valorar la predicción clínica de supervivencia, no se encuentra:",
+      "options": [
+        "¿Cuál es la situación nutricional?",
+        "¿Qué años tiene?",
+        "¿Qué síntomas tiene?",
+        "¿Qué actividad puede realizar el enfermo?"
+      ],
+      "correct": 1,
+      "keyRule": "5 preguntas sistemáticas de PCS: actividad, síntomas, situación cognitiva, situación nutricional y datos analíticos.",
+      "justification": "Las cinco preguntas sistemáticas para disminuir la variabilidad en la predicción clínica de supervivencia evalúan: 1) actividad capaz de realizar, 2) síntomas, 3) situación cognitiva, 4) situación nutricional y 5) datos analíticos; la edad (\"¿qué años tiene?\") no forma parte de ellas.",
+      "distractors": [
+        "A, C y D corresponden literalmente a tres de las cinco preguntas sistemáticas de la PCS."
+      ],
+      "source": "Test dolor en la infancia.pdf (P17)",
+      "correctiveAction": "Memorizar las 5 preguntas sistemáticas de la predicción clínica de supervivencia."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "La escala Lansky es utilizada para:",
+      "options": [
+        "Valoración clínica de supervivencia.",
+        "Presencia de delirium en la población pediátrica.",
+        "Valoración funcional pediátrica.",
+        "Valoración signos y síntomas de agonía."
+      ],
+      "correct": 2,
+      "keyRule": "Escala de Lansky = evaluación funcional pediátrica (< 16 años), equivalente al Karnofsky del adulto.",
+      "justification": "La escala de Lansky es un instrumento de evaluación funcional específico para pacientes pediátricos (principalmente menores de 16 años) que mide autonomía y actividad mediante la observación del juego, actividades cotidianas y dependencia.",
+      "distractors": [
+        "A corresponde a modelos como PaPaS, PaP Score o PPI.",
+        "B y D no son el objeto de la escala de Lansky (la agonía se valora con Menten)."
+      ],
+      "source": "Test dolor en la infancia.pdf (P18)",
+      "correctiveAction": "Asociar la escala de Lansky con valoración funcional pediátrica (equivalente al Karnofsky en adultos)."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "¿A partir de qué puntuación de la escala de Lansky se considera que se deben iniciar cuidados paliativos intensivos en pediatría?:",
+      "options": [
+        "90.",
+        "70.",
+        "60.",
+        "30."
+      ],
+      "correct": 2,
+      "keyRule": "Lansky < 60 = alta dependencia y necesidad de cuidados paliativos intensivos.",
+      "justification": "En la escala de Lansky (rango de 0 a 100), los valores bajos por debajo de 60 puntos indican alta dependencia y limitación funcional, señalando la necesidad de cuidados paliativos intensivos.",
+      "distractors": [
+        "A y B reflejan autonomía normal o limitación leve.",
+        "D (30) indica encamamiento/silla casi todo el tiempo, pero el punto de corte indicado en el temario es < 60."
+      ],
+      "source": "Test dolor en la infancia.pdf (P19)",
+      "correctiveAction": "Memorizar los puntos de corte funcionales: Karnofsky < 30 (< 2 semanas), ECOG ≥ 2, Lansky < 60."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "No es un ítem para tener en cuenta en el instrumento PaPaS-scale:",
+      "options": [
+        "Necesidad de fármacos de rescate.",
+        "Resultado del tratamiento dirigido.",
+        "Estado funcional del paciente.",
+        "Preferencia de familia, pacientes o profesionales sanitarios."
+      ],
+      "correct": 0,
+      "keyRule": "PaPaS-scale evalúa 5 dominios: esperanza de vida, resultado del tratamiento dirigido, estado funcional, carga de síntomas y preferencias.",
+      "justification": "La Paediatric Palliative Screening Scale (PaPaS-scale) evalúa cinco dominios: esperanza de vida estimada, resultado del tratamiento dirigido, estado funcional del paciente, carga de síntomas/problemas y preferencias del paciente, familia o profesionales sanitarios; no incluye específicamente la necesidad de fármacos de rescate.",
+      "distractors": [
+        "B, C y D son tres de los cinco dominios oficiales de la PaPaS-scale."
+      ],
+      "source": "Test dolor en la infancia.pdf (P20)",
+      "correctiveAction": "Repasar los 5 dominios y umbrales (≥ 10, ≥ 15, ≥ 25 puntos) de la escala PaPaS."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Indique cuál de los siguientes instrumentos se puede utilizar en la población pediátrica para la estimación de la supervivencia:",
+      "options": [
+        "Palliative Prognostic Score.",
+        "Palliative Prognostic Index.",
+        "Paediatric Palliative Prognostic Score.",
+        "Todas son correctas."
+      ],
+      "correct": 3,
+      "keyRule": "Modelos predictivos validados/utilizados en pediatría: PaP Score, PPI y escalas pediátricas específicas como PaPaS.",
+      "justification": "En el paciente oncológico pediátrico existen distintos modelos predictivos (procedentes de adultos y validados para pediatría o específicos pediátricos) utilizados para orientar la estimación de supervivencia y necesidades paliativas, incluyendo el Palliative Prognostic Score (PaP Score), el Palliative Prognostic Index (PPI) y las escalas pediátricas específicas.",
+      "distractors": [
+        "A, B y C son instrumentos válidos dentro de los modelos predictivos recogidos en el tema."
+      ],
+      "source": "Test dolor en la infancia.pdf (P21)",
+      "correctiveAction": "Identificar PaP Score, PPI y PaPaS/NECPAL dentro de los modelos predictivos en cuidados paliativos."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Difícil",
+      "question": "Señale cual no es un criterio incluido como altamente complejo en el IDC-Pal:",
+      "options": [
+        "Presencia de familia disfuncional.",
+        "Cambio brusco en el nivel de autonomía funcional.",
+        "Riesgo de suicidio.",
+        "Presencia de síntomas refractarios."
+      ],
+      "correct": 1,
+      "keyRule": "IDC-Pal: 'cambio brusco en el nivel de autonomía funcional' es elemento COMPLEJO, no altamente complejo.",
+      "justification": "En la herramienta IDC-Pal, la familia disfuncional, el riesgo de suicidio y los síntomas refractarios son elementos altamente complejos (AC), mientras que el cambio brusco en el nivel de autonomía funcional está clasificado como elemento complejo (C).",
+      "distractors": [
+        "A, C y D figuran en la tabla de elementos altamente complejos del IDC-Pal."
+      ],
+      "source": "Test dolor en la infancia.pdf (P22)",
+      "correctiveAction": "Distinguir entre elementos complejos (C) y altamente complejos (AC) del instrumento IDC-Pal."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Un síntoma que no puede ser adecuadamente controlado con los tratamientos disponibles, aplicados por médicos expertos, en un plazo de tiempo razonable, sin comprometer la conciencia del paciente recibe el nombre de:",
+      "options": [
+        "Síntoma de difícil control.",
+        "Síntoma incontrolable.",
+        "Síntoma refractario.",
+        "Síntoma intolerable."
+      ],
+      "correct": 2,
+      "keyRule": "Síntoma refractario (SECPAL) = no controlado en plazo razonable por expertos sin comprometer la conciencia → indicación de sedación paliativa.",
+      "justification": "Según la definición de la SECPAL, un síntoma refractario es aquel que no puede ser adecuadamente controlado con los tratamientos disponibles aplicados por médicos expertos en un plazo de tiempo razonable sin comprometer la conciencia del paciente, pudiendo requerir sedación paliativa.",
+      "distractors": [
+        "A requiere intervención terapéutica intensiva más allá de los medios habituales, pero se controla sin alterar la conciencia.",
+        "B y D no corresponden a la definición estandarizada de SECPAL."
+      ],
+      "source": "Test dolor en la infancia.pdf (P23)",
+      "correctiveAction": "Diferenciar síntoma de difícil control vs síntoma refractario (SECPAL)."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Aquel síntoma que requiere una intervención terapéutica intensiva, más allá de los medios habituales, para su control, pero sin alterar la conciencia el paciente recibe en nombre de:",
+      "options": [
+        "Síntoma de difícil control.",
+        "Síntoma incontrolable.",
+        "Síntoma refractario.",
+        "Síntoma intolerable."
+      ],
+      "correct": 0,
+      "keyRule": "Síntoma de difícil control = requiere intervención intensiva más allá de lo habitual, pero SÍ se controla sin alterar la conciencia.",
+      "justification": "El síntoma de difícil control es aquel que exige una intervención terapéutica intensiva más allá de los medios habituales para lograr su control, sin necesidad de comprometer el nivel de conciencia del paciente.",
+      "distractors": [
+        "C no logra controlarse sin comprometer la conciencia.",
+        "B y D no son términos de la clasificación clínica SECPAL."
+      ],
+      "source": "Test dolor en la infancia.pdf (P24)",
+      "correctiveAction": "Recordar la distinción clave entre síntoma de difícil control y refractario: si se controla sin alterar la conciencia, es de difícil control."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta para el manejo de la anorexia en el paciente terminal:",
+      "options": [
+        "Aprovechar las primeras horas del día para la ingesta, suelen tener más apetito.",
+        "Evitar la monotonía: buena presentación, platos atractivos a la vista...",
+        "Evitar alimentos azucarados, sacian más rápido y disminuyen la ingesta global.",
+        "Ofrecer los alimentos favoritos, independientemente de su composición."
+      ],
+      "correct": 2,
+      "keyRule": "Anorexia en paliativos: sin restricciones, ni horarios ni alimentos prohibidos ('lo que apetezca, cuando apetezca').",
+      "justification": "En el manejo de la anorexia en el paciente terminal se recomienda evitar restricciones, sin horarios ni alimentos prohibidos, ofreciendo lo que apetezca. La restricción de alimentos y bebidas dulces entre comidas pertenece a los cuidados de la xerostomía, no a la anorexia.",
+      "distractors": [
+        "A, B y D son recomendaciones correctas para el manejo no farmacológico de la anorexia."
+      ],
+      "source": "Test dolor en la infancia.pdf (P25)",
+      "correctiveAction": "Diferenciar medidas dietéticas de anorexia (dieta a la carta sin restricciones) frente a xerostomía (evitar dulces entre horas)."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta incorrecta sobre la xerostomía en el paciente terminal:",
+      "options": [
+        "Su presencia aumenta el riesgo de desarrollar aftas, xerostomía, glositis y gingivitis, entre otras.",
+        "Es esencial la higiene mecánica estricta de la boca para evitar complicaciones.",
+        "Tras el cepillado, se recomienda el uso de enjuagues bucales con antisépticos orales, evitando aquellos que tengan alcohol.",
+        "Puede aparecer como efecto secundario de fármacos colinérgicos."
+      ],
+      "correct": 3,
+      "keyRule": "La xerostomía (boca seca) es efecto secundario de fármacos ANTICOLINÉRGICOS, no colinérgicos.",
+      "justification": "Es incorrecta la opción 4 porque la xerostomía se produce como efecto secundario de fármacos con actividad anticolinérgica (como atropina, hioscina, ciertos antidepresivos o benzodiacepinas), mientras que los fármacos colinérgicos (como la pilocarpina) estimulan la salivación.",
+      "distractors": [
+        "A, B y C recogen medidas y riesgos reales asociados a la xerostomía en el paciente terminal."
+      ],
+      "source": "Test dolor en la infancia.pdf (P26)",
+      "correctiveAction": "Recordar que los anticolinérgicos secan la boca (xerostomía) y los colinérgicos (pilocarpina) estimulan la salivación."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre las náuseas y vómitos en el paciente terminal:",
+      "options": [
+        "El síndrome caquexia-astenia-anorexia puede ser una de las causas, siendo de difícil control.",
+        "La dexametasona es poco eficaz cuando se produce la estimulación del vómito a nivel central.",
+        "Si es secundario al uso de opiáceos deben disminuirse las dosis hasta que aparezca la tolerancia.",
+        "En pacientes con extrapiramidalismo deben priorizarse el uso metoclopramida y/o haloperidol."
+      ],
+      "correct": 0,
+      "keyRule": "Causas de náuseas/vómitos en paliativos: opioides (tolerancia en 5-7 días), radio/quimioterapia y propia enfermedad (incluido síndrome caquexia-astenia-anorexia).",
+      "justification": "Entre las causas ligadas a la propia enfermedad terminal de las náuseas y vómitos figura el síndrome caquexia-astenia-anorexia (junto a alteraciones metabólicas, obstrucción intestinal o afectación del SNC).",
+      "distractors": [
+        "B es falsa porque la dexametasona es fármaco de elección en náuseas/vómitos (junto a granisetrón o en metástasis cerebrales).",
+        "C es falsa porque las náuseas por opioides ceden por tolerancia en 5-7 días tratándose con antieméticos, sin reducir el analgésico.",
+        "D es falsa porque en riesgo de extrapiramidalismo se prefiere domperidona al no atravesar la barrera hematoencefálica."
+      ],
+      "source": "Test dolor en la infancia.pdf (P27)",
+      "correctiveAction": "Repasar el manejo de náuseas y vómitos en paliativos (granisetrón, dexametasona, domperidona en extrapiramidalismo)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Difícil",
+      "question": "Señale la respuesta incorrecta sobre el tratamiento del estreñimiento en el contexto del paciente terminal:",
+      "options": [
+        "Los fármacos conocidos como \"PAMORA\" bloquean el efecto opioide sobre el intestino sin afectar a los efectos sobre el control del dolor.",
+        "No se recomienda el uso de laxantes tipo fibra para el alivio de este tipo de estreñimiento.",
+        "Si pasan más de dos días sin deposición y aparecen vómitos fecaloideos, puede estar indicado un enema de limpieza en posición Trendelembur, siempre que sea posible.",
+        "El enema modificado indicado debe incluir 250 ml de enema + 100 ml de aceite de almendras y 50 ml de agua templada con sonda rectal."
+      ],
+      "correct": 2,
+      "keyRule": "Ante vómitos fecaloideos (sospecha de obstrucción) y en posición de Trendelenburg NO está indicado un enema de limpieza (el enema se administra en decúbito lateral izquierdo/Sims y se reserva a desimpactación tras descartar obstrucción).",
+      "justification": "Es incorrecta la opción 3 porque la aparición de vómitos fecaloideos obliga a descartar obstrucción intestinal (contraindicación de enemas de limpieza), y la posición correcta para la administración de un enema es el decúbito lateral izquierdo (posición de Sims), no Trendelenburg.",
+      "distractors": [
+        "A es correcta: los PAMORA (metilnaltrexona, naloxegol, naldemedina) son antagonistas periféricos de opioides que no afectan la analgesia central.",
+        "B es correcta: se recomienda evitar la fibra en ingestas bajas de líquidos.",
+        "D describe una mezcla clásica de enema de limpieza modificado."
+      ],
+      "source": "Test dolor en la infancia.pdf (P28)",
+      "correctiveAction": "Recordar que en el estreñimiento terminal se evita el uso crónico de la vía rectal y se descarta impactación/obstrucción."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "No es una señal de disfagia en el paciente terminal pediátrico:",
+      "options": [
+        "Acortamiento de las tomas.",
+        "Tos durante la ingesta.",
+        "Necesidad de espesantes.",
+        "Deficiente gestión oral."
+      ],
+      "correct": 0,
+      "keyRule": "Señales de alarma de disfagia = ALARGAMIENTO de las tomas (no acortamiento), espesantes, deficiente gestión oral y tos.",
+      "justification": "Debe sospecharse disfagia ante el alargamiento de las tomas alimenticias (no su acortamiento), necesidad de espesantes, deficiente gestión oral con salida excesiva de contenido, tos durante la ingesta o dificultad respiratoria.",
+      "distractors": [
+        "B, C y D son señales de alarma características de disfagia en el paciente paliativo pediátrico."
+      ],
+      "source": "Test dolor en la infancia.pdf (P29)",
+      "correctiveAction": "Asociar la disfagia con el alargamiento de las tomas alimenticias."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Señale que instrumento permite valorar la calidad de las heces en niños lactantes:",
+      "options": [
+        "Escala Bristol.",
+        "Escala Ámsterdam.",
+        "Índice de función intestinal.",
+        "Criterios Roma IV."
+      ],
+      "correct": 1,
+      "keyRule": "Valoración de heces en lactantes (pañal) = Escala de Ámsterdam; en niños mayores/adultos = Escala de Bristol.",
+      "justification": "Aunque el tema cita la escala Bristol y la escala Ámsterdam para valorar frecuencia, consistencia y características de las deposiciones, la escala específica diseñada y validada para lactantes que usan pañal es la escala Ámsterdam.",
+      "distractors": [
+        "A (Bristol) se emplea en niños mayores y adultos con control de esfínteres.",
+        "C y D no son escalas de valoración visual de heces en lactantes."
+      ],
+      "source": "Test dolor en la infancia.pdf (P30)",
+      "correctiveAction": "Diferenciar Escala Ámsterdam (lactantes) de Escala Bristol (niños mayores/adultos)."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "¿Cuál de las siguientes afirmaciones es correcta respecto al abordaje de la sialorrea en pacientes pediátricos con cuidados paliativos?:",
+      "options": [
+        "El tratamiento de primera línea suele ser la cirugía de las glándulas salivales, dado su rápido efecto.",
+        "En niños con parálisis cerebral infantil en paliativos, la sialorrea suele estar causada por hipersecreción de saliva y mejora con la suspensión de fármacos anticolinérgicos.",
+        "El abordaje inicial debe ser no farmacológico (logopedia y rehabilitación oral), reservando anticolinérgicos o toxina botulínica para casos refractarios o severos.",
+        "La radioterapia es una opción segura y de primera elección en la infancia."
+      ],
+      "correct": 2,
+      "keyRule": "Sialorrea en paliativos pediátricos: 1.º logopedia/estimulación neurosensorial; refractarios = anticolinérgicos; graves = toxina botulínica y último término cirugía.",
+      "justification": "El abordaje inicial de la sialorrea debe ser individualizado y no farmacológico (tratamiento logopédico y estimulación neurosensorial), reservando los fármacos anticolinérgicos (trihexifenidilo, glicopirrolato, escopolamina) para casos refractarios y la toxina botulínica o cirugía para casos graves.",
+      "distractors": [
+        "A es falsa porque la cirugía es el último recurso.",
+        "B es falsa porque los anticolinérgicos disminuyen la salivación (su suspensión empeoraría el babeo).",
+        "D es falsa porque la radioterapia no es de primera elección ni segura en la infancia."
+      ],
+      "source": "Test dolor en la infancia.pdf (P31)",
+      "correctiveAction": "Repasar el escalonamiento terapéutico de la sialorrea en pediatría paliativa."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "No es una medida adecuada para el alivio del estreñimiento en el contexto del paciente terminal:",
+      "options": [
+        "Los enemas solo se deben utilizar si existe necesidad de desimpactación fecal.",
+        "Si existe baja ingesta de líquidos, no se recomienda el uso de fibra.",
+        "En caso de estreñimiento inducido por opioides se valora la metilnaltrexona.",
+        "El polientinglicol se considera un fármaco poco seguro en esta fase."
+      ],
+      "correct": 3,
+      "keyRule": "Polietilenglicol (PEG) = laxante osmótico oral SEGURO y eficaz de primera línea en paliativos pediátricos.",
+      "justification": "Es incorrecta la opción 4 porque el polietilenglicol (PEG) es precisamente el laxante osmótico oral de elección por ser seguro y eficaz tanto para mantenimiento (0,2-0,8 g/kg/día) como para desimpactación (1-1,5 g/kg/día).",
+      "distractors": [
+        "A, B y C son medidas adecuadas y recogidas textualmente en el abordaje del estreñimiento terminal."
+      ],
+      "source": "Test dolor en la infancia.pdf (P32)",
+      "correctiveAction": "Recordar que el polietilenglicol es seguro y eficaz tanto en mantenimiento como en desimpactación."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale cual es el único instrumento específico para valorar la disnea en el paciente terminal:",
+      "options": [
+        "Escala de Borg.",
+        "Escala Observacional del distrés respiratorio.",
+        "Escala British Medical Research Council (MRC).",
+        "Todas son correctas."
+      ],
+      "correct": 1,
+      "keyRule": "Seguimiento de la disnea en el paciente terminal/adolescente = Escala Observacional de Distrés Respiratorio (RDOS).",
+      "justification": "En el temario se señala la Escala Observacional de Distrés Respiratorio (RDOS) como instrumento específico de valoración observacional y seguimiento de la disnea en el paciente terminal (donde puntuaciones ≥ 3 sugieren disnea significativa con indicación de manejo farmacológico).",
+      "distractors": [
+        "A (Borg) mide el esfuerzo/disnea percibida de forma general.",
+        "C (MRC) valora la disnea crónica asociada a actividades en patología respiratoria estable."
+      ],
+      "source": "Test dolor en la infancia.pdf (P33)",
+      "correctiveAction": "Recordar la escala RDOS y su punto de corte (≥ 3 puntos) en disnea terminal."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "No es un ítem para tener en cuenta en la escala observacional de distrés respiratorio:",
+      "options": [
+        "Aleteo nasal.",
+        "Expresión facial de miedo.",
+        "Frecuencia cardiaca.",
+        "Presencia del delirium."
+      ],
+      "correct": 3,
+      "keyRule": "Ítems RDOS (8): FC, FR, inquietud psicomotriz, respiración paradójica, musculatura accesoria, quejido, aleteo nasal y expresión de miedo.",
+      "justification": "La Escala Observacional de Distrés Respiratorio (RDOS) evalúa 8 ítems puntuados de 0 a 2: frecuencia cardiaca, frecuencia respiratoria, inquietud psicomotriz, respiración paradójica, utilización de musculatura accesoria, quejido respiratorio, aleteo nasal y expresión facial de miedo; no incluye la presencia de delirium.",
+      "distractors": [
+        "A, B y C son ítems incluidos en la tabla oficial de la escala RDOS."
+      ],
+      "source": "Test dolor en la infancia.pdf (P34)",
+      "correctiveAction": "Repasar los 8 ítems que componen la escala RDOS."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Difícil",
+      "question": "Señale la respuesta correcta sobre el dronabinol:",
+      "options": [
+        "Se utiliza para el manejo de la sialorrea.",
+        "Regula los centros del vómito y del hambre.",
+        "Está indicado en adultos y uso compasivo en pediatría.",
+        "Su uso está limitado a visado y bajo prescripción de dos facultativos."
+      ],
+      "correct": 1,
+      "keyRule": "Dronabinol (THC) = derivado del cannabis con efecto orexígeno y antiemético (actúa sobre centros del vómito y del hambre).",
+      "justification": "El dronabinol (tetrahidrocannabinol) es un derivado del cannabis utilizado como orexígeno y antiemético al actuar sobre los centros del vómito y del hambre (en España no está comercializado, pudiendo emplearse en casos concretos bajo autorización de la AEMPS).",
+      "distractors": [
+        "A es falsa porque no se usa para la sialorrea, sino para caquexia-anorexia/náuseas.",
+        "C y D no corresponden a la descripción exacta del tema (el temario indica que no está comercializado en España y requiere autorización de la AEMPS en casos concretos)."
+      ],
+      "source": "Test dolor en la infancia.pdf (P35)",
+      "correctiveAction": "Recordar que el dronabinol (THC) estimula el apetito y controla el vómito, y en España requiere autorización de la AEMPS."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "¿Qué instrumento se utiliza para la valoración de la astenia en el paciente paliativo pediátrico?:",
+      "options": [
+        "Lasnky.",
+        "Escala de Hockenberry.",
+        "Escala ECOG.",
+        "Escala Ashworth modificada."
+      ],
+      "correct": 1,
+      "keyRule": "Valoración subjetiva de astenia en pediatría paliativa = Escala de Hockenberry.",
+      "justification": "La evaluación de la astenia en cuidados paliativos pediátricos es fundamentalmente subjetiva y se apoya en la Escala de Hockenberry para pediatría, que incluye cuestionarios para el niño, padres/cuidadores y profesional sanitario.",
+      "distractors": [
+        "A (Lansky) valora la capacidad funcional y autonomía a través del juego en menores de 16 años.",
+        "C (ECOG) valora la capacidad funcional y autonomía en actividades diarias en oncología.",
+        "D (Ashworth modificada) evalúa la espasticidad muscular."
+      ],
+      "source": "Test dolor en la infancia.pdf (P36)",
+      "correctiveAction": "Asociar la Escala de Hockenberry con la valoración de la astenia en cuidados paliativos pediátricos."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre los posibles síntomas de una crisis de disautonomía en el paciente terminal pediátrico:",
+      "options": [
+        "Xerosis.",
+        "Retención urinaria.",
+        "Taquipnea.",
+        "Alteraciones en la tensión arterial."
+      ],
+      "correct": 0,
+      "keyRule": "Crisis de disautonomía cursa con diaforesis, taquipnea, alteraciones de TA y retención urinaria; NO xerosis.",
+      "justification": "Las crisis de disautonomía (tormenta autonómica o simpática) se manifiestan con hiperactividad autonómica: diaforesis (sudoración profusa), taquipnea, taquicardia, alteraciones en la tensión arterial y retención urinaria; la xerosis (sequedad cutánea/mucosa) no es característica de estas crisis.",
+      "distractors": [
+        "B, C y D sí son manifestaciones clínicas compatibles con una crisis de disautonomía."
+      ],
+      "source": "Test dolor en la infancia.pdf (P37)",
+      "correctiveAction": "Distinguir los signos de hiperactividad simpática en la disautonomía (diaforesis, taquipnea, HTA) de la xerosis."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "El dolor que se describe como de larga duración, desesperante, severo, quemante y constante recibe el nombre de:",
+      "options": [
+        "Dolor neuropático.",
+        "Dolor mixto.",
+        "Dolor nociplástico.",
+        "Dolor nociceptivo."
+      ],
+      "correct": 0,
+      "keyRule": "Dolor neuropático = sin estímulo concreto, larga duración, desesperante, severo, quemante, constante y con paroxismos.",
+      "justification": "El dolor neuropático se origina por una actividad neuronal anormal debida a lesión del SNC o periférico (sin estímulo concreto) y se describe clásicamente como de larga duración, desesperante, severo, quemante y constante con paroxismos.",
+      "distractors": [
+        "B combina componente nociceptivo y neuropático.",
+        "C cursa con aumento de sensibilidad sin lesión física aparente ni activación nociceptiva clásica.",
+        "D responde a estímulos sobre nociceptores somáticos o viscerales."
+      ],
+      "source": "Test dolor en la infancia.pdf (P38)",
+      "correctiveAction": "Repasar la descripción semiológica del dolor neuropático frente al nociceptivo y nociplástico."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "El dolor producido por un estornudo es del tipo:",
+      "options": [
+        "Volitivo.",
+        "Procedimental.",
+        "No volitivo.",
+        "Nociplástico."
+      ],
+      "correct": 2,
+      "keyRule": "Dolor incidental no volitivo = precipitado por un acto involuntario (toser, estornudar).",
+      "justification": "Dentro de la clasificación del dolor según el curso, el dolor incidental puede ser volitivo (por acción voluntaria como caminar), no volitivo (precipitado por un acto involuntario como toser o estornudar) o procedimental (relacionado con actos terapéuticos).",
+      "distractors": [
+        "A corresponde a acciones voluntarias como caminar.",
+        "B se asocia a procedimientos o curas.",
+        "D es una clasificación por mecanismo neurofisiológico, no por curso."
+      ],
+      "source": "Test dolor en la infancia.pdf (P39)",
+      "correctiveAction": "Diferenciar los tres subtipos de dolor incidental: volitivo, no volitivo y procedimental."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Según el curso del dolor puede ser:",
+      "options": [
+        "Agudo.",
+        "Basal.",
+        "Crónico.",
+        "Leve."
+      ],
+      "correct": 1,
+      "keyRule": "Según el curso: continuo o basal, intermitente, irruptivo e incidental.",
+      "justification": "En la clasificación del dolor, según su curso o evolución temporal diaria se divide en continuo o basal, intermitente, irruptivo e incidental. Agudo y crónico atienden al criterio temporal (> 3 meses) y leve a la intensidad.",
+      "distractors": [
+        "A y C clasifican el dolor según el tiempo de evolución (hasta 3 meses o más de 3 meses).",
+        "D clasifica el dolor según la intensidad."
+      ],
+      "source": "Test dolor en la infancia.pdf (P40)",
+      "correctiveAction": "Repasar la tabla de clasificación del dolor (mecanismo, curso, tiempo e intensidad)."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "El dolor percibido ante un estímulo no doloroso como, por ejemplo, el agua de la ducha recibe el nombre de:",
+      "options": [
+        "Alodinia.",
+        "Hiperpatia.",
+        "Hiperalgesia.",
+        "Radiculagia."
+      ],
+      "correct": 0,
+      "keyRule": "Alodinia = dolor percibido ante un estímulo inocuo (agua de la ducha, roce de la ropa).",
+      "justification": "La alodinia es la percepción de dolor ante un estímulo inocuo o no doloroso, como el agua de la ducha o el roce de las sábanas o la ropa, siendo característica del paciente terminal y del dolor neuropático.",
+      "distractors": [
+        "B es un dolor aumentado ante un estímulo repetitivo.",
+        "C es una respuesta exagerada al dolor ante un estímulo lesivo de baja intensidad.",
+        "D es dolor a lo largo de la distribución de una o más raíces sensitivas."
+      ],
+      "source": "Test dolor en la infancia.pdf (P41)",
+      "correctiveAction": "Distinguir alodinia (estímulo inocuo) de hiperalgesia (estímulo lesivo leve) e hiperpatía (estímulo repetitivo)."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "En España, la guía de recomendaciones prácticas en enfermería sobre el dolor neuropático periférico ofrece el acrónimo A-L-I-C-I-A para la valoración sistemática y adecuada del dolor crónico. ¿Con que se corresponde la segunda A?:",
+      "options": [
+        "Agravamiento.",
+        "Aparición.",
+        "Alivio.",
+        "Ayuda (necesidad)."
+      ],
+      "correct": 2,
+      "keyRule": "Acrónimo ALICIA: Aparición, Localización, Irradiación, Características, Intensidad, Alivio.",
+      "justification": "El acrónimo A-L-I-C-I-A empleado en enfermería para valorar el dolor corresponde a: Aparición (¿cuándo?), Localización (¿dónde?), Irradiación (¿se va hacia algún lado?), Características (¿cómo es?), Intensidad (¿cuánto duele?) y Alivio (¿con qué se alivia?).",
+      "distractors": [
+        "B corresponde a la primera A del acrónimo.",
+        "A y D no forman parte del acrónimo A-L-I-C-I-A."
+      ],
+      "source": "Test dolor en la infancia.pdf (P42)",
+      "correctiveAction": "Memorizar los seis componentes del acrónimo ALICIA."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes no es un instrumento adecuado para la valoración del dolor agudo:",
+      "options": [
+        "Escala Wong-Baker.",
+        "Escala PAINAD.",
+        "Escala Verbal Simple.",
+        "Escala Visual Analógica."
+      ],
+      "correct": 1,
+      "keyRule": "PAINAD = escala específica para dolor en demencia avanzada (adulto/anciano), no pediátrica.",
+      "justification": "La escala PAINAD (Pain Assessment in Advanced Dementia) está diseñada específicamente para valorar el dolor en pacientes con demencia avanzada incapaces de comunicarse, por lo que no corresponde a la valoración del dolor agudo en pediatría, a diferencia de Wong-Baker, la Escala Verbal Simple y la Escala Visual Analógica.",
+      "distractors": [
+        "A, C y D son escalas unidimensionales subjetivas recogidas en el temario para valorar el dolor agudo."
+      ],
+      "source": "Test dolor en la infancia.pdf (P43)",
+      "correctiveAction": "Identificar las escalas unidimensionales subjetivas y objetivas validadas en pediatría frente a PAINAD."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de los siguientes instrumentos para la valoración del dolor, tiene en cuenta la prematuridad:",
+      "options": [
+        "Escala NIPS.",
+        "COMFORT-B.",
+        "COMFORT Neo.",
+        "Escala PIPP-R."
+      ],
+      "correct": 3,
+      "keyRule": "PIPP-R (Premature Infant Pain Profile-Revised) incluye la edad gestacional (prematuridad) en su puntuación.",
+      "justification": "La escala PIPP-R (Premature Infant Pain Profile Revisado) está creada específicamente para recién nacidos a término y pretérmino (28-40 semanas de gestación) e incorpora la edad gestacional y el estado basal como parámetros de ajuste.",
+      "distractors": [
+        "A (NIPS) valora neonatos de 0-1 mes mediante 6 parámetros sin ponderar edad gestacional.",
+        "B (COMFORT-B) se utiliza en UCIP.",
+        "C (COMFORT Neo) evalúa sedo-analgesia en neonatos con ventilación mecánica sin ponderar la edad gestacional."
+      ],
+      "source": "Test dolor en la infancia.pdf (P44)",
+      "correctiveAction": "Asociar PIPP-R con la valoración del dolor que pondera edad gestacional y estado conductual basal."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre las características del dolor en pediatría:",
+      "options": [
+        "La inmadurez de las vías cerebrales y la plasticidad neuronal, producen una mayor sensibilidad y menor capacidad de adaptación al dolor.",
+        "La ansiedad situacional aumenta el umbral de dolor, aumentando la percepción dolorosa frente a procedimientos médicos o situaciones estresantes.",
+        "Los niños, tienen mayor cantidad de terminaciones nerviosas nociceptivas a nivel de la dermis.",
+        "El aprendizaje, las creencias y el entorno modulan la tolerancia al dolor y la capacidad de comunicarlo."
+      ],
+      "correct": 1,
+      "keyRule": "La ansiedad situacional DISMINUYE el umbral del dolor (no lo aumenta), incrementando la percepción dolorosa.",
+      "justification": "Es incorrecta la opción 2 porque la ansiedad situacional disminuye el umbral del dolor, haciendo que el niño perciba el estímulo como doloroso antes y con mayor intensidad frente a procedimientos médicos o situaciones estresantes.",
+      "distractors": [
+        "A, C y D son afirmaciones correctas sobre la fisiología y características del dolor en la población pediátrica."
+      ],
+      "source": "Test dolor en la infancia.pdf (P45)",
+      "correctiveAction": "Recordar que menor umbral = mayor sensibilidad al dolor (la ansiedad, el miedo y el cansancio disminuyen el umbral)."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes fármacos pertenece al primer escalón de la escala analgésica de la OMS?:",
+      "options": [
+        "Naproxeno.",
+        "Codeína.",
+        "Tramadol.",
+        "Tapentadol."
+      ],
+      "correct": 0,
+      "keyRule": "Primer escalón OMS = AINEs (como naproxeno), paracetamol y metamizol.",
+      "justification": "El primer escalón de la escala analgésica de la OMS (dolor de intensidad leve) incluye analgésicos no opioides como los AINE (naproxeno, ibuprofeno), el paracetamol y el metamizol, todos ellos con techo analgésico.",
+      "distractors": [
+        "B y C son opioides débiles del segundo escalón.",
+        "D es un analgésico opioide de acción central perteneciente al tercer escalón."
+      ],
+      "source": "Test dolor en la infancia.pdf (P46)",
+      "correctiveAction": "Clasificar correctamente los fármacos en los tres escalones de la OMS (y su adaptación bifásica pediátrica)."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Entre los efectos secundarios de los opioides no destaca:",
+      "options": [
+        "Diaforesis.",
+        "Alcalosis respiratoria.",
+        "Depresión respiratoria.",
+        "Miosis."
+      ],
+      "correct": 1,
+      "keyRule": "Los opioides producen depresión y ACIDOSIS respiratoria (por hipoventilación e hipercapnia), nunca alcalosis respiratoria.",
+      "justification": "Entre los efectos secundarios de los opioides figuran la depresión y acidosis respiratoria (por hipoventilación con retención de CO2), miosis, diaforesis, náuseas/vómitos, estreñimiento y retención urinaria; no producen alcalosis respiratoria.",
+      "distractors": [
+        "A, C y D son efectos secundarios reconocidos de los fármacos opioides."
+      ],
+      "source": "Test dolor en la infancia.pdf (P47)",
+      "correctiveAction": "Asociar la depresión respiratoria inducida por opioides con acidosis respiratoria."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Difícil",
+      "question": "No es un falso mito sobre la morfina:",
+      "options": [
+        "Produce euforia.",
+        "Provoca depresión respiratoria.",
+        "Por vía oral es inefectiva.",
+        "Produce tolerancia."
+      ],
+      "correct": 1,
+      "keyRule": "La depresión respiratoria es un efecto secundario real dosis-dependiente de los opioides (aunque bien pautada es excepcional).",
+      "justification": "Aunque en el epígrafe 5.2 del temario las cuatro expresiones aparecen listadas como mitos habituales cuando se formulan de forma absoluta ('bien pautada no provoca depresión respiratoria'), clínicamente la depresión respiratoria sí es un efecto adverso real recogido en el epígrafe 5.1 (en sobredosificación o ajuste inadecuado), a diferencia de que sea inefectiva por vía oral o cause euforia/adicción sistemática.",
+      "distractors": [
+        "A, C y D figuran en el listado de falsos mitos del epígrafe 5.2 (la vía oral es de primera elección en el 80-90 % de los casos, no debe confundirse bienestar con euforia y los tratamientos prolongados bien pautados no suelen provocar tolerancia clínica)."
+      ],
+      "source": "Test dolor en la infancia.pdf (P48)",
+      "correctiveAction": "Revisar los 8 falsos mitos sobre la morfina del epígrafe 5.2 y sus matices respecto a los efectos adversos reales."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre el síndrome de neurotoxicidad inducido por opiáceos conocido como NIO:",
+      "options": [
+        "Se produce por una sobredosificación de fármacos opiáceos.",
+        "Son más susceptibles las personas con insuficiencia hepática.",
+        "Se debe llevar a cabo la rotación de opiáceos para evitar su aparición.",
+        "Debemos sospechar de esta complicación ante la presencia de sedación profunda."
+      ],
+      "correct": 2,
+      "keyRule": "NIO: acumulación de metabolitos tóxicos (M3-glucurónido) -> hiperexcitabilidad neuronal; más frecuente en insuficiencia renal; prevención/manejo = hidratación, bajar dosis o rotación de opiáceos.",
+      "justification": "El síndrome de neurotoxicidad inducido por opioides (NIO) se debe a la acumulación de metabolitos tóxicos (principalmente M3-glucurónido de la morfina), siendo más vulnerables las personas mayores o con alteración de la función renal; para su prevención y tratamiento se propone hidratación, desescalada o rotación de opiáceos.",
+      "distractors": [
+        "A es falsa porque se debe a acumulación de metabolitos tóxicos, no necesariamente a sobredosificación aguda.",
+        "B es falsa porque los más susceptibles tienen alteración de la función renal.",
+        "D es falsa porque cursa con hiperexcitabilidad neuronal (delirium, alucinaciones, mioclonías, convulsiones e hiperalgesia), no sedación profunda."
+      ],
+      "source": "Test dolor en la infancia.pdf (P49)",
+      "correctiveAction": "Repasar la fisiopatología, clínica y prevención del NIO en el epígrafe 5.3."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "La principal característica de la escala analgésica de la OMS aplicada a población pediátrica, radica en:",
+      "options": [
+        "Se trata de un abordaje bifásico, utiliza dos escalones de los tres descritos.",
+        "Se debe evitar el uso de morfina debido a su potencia de acción.",
+        "La petidina y meperidina no se deben utilizar en población pediátrica.",
+        "La opción A y C son incorrectas."
+      ],
+      "correct": 0,
+      "keyRule": "En pediatría la OMS aplica un abordaje bifásico (2 escalones): se suprime el 2.º escalón (codeína/tramadol) y se pasa de AINE/paracetamol a dosis bajas de opioide potente (morfina).",
+      "justification": "La modificación principal de la escala analgésica de la OMS en pediatría consiste en un abordaje bifásico en dos escalones, sustituyendo los opioides débiles del segundo escalón (por variabilidad metabólica y riesgo de toxicidad) directamente por morfina o análogos a dosis bajas.",
+      "distractors": [
+        "B es falsa porque la morfina es precisamente el fármaco de elección en el segundo escalón del abordaje bifásico pediátrico.",
+        "C es una afirmación verdadera, pero no constituye la característica definitoria de la modificación estructural de la escala OMS en pediatría.",
+        "D es falsa porque A y C son afirmaciones correctas."
+      ],
+      "source": "Test dolor en la infancia.pdf (P50)",
+      "correctiveAction": "Recordar el concepto de abordaje bifásico de la escala analgésica de la OMS en pediatría."
+    },
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale la respuesta incorrecta sobre el manejo de la vía subcutánea:",
+      "options": [
+        "Se deben utilizar dos accesos diferentes en caso de precisar hidratación y administración de fármacos.",
+        "No se recomiendan más de dos accesos subcutáneos en la misma persona.",
+        "La cantidad máxima de suero glucosado en adultos será de 3.000 ml en 24 horas.",
+        "Los fármacos hidrosolubles son más irritantes y tienden a acumularse a nivel local."
+      ],
+      "correct": 3,
+      "keyRule": "Vía subcutánea: los fármacos hidrosolubles son MENOS irritantes y tienen MENOR acumulación local (y SG 5% máx 2.000 ml/24h).",
+      "justification": "Es incorrecta la opción 4 porque en la vía subcutánea se recomienda el uso de fármacos hidrosolubles precisamente por ser menos irritantes y presentar menor capacidad de acumulación a nivel local. Nota: la opción 3 también presenta inexactitud respecto al temario, que cifra en 2.000 ml/24 h el máximo para suero glucosado al 5 % y en 3.000 ml/24 h el suero fisiológico.",
+      "distractors": [
+        "A y B son recomendaciones correctas de la vía subcutánea."
+      ],
+      "source": "Test dolor en la infancia.pdf (P51)",
+      "correctiveAction": "Repasar las características físico-químicas de los fármacos aptos para vía SC (hidrosolubles, pH neutro) y los límites de volumen (SSF 3 L, SG 5% 2 L)."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes es un fármaco que no se debe administrar vía subcutánea?:",
+      "options": [
+        "Ampicilina.",
+        "Dexametasona.",
+        "Metamizol.",
+        "Ondasetrón."
+      ],
+      "correct": 2,
+      "keyRule": "NO administrar por vía subcutánea: metamizol, clorpromazina ni diazepam.",
+      "justification": "El metamizol (junto con clorpromazina y diazepam) está contraindicado por vía subcutánea por su elevada capacidad irritante y riesgo de necrosis tisular local.",
+      "distractors": [
+        "A (ampicilina) figura entre los antimicrobianos empleados por vía subcutánea.",
+        "B (dexametasona) puede administrarse por vía subcutánea (preferentemente sola por incompatibilidades).",
+        "D (ondansetrón) es compatible con la vía subcutánea."
+      ],
+      "source": "Test dolor en la infancia.pdf (P52)",
+      "correctiveAction": "Memorizar los tres fármacos prohibidos por vía subcutánea: metamizol, clorpromazina y diazepam."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre la vía subcutánea:",
+      "options": [
+        "Para evitar los errores, debe identificarse con una pegatina de color morado.",
+        "En caso de síndrome confusional, se recomienda la zona anterolateral del muslo.",
+        "El uso de infusores elastoméricos se prefiere frente a bombas eléctricas.",
+        "Se debe cambiar la zona de punción cada 48 horas."
+      ],
+      "correct": 2,
+      "keyRule": "En vía subcutánea se prefieren infusores mecánicos (elastoméricos) porque generan menos presión en la infusión.",
+      "justification": "Pueden emplearse bombas mecánicas o electrónicas para la infusión continua subcutánea, siendo de uso preferente las mecánicas (infusores elastoméricos) porque generan menor presión en la infusión y resultan más seguras.",
+      "distractors": [
+        "B es falsa porque en el paciente desorientado/confuso se recomienda la zona escapular.",
+        "D es falsa porque el punto de punción se vigila de forma continua y se cambia cuando aparecen complicaciones locales (eritema, induración, dolor), no de forma fija cada 48 h.",
+        "A no constituye una norma recogida en el protocolo del temario."
+      ],
+      "source": "Test dolor en la infancia.pdf (P53)",
+      "correctiveAction": "Repasar las zonas de punción subcutánea y las ventajas de los infusores elastoméricos."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "La cantidad máxima de medicación en bolo que se puede administrar por vía subcutánea es:",
+      "options": [
+        "5 mL.",
+        "2 mL.",
+        "3 mL.",
+        "4 mL."
+      ],
+      "correct": 2,
+      "keyRule": "Bolos máximos vía subcutánea = 2-3 mL (máximo 3 mL).",
+      "justification": "En la administración en bolo por vía subcutánea, el volumen máximo recomendado es de 2 a 3 mL por dosis (siendo 3 mL el límite superior tolerado en bolo).",
+      "distractors": [
+        "A y D superan el volumen máximo de 2-3 mL.",
+        "B representa el límite inferior del rango 2-3 mL."
+      ],
+      "source": "Test dolor en la infancia.pdf (P54)",
+      "correctiveAction": "Recordar los límites de la vía SC: bolo máximo 2-3 mL e infusión continua 3-5 mL/h."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "No es un ítem para tener en cuenta en la escala de Menten:",
+      "options": [
+        "Presencia de estertores premorten.",
+        "Pausas de apnea mayores a 10 segundos por minuto.",
+        "Somnolencia mayor a 15 horas en 24 horas.",
+        "Extremidades frías y con livideces."
+      ],
+      "correct": 1,
+      "keyRule": "Escala de Menten: pausas de apnea mayores a 15 segundos por minuto (no 10 segundos).",
+      "justification": "Los 8 signos clínicos de agonía de la escala de Menten incluyen pausas de apnea mayores a 15 segundos por minuto, por lo que el umbral de 10 segundos es incorrecto.",
+      "distractors": [
+        "A, C y D sí forman parte de los 8 signos clínicos de agonía descritos por Menten en 2004."
+      ],
+      "source": "Test dolor en la infancia.pdf (P55)",
+      "correctiveAction": "Memorizar los 8 ítems y umbrales exactos de la escala de Menten (apnea > 15 s/min, anuria < 300 ml/24h, somnolencia > 15 h/24h)."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "No es una medida adecuada para el control de los estertores premorten:",
+      "options": [
+        "Colocar al paciente en decúbito lateral con las piernas flexionadas.",
+        "Aspiración suave de las secreciones de la cavidad orofaríngea.",
+        "Mantener de forma confortable al paciente en decúbito supino con el cuello flexionado.",
+        "Administrar bromuro de escopolamina."
+      ],
+      "correct": 2,
+      "keyRule": "Estertores premortem: decúbito lateral con piernas flexionadas y cabecera elevada (evitar decúbito supino).",
+      "justification": "Para el control de los estertores premortem se recomienda el decúbito lateral con piernas flexionadas y mantener la cabecera elevada, evitando posiciones completamente tumbadas en decúbito supino donde las secreciones se acumulan más.",
+      "distractors": [
+        "A, B y D son medidas recomendadas (postural, aspiración suave orofaríngea y anticolinérgicos como bromuro de escopolamina)."
+      ],
+      "source": "Test dolor en la infancia.pdf (P56)",
+      "correctiveAction": "Repasar las medidas farmacológicas y no farmacológicas de los estertores premortem."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "La administración de fármacos que disminuyen el nivel de consciencia de una persona en estado terminal, para aliviar el sufrimiento físico o psíquico, generado por síntomas refractarios que no han podido controlarse de ninguna otra manera, se corresponde con el término:",
+      "options": [
+        "Sedación paliativa.",
+        "Alivio del sufrimiento.",
+        "Sedación terminal.",
+        "Sedación de respiro."
+      ],
+      "correct": 0,
+      "keyRule": "Sedación paliativa = disminuir el nivel de consciencia en estado terminal para aliviar sufrimiento por síntomas refractarios.",
+      "justification": "La definición corresponde literalmente al concepto de sedación paliativa: administración de fármacos que disminuyen el nivel de consciencia de una persona en estado terminal para aliviar el sufrimiento físico o psíquico generado por síntomas refractarios no controlables de otra manera.",
+      "distractors": [
+        "C (sedación terminal o en agonía) se aplica específicamente cuando la sedación se realiza en la situación de últimos días (SUD).",
+        "D (sedación de respiro) es una sedación temporal pactada (24-48 h) tras la cual se retira."
+      ],
+      "source": "Test dolor en la infancia.pdf (P57)",
+      "correctiveAction": "Diferenciar sedación paliativa, sedación terminal/en agonía y sedación de respiro."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "En caso de aparición de crisis epilépticas, ¿el fármaco de elección para la sedación paliativa en pediatría será?:",
+      "options": [
+        "Midazolam.",
+        "Clorpromazina.",
+        "Levomepromazina.",
+        "Fenobarbital."
+      ],
+      "correct": 3,
+      "keyRule": "Sedación paliativa pediátrica: elección general = midazolam; delirium = levomepromazina; crisis epilépticas = fenobarbital.",
+      "justification": "Aunque el midazolam es el fármaco de elección general para la sedación paliativa en pediatría, el fenobarbital está especialmente indicado cuando aparecen crisis epilépticas o situaciones de irritabilidad de origen central.",
+      "distractors": [
+        "A es el fármaco de primera elección general en sedación paliativa.",
+        "C es de primera elección si el síntoma refractario principal es el delirium.",
+        "B es un neuroléptico contraindicado además por vía subcutánea."
+      ],
+      "source": "Test dolor en la infancia.pdf (P58)",
+      "correctiveAction": "Asociar cada fármaco de sedación paliativa con su indicación principal (midazolam, levomepromazina, fenobarbital, propofol)."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Un nivel 2 en la escala de Ramsay se corresponde con un paciente:",
+      "options": [
+        "Agitado y ansioso.",
+        "Puede despertar con un estímulo verbal.",
+        "Con respuesta a estímulos dolorosos.",
+        "Tranquilo y colaborador."
+      ],
+      "correct": 3,
+      "keyRule": "Escala de Ramsay: Nivel 1 = agitado/ansioso; Nivel 2 = tranquilo, colaborador.",
+      "justification": "En la escala de sedación de Ramsay, el nivel 2 corresponde a un paciente despierto, tranquilo, orientado y colaborador.",
+      "distractors": [
+        "A corresponde al nivel 1.",
+        "B corresponde al nivel 3 (despierta bruscamente con estímulo verbal o percusión glabelar).",
+        "C corresponde al nivel 5 (respuesta lenta a estímulos dolorosos)."
+      ],
+      "source": "Test dolor en la infancia.pdf (P59)",
+      "correctiveAction": "Memorizar los 6 niveles de la escala de sedación de Ramsay."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale cuál de los siguientes no es un síntoma característico de la fase agónica en el paciente terminal:",
+      "options": [
+        "Cambios sensoriales, incluyendo la visión borrosa.",
+        "Presencia de estado confusional y desorientación.",
+        "Tendencia a la agitación motriz.",
+        "Nariz afilada y ojos hundidos."
+      ],
+      "correct": 2,
+      "keyRule": "Fase agónica: pérdida del tono muscular -> tendencia a la INMOVILIZACIÓN (no agitación motriz).",
+      "justification": "En la fase agónica se produce pérdida del tono muscular con tendencia a la inmovilización (no agitación motriz), dificultad de deglución, nariz afilada y ojos hundidos, estado confusional/desorientación y cambios sensoriales como visión borrosa.",
+      "distractors": [
+        "A, B y D sí figuran en el cuadro de signos y síntomas de la fase agónica."
+      ],
+      "source": "Test dolor en la infancia.pdf (P60)",
+      "correctiveAction": "Repasar la tabla de signos y síntomas de la fase agónica."
+    },
+    {
+      "id": 61,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "La tercera etapa del protocolo conocido como \"Six step protocol for delivering bad news\" se corresponde con:",
+      "options": [
+        "Averiguar qué quiere saber el paciente (cuanta información puede tolerar).",
+        "Aceptar y responder las reacciones emocionales.",
+        "Preparar el entorno.",
+        "Averiguar que sabe el paciente y que piensa el paciente."
+      ],
+      "correct": 0,
+      "keyRule": "SPIKES (EPICEE): 1 Entorno, 2 Percepción (qué sabe), 3 Invitación (qué quiere saber), 4 Conocimiento, 5 Empatía, 6 Estrategia.",
+      "justification": "En el protocolo SPIKES (Six step protocol for delivering bad news / EPICEE), el tercer paso es la Invitación: averiguar qué quiere saber el paciente y cuánta información puede tolerar.",
+      "distractors": [
+        "C corresponde al paso 1 (Entorno).",
+        "D corresponde al paso 2 (Percepción).",
+        "B corresponde al paso 5 (Empatía)."
+      ],
+      "source": "Test dolor en la infancia.pdf (P61)",
+      "correctiveAction": "Ordenar los 6 pasos del protocolo SPIKES / EPICEE de comunicación de malas noticias."
+    },
+    {
+      "id": 62,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta incorrecta sobre el duelo normal:",
+      "options": [
+        "Suele durar entre 1-2 años, aunque depende de cada persona y de sus experiencias previas.",
+        "También es conocido como duelo adaptativo.",
+        "Se produce la negación consciente de la pérdida esperando el retorno.",
+        "Pueden aparecer sensaciones físicas como opresión en el pecho e hipersensibilidad al ruido, entre otras."
+      ],
+      "correct": 2,
+      "keyRule": "Negación de la pérdida esperando el retorno = duelo negado (subtipo de duelo complicado/desadaptativo), no duelo normal.",
+      "justification": "La opción 3 es incorrecta porque la negación de la pérdida esperando el retorno define al duelo negado (una forma de duelo complicado o desadaptativo), no al duelo normal o adaptativo.",
+      "distractors": [
+        "A, B y D son afirmaciones correctas sobre el duelo normal o adaptativo."
+      ],
+      "source": "Test dolor en la infancia.pdf (P62)",
+      "correctiveAction": "Distinguir el duelo normal/adaptativo de los subtipos de duelo complicado."
+    },
+    {
+      "id": 63,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Cuando el doliente no afronta correctamente el proceso y precisa ayuda profesional, recibe el nombre de:",
+      "options": [
+        "Duelo anticipado.",
+        "Duelo desorganizado.",
+        "Duelo de riesgo.",
+        "Duelo desadaptativo."
+      ],
+      "correct": 3,
+      "keyRule": "Duelo complicado o desadaptativo = no se afronta correctamente el proceso y requiere ayuda profesional.",
+      "justification": "El duelo complicado o \"desadaptativo\" se define como aquel en que los dolientes no afrontan correctamente el proceso y precisan ayuda profesional.",
+      "distractors": [
+        "A se inicia antes de la pérdida en enfermedades crónicas prolongadas.",
+        "C es un proceso difícil por presencia de factores de riesgo, que puede complicarse.",
+        "B no es una categoría diagnóstica de los tipos de duelo descritos."
+      ],
+      "source": "Test dolor en la infancia.pdf (P63)",
+      "correctiveAction": "Repasar la definición de los tipos de duelo: normal, de riesgo, anticipado y complicado/desadaptativo."
+    },
+    {
+      "id": 64,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Es un factor de riesgo de duelo complicado circunstancial:",
+      "options": [
+        "Relación dependiente.",
+        "Juventud del fallecido.",
+        "Falta de aficiones o intereses.",
+        "Pocos recursos socioeconómicos."
+      ],
+      "correct": 1,
+      "keyRule": "Factor de riesgo circunstancial de duelo complicado = juventud del fallecido, pérdida no esperada, muerte estigmatizada.",
+      "justification": "En la clasificación de factores predictores de duelo complicado, la juventud del fallecido (junto con pérdida no esperada, duración de la agonía, imposibilidad de ver el cuerpo, recuerdo doloroso y muerte estigmatizada) pertenece al grupo de factores circunstanciales.",
+      "distractors": [
+        "A es un factor de riesgo relacional.",
+        "C es un factor de riesgo personal.",
+        "D es un factor de riesgo social."
+      ],
+      "source": "Test dolor en la infancia.pdf (P64)",
+      "correctiveAction": "Clasificar los factores predictores de duelo complicado en relacionales, circunstanciales, personales y sociales."
+    },
+    {
+      "id": 65,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "La presencia de pocos recursos para el manejo del estrés se corresponde con un factor de riesgo:",
+      "options": [
+        "Relacional.",
+        "Personal.",
+        "Social.",
+        "Circunstancial."
+      ],
+      "correct": 1,
+      "keyRule": "Pocos recursos para el manejo del estrés = factor predictor personal de duelo complicado.",
+      "justification": "La presencia de pocos recursos para el manejo del estrés, junto con ancianidad/juventud del superviviente, problemas previos de salud y falta de aficiones, es un factor de riesgo personal de duelo complicado.",
+      "distractors": [
+        "A, C y D agrupan factores del vínculo con el fallecido, red de apoyo/economía y circunstancias de la muerte respectivamente."
+      ],
+      "source": "Test dolor en la infancia.pdf (P65)",
+      "correctiveAction": "Diferenciar los factores personales (del superviviente) de los sociales y circunstanciales."
+    },
+    {
+      "id": 66,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta sobre las fases del duelo de Colin Murray Pakes:",
+      "options": [
+        "Anhelo, insensibilidad, desorganización y conducta reorganizada.",
+        "Conducta desorganizada, insensibilidad, anhelo y organización.",
+        "Insensibilidad, anhelo, desorganización y conducta reorganizada.",
+        "Desorganización, insensibilidad, anhelo y conducta reorganizada."
+      ],
+      "correct": 2,
+      "keyRule": "Fases de Colin Murray Parkes: Insensibilidad -> Anhelo -> Desorganización -> Conducta reorganizada.",
+      "justification": "Colin Murray Parkes describe el proceso de duelo en cuatro fases secuenciales: insensibilidad, anhelo, desorganización y conducta reorganizada.",
+      "distractors": [
+        "A, B y D alteran el orden cronológico de las fases descritas por Parkes."
+      ],
+      "source": "Test dolor en la infancia.pdf (P66)",
+      "correctiveAction": "Memorizar el orden de las fases del duelo según Colin Murray Parkes."
+    },
+    {
+      "id": 67,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Media",
+      "question": "¿Qué autor describe la fase de idealización dentro de su duelo?:",
+      "options": [
+        "William Worden.",
+        "Robert Neimeyer.",
+        "Engel.",
+        "Parkes y Bowlby."
+      ],
+      "correct": 2,
+      "keyRule": "Engel: conmoción e incredulidad, desarrollo de la conciencia, restitución, resolución de la pérdida e idealización.",
+      "justification": "Engel describe el duelo en cinco etapas: conmoción e incredulidad, desarrollo de la conciencia, restitución, resolución de la pérdida e idealización.",
+      "distractors": [
+        "A propone 4 tareas activas (no fases).",
+        "B propone reconstrucción de significados.",
+        "D describen aturdimiento, anhelo y búsqueda, desorganización y desesperación, y reorganización."
+      ],
+      "source": "Test dolor en la infancia.pdf (P67)",
+      "correctiveAction": "Asociar a cada autor con sus fases o tareas características del duelo (Engel = idealización)."
+    },
+    {
+      "id": 68,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes duelos se compone de 19 ítems?:",
+      "options": [
+        "Inventario del duelo de Texas.",
+        "Inventario de duelo complicado.",
+        "Inventario de experiencias del duelo.",
+        "Inventario de duelo."
+      ],
+      "correct": 1,
+      "keyRule": "Inventario de duelo complicado (IDC) = 19 ítems (puntuación 0-4, máx 76; > 25 puntos = duelo complicado).",
+      "justification": "La versión validada al castellano del Inventario de duelo complicado (IDC) incluye 19 ítems puntuados de 0 a 4 sobre un máximo de 76 puntos, considerando duelo complicado una puntuación > 25.",
+      "distractors": [
+        "A (Texas) consta de 21 ítems en dos partes (8 comportamiento pasado + 13 sentimientos actuales).",
+        "C (Catherine M. Sanders) incluye 135 ítems en 18 escalas.",
+        "D es un nombre genérico inespecífico."
+      ],
+      "source": "Test dolor en la infancia.pdf (P68)",
+      "correctiveAction": "Distinguir los tres instrumentos de evaluación del duelo: Texas (8+13), Experiencias (135) e IDC (19)."
+    },
+    {
+      "id": 69,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Tras la pérdida de su pareja extramatrimonial en un accidente de tráfico, Marta es incapaz de mostrar sus emociones ya que no puede explicar a nadie su situación. Estamos ante un duelo:",
+      "options": [
+        "Silente.",
+        "Congelado.",
+        "Aplazado.",
+        "Desautorizado."
+      ],
+      "correct": 3,
+      "keyRule": "Duelo desautorizado (o silente o prohibido) = no apoyado ni reconocido socialmente (p. ej., parejas no reconocidas).",
+      "justification": "El duelo desautorizado (también llamado silente o prohibido en el temario) es aquel que no cuenta con apoyo ni reconocimiento social, como ocurre en la pérdida de ex-parejas o parejas no reconocidas. Nota: el temario recoge 'silente' como sinónimo entre paréntesis, siendo 'duelo desautorizado' la denominación principal.",
+      "distractors": [
+        "B y C (duelo congelado o aplazado) consisten en una inhibición inicial del duelo que aparece pasado un tiempo tras una pérdida menor."
+      ],
+      "source": "Test dolor en la infancia.pdf (P69)",
+      "correctiveAction": "Identificar el duelo desautorizado (o silente/prohibido) ante pérdidas no reconocidas socialmente."
+    },
+    {
+      "id": 70,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 20,
+      "topicName": "20. Dolor",
+      "difficulty": "Fácil",
+      "question": "Según el modelo de duelo de Kübler-Ross, ¿cuál de las siguientes etapas se caracteriza por la proyección de sentimientos de rabia y resentimiento hacia el entorno del paciente?:",
+      "options": [
+        "Negación.",
+        "Ira.",
+        "Pacto o negociación.",
+        "Depresión."
+      ],
+      "correct": 1,
+      "keyRule": "Modelo Kübler-Ross (negación, ira, negociación, depresión, aceptación): ira = rabia y resentimiento proyectados al entorno.",
+      "justification": "En las cinco etapas de Elisabeth Kübler-Ross (negación, ira, negociación, depresión y aceptación), la fase de ira se caracteriza por la proyección de sentimientos de rabia, frustración y resentimiento hacia el entorno, familiares o equipo sanitario.",
+      "distractors": [
+        "A es el rechazo inicial de la realidad de la pérdida.",
+        "C busca acuerdos o promesas para revertir o posponer el desenlace.",
+        "D refleja tristeza y retraimiento ante la conciencia de la pérdida."
+      ],
+      "source": "Test dolor en la infancia.pdf (P70)",
+      "correctiveAction": "Repasar las cinco etapas del modelo de duelo de Elisabeth Kübler-Ross."
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "metadata": {
+    "source": "Test enfermedad crónica.pdf (Preguntas 1 a 30)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "A nivel global, ¿qué proporción aproximada de la población infantil corresponde a niños con enfermedades crónicas complejas (ECC)?:",
+      "options": [
+        "0,5-1 %.",
+        "2-3 %.",
+        "Menos del 0,1 %.",
+        "5-7 %."
+      ],
+      "correct": 0,
+      "keyRule": "Prevalencia global de niños con enfermedades crónicas complejas (ECC) = 0,5-1 % de la población infantil.",
+      "justification": "Según la plantilla oficial y los datos epidemiológicos del tema, a nivel global entre el 0,5 % y el 1 % de la población infantil presenta enfermedades crónicas complejas (ECC).",
+      "distractors": [
+        "B, C y D sobreestiman o infraestiman la prevalencia global de ECC en la población pediátrica."
+      ],
+      "source": "Test enfermedad crónica.pdf (P1)",
+      "correctiveAction": "Recordar la prevalencia aproximada de ECC en población infantil (0,5-1 %)."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "¿Qué combinación de elementos define mejor al \"niño con complejidad médica\" (NCM)?:",
+      "options": [
+        "Enfermedad aguda autolimitada, multisistémica y con limitaciones funcionales.",
+        "Patología oncológica limitante con alta utilización de recursos y dependencia tecnológica.",
+        "Patología crónica prolongada, a menudo multisistémica, con limitaciones funcionales, alta utilización de recursos y dependencia tecnológica sostenida.",
+        "Trastorno conductual con seguimiento periódico."
+      ],
+      "correct": 2,
+      "keyRule": "NCM = patología crónica prolongada (a menudo multisistémica) + limitaciones funcionales + alto uso de recursos + dependencia tecnológica.",
+      "justification": "El niño con complejidad médica (NCM) se caracteriza por presentar una patología crónica prolongada, frecuentemente multisistémica, asociada a limitaciones funcionales, elevada utilización de recursos sanitarios y dependencia tecnológica sostenida.",
+      "distractors": [
+        "A es falsa porque no se trata de una enfermedad aguda autolimitada.",
+        "B restringe el concepto únicamente a la patología oncológica.",
+        "D es insuficiente y no recoge la complejidad médica ni tecnológica."
+      ],
+      "source": "Test enfermedad crónica.pdf (P2)",
+      "correctiveAction": "Repasar los cuatro pilares conceptuales del niño con complejidad médica (NCM)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En España, ¿qué porcentaje aproximado de los ingresos hospitalarios pediátricos corresponde a niños con patología crónica compleja (PCC)?:",
+      "options": [
+        "5-10 %.",
+        "10-15 %.",
+        "20-25 %.",
+        "15-20 %."
+      ],
+      "correct": 1,
+      "keyRule": "En España, los niños con patología crónica compleja (PCC) suponen aproximadamente el 10-15 % de los ingresos hospitalarios pediátricos.",
+      "justification": "Según la plantilla oficial y el temario, en España los pacientes pediátricos con patología crónica compleja representan en torno al 10-15 % de los ingresos hospitalarios pediátricos.",
+      "distractors": [
+        "A infraestima y C y D sobreestiman el porcentaje de ingresos atribuibles a PCC en España."
+      ],
+      "source": "Test enfermedad crónica.pdf (P3)",
+      "correctiveAction": "Memorizar el impacto asistencial hospitalario de los PCC en España (10-15 % de los ingresos)."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "Según las cifras disponibles, ¿qué proporción aproximada de niños con ECC presenta dependencia de tecnología para funciones vitales o de soporte?:",
+      "options": [
+        "60 %.",
+        "40 %.",
+        "70 %.",
+        "50 %."
+      ],
+      "correct": 2,
+      "keyRule": "Aproximadamente el 70 % de los niños con enfermedades crónicas complejas (ECC) presenta dependencia tecnológica.",
+      "justification": "La plantilla oficial señala como correcta la opción 3 (70 %), proporción aproximada de niños con ECC que requieren dispositivos tecnológicos de soporte o mantenimiento de funciones vitales.",
+      "distractors": [
+        "A, B y D indican porcentajes inferiores al recogido en el temario."
+      ],
+      "source": "Test enfermedad crónica.pdf (P4)",
+      "correctiveAction": "Asociar la dependencia tecnológica con aproximadamente el 70 % de los niños con ECC."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En la transición de atención pediátrica a la de adultos en pacientes con enfermedades crónicas, ¿qué requisito no se considera imprescindible?:",
+      "options": [
+        "Garantizar la continuidad asistencial.",
+        "Prevenir el deterioro de la salud.",
+        "Mantener la adherencia terapéutica.",
+        "Formación a la familia y al paciente."
+      ],
+      "correct": 3,
+      "keyRule": "Transición pediatría → adultos: imprescindible para garantizar continuidad asistencial, prevenir el deterioro de la salud y mantener la adherencia terapéutica.",
+      "justification": "El temario (Estrategia para el Abordaje de la Cronicidad 2025-2028) establece textualmente que el abordaje adecuado de la transición es imprescindible para garantizar la continuidad asistencial, prevenir el deterioro de la salud y mantener la adherencia terapéutica, no figurando la opción 4 en esa tríada literal.",
+      "distractors": [
+        "A, B y C son los tres objetivos literales por los que el documento considera imprescindible la transición."
+      ],
+      "source": "Test enfermedad crónica.pdf (P5)",
+      "correctiveAction": "Repasar los objetivos literales de la transición de atención pediátrica a adultos en la Estrategia 2025-2028."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "Según la definición de patología crónica compleja propuesta por Feudtner, ¿qué requisito temporal debe cumplirse para considerar una enfermedad como crónica compleja en pediatría?:",
+      "options": [
+        "Duración esperada ≥ 3 meses.",
+        "Duración esperada ≥ 6 meses.",
+        "Duración esperada ≥ 12 meses.",
+        "Duración esperada ≥ 24 meses."
+      ],
+      "correct": 2,
+      "keyRule": "Definición de Feudtner de PCC: duración esperada ≥ 12 meses (a menos que el paciente fallezca antes).",
+      "justification": "Feudtner define la patología crónica compleja como cualquier enfermedad médica que pueda esperarse razonablemente que dure al menos 12 meses (a menos que el paciente fallezca antes), afecte a uno o varios sistemas y requiera atención especializada y probablemente hospitalización terciaria.",
+      "distractors": [
+        "A, B y D recogen umbrales temporales distintos al criterio de 12 meses de Feudtner."
+      ],
+      "source": "Test enfermedad crónica.pdf (P6)",
+      "correctiveAction": "Fijar el umbral temporal de Feudtner: al menos 12 meses de duración esperada."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En el CSHCN Screener (Children with Special Health Care Needs), ¿qué umbral se utiliza en para considerar positivo el cribado e identificar necesidades especiales de salud?:",
+      "options": [
+        "≥ 1 respuesta afirmativa.",
+        "≥ 2 respuestas afirmativas.",
+        "≥ 3 respuestas afirmativas.",
+        "≥ 4 respuestas afirmativas."
+      ],
+      "correct": 3,
+      "keyRule": "CSHCN Screener en el Algoritmo de complejidad médica: resultado positivo ≥ 4 respuestas afirmativas.",
+      "justification": "En el apartado de confirmación del algoritmo del temario se indica textualmente que un resultado positivo (≥ 4 respuestas afirmativas en el CSHCN Screener) indica la presencia de necesidades especiales de salud.",
+      "distractors": [
+        "A, B y C no coinciden con el punto de corte ≥ 4 señalado en el epígrafe y en la plantilla oficial."
+      ],
+      "source": "Test enfermedad crónica.pdf (P7)",
+      "correctiveAction": "Recordar el umbral ≥ 4 respuestas afirmativas recogido en el temario para el CSHCN Screener."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "En la \"confirmación de complejidad médica\" del algoritmo clínico de Parente, ¿cuál de los siguientes conjuntos de datos es suficiente para clasificar a un niño como de complejidad médica?:",
+      "options": [
+        "1 hospitalización y 2 visitas a urgencias en 12 meses.",
+        "≥ 2 hospitalizaciones en 12 meses, o ≥ 1 ingreso en UCI, o ≥ 6 visitas a urgencias en 12 meses.",
+        "Seguimiento por 2 subespecialidades y 1 visita a urgencias.",
+        "Uso de medicación crónica."
+      ],
+      "correct": 1,
+      "keyRule": "Uso intensivo de recursos (Fase 2): ≥ 2 hospitalizaciones, ≥ 1 ingreso en UCI o ≥ 6 visitas a urgencias en 12 meses.",
+      "justification": "En la Fase 2 (confirmación de complejidad médica), el parámetro de uso intensivo de recursos sanitarios se cumple con ≥ 2 hospitalizaciones, ≥ 1 ingreso en unidad de cuidados intensivos (UCI) o ≥ 6 visitas al servicio de urgencias en los 12 meses previos.",
+      "distractors": [
+        "A no alcanza los umbrales exigidos.",
+        "C es insuficiente porque el parámetro de múltiples especialidades exige seguimiento simultáneo por ≥ 3 subespecialidades.",
+        "D no basta por sí solo para confirmar complejidad médica."
+      ],
+      "source": "Test enfermedad crónica.pdf (P8)",
+      "correctiveAction": "Memorizar los tres parámetros clínicos objetivos de la Fase 2 (uso intensivo de recursos, dependencia tecnológica y ≥ 3 subespecialidades)."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En la ampliación de 2014 de la clasificación de Feudtner, además de las nueve categorías por sistemas, ¿qué elemento fue incorporado como categoría adicional?:",
+      "options": [
+        "Trastornos autoinmunes como categoría independiente.",
+        "Categoría neonatal, dependencia tecnológica y situación de trasplante.",
+        "Trastornos del neurodesarrollo como categoría independiente.",
+        "Enfermedades infecciosas crónicas como categoría independiente."
+      ],
+      "correct": 1,
+      "keyRule": "Ampliación de Feudtner (2014): se añadieron la categoría neonatal y la dependencia tecnológica (junto con situación de trasplante).",
+      "justification": "A las 9 categorías iniciales por órgano o sistema de Feudtner, la actualización de 2014 incorporó la categoría neonatal y la dependencia tecnológica (incluyendo la situación de trasplante) debido a la creciente complejidad asistencial.",
+      "distractors": [
+        "A, C y D no corresponden a las categorías añadidas en la revisión de 2014."
+      ],
+      "source": "Test enfermedad crónica.pdf (P9)",
+      "correctiveAction": "Distinguir las 9 categorías iniciales de Feudtner de las incorporadas en la ampliación de 2014."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "Respecto a los Grupos de Riesgo Clínico (GRC) de 3M, ¿qué rango de grupos se corresponde principalmente con los niños con complejidad médica (NCM)?:",
+      "options": [
+        "GRC 6-10.",
+        "GRC 7-9.",
+        "GRC 9.",
+        "GRC 6-9."
+      ],
+      "correct": 3,
+      "keyRule": "Grupos de Riesgo Clínico (GRC) de 3M: 9 categorías mutuamente excluyentes; alta complejidad médica = grupos 6-9.",
+      "justification": "El sistema GRC consta de 9 categorías mutuamente excluyentes, correspondiendo los grupos 6 a 9 a los pacientes de mayor carga de enfermedad y alta complejidad médica (NCM).",
+      "distractors": [
+        "A es falsa porque no existe grupo 10 en las 9 categorías.",
+        "B y C dejan fuera grupos incluidos en el rango 6-9."
+      ],
+      "source": "Test enfermedad crónica.pdf (P10)",
+      "correctiveAction": "Recordar que los GRC son 9 grupos y que la alta complejidad médica se sitúa en los grupos 6-9."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "En la atención domiciliaria desde Atención Primaria, ¿qué conjunto define mejor la población diana de inclusión?:",
+      "options": [
+        "Dificultad de acceso geográfico.",
+        "Pacientes oncológicos.",
+        "Imposibilidad de desplazamiento al centro, patología crónica compleja/avanzada y necesidades de cuidados paliativos.",
+        "Pacientes con procesos agudos."
+      ],
+      "correct": 2,
+      "keyRule": "Población diana de atención domiciliaria en AP = imposibilidad de desplazamiento + patología crónica compleja/avanzada + necesidades paliativas.",
+      "justification": "La atención domiciliaria desde Atención Primaria se dirige fundamentalmente a personas con imposibilidad de desplazamiento al centro de salud, pacientes con patología crónica compleja o avanzada y aquellos con necesidades de cuidados paliativos.",
+      "distractors": [
+        "A y B son criterios parciales o no definitorios del conjunto completo.",
+        "D no corresponde al perfil principal de atención domiciliaria programada en cronicidad."
+      ],
+      "source": "Test enfermedad crónica.pdf (P11)",
+      "correctiveAction": "Repasar los criterios de inclusión en atención domiciliaria desde Atención Primaria."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En relación con la Escala PedCom para la identificación del paciente pediátrico crónico complejo (PCC), señale la opción CORRECTA:",
+      "options": [
+        "Es una escala categórica basada en la presencia de determinadas enfermedades crónicas complejas (ECC), sin valorar el grado de limitación funcional.",
+        "Clasifica al paciente pediátrico crónico complejo únicamente a partir del número de hospitalizaciones en los últimos 12 meses.",
+        "Es una escala numérica que puntúa distintos ítems de complejidad médica y funcional entre 0,5 y 4 puntos, considerando PCC a los pacientes con una puntuación superior a un punto de corte establecido mediante curva ROC.",
+        "Su uso se limita a pacientes en seguimiento por unidades de cuidados paliativos pediátricos, al estar diseñada exclusivamente para esta población."
+      ],
+      "correct": 2,
+      "keyRule": "Escala PedCom: escala numérica (0,5 a 4 puntos por ítem; punto de corte ROC = 6,5 puntos sobre 27) centrada en necesidades y carga asistencial.",
+      "justification": "La escala PedCom es una herramienta numérica de cribado sistemático que puntúa 42 ítems (11 categorías en la versión original, 12 troncales en la tabla) entre 0,5 y 4 puntos según intensidad de la necesidad/limitación, identificando al PCC cuando supera el punto de corte establecido por curva ROC (6,5 puntos sobre 27).",
+      "distractors": [
+        "A es falsa porque sí valora limitaciones funcionales y necesidades, más allá del diagnóstico.",
+        "B es falsa porque integra múltiples dominios clínicos, no solo hospitalizaciones.",
+        "D es falsa porque se utiliza de forma sistemática en consultas, unidades de complejos y programas de atención integral."
+      ],
+      "source": "Test enfermedad crónica.pdf (P12)",
+      "correctiveAction": "Dominar la estructura, puntuación (0,5-4 puntos) y punto de corte ROC (6,5/27) de la escala PedCom."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "En relación con la Escala PedCom para la identificación del paciente pediátrico crónico complejo, señale la opción FALSA:",
+      "options": [
+        "Incluye ítems relacionados con la atención especializada, la medicación de uso crónico, las hospitalizaciones, las necesidades específicas de alimentación y los cuidados respiratorios.",
+        "Contempla aspectos del desarrollo psicomotor, la movilidad y las limitaciones funcionales, así como la presencia de patología visual y/o auditiva.",
+        "Integra ítems sobre otros dispositivos y técnicas (incluidas ostomías), la necesidad de terapias específicas y las necesidades educativas especiales, además de variables psicosociales y de relación familia-sistema sanitario en la versión ampliada.",
+        "Sus ítems se limitan exclusivamente a diagnósticos médicos codificados, sin considerar la dependencia tecnológica, la carga farmacológica ni la situación funcional del niño."
+      ],
+      "correct": 3,
+      "keyRule": "PedCom NO se limita a diagnósticos codificados: evalúa necesidades clínicas, dependencia tecnológica, polifarmacia y situación funcional.",
+      "justification": "Es falsa la opción 4 porque la escala PedCom nace precisamente para superar los algoritmos basados únicamente en diagnósticos codificados (CIE), centrándose en la observación clínica de necesidades, dependencia tecnológica, medicación crónica y limitaciones funcionales.",
+      "distractors": [
+        "A, B y C recogen correctamente las 12 categorías troncales de la escala PedCom."
+      ],
+      "source": "Test enfermedad crónica.pdf (P13)",
+      "correctiveAction": "Recordar que PedCom evalúa necesidades y carga asistencial real, no solo códigos diagnósticos."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En la CIF-CY, ¿cuál de los siguientes NO es un componente codificable del sistema de clasificación?:",
+      "options": [
+        "Funciones corporales.",
+        "Estructuras corporales.",
+        "Factores personales.",
+        "Actividades y participación."
+      ],
+      "correct": 2,
+      "keyRule": "CIF-CY: los Factores personales forman parte de los factores contextuales, pero NO están codificados en la clasificación.",
+      "justification": "En la Clasificación Internacional del Funcionamiento, de la Discapacidad y de la Salud (versión Infancia y Adolescencia, CIF-CY), se codifican las funciones corporales, estructuras corporales, actividades y participación y factores ambientales; los factores personales no se encuentran codificados.",
+      "distractors": [
+        "A, B y D son componentes oficialmente codificables en la CIF-CY."
+      ],
+      "source": "Test enfermedad crónica.pdf (P14)",
+      "correctiveAction": "Repasar los componentes codificables de la CIF-CY frente a los factores personales no codificados."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "Con respecto al enfoque de la CIF-CY, ¿qué afirmación NO es correcta?:",
+      "options": [
+        "Evalúa la gravedad biomédica de la enfermedad.",
+        "Desplaza el foco exclusivo del diagnóstico hacia el funcionamiento y la participación.",
+        "Integra factores ambientales como facilitadores o barreras.",
+        "Considera el contexto para interpretar la limitación y la restricción."
+      ],
+      "correct": 0,
+      "keyRule": "La CIF-CY evalúa el funcionamiento, la discapacidad y el contexto biopsicosocial, NO la gravedad biomédica de la enfermedad.",
+      "justification": "Es incorrecta la opción 1 porque la CIF-CY no mide ni clasifica la gravedad biomédica o etiológica de la enfermedad (función de la CIE), sino el funcionamiento, la participación y la interacción con factores contextuales.",
+      "distractors": [
+        "B, C y D describen fielmente el modelo biopsicosocial de la CIF-CY."
+      ],
+      "source": "Test enfermedad crónica.pdf (P15)",
+      "correctiveAction": "Diferenciar el enfoque etiológico/biomédico (CIE) del enfoque funcional/participativo (CIF-CY)."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "Según la CIF-CY, ¿qué enunciado describe mejor la \"dependencia\" en pediatría?:",
+      "options": [
+        "Es un estado binario que fluctúa con el tiempo.",
+        "Es un continuo dinámico que varía con el entorno y la etapa del desarrollo.",
+        "Se define por el número de diagnósticos crónicos.",
+        "Depende de pruebas biomédicas."
+      ],
+      "correct": 1,
+      "keyRule": "Dependencia en pediatría (CIF-CY): continuo dinámico influido por el entorno y la etapa del desarrollo.",
+      "justification": "Desde el marco CIF-CY, la dependencia en pediatría no es un estado estático ni binario, sino un continuo dinámico que varía en función de los factores ambientales (barreras/facilitadores) y de la etapa madurativa del niño.",
+      "distractors": [
+        "A es falsa porque no es un estado binario.",
+        "C y D reducen la dependencia a criterios exclusivamente diagnósticos o biomédicos."
+      ],
+      "source": "Test enfermedad crónica.pdf (P16)",
+      "correctiveAction": "Integrar el concepto dinámico y evolutivo de la dependencia en la infancia según la CIF-CY."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En términos de factores ambientales de la CIF-CY, ¿cuál de los siguientes es un facilitador típico para mejorar la participación del menor?:",
+      "options": [
+        "Supresión de barreras arquitectónicas en el centro escolar.",
+        "Eliminación de estigma social hacia la discapacidad.",
+        "Ayuda al cuidador principal.",
+        "Productos y tecnologías de apoyo adecuados."
+      ],
+      "correct": 3,
+      "keyRule": "Facilitador ambiental típico CIF-CY (plantilla oficial: opción 4): productos y tecnologías de apoyo adecuados.",
+      "justification": "La plantilla oficial marca como respuesta correcta la opción 4 («Productos y tecnologías de apoyo adecuados»), que corresponde al capítulo 1 de Factores Ambientales de la CIF-CY como facilitador directo de la autonomía y participación del menor.",
+      "distractors": [
+        "A, B y C aluden a medidas generales o de entorno social/familiar, mientras que la plantilla señala específicamente los productos y tecnologías de apoyo."
+      ],
+      "source": "Test enfermedad crónica.pdf (P17)",
+      "correctiveAction": "Identificar los productos y tecnologías de apoyo como facilitadores ambientales en la CIF-CY."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En la valoración de la discapacidad infantil, ¿qué práctica NO se recomienda desde el marco CIF-CY?:",
+      "options": [
+        "Recoger información del funcionamiento en hogar, escuela y comunidad.",
+        "Medir ABVD en el ámbito escolar.",
+        "Incorporar la perspectiva del menor y su familia.",
+        "Identificar barreras y facilitadores ambientales."
+      ],
+      "correct": 1,
+      "keyRule": "En el marco CIF-CY no se recomienda limitar la valoración en la escuela a medir únicamente ABVD (sino el funcionamiento y participación global).",
+      "justification": "La plantilla oficial señala como práctica no recomendada la opción 2 («Medir ABVD en el ámbito escolar»), ya que la valoración en el entorno educativo desde la CIF-CY se orienta a la participación, el aprendizaje y la interacción contextual junto con hogar y comunidad, incorporando al menor y su familia.",
+      "distractors": [
+        "A, C y D son recomendaciones nucleares de la valoración infantil bajo el marco CIF-CY."
+      ],
+      "source": "Test enfermedad crónica.pdf (P18)",
+      "correctiveAction": "Repasar las buenas prácticas de valoración de la discapacidad infantil desde la CIF-CY."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "Según el modelo asistencial de la Estrategia de Cronicidad, ¿qué opción NO describe correctamente la combinación nivel-enfoque de cuidados?:",
+      "options": [
+        "Nivel 1: mayoría de crónicos en fase inicial/estable; liderazgo de Atención Primaria en promoción, prevención y apoyo a la autogestión.",
+        "Nivel 2: en este nivel se combinan cuidados profesionales y estrategias de autogestión.",
+        "Nivel 3: requieren una gestión integral del caso, coordinada por equipos multidisciplinares y centrada en el entorno del paciente, con cuidados fundamentalmente profesionales.",
+        "En los tres niveles el hospital es el garante principal de la continuidad asistencial."
+      ],
+      "correct": 3,
+      "keyRule": "Estrategia de Cronicidad: el garante principal de la continuidad asistencial y la integración sociosanitaria es la Atención Primaria, NO el hospital.",
+      "justification": "Es falsa la opción 4 porque la Estrategia para el Abordaje de la Cronicidad establece expresamente que el eje principal del modelo asistencial en los tres niveles es la Atención Primaria como garante de la continuidad asistencial y la integración sociosanitaria.",
+      "distractors": [
+        "A, B y C describen correctamente los Niveles 1, 2 y 3 del modelo de estratificación de la Estrategia."
+      ],
+      "source": "Test enfermedad crónica.pdf (P19)",
+      "correctiveAction": "Recordar el papel de Atención Primaria como eje garante de la continuidad asistencial en los tres niveles."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "En menores de 3 años, ¿qué opción recoge correctamente el instrumento y la pauta de revisión de la valoración de dependencia?:",
+      "options": [
+        "Barthel: revisiones a los 3, 9 y 18 meses.",
+        "EVE: revisiones a los 6, 12, 18, 24 y 30 meses.",
+        "GMA-SNS: revisión anual a los 12 y 24 meses.",
+        "PEDI: sin revisiones establecidas antes de los 36 meses."
+      ],
+      "correct": 1,
+      "keyRule": "Menores de 3 años: Escala de Valoración Específica (EVE), con revisiones no permanentes a los 6, 12, 18, 24 y 30 meses (y BVD general a los 36 meses).",
+      "justification": "En menores de 3 años la dependencia se valora mediante la Escala de Valoración Específica (EVE); su valoración no es permanente y debe revisarse obligatoriamente a los 6, 12, 18, 24 y 30 meses, pasando a los 36 meses a evaluarse con el BVD general.",
+      "distractors": [
+        "A, C y D citan instrumentos o pautas de revisión incorrectos para la valoración oficial de dependencia en menores de 3 años."
+      ],
+      "source": "Test enfermedad crónica.pdf (P20)",
+      "correctiveAction": "Memorizar el instrumento EVE y sus revisiones semestrales (6, 12, 18, 24 y 30 meses)."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "Respecto a hitos de actividad motriz (0-36 meses), ¿cuál es la edad mínima de referencia para \"andar solo (sin ayudas)\" en el baremo pediátrico?:",
+      "options": [
+        "≥ 12 meses.",
+        "≥ 15 meses.",
+        "≥ 18 meses.",
+        "≥ 24 meses."
+      ],
+      "correct": 1,
+      "keyRule": "Plantilla oficial: ≥ 15 meses (Nota: el texto del temario en pág. 12 sitúa 'Anda solo (sin ayudas)' en ≥ 18 meses y 'De pie sin apoyo' en ≥ 15 meses).",
+      "justification": "La plantilla oficial de respuestas marca la opción 2 (≥ 15 meses). No obstante, conviene tener en cuenta que en la tabla de hitos de actividad motriz de la EVE del temario (pág. 12) 'De pie sin apoyo' figura en ≥ 15 meses y 'Anda solo (sin ayudas)' figura en ≥ 18 meses.",
+      "distractors": [
+        "C (≥ 18 meses) es el dato literal del temario para 'Anda solo (sin ayudas)', pero la plantilla oficial asigna la opción 2 (≥ 15 meses)."
+      ],
+      "source": "Test enfermedad crónica.pdf (P21)",
+      "correctiveAction": "Tener presente la discrepancia entre la plantilla del test (≥ 15 meses) y el cuadro literal de la EVE en el temario (≥ 18 meses)."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En los hitos de actividad adaptativa (0-36 meses), ¿a partir de qué edad se considera alcanzado \"beber solo de una taza sin ayuda\"?:",
+      "options": [
+        "≥ 10 meses.",
+        "≥ 14 meses.",
+        "≥ 18 meses.",
+        "≥ 22 meses."
+      ],
+      "correct": 2,
+      "keyRule": "Hito de actividad adaptativa EVE: 'Bebe solo de una taza sin ayuda' = ≥ 18 meses.",
+      "justification": "Dentro de los hitos de actividad adaptativa de la Escala de Valoración Específica (EVE), el ítem 'Bebe solo de una taza sin ayuda' tiene como edad mínima de referencia ≥ 18 meses.",
+      "distractors": [
+        "A (≥ 10 meses) corresponde a pinza con oposición del pulgar.",
+        "B (≥ 14 meses) corresponde a manipular contenido de un recipiente (saca/mete).",
+        "D (≥ 22 meses) corresponde a usar cubiertos para llevar comida a la boca."
+      ],
+      "source": "Test enfermedad crónica.pdf (P22)",
+      "correctiveAction": "Repasar los hitos adaptativos clave de la EVE (10, 14, 18 y 22 meses)."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "Según las siete líneas estratégicas prioritarias para la atención a la cronicidad, ¿cuál de las siguientes NO forma parte explícita de dichas líneas?:",
+      "options": [
+        "Centralización hospitalaria de la atención como eje del modelo.",
+        "Continuidad asistencial entre niveles y profesionales con rutas integradas e interoperabilidad digital.",
+        "Estratificación y gestión poblacional proactiva mediante GMA-SNS para priorizar intervenciones.",
+        "Atención integrada social y sanitaria con coordinación formal con servicios sociales."
+      ],
+      "correct": 0,
+      "keyRule": "La Estrategia de Cronicidad apuesta por Atención Primaria, domicilio y comunidad como eje, NO por la centralización hospitalaria.",
+      "justification": "Es falsa la opción 1 porque las líneas estratégicas priorizan la atención domiciliaria y comunitaria y la continuidad entre niveles con protagonismo de Atención Primaria, justo lo contrario a una centralización hospitalaria.",
+      "distractors": [
+        "B, C y D sí forman parte de las siete líneas estratégicas prioritarias de la Estrategia de Cronicidad."
+      ],
+      "source": "Test enfermedad crónica.pdf (P23)",
+      "correctiveAction": "Repasar las siete líneas estratégicas de la Estrategia para el Abordaje de la Cronicidad 2025-2028."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes combinaciones de enfermedades crónicas complejas en la infancia es incorrecta según el listado?:",
+      "options": [
+        "Neurológica: parálisis cerebral infantil, encefalopatías estáticas, epilepsias refractarias.",
+        "Respiratoria: displasia broncopulmonar, fibrosis quística, insuficiencia respiratoria crónica.",
+        "Cardiovascular y congénita: cardiopatías complejas, síndromes genéticos asociados.",
+        "Gastrointestinal y metabólica: hipertensión portal primaria, colelitiasis no complicada."
+      ],
+      "correct": 3,
+      "keyRule": "La colelitiasis no complicada NO es una enfermedad crónica compleja (ECC) en la infancia.",
+      "justification": "La combinación incorrecta es la opción 4, ya que la colelitiasis no complicada es un proceso agudo/quirúrgico puntual y no forma parte del listado de enfermedades crónicas complejas pediátricas.",
+      "distractors": [
+        "A, B y C recogen ejemplos válidos de patologías crónicas complejas en pediatría."
+      ],
+      "source": "Test enfermedad crónica.pdf (P24)",
+      "correctiveAction": "Identificar qué patologías cumplen criterios de cronicidad compleja frente a procesos agudos o no complicados."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "Según la definición de Feudtner, ¿qué conjunto resume correctamente los criterios de patología crónica compleja (PCC)?:",
+      "options": [
+        "Duración esperada ≥ 12 meses; afecta a uno o varios sistemas; gravedad que exige atención pediátrica especializada y probablemente hospitalización en centro terciario.",
+        "Duración esperada ≥ 6 meses; afecta a un único sistema; gravedad que exige atención pediátrica especializada y probablemente hospitalización en centro terciario.",
+        "Duración indefinida; afecta a varios sistemas; probablemente hospitalización.",
+        "Duración esperada ≥ 18 meses; afecta a un único sistema; gravedad leve sin necesidad de hospitalización."
+      ],
+      "correct": 0,
+      "keyRule": "Criterios Feudtner: duración ≥ 12 meses + uno o varios sistemas + gravedad que requiere atención especializada y probable hospitalización terciaria.",
+      "justification": "Feudtner define la PCC como aquella enfermedad médica con duración esperada ≥ 12 meses (salvo fallecimiento previo), que afecta a uno o varios sistemas corporales y reviste gravedad suficiente para requerir atención pediátrica especializada y probable hospitalización en centro de tercer nivel.",
+      "distractors": [
+        "B falla en el plazo (≥ 6 meses) y en restringir a un único sistema.",
+        "C y D contienen duraciones o niveles de gravedad incorrectos."
+      ],
+      "source": "Test enfermedad crónica.pdf (P25)",
+      "correctiveAction": "Memorizar los tres elementos de la definición literal de Feudtner."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "Según la clasificación de Feudtner por órgano/sistema, ¿cuál de las siguientes opciones NO corresponde a una categoría de patología crónica compleja (PCC)?:",
+      "options": [
+        "Neuromuscular.",
+        "Renal.",
+        "Hematológica/inmunológica.",
+        "Dermatológica grave."
+      ],
+      "correct": 3,
+      "keyRule": "Las 9 categorías iniciales de Feudtner son: neuromuscular, respiratoria, cardiovascular, renal, gastrointestinal, metabólica, hematológica/inmunológica, congénita/genética y oncológica (NO dermatológica).",
+      "justification": "La clasificación inicial de Feudtner por órgano o sistema incluye 9 categorías (neuromuscular, respiratoria, cardiovascular, renal, gastrointestinal, metabólica, hematológica/inmunológica, congénita o genética y oncológica), sin existir una categoría específica 'dermatológica grave'.",
+      "distractors": [
+        "A, B y C sí son categorías incluidas en la clasificación de Feudtner."
+      ],
+      "source": "Test enfermedad crónica.pdf (P26)",
+      "correctiveAction": "Repasar las 9 categorías iniciales por órgano/sistema de Feudtner y las añadidas en 2014."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "En el sistema de Grupos de Riesgo Clínico (GRC) de 3M, ¿qué enunciado describe mejor la categoría 9?:",
+      "options": [
+        "Crónica permanente.",
+        "Crónica compleja.",
+        "Catastrófica o terminal.",
+        "Riesgo intermedio controlado en Atención Primaria con autogestión predominante."
+      ],
+      "correct": 2,
+      "keyRule": "En los Grupos de Riesgo Clínico (GRC) de 3M, el nivel más alto (categoría 9) corresponde a condición catastrófica o terminal.",
+      "justification": "Dentro de las 9 categorías mutuamente excluyentes de los Grupos de Riesgo Clínico (GRC) de 3M, la categoría 9 representa el nivel máximo de complejidad y gravedad clínica: situación catastrófica o terminal.",
+      "distractors": [
+        "A, B y D corresponden a niveles inferiores dentro de la escala de 9 estados de salud."
+      ],
+      "source": "Test enfermedad crónica.pdf (P27)",
+      "correctiveAction": "Asociar el GRC 9 con la categoría de mayor gravedad (catastrófica o terminal)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes no es un instrumento utilizado para la valoración funcional en pediatría?:",
+      "options": [
+        "Escala Gross Motor Function Measure (GMFM).",
+        "Activities Scale for Kids (ASK).",
+        "Functional Independence Measure for Children (WeeFIM).",
+        "Escala KidsLife."
+      ],
+      "correct": 3,
+      "keyRule": "KidsLife evalúa calidad de vida en discapacidad intelectual/desarrollo, NO es un instrumento específico de valoración funcional pediátrica como GMFM, ASK o WeeFIM.",
+      "justification": "La plantilla oficial marca como correcta la opción 4 (Escala KidsLife), orientada a la evaluación de la calidad de vida en personas con discapacidad intelectual/desarrollo, a diferencia de GMFM, ASK y WeeFIM, que miden específicamente capacidad o independencia funcional.",
+      "distractors": [
+        "A (GMFM), B (ASK) y C (WeeFIM) son instrumentos clásicos de valoración funcional en pediatría."
+      ],
+      "source": "Test enfermedad crónica.pdf (P28)",
+      "correctiveAction": "Distinguir escalas de valoración funcional pediátrica (GMFM, ASK, WeeFIM) de escalas de calidad de vida (KidsLife)."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Difícil",
+      "question": "No es un dominio a tener en cuenta el instrumento \"Functional Independence Measure for Children\":",
+      "options": [
+        "Autocuidado.",
+        "Desanso.",
+        "Control de esfíntres.",
+        "Cognición social."
+      ],
+      "correct": 0,
+      "keyRule": "Plantilla oficial: opción 1 ('Autocuidado') [Nota: el WeeFIM sí evalúa Autocuidado, Control de esfínteres, Transferencias, Locomoción, Comunicación y Cognición social, por lo que 'Desanso'/descanso sería el dominio ajeno al instrumento real].",
+      "justification": "La plantilla oficial de respuestas marca la opción 1 («Autocuidado»). No obstante, en la estructura real del instrumento WeeFIM sus seis dominios son autocuidado, control de esfínteres, transferencias/movilidad, locomoción, comunicación y cognición social, no existiendo un dominio denominado 'descanso' ('Desanso' en el enunciado).",
+      "distractors": [
+        "B ('Desanso') no forma parte de los 6 dominios reales del WeeFIM, aunque la plantilla oficial da por válida la opción 1."
+      ],
+      "source": "Test enfermedad crónica.pdf (P29)",
+      "correctiveAction": "Recordar los 6 dominios reales del WeeFIM y anotar esta errata de la plantilla oficial."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 21,
+      "topicName": "21. Patología crónica",
+      "difficulty": "Fácil",
+      "question": "Un grado de dependencia de II, ¿con qué puntuación del BVD se corresponde?:",
+      "options": [
+        "55.",
+        "77.",
+        "75.",
+        "49."
+      ],
+      "correct": 0,
+      "keyRule": "BVD: Grado I (25-49 puntos), Grado II (50-74 puntos), Grado III (75-100 puntos). Por tanto, 55 puntos = Grado II.",
+      "justification": "En el Baremo de Valoración de la Dependencia (BVD), el Grado II (dependencia severa) abarca puntuaciones de 50 a 74 puntos, por lo que una puntuación de 55 se corresponde con Grado II.",
+      "distractors": [
+        "B (77) y C (75) corresponden al Grado III (75-100 puntos).",
+        "D (49) corresponde al Grado I (25-49 puntos)."
+      ],
+      "source": "Test enfermedad crónica.pdf (P30)",
+      "correctiveAction": "Memorizar los tramos del BVD: Grado I (25-49), Grado II (50-74) y Grado III (75-100)."
+    }
+  ]
+}
