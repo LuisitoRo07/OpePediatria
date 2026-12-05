@@ -1,0 +1,430 @@
+{
+  "metadata": {
+    "source": "Test 22 - malos tratos.pdf (Preguntas 41-60)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 20
+  },
+  "questions": [
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "El modelo transteórico de Prochaska y DiClemente es útil en la atención a menores y familias en situación de maltrato porque:",
+      "options": [
+        "Permite diagnosticar de forma inmediata la intencionalidad del agresor.",
+        "Orienta estrategias según la fase motivacional en que se encuentre la persona.",
+        "Se limita a procesos de adicción.",
+        "No resulta aplicable a contextos psicosociales."
+      ],
+      "correct": 1,
+      "keyRule": "El modelo transteórico de Prochaska y DiClemente adapta la intervención enfermera (entrevista motivacional, counselling, apoyo) a cada fase motivacional del cambio.",
+      "justification": "Según el Tema 22 (apartado 3.1), el modelo transteórico de Prochaska y DiClemente consta de 6 fases (precontemplación, contemplación, preparación, acción, mantenimiento y recaída) y permite orientar las estrategias terapéuticas según la fase motivacional en la que se encuentre la persona, aplicándose también en contextos de maltrato y vulnerabilidad.",
+      "distractors": "No diagnostica la intencionalidad del agresor ni se restringe exclusivamente a adicciones, siendo plenamente aplicable a contextos psicosociales y de protección.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 41) / Tema 22 - Malos tratos.pdf (Pág. 12)",
+      "correctiveAction": "Relacionar cada fase de Prochaska y DiClemente con su estrategia de intervención adecuada."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Respecto al afrontamiento familiar ante la hospitalización infantil, señale la opción correcta:",
+      "options": [
+        "La red de apoyo social carece de relevancia.",
+        "Los estilos de afrontamiento se ven influidos por factores internos y externos.",
+        "El afrontamiento siempre es más eficaz en familias con alta formación académica.",
+        "La actitud de los profesionales no interfiere en el proceso."
+      ],
+      "correct": 1,
+      "keyRule": "El afrontamiento familiar ante la hospitalización está modulado por factores internos (personalidad, creencias, cohesión) y externos (red de apoyo, entorno sanitario).",
+      "justification": "El Tema 22 destaca que los estilos y estrategias de afrontamiento familiar (centradas en la emoción o en el problema) se ven influidos por factores internos (valores, experiencias previas, cohesión) y externos (red de apoyo social y comunitario, relación con el equipo sanitario).",
+      "distractors": "La red de apoyo social y la actitud de los profesionales son determinantes clave del afrontamiento, y la eficacia no depende exclusivamente del nivel académico.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 42) / Tema 22 - Malos tratos.pdf (Págs. 18 y 21)",
+      "correctiveAction": "Repasar las estrategias de afrontamiento familiar y los factores moduladores durante la hospitalización."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "La Iniciativa para la Humanización de la Asistencia al Nacimiento y la Lactancia (IHAN) tiene como uno de sus principales objetivos:",
+      "options": [
+        "Favorecer la lactancia materna exclusiva durante los primeros 6 meses.",
+        "Limitar la lactancia materna a un máximo de 3 meses por motivos de salud pública.",
+        "Sustituir la lactancia materna por sucedáneos en los hospitales acreditados.",
+        "Garantizar la lactancia materna solo en las mujeres con partos eutócicos."
+      ],
+      "correct": 0,
+      "keyRule": "Objetivo 1 de la IHAN: favorecer la lactancia materna exclusiva durante los primeros 6 meses de vida.",
+      "justification": "Según el Tema 22 (pág. 16), los cuatro objetivos principales de la IHAN son: 1) Favorecer la lactancia materna exclusiva durante los primeros 6 meses; 2) Prolongarla junto con alimentación complementaria hasta los 2 años o más; 3) Humanizar el nacimiento y la atención perinatal; y 4) Garantizar prácticas basadas en la evidencia que eviten interferencias con la lactancia.",
+      "distractors": "La IHAN no limita la lactancia a 3 meses ni la restringe a partos eutócicos, y exige cumplir el Código Internacional de Comercialización de Sucedáneos de la Leche Materna.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 43) / Tema 22 - Malos tratos.pdf (Pág. 16)",
+      "correctiveAction": "Memorizar los cuatro objetivos de la IHAN y los 10 pasos para una lactancia materna exitosa."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Entre los requisitos principales para obtener la acreditación IHAN se encuentra:",
+      "options": [
+        "Garantizar alojamiento conjunto de madre y recién nacido.",
+        "Ofrecer biberones a todos los recién nacidos para prevenir hipoglucemias.",
+        "Asegurar la lactancia exclusiva hasta los 12 meses de vida.",
+        "Evitar la creación de grupos de apoyo a la lactancia."
+      ],
+      "correct": 0,
+      "keyRule": "Paso 7 de los 10 pasos de la OMS/IHAN: facilitar el alojamiento conjunto de madre y recién nacido las 24 horas del día.",
+      "justification": "Dentro de los 10 pasos para una lactancia materna exitosa que exige la acreditación IHAN (Tema 22, pág. 16), el Paso 7 establece facilitar el alojamiento conjunto de las madres con sus hijos las 24 horas del día.",
+      "distractors": "El Paso 6 prohíbe dar otro alimento o bebida salvo indicación médica; el Paso 10 fomenta crear grupos de apoyo; y la lactancia exclusiva recomendada es hasta los 6 meses, no 12.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 44) / Tema 22 - Malos tratos.pdf (Pág. 16)",
+      "correctiveAction": "Repasar los 10 pasos IHAN hospitalarios y los 7 pasos de Centros de Salud IHAN."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "La Teoría de la Mente da explicación al proceso de la:",
+      "options": [
+        "Mentalización.",
+        "Emocionalidad.",
+        "Empatía.",
+        "El lenguaje simbólico."
+      ],
+      "correct": 0,
+      "keyRule": "La Teoría de la Mente (ToM) explica el proceso de mentalización (capacidad de intuir e interpretar los estados mentales propios y ajenos).",
+      "justification": "Según el Tema 22 (apartado 1.4, pág. 5), la Teoría de la Mente versa sobre la capacidad del niño de intuir e interpretar los procesos mentales ajenos, proceso que se denomina mentalización y que actúa como precursor de la empatía.",
+      "distractors": "La empatía es una consecuencia o ejercicio facilitado por la mentalización, mientras que la emocionalidad y el lenguaje simbólico corresponden a otros dominios.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 45) / Tema 22 - Malos tratos.pdf (Pág. 5)",
+      "correctiveAction": "Asociar Teoría de la Mente (3-7 años) -> mentalización -> neuronas espejo -> ausencia en TEA ('teoría del espejo roto')."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Mary Ainsworth, en el paradigma de la situación extraña, distinguió los siguientes tipos de apego (señale la incorrecta):",
+      "options": [
+        "Seguro.",
+        "Evitativo.",
+        "Desorganizado.",
+        "Aversivo."
+      ],
+      "correct": 3,
+      "keyRule": "Tipos de apego de Ainsworth: seguro e inseguro (evitativo, ambivalente y desorganizado). 'Aversivo' no existe.",
+      "justification": "En el paradigma de la situación extraña (Tema 22, pág. 5), Mary Ainsworth distinguió el apego seguro y el apego inseguro, subdividiendo este último en evitativo, ambivalente y desorganizado. El término 'aversivo' no pertenece a esta clasificación.",
+      "distractors": "Seguro, evitativo y desorganizado son categorías reales descritas en el paradigma de la situación extraña.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 46) / Tema 22 - Malos tratos.pdf (Pág. 5)",
+      "correctiveAction": "Recordar los 4 patrones de apego de Ainsworth: seguro, evitativo, ambivalente y desorganizado."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "Uno de los procesos responsable de la plasticidad neuronal es:",
+      "options": [
+        "Poda sináptica.",
+        "Arborescencia dendrítica.",
+        "Reestructuración cognitiva.",
+        "Apoptosis neuronal."
+      ],
+      "correct": 0,
+      "keyRule": "La poda sináptica es el mecanismo fundamental de remodelado y plasticidad neuronal dependiente de la experiencia durante el neurodesarrollo.",
+      "justification": "La poda sináptica permite eliminar las conexiones sinápticas redundantes o poco utilizadas y fortalecer las vías activas, constituyendo uno de los principales procesos responsables de la plasticidad neuronal en la infancia y adolescencia.",
+      "distractors": "La reestructuración cognitiva es una técnica psicoterapéutica, la apoptosis es muerte celular programada y 'arborescencia dendrítica' es una formulación imprecisa frente a arborización dendrítica.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 47)",
+      "correctiveAction": "Distinguir los mecanismos neurobiológicos de plasticidad sináptica (poda sináptica y sinaptogénesis)."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "La parentalidad caracterizada por unos límites delimitados, fijados y justificados se denomina:",
+      "options": [
+        "Estilo autoritario.",
+        "Estilo democrático.",
+        "Estilo negociador.",
+        "Estilo horizontal."
+      ],
+      "correct": 1,
+      "keyRule": "Estilo parental democrático = normas y límites delimitados, justificados y negociados, con comunicación asertiva y abierta.",
+      "justification": "Según el Tema 22 (apartado 1.6, pág. 6), el estilo democrático se caracteriza por normas justificadas y negociadas y un estilo comunicativo asertivo y abierto.",
+      "distractors": "El estilo autoritario impone normas estrictas sin justificación ni negociación; los estilos negociador y horizontal no forman parte de la clasificación clásica (autoritario, democrático, permisivo y negligente).",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 48) / Tema 22 - Malos tratos.pdf (Pág. 6)",
+      "correctiveAction": "Repasar los 4 estilos de crianza: autoritario, democrático, permisivo y negligente."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "En relación con la teoría del desarrollo adulto de Erikson, el fenómeno del nido vacío se relacionaría, ¿con qué etapa?:",
+      "options": [
+        "El nido vacío no se puede integrar en la teoría de Erikson.",
+        "Intimidad vs. aislamiento.",
+        "Integridad del yo vs. desesperación.",
+        "Intimidad vs. estancamiento."
+      ],
+      "correct": 3,
+      "keyRule": "El síndrome del nido vacío ocurre en la adultez media (40-60 años), etapa de Generatividad vs. estancamiento en la teoría de Erikson (en el cuaderno figura como errata 'Intimidad vs. estancamiento').",
+      "justification": "La etapa de Erikson correspondiente a la adultez media (40-60 años), en la que los hijos se emancipan y puede aparecer el fenómeno del nido vacío, es 'Generatividad vs. estancamiento' (Tema 22, pág. 4). En la opción 4 del test original aparece transcrita por errata como 'Intimidad vs. estancamiento', siendo la única opción que incluye el polo de estancamiento.",
+      "distractors": "Intimidad vs. aislamiento corresponde al adulto joven (20-40 años) e Integridad del yo vs. desesperación a la vejez (>60 años).",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 49) / Tema 22 - Malos tratos.pdf (Pág. 4)",
+      "correctiveAction": "Recordar las 3 etapas adultas de Erikson: Intimidad vs. aislamiento (20-40), Generatividad vs. estancamiento (40-60) e Integridad vs. desesperación (>60)."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "La teoría del desarrollo de Piaget distingue cuatro etapas. ¿Cuál de las siguientes NO sería una opción correcta?:",
+      "options": [
+        "Operaciones concretas, operaciones formales, operaciones complejas y etapa sensoriomotriz.",
+        "Etapa sensoriomotriz, preoperatoria, operaciones concretas y operaciones formales.",
+        "Etapa sensorial, etapa realismo egocéntrico, etapa realismo de descentración y etapa operaciones formales (abstracción).",
+        "Son tres: sensoriomotriz, operaciones concretas y operaciones formales."
+      ],
+      "correct": 1,
+      "keyRule": "Las cuatro etapas reales de Piaget son: sensoriomotriz (0-2), preoperatoria (2-7), operaciones concretas (7-11) y operaciones formales (>11 años).",
+      "justification": "Observación de enunciado: la pregunta pregunta por la opción 'NO correcta', pero las opciones 1, 3 y 4 son todas incorrectas (inventan 'operaciones complejas', 'realismo de descentración' o reducen el modelo a tres etapas) y únicamente la opción 2 recoge con exactitud las cuatro etapas de Piaget según el Tema 22 (pág. 4). Se marca la opción 2 como la clasificación válida.",
+      "distractors": "Las opciones 1, 3 y 4 contienen errores conceptuales o de número de etapas respecto al modelo de Piaget.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 50) / Tema 22 - Malos tratos.pdf (Pág. 4)",
+      "correctiveAction": "Memorizar los cuatro periodos de Piaget y sus edades: Sensoriomotriz (0-2), Preoperacional (2-7), Operaciones concretas (7-11) y Operaciones formales (>11)."
+    },
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "El fenómeno por el que una persona, un niño para ser concretos, adquiere conocimientos novedosos que no entran en conflicto con conocimientos previos se denomina:",
+      "options": [
+        "Acomodación.",
+        "Asimilación.",
+        "Integración.",
+        "Adquisición."
+      ],
+      "correct": 1,
+      "keyRule": "Asimilación (Piaget) = incorporar información novedosa sin modificar los esquemas previos; Acomodación = modificar los esquemas previos ante nueva información.",
+      "justification": "Según el Tema 22 (pág. 4), en la teoría de Piaget cuando la información obtenida del medio es novedosa y se incorpora a los esquemas existentes sin conflicto se denomina asimilación, mientras que cuando modifica los esquemas mentales previos se denomina acomodación.",
+      "distractors": "Acomodación implica reestructurar los esquemas mentales previos; integración y adquisición no son los términos específicos de Piaget.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 51) / Tema 22 - Malos tratos.pdf (Pág. 4)",
+      "correctiveAction": "Diferenciar claramente asimilación (incorporar sin cambiar esquema) de acomodación (modificar esquema)."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Se considera que el correlato neurológico de la capacidad de mentalizar se encuentra en:",
+      "options": [
+        "Los núcleos basales.",
+        "Las neuronas espejo.",
+        "Las neuronas dopaminérgicas.",
+        "Las neuronas de la corteza prefrontal."
+      ],
+      "correct": 1,
+      "keyRule": "La mentalización y la empatía tienen su base neurológica en las neuronas espejo.",
+      "justification": "El Tema 22 (apartado 1.4, pág. 5) indica literalmente que la mentalización, precursora de la empatía, tiene su base neurológica en las neuronas espejo, una red neuronal que replica en nuestro cerebro las acciones y emociones de otros sujetos.",
+      "distractors": "Los núcleos basales, las neuronas dopaminérgicas y la corteza prefrontal participan en otras funciones motoras, de recompensa o ejecutivas, no siendo el correlato señalado en el temario.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 5, Preg. 52) / Tema 22 - Malos tratos.pdf (Pág. 5)",
+      "correctiveAction": "Asociar neuronas espejo con mentalización y Teoría de la Mente."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "El dibujo, ¿en qué etapa del desarrollo de Piaget se iniciaría?:",
+      "options": [
+        "Sensoriomotriz.",
+        "Formal.",
+        "Operaciones concretas.",
+        "Preoperacional."
+      ],
+      "correct": 3,
+      "keyRule": "En la etapa preoperacional (2-7 años) se inicia la capacidad simbólica: lenguaje, juego simbólico y dibujo.",
+      "justification": "Según el Tema 22 (pág. 4), el periodo preoperacional (de 2 a 7 años) da inicio a la capacidad simbólica y se caracteriza expresamente por el inicio del juego simbólico y el dibujo.",
+      "distractors": "En el periodo sensoriomotriz predominan reflejos y permanencia del objeto; en operaciones concretas y formales se desarrollan la lógica concreta y abstracta respectivamente.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 6, Preg. 53) / Tema 22 - Malos tratos.pdf (Pág. 4)",
+      "correctiveAction": "Asociar etapa preoperacional con función simbólica (juego simbólico, dibujo y lenguaje)."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "media",
+      "question": "De acuerdo con Bowlby y sus estudios, que conformaron la teoría del apego, ¿qué sucede tras la no atención a la demanda de proximidad del infante en el modelo PDD?:",
+      "options": [
+        "Protesta.",
+        "Corrección por los objetivos.",
+        "Desapego.",
+        "Búsqueda activa."
+      ],
+      "correct": 0,
+      "keyRule": "Modelo PDD de Robertson y Bowlby ante la separación/no atención: 1.º Protesta -> 2.º Desesperación -> 3.º Desapego.",
+      "justification": "Según el Tema 22 (apartado 1.5, pág. 5), Robertson y Bowlby describieron que la separación o falta de respuesta de la figura de apego provoca angustia y desencadena el modelo PDD, cuya primera fase es la Protesta (lloro, gritos e intento de aferrarse), seguida de Desesperación y finalmente Desapego si la separación continúa.",
+      "distractors": "El desapego es la última fase del modelo PDD, no la respuesta inmediata; la relación corregida por los objetivos es la 4.ª etapa del desarrollo del apego (hacia los 3 años).",
+      "source": "Test 22 - malos tratos.pdf (Pág. 6, Preg. 54) / Tema 22 - Malos tratos.pdf (Pág. 5)",
+      "correctiveAction": "Memorizar el acrónimo PDD de Robertson y Bowlby: Protesta, Desesperación, Desapego."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Dentro de los objetivos de la Iniciativa para la Humanización de la Asistencia al Nacimiento y la Lactancia (IHAN) no se incluye:",
+      "options": [
+        "Favorecer la lactancia materna exclusiva durante los primeros 6 meses.",
+        "Prolongar la lactancia materna hasta el primer año de vida.",
+        "Humanizar el nacimiento y la atención perinatal, respetando el protagonismo de la madre y el bebé.",
+        "Garantizar prácticas basadas en la evidencia que eviten interferencias con la lactancia."
+      ],
+      "correct": 1,
+      "keyRule": "La IHAN promueve prolongar la lactancia materna con alimentación complementaria hasta los 2 años o más (no hasta el primer año).",
+      "justification": "El segundo objetivo de la IHAN recogido en el Tema 22 (pág. 16) es prolongar la lactancia materna junto con alimentación complementaria adecuada hasta los 2 años o más, por lo que limitarlo al primer año de vida es incorrecto.",
+      "distractors": "Las opciones 1, 3 y 4 reproducen literalmente los objetivos primero, tercero y cuarto de la IHAN.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 6, Preg. 55) / Tema 22 - Malos tratos.pdf (Pág. 16)",
+      "correctiveAction": "Recordar la meta de lactancia materna IHAN/OMS: 6 meses exclusiva y 2 años o más complementada."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "Según el protocolo sanitario ante la sospecha de maltrato infantil, ¿cuál de los siguientes principios debe prevalecer en la actuación inicial del profesional sanitario?:",
+      "options": [
+        "El principio de confidencialidad absoluta frente a terceros.",
+        "El principio de seguridad y protección del menor.",
+        "El principio de autonomía familiar.",
+        "El principio de espera diagnóstica hasta disponer de evidencia concluyente."
+      ],
+      "correct": 1,
+      "keyRule": "Ante la sospecha de maltrato infantil prima siempre el principio de seguridad y protección del menor (atención de carácter urgente).",
+      "justification": "El Protocolo Sanitario de Actuación ante la Sospecha de Maltrato Intrafamiliar en la Infancia y Adolescencia (SACYL, 2021) establece que la atención sanitaria es siempre de carácter urgente y debe primar siempre el principio de seguridad y protección del menor, siendo preferible dar la voz de alarma ante la sospecha que esperar a reunir más evidencias.",
+      "distractors": "No se debe esperar a tener evidencia concluyente ni anteponer la autonomía familiar o una confidencialidad que impida notificar a Servicios Sociales.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 6, Preg. 56) / Tema 22 - Malos tratos.pdf (Págs. 22-23)",
+      "correctiveAction": "Priorizar siempre la seguridad del menor frente a cualquier otro criterio ante sospecha de maltrato."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "¿Cuál de las siguientes opciones se considera un tipo de maltrato infantil recogido en el protocolo de SACYL?:",
+      "options": [
+        "Maltrato físico, emocional, negligencia, abuso sexual y exposición a la violencia.",
+        "Maltrato físico, institucional, farmacológico y económico exclusivamente.",
+        "Maltrato prenatal, escolar y comunitario exclusivamente.",
+        "Maltrato físico y abuso sexual, por ser los únicos objetivables clínicamente."
+      ],
+      "correct": 0,
+      "keyRule": "Tipos de maltrato en el protocolo SACYL: físico, emocional, negligencia, abuso sexual y exposición a la violencia (violencia de género / vicaria).",
+      "justification": "El Tema 22 (pág. 22) recoge los cinco tipos de maltrato del Programa de prevención del maltrato infantil en el ámbito sanitario de Castilla y León: físico, emocional, negligencia, abuso sexual y por exposición a la violencia (especialmente violencia de género o violencia vicaria).",
+      "distractors": "Las opciones 2, 3 y 4 restringen artificialmente la clasificación mediante 'exclusivamente' o excluyen el maltrato emocional y la negligencia.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 6, Preg. 57) / Tema 22 - Malos tratos.pdf (Págs. 22-23)",
+      "correctiveAction": "Memorizar los 5 tipos de maltrato infantil del protocolo SACYL 2021."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "En la valoración clínica de un menor con sospecha de maltrato, ¿cuál de las siguientes actuaciones es la más correcta?:",
+      "options": [
+        "Forzar la exploración física completa, aunque el menor la rechace, dada la importancia médico-legal.",
+        "Entrevistar siempre al presunto agresor junto al menor para contrastar versiones.",
+        "Realizar la entrevista en un entorno confidencial y seguro, evitando que el presunto agresor esté presente.",
+        "Posponer toda actuación hasta disponer de confirmación judicial."
+      ],
+      "correct": 2,
+      "keyRule": "La entrevista al menor debe realizarse en un ambiente confidencial, privado y seguro, evitando la presencia del presunto agresor.",
+      "justification": "Según el apartado de Valoración del Protocolo SACYL (Tema 22, pág. 22), se debe procurar un ambiente confidencial y privado, haciendo saber al menor que no es culpa suya y evitando que el presunto agresor esté en la consulta durante la entrevista. Además, si el menor rechaza la exploración, nunca se le forzará.",
+      "distractors": "Forzar la exploración física está contraindicado; entrevistar al presunto agresor junto al menor coacciona al niño; y la actuación sanitaria es urgente sin esperar confirmación judicial.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 6, Preg. 58) / Tema 22 - Malos tratos.pdf (Págs. 22-23)",
+      "correctiveAction": "Recordar las reglas de oro de la entrevista clínica en maltrato: privacidad, ausencia del agresor, no forzar exploración y no culpabilizar."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "¿Qué afirmación es correcta respecto a la notificación de los casos de maltrato infantil?:",
+      "options": [
+        "Solo deben notificarse los casos con evidencia física demostrable.",
+        "La sospecha fundada y la evidencia de maltrato deben notificarse a Servicios Sociales.",
+        "La notificación corresponde exclusivamente al médico forense.",
+        "Los casos leves no precisan registro si no hay lesiones objetivables."
+      ],
+      "correct": 1,
+      "keyRule": "Tanto la sospecha como la evidencia de maltrato infantil deben notificarse a Servicios Sociales y registrarse en el RUMI.",
+      "justification": "El protocolo SACYL (Tema 22, págs. 22-23) indica expresamente que, realizada la valoración, se distinguirá entre evidencia de maltrato y sospecha, y ambos deben ser notificados a Servicios Sociales, registrándose en el Registro Unificado de Maltrato Infantil (RUMI).",
+      "distractors": "No se requiere certeza o lesión física demostrable para notificar, la obligación compete al equipo sanitario (coordinado por el Trabajador Social) y todos los casos deben registrarse.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 6, Preg. 59) / Tema 22 - Malos tratos.pdf (Págs. 22-23)",
+      "correctiveAction": "Recordar que sospecha y evidencia se notifican a Servicios Sociales y se registran en el RUMI."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 24,
+      "topicName": "24. Protección del menor",
+      "difficulty": "fácil",
+      "question": "¿Cuál de los siguientes hallazgos tiene alta especificidad de abuso sexual infantil?:",
+      "options": [
+        "Insomnio y cefaleas recurrentes.",
+        "Bajo rendimiento escolar y retraimiento social.",
+        "Lesiones genitales o anales, presencia de semen o ETS en el menor.",
+        "Trastornos alimentarios y ansiedad inespecífica."
+      ],
+      "correct": 2,
+      "keyRule": "Indicadores altamente específicos de abuso sexual infantil: lesiones genitales o anales, presencia de semen, embarazo, ETS o revelación directa y coherente.",
+      "justification": "Según la tabla de Indicadores de sospecha de maltrato infantil del Tema 22 (pág. 23), son indicadores altamente específicos las lesiones genitales o anales (desgarros, cicatrices, hemorragias, ETS), la presencia de semen, embarazo o infecciones de transmisión sexual, la revelación directa y los relatos confirmados.",
+      "distractors": "El insomnio, las cefaleas, el bajo rendimiento escolar, los trastornos alimentarios y la ansiedad son indicadores inespecíficos.",
+      "source": "Test 22 - malos tratos.pdf (Pág. 6, Preg. 60) / Tema 22 - Malos tratos.pdf (Pág. 23)",
+      "correctiveAction": "Clasificar los indicadores de maltrato en inespecíficos, probables y altamente específicos."
+    }
+  ]
+}
