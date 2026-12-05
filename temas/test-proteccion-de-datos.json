@@ -1,0 +1,957 @@
+{
+  "metadata": {
+    "source": "Test protección de datos.pdf (Preguntas 1 a 40)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 40
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con lo previsto en la Ley 8/2003, de 8 de abril, sobre derechos y deberes de las personas en relación con la salud, ¿a quién le corresponde velar de forma especial por los derechos relativos a la salud de los menores?:",
+      "options": [
+        "A los Poderes Públicos de Castilla y León.",
+        "A la Junta de Castilla y León.",
+        "A las administraciones sanitarias de Castilla y León.",
+        "A los profesionales sanitarios."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 6 Ley 8/2003: los Poderes Públicos de Castilla y León velarán de forma especial por los derechos relativos a la salud de los menores.",
+      "justification": "El artículo 6 de la Ley 8/2003, de 8 de abril, sobre derechos y deberes de las personas en relación con la salud, establece literalmente que los Poderes Públicos de Castilla y León velarán de forma especial por los derechos relativos a la salud de los menores y adoptarán las medidas previstas en la Ley 14/2002 de promoción, atención y protección a la infancia.",
+      "distractors": [
+        "B, C y D restringen la atribución legal a un órgano ejecutivo, a la administración sanitaria o a los profesionales, cuando la ley la asigna a los Poderes Públicos de Castilla y León."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 2, Preg. 1) / Legislación-protección de datos.pdf (Pág. 3)",
+      "correctiveAction": "Asociar la protección especial de los derechos de salud de los menores (art. 6 Ley 8/2003) con los Poderes Públicos de Castilla y León."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "La Ley 8/2003, de 8 de abril, sobre derechos y deberes de las personas en relación con la salud, reconoce una serie de derechos a los enfermos terminales, entre los que no se incluye:",
+      "options": [
+        "El adecuado tratamiento del dolor y cuidados paliativos.",
+        "La posibilidad de decidir la presencia de familiares y personas vinculadas en los procesos que requieran hospitalización.",
+        "La decisión de prologar el tratamiento de soporte vital, aunque pueda prolongar el sufrimiento.",
+        "La posibilidad de contar con habitación individual si el paciente, la familia o persona vinculada de hecho lo solicita."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 8 Ley 8/2003: los enfermos terminales tienen derecho al rechazo de tratamientos de soporte vital que alarguen innecesariamente el sufrimiento.",
+      "justification": "El artículo 8 de la Ley 8/2003 reconoce a los enfermos terminales el derecho al rechazo de tratamientos de soporte vital que alarguen innecesariamente el sufrimiento, no la decisión de prolongarlos (el enunciado original presenta la errata literal 'prologar').",
+      "distractors": [
+        "A, B y D son derechos expresamente reconocidos a los enfermos terminales en las letras b), c) y d) del artículo 8 de la Ley 8/2003."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 2, Preg. 2) / Legislación-protección de datos.pdf (Pág. 3)",
+      "correctiveAction": "Memorizar los cuatro derechos específicos del enfermo terminal en el art. 8 de la Ley 8/2003 (rechazo de soporte vital, dolor/paliativos, presencia familiar y habitación individual)."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "En virtud de lo recogido en la Ley 8/2003, de 8 de abril, sobre derechos y deberes de las personas en relación con la salud, indique la opción incorrecta:",
+      "options": [
+        "Toda persona mayor de 16 años o menor emancipada ha de considerarse capacitada para recibir información y tomar decisiones acerca de su propia salud.",
+        "Habrán de considerarse capacitados todos los menores que, a criterio del médico responsable de la asistencia, tengan las condiciones de madurez suficiente.",
+        "Aún cuando la capacidad se encuentra limitada, ha de garantizarse que la participación en la toma de decisiones sean las máximas posibles en función de las facultades de la persona.",
+        "Cuando la capacidad deba ser completada o sustituida por otra persona no será necesaria la aportación de información al paciente cuya capacidad se encuentra limitada."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 5.2 Ley 8/2003: aun cuando la capacidad se encuentre limitada, ha de garantizarse la aportación de información y la participación máximas en función de las facultades de la persona.",
+      "justification": "Es incorrecta la opción 4 porque el artículo 5.2 de la Ley 8/2003 obliga a garantizar la aportación de información y la participación en la toma de decisiones en la máxima medida posible según las facultades del paciente, incluso cuando su capacidad deba ser completada o sustituida.",
+      "distractors": [
+        "A, B y C reproducen literalmente los criterios de capacidad e información del artículo 5 de la Ley 8/2003."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 2, Preg. 3) / Legislación-protección de datos.pdf (Pág. 3)",
+      "correctiveAction": "Repasar el artículo 5 de la Ley 8/2003 sobre capacidad del paciente mayor de 16 años, menor maduro y personas con capacidad limitada."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Las administraciones sanitarias de Castilla y León tienen la obligación de velar por la confidencialidad de los datos de los pacientes relativos a:",
+      "options": [
+        "Las creencias.",
+        "La opción sexual.",
+        "Los casos de malos tratos.",
+        "Todas son correctas."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 11 Ley 8/2003: las Administraciones Sanitarias velarán por la confidencialidad de creencias, filiación, opción sexual, malos tratos y otros datos íntimos.",
+      "justification": "El artículo 11 de la Ley 8/2003 establece que las Administraciones Sanitarias de Castilla y León velarán por que todos los centros, servicios y establecimientos guarden la debida confidencialidad de otros datos personales como creencias, filiación, opción sexual, malos tratos y cuantos datos puedan tener especial relevancia para la intimidad personal y familiar.",
+      "distractors": [
+        "A, B y C son correctas de forma individual, por lo que la opción completa es D."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 2, Preg. 4) / Legislación-protección de datos.pdf (Pág. 4)",
+      "correctiveAction": "Recordar los supuestos de especial confidencialidad del artículo 11 de la Ley 8/2003."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Prevalecerá el deber de comunicación y denuncia de los centros sujetos a la legislación actual de Castilla y León con respecto a:",
+      "options": [
+        "La información referida al patrimonio genético.",
+        "La información sobre filiación de los pacientes.",
+        "Los datos sobre abusos, maltratos y vejaciones.",
+        "Los datos clínico-asistenciales cada paciente."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 12 Ley 8/2003: prevalece el deber de comunicación y denuncia en casos de abusos, maltratos y vejaciones (niños, mayores, mujeres, enfermedad mental, discapacidad).",
+      "justification": "El artículo 12 de la Ley 8/2003 dispone que, sin perjuicio del deber de confidencialidad, los Poderes Públicos velarán por que en los centros se cumplan los deberes de comunicación y denuncia en los supuestos previstos por la normativa aplicable, especialmente en casos de abusos, maltratos y vejaciones que afecten a colectivos vulnerables.",
+      "distractors": [
+        "A, B y D están sometidos al deber general de confidencialidad y reserva sin prevalencia de denuncia obligatoria."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 2, Preg. 5) / Legislación-protección de datos.pdf (Pág. 4)",
+      "correctiveAction": "Distinguir entre confidencialidad (arts. 9-11) y deber de comunicación y denuncia (art. 12) en la Ley 8/2003."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Indique, entre las siguientes opciones, la que no es cierta:",
+      "options": [
+        "Deberá existir un enfermero responsable del seguimiento del plan de cuidados del paciente cuya identificación se dará a conocer al destinatario de dichos cuidados.",
+        "En todos los centros sanitarios se deberá asignar al paciente un médico que será el interlocutor principal del equipo asistencial.",
+        "Al margen del equipo médico y de enfermería, el resto de las profesionales que atienden o aplican una técnica al paciente no asumen responsabilidades en el proceso de información.",
+        "En el ámbito hospitalario, la identificación de los profesionales responsables tendrá lugar en el menor intervalo de tiempo posible tras el ingreso del paciente."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 21.4 Ley 8/2003: deben asumir también responsabilidad en el proceso de información todos los profesionales que atiendan al paciente o le apliquen una técnica o procedimiento concreto.",
+      "justification": "Es falsa la opción 3 porque el artículo 21.4 de la Ley 8/2003 establece que todos los profesionales que atiendan al paciente o le apliquen una técnica o procedimiento concreto deben asumir responsabilidad en el proceso de información, con especial implicación del enfermero responsable en su proceso de cuidados.",
+      "distractors": [
+        "A, B y D reproducen las garantías reales del derecho a la información asistencial recogidas en el artículo 21 de la Ley 8/2003."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 2, Preg. 6) / Legislación-protección de datos.pdf (Pág. 5)",
+      "correctiveAction": "Repasar las cinco garantías del derecho a la información del artículo 21 de la Ley 8/2003."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "Sobre los deberes de los pacientes recogidos de forma expresa en la legislación actual, es correcto afirmar que:",
+      "options": [
+        "Tienen el deber de facilitar los datos sobre su estado físico y mental.",
+        "Deben colaborar en la obtención por parte del profesional de los datos sobre su salud, cuando sea necesario por razones de interés público o con motivo de la asistencia sanitaria.",
+        "Están obligados a revelar de forma leal y verdadera los datos sobre su estado anímico y su salud mental.",
+        "Deben colaborar en la obtención por parte del profesional de los datos sobre su salud cuando sea necesario únicamente por razones de interés público."
+      ],
+      "correct": 1,
+      "keyRule": "Deberes del usuario (Ley 41/2002 art. 2.5 y Ley 8/2003): facilitar los datos sobre su estado físico o salud de manera leal y verdadera y colaborar en su obtención por razones de interés público o asistencia sanitaria.",
+      "justification": "La legislación vigente establece expresamente el deber de los pacientes de facilitar los datos sobre su estado físico o sobre su salud de manera leal y verdadera, así como el de colaborar en su obtención, especialmente cuando sean necesarios por razones de interés público o con motivo de la asistencia sanitaria.",
+      "distractors": [
+        "A y C sustituyen la formulación legal ('estado físico o sobre su salud') por 'estado físico y mental' o 'estado anímico y salud mental'.",
+        "D restringe el deber exclusivamente a razones de interés público, omitiendo la asistencia sanitaria."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 2, Preg. 7) / Legislación-ley41-2002.pdf (Pág. 3)",
+      "correctiveAction": "Memorizar el tenor literal del deber de veracidad y colaboración en la obtención de datos de salud."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Sobre el derecho del paciente a la información asistencial:",
+      "options": [
+        "El titular de la información es el paciente y las personas a él vinculadas que previamente haya autorizado de manera expresa o tácita.",
+        "El derecho a la información es ilimitado en cuanto sean actuaciones que versan sobre el propio paciente.",
+        "El derecho a la información es correlativo a la obligación de escuchar y aceptar la información sanitaria por parte del paciente.",
+        "La información, se proporcionará como regla general verbalmente, dejando constancia en la historia clínica."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 17 Ley 8/2003 y art. 4.1 Ley 41/2002: la información asistencial se proporcionará por regla general verbalmente, dejando constancia en la historia clínica.",
+      "justification": "Tanto el artículo 17 de la Ley 8/2003 como el artículo 4.1 de la Ley 41/2002 establecen que la información asistencial se proporcionará como regla general de forma verbal, dejando constancia en la historia clínica, siendo obligado entregarla por escrito en los supuestos exigidos por la normativa.",
+      "distractors": [
+        "A es falsa porque el único titular del derecho a la información es el paciente (art. 18), aunque puedan ser informadas las personas vinculadas autorizadas.",
+        "B es falsa porque existen límites como el estado de necesidad terapéutica.",
+        "C es falsa porque el paciente tiene derecho a que se respete su voluntad de no ser informado (art. 19)."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 2, Preg. 8) / Legislación-protección de datos.pdf (Pág. 4)",
+      "correctiveAction": "Distinguir titularidad exclusiva del paciente, forma verbal por regla general y derecho a no ser informado."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "En relación con el derecho al acompañamiento recogido en la Ley 8/2003, de 8 de abril, sobre derechos y deberes de las personas en relación con la salud, señale la respuesta incorrecta:",
+      "options": [
+        "Todos los centros, servicios y establecimientos deberán facilitar el acompañamiento de los pacientes por parte de, al menos, un familiar o persona de su confianza.",
+        "Se garantizará, sin excepciones, que durante el proceso del parto sea efectivo el derecho de toda mujer a que se facilite el acceso del padre o de otra persona designada por ella para estar presente.",
+        "Los menores tendrán derecho a estar acompañados por sus padres, tutores o guardadores, salvo que ello perjudique u obstaculice de manera seria y comprobada su tratamiento.",
+        "En las mismas condiciones, los incapacitados tendrán derecho a estar acompañados de los responsables de su guarda y protección."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 14.2 Ley 8/2003: el acompañamiento en el parto se facilitará salvo cuando las circunstancias clínicas no lo hicieran aconsejable.",
+      "justification": "Es incorrecta la opción 2 porque el artículo 14.2 de la Ley 8/2003 no garantiza el acompañamiento en el parto 'sin excepciones', sino que prevé expresamente que pueda limitarse cuando las circunstancias clínicas no lo hicieran aconsejable (explicándose en tal caso a los afectados de forma comprensible).",
+      "distractors": [
+        "A, C y D reproducen correctamente los apartados 1 y 3 del artículo 14 de la Ley 8/2003."
+      ],
+      "source": "Test protección de datos.pdf (Págs. 2-3, Preg. 9) / Legislación-protección de datos.pdf (Pág. 4)",
+      "correctiveAction": "Recordar las excepciones clínicas al derecho al acompañamiento en el artículo 14 de la Ley 8/2003."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Sólo podrá restringirse el derecho del paciente a no ser informado cuando:",
+      "options": [
+        "Sea necesario en interés de la salud del paciente.",
+        "Sea necesario en interés de la salud de un tercero.",
+        "Cuando sea necesario por las exigencias terapéuticas del caso.",
+        "En todas las anteriores circunstancias."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 19 Ley 8/2003: la renuncia a ser informado solo podrá restringirse en interés de la salud del paciente, de terceros, de la colectividad o por exigencias terapéuticas del caso.",
+      "justification": "Según el artículo 19 de la Ley 8/2003, el derecho a respetar la voluntad de no ser informado solo podrá restringirse cuando sea necesario en interés de la salud del paciente, de terceros, de la colectividad o por las exigencias terapéuticas del caso.",
+      "distractors": [
+        "A, B y C recogen cada una uno de los supuestos legales válidos, por lo que D los engloba correctamente."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 10) / Legislación-protección de datos.pdf (Pág. 5)",
+      "correctiveAction": "Memorizar los cuatro límites a la renuncia a recibir información sanitaria."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "De acuerdo con lo previsto en la Ley 8/2003, de 8 de abril, sobre derechos y deberes de las personas en relación con la salud, ¿cuál de las siguientes no es una garantía del derecho a la información del paciente?:",
+      "options": [
+        "Que en todos los centros, servicios o establecimientos se asigne a los pacientes un médico, que será su interlocutor principal con el equipo asistencial.",
+        "Que en el ámbito hospitalario se procure que la asignación e identificación del médico y el enfermero responsable tenga lugar en el menor intervalo de tiempo posible tras el ingreso del paciente.",
+        "Que se permita a los pacientes participar en la toma de decisiones a través de la comisión consultiva de pacientes.",
+        "Que en los casos de ausencia de los profesionales asignados, los centros, servicios y establecimientos garanticen que otros profesionales del equipo asuman la responsabilidad de aquéllos."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 21 Ley 8/2003: no contempla la participación a través de una 'comisión consultiva de pacientes' entre las garantías del derecho a la información.",
+      "justification": "Las garantías del derecho a la información del artículo 21 de la Ley 8/2003 incluyen la asignación de médico interlocutor y enfermero responsable, su rápida identificación en el ámbito hospitalario, la cobertura en caso de ausencia, la responsabilidad informativa de todo profesional que aplique una técnica y la obligación de la dirección de disponer los mecanismos necesarios; pero no menciona ninguna 'comisión consultiva de pacientes'.",
+      "distractors": [
+        "A, B y D corresponden respectivamente a los apartados 1, 2 y 3 del artículo 21 de la Ley 8/2003."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 11) / Legislación-protección de datos.pdf (Pág. 5)",
+      "correctiveAction": "Repasar las cinco garantías específicas del artículo 21 de la Ley 8/2003."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "En virtud de lo dispuesto en el Decreto 101/2005, de 22 de diciembre, por el que se regula la Historia Clínica en Castilla y León, se entiende por historia clínica única:",
+      "options": [
+        "Todos los datos de los contactos asistenciales relacionados por un único número de identificación del paciente.",
+        "Todos los datos de las demandas de asistencia sanitaria de un paciente que se guardan en un mismo lugar.",
+        "Cada una de las unidades de información relevante de naturaleza clínica y administrativa que se recogen y documentan como consecuencia de un contacto asistencial.",
+        "El modelo normalizado donde se registran los datos."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 3 Decreto 101/2005: historia clínica única = todos los datos de los contactos asistenciales relacionados por un único número de identificación del paciente.",
+      "justification": "El artículo 3 del Decreto 101/2005, de 22 de diciembre, por el que se regula la Historia Clínica en Castilla y León, define la 'historia clínica única' como todos los datos de los contactos asistenciales relacionados por un único número de identificación del paciente.",
+      "distractors": [
+        "B es una definición genérica e imprecisa.",
+        "C corresponde a la definición de 'dato'.",
+        "D corresponde a la definición de 'documento'."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 12) / Legislación-protección de datos.pdf (Pág. 9)",
+      "correctiveAction": "Diferenciar las definiciones del art. 3 del Decreto 101/2005: historia clínica, historia clínica única, contacto, dato, documento y episodio asistencial."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con el Decreto 101/2005, de 22 de diciembre, por el que se regula la Historia Clínica en Castilla y León, cada una de las demandas de asistencia sanitaria de un paciente que genera actuaciones clínicas es la definición de:",
+      "options": [
+        "Dato.",
+        "Contacto.",
+        "Episodio asistencial.",
+        "Actuación sanitaria."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 3 Decreto 101/2005: contacto = cada una de las demandas de asistencia sanitaria de un paciente que genera actuaciones clínicas.",
+      "justification": "El artículo 3 del Decreto 101/2005 define 'contacto' como cada una de las demandas de asistencia sanitaria de un paciente que genera actuaciones clínicas.",
+      "distractors": [
+        "A ('dato') es la unidad de información clínica/administrativa recogida como consecuencia de un contacto.",
+        "C ('episodio asistencial') es el conjunto ordenado de datos generado para atender una demanda iniciada por un contacto.",
+        "D no figura como término definido en el artículo 3."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 13) / Legislación-protección de datos.pdf (Pág. 9)",
+      "correctiveAction": "Distinguir entre contacto (la demanda) y episodio asistencial (el conjunto ordenado de datos generado)."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "Entre los antecedentes personales que deben constar en la historia clínica en el ámbito de Atención Primaria, no se incluye:",
+      "options": [
+        "Los antecedentes ginecológico-obstétricos en el caso de la mujer.",
+        "Los datos correspondientes al medio en el que se desenvuelve el paciente.",
+        "El consumo de drogas.",
+        "Información relativa a las alergias y reacciones o intolerancias medicamentosas."
+      ],
+      "correct": 1,
+      "keyRule": "Decreto 101/2005 (art. 9): los datos correspondientes al medio en que se desenvuelve el paciente forman parte de los antecedentes sociofamiliares/entorno, no de los antecedentes personales clínicos.",
+      "justification": "Según la estructura de la historia clínica en Atención Primaria regulada en el Decreto 101/2005 y confirmada por la plantilla oficial, entre los antecedentes personales se incluyen los antecedentes ginecológico-obstétricos en la mujer, el consumo de drogas y las alergias o intolerancias medicamentosas, pero no los datos del medio en el que se desenvuelve el paciente.",
+      "distractors": [
+        "A, C y D sí forman parte de los antecedentes personales clínicos en Atención Primaria."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 14)",
+      "correctiveAction": "Repasar el contenido mínimo de la historia clínica en Atención Primaria según el Decreto 101/2005."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Según el Decreto 101/2005, de 22 de diciembre, por el que se regula la Historia Clínica en Castilla y León, podemos afirmar que fundamentalmente la finalidad de la historia clínica es:",
+      "options": [
+        "Garantizar una asistencia sanitaria adecuada al paciente.",
+        "Estudiar la población desde una perspectiva epidemiológica.",
+        "La actividad docente.",
+        "La función de inspección."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 4 Decreto 101/2005: la finalidad principal de la historia clínica es garantizar una asistencia sanitaria adecuada al paciente.",
+      "justification": "El artículo 4 del Decreto 101/2005 señala expresamente que la finalidad principal de la historia clínica es garantizar una asistencia sanitaria adecuada al paciente, dejando constancia de toda la información sobre su proceso asistencial; sin perjuicio de otros usos secundarios (epidemiológicos, docentes, judiciales o de inspección).",
+      "distractors": [
+        "B, C y D son usos secundarios o complementarios contemplados en el artículo 4, no su finalidad principal."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 15) / Legislación-protección de datos.pdf (Pág. 9)",
+      "correctiveAction": "Recordar que la finalidad principal de la historia clínica es siempre asistencial."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "No es una característica de la historia clínica:",
+      "options": [
+        "Única por paciente.",
+        "Discontinua.",
+        "Unificada dentro de un mismo servicio sanitario.",
+        "Normalizada."
+      ],
+      "correct": 1,
+      "keyRule": "Características de la historia clínica (Decreto 101/2005): única por paciente, unificada dentro de un mismo centro/servicio, normalizada y con orden secuencial (continua, nunca discontinua).",
+      "justification": "Según el Decreto 101/2005, la historia clínica es única por paciente, unificada dentro de un mismo centro o servicio sanitario, normalizada en su estructura y ordenada secuencialmente de forma continua, por lo que 'discontinua' es falsa.",
+      "distractors": [
+        "A, C y D son características reales recogidas en el Decreto 101/2005."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 16) / Legislación-protección de datos.pdf (Págs. 9 y 14)",
+      "correctiveAction": "Memorizar las características de la historia clínica en Castilla y León (única, unificada, normalizada y secuencial)."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "Entre el contenido de la historia clínica en episodios de hospitalización se incluye la hoja de evolución, que es el documento que recoge el curso clínico del paciente durante su asistencia en el hospital. Este documento debe cumplimentarse:",
+      "options": [
+        "Por el médico que realice en cada momento la asistencia, como mínimo con carácter diario.",
+        "Por el médico que realice en cada momento la asistencia, como mínimo cada ocho horas.",
+        "Por el enfermero responsable en cada momento y, al menos, deberá registrarse una anotación por turno de enfermería.",
+        "Por el personal de enfermería que atienda al paciente en cada momento."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 10.e) Decreto 101/2005: la hoja de evolución debe cumplimentarla el médico que realice en cada momento la asistencia, como mínimo con carácter diario.",
+      "justification": "El artículo 10.e) del Decreto 101/2005 establece que la hoja de evolución recoge el curso clínico del paciente y debe cumplimentarse por el médico que realice en cada momento la asistencia, como mínimo con carácter diario (a diferencia de la hoja de evolución y planificación de cuidados de enfermería del apartado m, que requiere anotación por turno).",
+      "distractors": [
+        "B inventa una periodicidad de cada ocho horas.",
+        "C y D describen el régimen de la 'hoja de evolución y planificación de cuidados de enfermería' (art. 10.m), no el de la hoja de evolución médica."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 17) / Legislación-protección de datos.pdf (Págs. 11-12)",
+      "correctiveAction": "Diferenciar la hoja de evolución (médico, mínimo diario) de la hoja de evolución y planificación de cuidados de enfermería (enfermero, por turno)."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con lo dispuesto en el Decreto 101/2005, de 22 de diciembre, por el que se regula la Historia Clínica en Castilla y León, ¿cuál de los siguientes documentos no puede cumplimentarse por personal de enfermería?:",
+      "options": [
+        "El informe de registro de parto.",
+        "La hoja de evolución y planificación de cuidados.",
+        "El gráfico de constantes.",
+        "El informe clínico de alta hospitalaria."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 10.o) Decreto 101/2005: el informe clínico de alta hospitalaria lo cumplimenta el médico encargado de dar el alta al paciente.",
+      "justification": "Según el artículo 10 del Decreto 101/2005, el informe clínico de alta hospitalaria (apartado o) debe cumplimentarlo el médico encargado de dar el alta al paciente; mientras que el registro de parto (apartado k) puede cumplimentarlo el médico o la matrona que asista a la mujer, y la hoja de evolución/cuidados y el gráfico de constantes (apartados m y ñ) corresponden a enfermería.",
+      "distractors": [
+        "A puede ser cumplimentado por la matrona (personal de enfermería especialista).",
+        "B y C son documentos propios del personal de enfermería."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 18) / Legislación-protección de datos.pdf (Pág. 12)",
+      "correctiveAction": "Repasar qué profesional cumplimenta cada documento mínimo de hospitalización del artículo 10 del Decreto 101/2005."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "La gestión de la historia clínica se hará:",
+      "options": [
+        "Por la Gerencia Regional de Salud.",
+        "Por la dirección del centro sanitario.",
+        "Por la unidad de admisión y documentación clínica.",
+        "Por los profesionales sanitarios responsables de la atención sanitaria al paciente."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 18 Decreto 101/2005 y art. 17.4 Ley 41/2002: gestión = servicio o unidad de admisión y documentación clínica; custodia = bajo responsabilidad de la dirección del centro.",
+      "justification": "El artículo 18 del Decreto 101/2005 establece que la gestión de las historias clínicas se llevará a cabo por el servicio o unidad de admisión y documentación clínica (o unidad con funciones análogas), mientras que la gestión y custodia quedan bajo la responsabilidad de la dirección del centro.",
+      "distractors": [
+        "B (dirección del centro) ostenta la responsabilidad de la custodia (y la gestión solo si no existe unidad de admisión).",
+        "A y D no ejercen la gestión centralizada del archivo de historias clínicas."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 19) / Legislación-protección de datos.pdf (Pág. 14)",
+      "correctiveAction": "Diferenciar claramente gestión (unidad de admisión y documentación clínica) de responsabilidad de custodia (dirección del centro)."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "El concepto de documentación pasiva hace referencia a:",
+      "options": [
+        "A la documentación de los pacientes que no han tenido actividad asistencial en dos años.",
+        "A la documentación de los pacientes sobre la que ya no hay obligación de conservar.",
+        "A la documentación de los pacientes a la que la dirección del centro debe garantizar el acceso por el personal autorizado.",
+        "A ninguna de las anteriores."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 19 Decreto 101/2005: documentación pasiva = pacientes fallecidos o sin actividad asistencial en 5 años (3 años en atención especializada).",
+      "justification": "Según el artículo 19 del Decreto 101/2005, se considera documentación pasiva la de los pacientes fallecidos y la de los pacientes que no han tenido actividad asistencial en cinco años (o como mínimo tres años en atención especializada), por lo que ninguna de las opciones 1, 2 o 3 es correcta.",
+      "distractors": [
+        "A es falsa porque el plazo es de 5 años (3 años en especializada), no 2 años.",
+        "B es falsa porque el archivo pasivo sigue sujeto a los plazos legales de conservación (mínimo 5 años o indefinida según documento).",
+        "C corresponde a la documentación activa (art. 20)."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 3, Preg. 20) / Legislación-protección de datos.pdf (Pág. 14)",
+      "correctiveAction": "Memorizar los plazos de archivo pasivo en Castilla y León: fallecidos, 5 años sin actividad (3 años en atención especializada)."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Según el Reglamento General de Protección de Datos (Reglamento (UE) 2016/679, de 27 de abril de 2016), cuando se hace el tratamiento de datos personales de manera tal que ya no puedan atribuirse a un interesado sin utilizar información adicional, se refiere al concepto de:",
+      "options": [
+        "Limitación.",
+        "Perfilación.",
+        "Oposición.",
+        "Seudonimización."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 4.5 RGPD: seudonimización = tratamiento de modo que los datos ya no puedan atribuirse a un interesado sin utilizar información adicional que figure por separado.",
+      "justification": "El artículo 4.5) del RGPD define la seudonimización como el tratamiento de datos personales de manera tal que ya no puedan atribuirse a un interesado sin utilizar información adicional, siempre que dicha información figure por separado y esté sujeta a medidas técnicas y organizativas destinadas a evitar la identificación.",
+      "distractors": [
+        "A ('limitación del tratamiento') es el marcado de datos conservados para limitar su tratamiento futuro.",
+        "B ('elaboración de perfiles') es el tratamiento automatizado para evaluar aspectos personales.",
+        "C es un derecho del interesado, no una técnica de disociación."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 4, Preg. 21) / Legislación-protección de datos.pdf (Pág. 16)",
+      "correctiveAction": "Repasar las definiciones clave del artículo 4 del RGPD (seudonimización, limitación, elaboración de perfiles)."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "La persona física o jurídica, autoridad pública, servicio u otro organismo que trate datos personales por cuenta del responsable del tratamiento, es la definición de:",
+      "options": [
+        "Encargado del tratamiento.",
+        "Delegado del tratamiento.",
+        "Supervisor del tratamiento.",
+        "Representante."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 4.8 RGPD: encargado del tratamiento = quien trata datos personales por cuenta del responsable del tratamiento.",
+      "justification": "El artículo 4.8) del RGPD define al 'encargado del tratamiento' o 'encargado' como la persona física o jurídica, autoridad pública, servicio u otro organismo que trate datos personales por cuenta del responsable del tratamiento.",
+      "distractors": [
+        "B y C no corresponden a figuras definidas así en el art. 4 del RGPD (existe el Delegado de Protección de Datos).",
+        "D ('representante') es la persona designada por escrito en la Unión para representar al responsable o encargado no establecido en la UE."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 4, Preg. 22) / Legislación-protección de datos.pdf (Pág. 16)",
+      "correctiveAction": "Distinguir entre responsable (determina fines y medios) y encargado del tratamiento (trata por cuenta del responsable)."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con el Reglamento (UE) 2016/679 son datos personales:",
+      "options": [
+        "Cualquier información sobre una persona física identificada o identificable.",
+        "Cualquier información concerniente a personas físicas que deben ser especialmente protegidos.",
+        "Cualquier información concerniente a personas físicas o jurídicas.",
+        "Todas las respuestas son falsas."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 4.1 RGPD: datos personales = toda información sobre una persona física identificada o identificable (excluye personas jurídicas).",
+      "justification": "El artículo 4.1) del RGPD define los 'datos personales' como toda información sobre una persona física identificada o identificable (el interesado), mediante un identificador o elementos propios de su identidad física, fisiológica, genética, psíquica, económica, cultural o social.",
+      "distractors": [
+        "B alude solo a categorías especiales de datos.",
+        "C es falsa porque el RGPD protege únicamente a personas físicas, no a personas jurídicas."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 4, Preg. 23) / Legislación-protección de datos.pdf (Pág. 15)",
+      "correctiveAction": "Recordar que el RGPD aplica exclusivamente a personas físicas identificadas o identificables."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con el Reglamento (UE) 2016/679 el tratamiento de los datos personales no será de aplicación:",
+      "options": [
+        "Al efectuado por una persona física en el ejercicio de actividades personales.",
+        "En el ejercicio de una actividad comprendida en el ámbito de aplicación del Derecho de la Unión.",
+        "Al efectuado por una persona física en el ejercicio de actividades profesionales.",
+        "No se aplicará en todos los casos anteriores."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 2.2.c) RGPD: el Reglamento no se aplica al tratamiento efectuado por una persona física en el ejercicio de actividades exclusivamente personales o domésticas.",
+      "justification": "El artículo 2.2.c) del RGPD excluye de su ámbito de aplicación material el tratamiento de datos personales efectuado por una persona física en el ejercicio de actividades exclusivamente personales o domésticas.",
+      "distractors": [
+        "B y C sí están incluidos en el ámbito de aplicación del RGPD (actividades profesionales y materias comprendidas en el Derecho de la Unión)."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 4, Preg. 24) / Legislación-protección de datos.pdf (Pág. 15)",
+      "correctiveAction": "Repasar las cuatro exclusiones del ámbito material del RGPD en su artículo 2.2."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Los datos personales obtenidos a partir de un tratamiento técnico específico, relativos a las características físicas, fisiológicas o conductuales de una persona física que permitan o confirmen la identificación única de dicha persona, es la definición de:",
+      "options": [
+        "Datos genéticos.",
+        "Datos biométricos.",
+        "Datos relativos a la salud.",
+        "Datos bio-psico-sociales."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 4.14 RGPD: datos biométricos = obtenidos a partir de tratamiento técnico específico de características físicas, fisiológicas o conductuales que permiten o confirman la identificación única.",
+      "justification": "El artículo 4.14) del RGPD define los 'datos biométricos' como los datos personales obtenidos a partir de un tratamiento técnico específico, relativos a las características físicas, fisiológicas o conductuales de una persona física que permitan o confirmen su identificación única (como imágenes faciales o datos dactiloscópicos).",
+      "distractors": [
+        "A ('datos genéticos') alude a características genéticas heredadas o adquiridas obtenidas del análisis de una muestra biológica.",
+        "C ('datos relativos a la salud') alude a la salud física o mental, incluida la prestación de asistencia sanitaria.",
+        "D no existe como categoría definida en el RGPD."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 4, Preg. 25) / Legislación-protección de datos.pdf (Pág. 16)",
+      "correctiveAction": "Diferenciar las tres definiciones sanitarias/especiales del art. 4 RGPD: datos genéticos, biométricos y relativos a la salud."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "En relación con la oferta directa a niños de servicios de la sociedad de la información, de acuerdo con el Reglamento (UE) 2016/679, el tratamiento de los datos personales de un niño se considerará lícito cuando tenga como mínimo:",
+      "options": [
+        "12 años.",
+        "13 años.",
+        "14 años.",
+        "16 años."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 8.1 RGPD = mínimo 16 años (pudiendo los Estados miembros rebajarla por ley hasta 13 años; en España la LOPDGDD fija 14 años).",
+      "justification": "El artículo 8.1 del Reglamento (UE) 2016/679 establece como regla general europea que el tratamiento de datos de un niño en oferta directa de servicios de la sociedad de la información será lícito cuando tenga como mínimo 16 años (permitiendo a los Estados miembros fijar por ley una edad inferior nunca menor de 13 años).",
+      "distractors": [
+        "A (12 años) es inferior al límite mínimo de 13 años que permite el RGPD.",
+        "B (13 años) es el suelo mínimo que pueden fijar los Estados miembros.",
+        "C (14 años) es la edad fijada en España por la LOPDGDD (art. 7), no la regla general del RGPD."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 4, Preg. 26) / Legislación-protección de datos.pdf (Pág. 18)",
+      "correctiveAction": "No confundir la edad general del RGPD (16 años) con la edad fijada en la LOPDGDD española (mayor de 14 años)."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "El tratamiento de datos relativos a la salud de una persona física:",
+      "options": [
+        "Está prohibido como norma general.",
+        "Se podrá llevar a cabo cuando el interesado haya dado su consentimiento explícito.",
+        "Se podrá llevar a cabo cuando el tratamiento sea necesario para fines de medicina preventiva o laboral, evaluación de la capacidad laboral del trabajador, diagnóstico médico, prestación de asistencia o tratamiento de tipo sanitario o social, o gestión de los sistemas y servicios de asistencia sanitaria y social.",
+        "Todas las respuestas son correctas."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 9 RGPD: el tratamiento de datos de salud está prohibido como norma general (9.1), salvo excepciones como el consentimiento explícito (9.2.a) o fines sanitarios/medicina preventiva o laboral (9.2.h).",
+      "justification": "El artículo 9.1 del RGPD prohíbe como norma general el tratamiento de categorías especiales de datos (entre ellos los datos relativos a la salud), levantándose dicha prohibición en los supuestos del artículo 9.2, como el consentimiento explícito del interesado (letra a) o la necesidad para fines de medicina preventiva o laboral, diagnóstico médico, prestación de asistencia o gestión de servicios sanitarios (letra h).",
+      "distractors": [
+        "A, B y C son todas verdaderas de acuerdo con los apartados 1 y 2 del artículo 9 del RGPD."
+      ],
+      "source": "Test protección de datos.pdf (Págs. 4-5, Preg. 27) / Legislación-protección de datos.pdf (Pág. 18)",
+      "correctiveAction": "Repasar la regla general de prohibición y las excepciones del artículo 9 del RGPD."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "El tratamiento de datos personales relativos a condenas e infracciones penales o medidas de seguridad conexas, para el cual el interesado dio su consentimiento:",
+      "options": [
+        "Está prohibido.",
+        "Sólo podrá llevarse a cabo por motivos de interés general.",
+        "Podrá llevarse a cabo bajo la supervisión de las autoridades públicas.",
+        "Todas las respuestas son falsas."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 10 RGPD: el tratamiento de datos sobre condenas e infracciones penales sobre la base del art. 6.1 solo podrá llevarse a cabo bajo la supervisión de las autoridades públicas o cuando lo autorice el Derecho.",
+      "justification": "El artículo 10 del RGPD dispone que el tratamiento de datos personales relativos a condenas e infracciones penales o medidas de seguridad conexas sobre la base del artículo 6.1 (como el consentimiento) solo podrá llevarse a cabo bajo la supervisión de las autoridades públicas o cuando lo autorice el Derecho de la Unión o de los Estados miembros con garantías adecuadas.",
+      "distractors": [
+        "A y B son incorrectas porque sí es posible bajo supervisión de las autoridades públicas o habilitación legal con garantías."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 4, Preg. 28) / Legislación-protección de datos.pdf (Pág. 19)",
+      "correctiveAction": "Recordar la exigencia de supervisión de las autoridades públicas en el tratamiento de datos penales (art. 10 RGPD)."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "Los tratamientos a los que no sea directamente aplicable el Reglamento (UE) 2016/679 por afectar a actividades no comprendidas en el ámbito de aplicación del Derecho de la Unión Europea, se regirán por lo dispuesto en:",
+      "options": [
+        "Su legislación específica si la hubiere y supletoriamente por lo establecido en el citado reglamento y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.",
+        "Lo establecido en el citado reglamento y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos personales y garantía de los derechos digitales, y supletoriamente por su legislación específica si la hubiere.",
+        "Lo establecido en el citado reglamento y supletoriamente por la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos personales y garantía de los derechos digitales y su legislación específica si la hubiere.",
+        "La Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, y supletoriamente por lo establecido en el citado reglamento y su legislación específica si la hubiere."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 2.3 LOPDGDD: tratamientos fuera del ámbito del Derecho de la UE se rigen por su legislación específica si la hubiere y supletoriamente por el RGPD y la LO 3/2018.",
+      "justification": "El artículo 2.3 de la Ley Orgánica 3/2018 (LOPDGDD) establece literalmente que los tratamientos a los que no sea directamente aplicable el RGPD por afectar a actividades no comprendidas en el ámbito del Derecho de la Unión Europea se regirán por lo dispuesto en su legislación específica si la hubiere y supletoriamente por lo establecido en el citado reglamento y en la propia Ley Orgánica 3/2018.",
+      "distractors": [
+        "B, C y D invierten el orden de prelación normativa, convirtiendo en supletoria a la legislación específica."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 4, Preg. 29) / Legislación-protección de datos.pdf (Pág. 25)",
+      "correctiveAction": "Recordar la prelación del art. 2.3 LOPDGDD: primero legislación específica y supletoriamente RGPD + LO 3/2018."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Son tratamientos a los que no les es directamente aplicable el Reglamento (UE) 2016/679 por afectar a actividades no comprendidas en el ámbito de aplicación del Derecho de la Unión Europea:",
+      "options": [
+        "Los tratamientos realizados al amparo de la legislación orgánica del régimen electoral general.",
+        "Los tratamientos realizados en el ámbito de instituciones penitenciarias.",
+        "Los tratamientos derivados del Registro Civil, los Registros de la Propiedad y Mercantiles.",
+        "Todas las anteriores."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 2.3 LOPDGDD: régimen electoral general, instituciones penitenciarias y Registro Civil / Registros de la Propiedad y Mercantiles.",
+      "justification": "El artículo 2.3 de la LO 3/2018 cita expresamente entre los tratamientos en esa situación los realizados al amparo de la legislación orgánica del régimen electoral general, los realizados en el ámbito de instituciones penitenciarias y los tratamientos derivados del Registro Civil, los Registros de la Propiedad y Mercantiles.",
+      "distractors": [
+        "A, B y C son todos ejemplos enumerados en el artículo 2.3 de la LOPDGDD."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 4, Preg. 30) / Legislación-protección de datos.pdf (Pág. 25)",
+      "correctiveAction": "Memorizar los tres ejemplos expresos del artículo 2.3 de la LO 3/2018."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Los responsables y encargados del tratamiento de datos, así como todas las personas que intervengan en cualquier fase de este estarán sujetas al deber de:",
+      "options": [
+        "Custodia.",
+        "Cuidado.",
+        "Confidencialidad.",
+        "Sigilo."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 5.1 LOPDGDD: deber de confidencialidad (complementario de los deberes de secreto profesional).",
+      "justification": "El artículo 5.1 de la Ley Orgánica 3/2018 (LOPDGDD) establece que los responsables y encargados del tratamiento de datos, así como todas las personas que intervengan en cualquier fase de este, estarán sujetas al deber de confidencialidad.",
+      "distractors": [
+        "A, B y D no corresponden a la denominación legal del artículo 5 de la LO 3/2018."
+      ],
+      "source": "Test protección de datos.pdf (Págs. 4-5, Preg. 31) / Legislación-protección de datos.pdf (Pág. 26)",
+      "correctiveAction": "Asociar el artículo 5 de la LO 3/2018 con el 'deber de confidencialidad'."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Se entiende por consentimiento del afectado toda manifestación de voluntad libre, específica, informada e inequívoca por la que este acepta:",
+      "options": [
+        "Necesariamente mediante una declaración el tratamiento de datos personales que le conciernen.",
+        "Mediante una probable acción afirmativa, el tratamiento de datos personales que le conciernen.",
+        "Mediante una declaración o una clara acción afirmativa, el tratamiento de datos personales que le conciernen.",
+        "Mediante una declaración o una probable acción afirmativa, el tratamiento de datos personales que le conciernen."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 6.1 LOPDGDD y art. 4.11 RGPD: consentimiento = manifestación de voluntad libre, específica, informada e inequívoca mediante una declaración o una clara acción afirmativa.",
+      "justification": "Tanto el artículo 6.1 de la LO 3/2018 como el artículo 4.11 del RGPD definen el consentimiento del afectado como toda manifestación de voluntad libre, específica, informada e inequívoca por la que este acepta, ya sea mediante una declaración o una clara acción afirmativa, el tratamiento de datos personales que le conciernen.",
+      "distractors": [
+        "A restringe erróneamente el consentimiento solo a una declaración.",
+        "B y D sustituyen 'clara acción afirmativa' por 'probable acción afirmativa'."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 5, Preg. 32) / Legislación-protección de datos.pdf (Págs. 16 y 26)",
+      "correctiveAction": "Memorizar los cuatro adjetivos del consentimiento (libre, específico, informado e inequívoco) y sus dos formas (declaración o clara acción afirmativa)."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con lo establecido en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, el tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea:",
+      "options": [
+        "Mayor de 13 años.",
+        "Mayor de 14 años.",
+        "Mayor de 16 años.",
+        "Mayor de 18 años."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 7.1 LOPDGDD: en España el tratamiento basado en el consentimiento del menor exige que sea mayor de 14 años.",
+      "justification": "El artículo 7.1 de la Ley Orgánica 3/2018 (LOPDGDD) establece que el tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea mayor de catorce años (salvo supuestos en que la ley exija la asistencia de los titulares de la patria potestad o tutela).",
+      "distractors": [
+        "A (13 años) es el límite mínimo que permite el RGPD a los Estados miembros.",
+        "C (16 años) es el umbral por defecto del RGPD europeo si el Estado no fija otro.",
+        "D (18 años) corresponde a la mayoría de edad civil."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 5, Preg. 33) / Legislación-protección de datos.pdf (Pág. 26)",
+      "correctiveAction": "Distinguir siempre 16 años (RGPD) frente a mayor de 14 años (LOPDGDD en España)."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "El Título II de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales se denomina:",
+      "options": [
+        "Autoridades de protección de datos.",
+        "Disposiciones aplicables a tratamientos concretos.",
+        "Derechos de las personas.",
+        "Principios de protección de datos."
+      ],
+      "correct": 3,
+      "keyRule": "Estructura LO 3/2018: Título I Disposiciones generales; Título II Principios de protección de datos (arts. 4-10); Título III Derechos de las personas.",
+      "justification": "En la estructura de la Ley Orgánica 3/2018 (10 títulos y 97 artículos), el Título II (artículos 4 a 10) se denomina 'Principios de protección de datos'.",
+      "distractors": [
+        "A corresponde al Título VII (arts. 44-62).",
+        "B corresponde al Título IV (arts. 19-27).",
+        "C corresponde al Título III (arts. 11-18)."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 5, Preg. 34) / Legislación-protección de datos.pdf (Pág. 24)",
+      "correctiveAction": "Memorizar los títulos principales de la LO 3/2018 (I Disposiciones generales, II Principios, III Derechos)."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "De acuerdo con la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, a los efectos del artículo 9.2.a) del Reglamento (UE) 2016/679, a fin de evitar situaciones discriminatorias, levantar la prohibición del tratamiento de datos cuya finalidad principal sea identificar su ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico:",
+      "options": [
+        "Será posible con el solo consentimiento del afectado.",
+        "No será posible con el solo consentimiento del afectado.",
+        "No será posible en ningún caso.",
+        "Ninguna es correcta."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 9.1 LOPDGDD: para evitar situaciones discriminatorias, el solo consentimiento del afectado no bastará para levantar la prohibición de tratar datos cuya finalidad principal sea identificar ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico.",
+      "justification": "El artículo 9.1 de la Ley Orgánica 3/2018 dispone que, a los efectos del artículo 9.2.a) del RGPD, a fin de evitar situaciones discriminatorias, el solo consentimiento del afectado no bastará para levantar la prohibición del tratamiento de datos cuya finalidad principal sea identificar su ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico (sin perjuicio del resto de supuestos del art. 9.2 RGPD).",
+      "distractors": [
+        "A afirma lo contrario de lo establecido en el art. 9.1 LOPDGDD.",
+        "C es falsa porque sí es posible con base en otros supuestos del art. 9.2 del RGPD."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 5, Preg. 35) / Legislación-protección de datos.pdf (Pág. 26)",
+      "correctiveAction": "Recordar la regla antidiscriminatoria del artículo 9.1 de la LO 3/2018."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con los principios aplicables a la protección de datos, recogidos en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, los datos serán:",
+      "options": [
+        "Verificados y, si fuere necesario, actualizados.",
+        "Exactos y, si fuere necesario, actualizados.",
+        "Certificados y, en ningún caso, actualizados.",
+        "Exactos y, en ningún caso, actualizados."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 4.1 LOPDGDD: 'Los datos serán exactos y, si fuere necesario, actualizados'.",
+      "justification": "El artículo 4.1 de la Ley Orgánica 3/2018 ('Exactitud de los datos') establece literalmente que los datos serán exactos y, si fuere necesario, actualizados.",
+      "distractors": [
+        "A, C y D alteran la redacción literal del artículo 4.1 de la LO 3/2018."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 5, Preg. 36) / Legislación-protección de datos.pdf (Pág. 25)",
+      "correctiveAction": "Memorizar el principio de exactitud del art. 4.1 LOPDGDD: exactos y, si fuere necesario, actualizados."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "El deber de confidencialidad y de secreto profesional de los responsables y encargados del tratamiento de datos:",
+      "options": [
+        "Se mantendrán hasta que finalice la relación del obligado con el responsable o encargado del tratamiento.",
+        "Se mantendrán hasta un año después de que finalice la relación del obligado con el responsable o encargado del tratamiento.",
+        "Se mantendrán como mínimo cinco años después de que finalice la relación del obligado con el responsable o encargado del tratamiento.",
+        "Se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 5.3 LOPDGDD: el deber de confidencialidad y el secreto profesional se mantienen aun cuando hubiese finalizado la relación con el responsable o encargado.",
+      "justification": "El artículo 5.3 de la Ley Orgánica 3/2018 establece expresamente que las obligaciones de confidencialidad y secreto profesional se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento.",
+      "distractors": [
+        "A, B y C ponen un límite temporal inexistente a la pervivencia del deber de confidencialidad."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 5, Preg. 37) / Legislación-protección de datos.pdf (Pág. 26)",
+      "correctiveAction": "Recordar que el deber de confidencialidad y secreto profesional no caduca al finalizar la relación laboral."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "¿Cómo se llama el procedimiento en virtud del cual el responsable del fichero o del tratamiento cesa en el uso de sus datos?:",
+      "options": [
+        "Rescisión.",
+        "Cancelación.",
+        "Disolución.",
+        "Expiración."
+      ],
+      "correct": 1,
+      "keyRule": "Cancelación (derecho de supresión en el RGPD/LOPDGDD) = cese en el uso/tratamiento de los datos por parte del responsable.",
+      "justification": "De acuerdo con la plantilla oficial del test y la terminología clásica de protección de datos (actualmente articulada como derecho de supresión en el RGPD y la LO 3/2018), el procedimiento por el cual el responsable cesa en el uso de los datos se denomina cancelación.",
+      "distractors": [
+        "A, C y D no corresponden a derechos ni procedimientos propios de la normativa de protección de datos."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 5, Preg. 38)",
+      "correctiveAction": "Relacionar el cese en el uso de los datos por el responsable con el término cancelación/supresión."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Media",
+      "question": "En la cesión de datos entre administraciones públicas:",
+      "options": [
+        "Es necesario contar con el consentimiento del afectado.",
+        "Sólo es necesario contar con el consentimiento del afectado en caso de datos de carácter personal.",
+        "No podrán ser cedidos los datos de carácter personal.",
+        "No podrán ser cedidos los datos de carácter personal a menos que estuviera previsto en las disposiciones de creación del fichero."
+      ],
+      "correct": 3,
+      "keyRule": "Cesión entre Administraciones Públicas (plantilla oficial: opción 4): no podrán cederse datos personales salvo previsión normativa o en las disposiciones de creación del fichero.",
+      "justification": "La plantilla oficial marca como correcta la opción 4 (pregunta procedente de la regulación tradicional sobre comunicación de datos entre Administraciones Públicas, por la que los datos recogidos para una finalidad no se ceden a otra Administración salvo previsión expresa en las disposiciones de creación del fichero o habilitación legal).",
+      "distractors": [
+        "A, B y C son descartadas conforme al criterio de la plantilla oficial del cuaderno."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 5, Preg. 39)",
+      "correctiveAction": "Recordar la respuesta marcada en plantilla para la cesión de datos entre Administraciones Públicas."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 28,
+      "topicName": "28. Protección de datos",
+      "difficulty": "Fácil",
+      "question": "Cuando se pretenda fundar el tratamiento de los datos en el consentimiento del afectado para una pluralidad de finalidades será preciso que conste de manera específica e inequívoca que dicho consentimiento se otorga:",
+      "options": [
+        "De manera indefinida.",
+        "De forma irrevocable.",
+        "Por un período de un año.",
+        "Para todas ellas."
+      ],
+      "correct": 3,
+      "keyRule": "Art. 6.2 LOPDGDD: en pluralidad de finalidades, debe constar de manera específica e inequívoca que el consentimiento se otorga para todas ellas.",
+      "justification": "El artículo 6.2 de la Ley Orgánica 3/2018 establece literalmente que cuando se pretenda fundar el tratamiento de los datos en el consentimiento del afectado para una pluralidad de finalidades será preciso que conste de manera específica e inequívoca que dicho consentimiento se otorga para todas ellas.",
+      "distractors": [
+        "A y C no reflejan ningún requisito del artículo 6.2.",
+        "B es falsa porque el consentimiento es siempre revocable en cualquier momento."
+      ],
+      "source": "Test protección de datos.pdf (Pág. 5, Preg. 40) / Legislación-protección de datos.pdf (Pág. 26)",
+      "correctiveAction": "Memorizar el artículo 6.2 de la LO 3/2018 sobre pluralidad de finalidades."
+    }
+  ]
+}

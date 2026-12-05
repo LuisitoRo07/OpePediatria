@@ -1,0 +1,974 @@
+{
+  "metadata": {
+    "source": "Test bioética.pdf (Preguntas 1 a 40)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 40
+  },
+  "questions": [
+    {
+      "id": 1,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes términos se refiere al \"conjunto de normas que rigen el comportamiento de las personas que forman parte de una sociedad determinada\"?:",
+      "options": [
+        "Ética.",
+        "Moral.",
+        "Deontología.",
+        "Bioética."
+      ],
+      "correct": 1,
+      "keyRule": "Moral = conjunto de normas, valores y costumbres que rigen el comportamiento de las personas en una sociedad determinada.",
+      "justification": "La moral se define como el conjunto de normas, costumbres y valores que rigen el comportamiento de las personas dentro de una sociedad determinada, mientras que la ética es la reflexión filosófica o racional sobre dicha moral.",
+      "distractors": [
+        "A (Ética) es la disciplina filosófica que reflexiona sobre los fundamentos de la moral.",
+        "C (Deontología) trata los deberes y normas propios de una profesión.",
+        "D (Bioética) aplica la ética al ámbito de las ciencias de la vida y la salud."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 1)",
+      "correctiveAction": "Distinguir claramente moral (normas sociales), ética (reflexión racional), deontología (deberes profesionales) y bioética."
+    },
+    {
+      "id": 2,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Quién está considerado el creador del término \"bioética\"?:",
+      "options": [
+        "Fritz Jahr.",
+        "Van Rensselaer Potter.",
+        "Tom L. Beauchamp.",
+        "James F. Childress."
+      ],
+      "correct": 1,
+      "keyRule": "Van Rensselaer Potter = creador/introductor del término «bioética» (1970/1971, Bioethics: Bridge to the Future).",
+      "justification": "Según la plantilla oficial del test, Van Rensselaer Potter está considerado el creador del término «bioética» al introducirlo y difundirlo en 1970-1971 como puente entre las ciencias biológicas y las humanidades (si bien históricamente Fritz Jahr acuñó el término alemán Bio-Ethik en 1927).",
+      "distractors": [
+        "A (Fritz Jahr) utilizó el término Bio-Ethik en 1927, pero en el temario de referencia se atribuye la creación consolidada del término a Potter.",
+        "C y D (Beauchamp y Childress) formularon los cuatro principios de la bioética principialista en 1979."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 2)",
+      "correctiveAction": "Asociar a Van Rensselaer Potter con el origen del término bioética y a Beauchamp y Childress con el principialismo."
+    },
+    {
+      "id": 3,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes documentos es considerado el primero en el que se sientan las bases de la bioética y el desarrollo de la responsabilidad en la praxis de la ética médica?:",
+      "options": [
+        "Código de Hammurabi.",
+        "Juramento Hipocrático.",
+        "Código de Núremberg.",
+        "Declaración de Helsinki."
+      ],
+      "correct": 2,
+      "keyRule": "Código de Núremberg (1947) = primer documento que sienta las bases de la bioética moderna y la responsabilidad en la investigación y praxis ética.",
+      "justification": "El Código de Núremberg (1947), promulgado tras los juicios por los experimentos médicos nazis, es considerado el primer documento que sienta las bases de la bioética moderna y la responsabilidad ética en la experimentación con seres humanos, estableciendo el consentimiento voluntario como requisito esencial.",
+      "distractors": [
+        "A y B son códigos antiguos previos al nacimiento de la bioética moderna.",
+        "D (Declaración de Helsinki, 1964) es posterior al Código de Núremberg."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 3)",
+      "correctiveAction": "Ordenar cronológicamente los hitos de la bioética: Código de Núremberg (1947), Declaración de Helsinki (1964), Informe Belmont (1978) y Convenio de Oviedo (1997)."
+    },
+    {
+      "id": 4,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "¿Qué texto sobre bioética tiene el mérito de ser el primer documento internacional que relaciona la bioética con la defensa y promoción de los derechos humanos?:",
+      "options": [
+        "Declaración de Helsinki.",
+        "Informe Belmont.",
+        "Convenio de Oviedo.",
+        "Declaración Universal sobre Bioética y Derechos Humanos."
+      ],
+      "correct": 2,
+      "keyRule": "Convenio de Oviedo (1997) = primer instrumento jurídico internacional vinculante que relaciona la bioética y la biomedicina con los derechos humanos.",
+      "justification": "El Convenio para la protección de los derechos humanos y la dignidad del ser humano con respecto a las aplicaciones de la biología y la medicina (Convenio de Oviedo, 1997) tiene el mérito de ser el primer documento internacional jurídicamente vinculante que vincula la bioética con la defensa y promoción de los derechos humanos.",
+      "distractors": [
+        "A y B se centran en la investigación con seres humanos sin constituir un tratado internacional de derechos humanos.",
+        "D (UNESCO, 2005) es posterior al Convenio de Oviedo de 1997."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 4)",
+      "correctiveAction": "Recordar el Convenio de Oviedo (1997) como primer texto internacional vinculante de bioética y derechos humanos."
+    },
+    {
+      "id": 5,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes NO es uno de los cuatro principios fundamentales de la bioética según Beauchamp y Childress?:",
+      "options": [
+        "Beneficencia.",
+        "Autonomía.",
+        "Justicia.",
+        "Dignidad."
+      ],
+      "correct": 3,
+      "keyRule": "Cuatro principios de Beauchamp y Childress = Autonomía, Beneficencia, No maleficencia y Justicia.",
+      "justification": "Tom L. Beauchamp y James F. Childress (1979) formularon cuatro principios fundamentales de la bioética: autonomía, beneficencia, no maleficencia y justicia. La dignidad no forma parte de esa tétrada principialista (es un eje del modelo personalista).",
+      "distractors": [
+        "A, B y C sí son tres de los cuatro principios fundamentales de Beauchamp y Childress."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 5)",
+      "correctiveAction": "Memorizar los cuatro principios del principialismo: autonomía, beneficencia, no maleficencia y justicia."
+    },
+    {
+      "id": 6,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "El Informe de Belmont, realizado al objeto de identificar los principios éticos básicos que deben guiar la investigación con seres humanos, define los principios de:",
+      "options": [
+        "Beneficencia, autonomía y justicia.",
+        "Autonomía, beneficencia, no maleficencia y justicia.",
+        "Respeto por las personas, beneficencia y justicia.",
+        "Respeto por las personas, no maleficencia y justicia."
+      ],
+      "correct": 2,
+      "keyRule": "Informe Belmont (1978) = 3 principios: Respeto por las personas, Beneficencia y Justicia.",
+      "justification": "El Informe Belmont (1978) estableció tres principios éticos básicos para la investigación con seres humanos: respeto por las personas (del que deriva el consentimiento informado), beneficencia (que incluye no hacer daño y maximizar beneficios) y justicia (equidad en la selección de sujetos).",
+      "distractors": [
+        "A sustituye erróneamente 'respeto por las personas' por 'autonomía'.",
+        "B corresponde a los cuatro principios posteriores de Beauchamp y Childress.",
+        "D sustituye 'beneficencia' por 'no maleficencia'."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 6)",
+      "correctiveAction": "Diferenciar los 3 principios del Informe Belmont (respeto por las personas, beneficencia, justicia) de los 4 de Beauchamp y Childress."
+    },
+    {
+      "id": 7,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Qué principio bioético define la postura del enfermo como el derecho a que se respeten sus convicciones, opciones y elecciones?:",
+      "options": [
+        "Beneficencia.",
+        "Autonomía.",
+        "Justicia.",
+        "No maleficencia."
+      ],
+      "correct": 1,
+      "keyRule": "Principio de autonomía = derecho del paciente a que se respeten sus convicciones, valores, opciones y decisiones libres e informadas.",
+      "justification": "El principio de autonomía reconoce la capacidad de las personas para deliberar sobre sus fines personales y actuar bajo la dirección de sus propias decisiones, obligando a respetar sus convicciones, opciones y elecciones tras recibir información adecuada.",
+      "distractors": [
+        "A (Beneficencia) obliga a actuar en beneficio del paciente.",
+        "C (Justicia) exige equidad en el acceso y distribución de recursos.",
+        "D (No maleficencia) obliga a no causar daño intencionada o innecesariamente."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 7)",
+      "correctiveAction": "Asociar autonomía con capacidad de autogobierno y respeto a las decisiones y convicciones del paciente."
+    },
+    {
+      "id": 8,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "Según definió el doctor Diego Gracia Guillén, ¿qué principios constituyen la ética de mínimos o de nivel 1?:",
+      "options": [
+        "Beneficencia y autonomía.",
+        "Justicia y beneficencia.",
+        "No maleficencia y justicia.",
+        "Autonomía y no maleficencia."
+      ],
+      "correct": 2,
+      "keyRule": "Jerarquía de Diego Gracia: Nivel 1 (ética de mínimos, deberes públicos exigibles) = No maleficencia y Justicia; Nivel 2 (ética de máximos) = Autonomía y Beneficencia.",
+      "justification": "Diego Gracia Guillén jerarquizó los cuatro principios bioéticos en dos niveles: el nivel 1 o ética de mínimos (deberes públicos universales exigibles por ley, que garantizan la integridad física y la no discriminación) está constituido por la No maleficencia y la Justicia, teniendo prioridad sobre el nivel 2 (ética de máximos: Autonomía y Beneficencia).",
+      "distractors": [
+        "A corresponde a la ética de máximos o de nivel 2.",
+        "B y D mezclan principios de nivel 1 y nivel 2."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 8) / SIMULACRO 3 resuelto.pdf (P12)",
+      "correctiveAction": "Memorizar la jerarquía de Diego Gracia: Nivel 1 (mínimos) = No maleficencia + Justicia; Nivel 2 (máximos) = Autonomía + Beneficencia."
+    },
+    {
+      "id": 9,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "¿Qué concepto se corresponde con la versión práctica del principio de no maleficencia?:",
+      "options": [
+        "Beneficencia.",
+        "Prevención cuaternaria.",
+        "Justicia distributiva.",
+        "La obligación de respetar los derechos del paciente."
+      ],
+      "correct": 1,
+      "keyRule": "Prevención cuaternaria (Marc Jamoulle) = versión práctica del principio de no maleficencia (evitar iatrogenia y sobremedicalización).",
+      "justification": "La prevención cuaternaria (definida por Marc Jamoulle) comprende las acciones dirigidas a identificar a un paciente en riesgo de medicalización excesiva, protegerlo de intervenciones diagnósticas o terapéuticas innecesarias y sugerir alternativas éticamente aceptables, constituyendo la aplicación práctica del principio de no maleficencia (primum non nocere).",
+      "distractors": [
+        "A y C son otros principios bioéticos distintos.",
+        "D se vincula de forma general con la autonomía y el marco de derechos, no específicamente con la versión práctica de la no maleficencia."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 9) / SIMULACRO 1 resuelto.pdf (P39)",
+      "correctiveAction": "Asociar prevención cuaternaria con el principio de no maleficencia."
+    },
+    {
+      "id": 10,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes afirmaciones sobre el principio de autonomía es correcta?:",
+      "options": [
+        "Tiene su fundamento en evitar el daño al paciente.",
+        "Se basa en mantener informado al paciente.",
+        "Establece la distribución equitativa de recursos.",
+        "Se fundamenta en el respeto al paciente."
+      ],
+      "correct": 3,
+      "keyRule": "El principio de autonomía se fundamenta en el respeto a la persona/paciente y a su capacidad de autodeterminación.",
+      "justification": "El principio de autonomía se fundamenta en el respeto al paciente como agente moral capaz de tomar decisiones sobre su propia salud. Aunque la información es una herramienta necesaria para ejercerla, su fundamento ético es el respeto a la persona y a su dignidad/autodeterminación.",
+      "distractors": [
+        "A define el principio de no maleficencia.",
+        "B describe un requisito instrumental (derecho a la información), no su fundamento ético último.",
+        "C define el principio de justicia."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 10)",
+      "correctiveAction": "Distinguir el fundamento de cada principio bioético: autonomía = respeto al paciente; no maleficencia = evitar daño; justicia = equidad."
+    },
+    {
+      "id": 11,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Qué modelo bioético fue desarrollado a partir de los estudios realizados por Carol Gilligan?:",
+      "options": [
+        "Ética principialista.",
+        "Ética del cuidado.",
+        "Ética de la justicia.",
+        "Ética personalista."
+      ],
+      "correct": 1,
+      "keyRule": "Carol Gilligan = autora de la Ética del cuidado (In a Different Voice, 1982), centrada en la responsabilidad, la empatía y los vínculos relacionales.",
+      "justification": "La psicóloga y filósofa Carol Gilligan desarrolló la ética del cuidado frente a los modelos centrados exclusivamente en reglas abstractas de justicia (como el de Kohlberg), destacando la importancia de las relaciones interpersonales, la empatía, la vulnerabilidad y la responsabilidad hacia el otro.",
+      "distractors": [
+        "A corresponde a Beauchamp y Childress.",
+        "C se asocia a Lawrence Kohlberg o John Rawls.",
+        "D corresponde a autores como Elio Sgreccia."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 11)",
+      "correctiveAction": "Asociar a Carol Gilligan con la ética del cuidado."
+    },
+    {
+      "id": 12,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es el lema principal del modelo bioético utilitarista?:",
+      "options": [
+        "El respeto a la dignidad humana.",
+        "El mayor bien para el mayor número de personas.",
+        "La responsabilidad por los demás.",
+        "El respeto de los derechos formales de los demás."
+      ],
+      "correct": 1,
+      "keyRule": "Utilitarismo = corriente consecuencialista cuyo lema principal es «el mayor bien para el mayor número de personas».",
+      "justification": "El modelo bioético utilitarista (consecuencialista) valora la moralidad de una acción en función de sus resultados o utilidad global, guiándose por el principio de maximizar el bienestar: lograr «el mayor bien para el mayor número de personas».",
+      "distractors": [
+        "A es el eje central del modelo personalista.",
+        "C y D corresponden a enfoques deontológicos o de ética del cuidado/derechos."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 12)",
+      "correctiveAction": "Asociar el lema 'mayor bien para el mayor número de personas' al modelo bioético utilitarista."
+    },
+    {
+      "id": 13,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "\"Aquella situación en la que se produce un conflicto entre los diferentes valores de la persona y las opciones de actuación disponibles\" hace referencia al concepto de:",
+      "options": [
+        "Dilema ético.",
+        "Conflicto de intereses.",
+        "Juicio de valor.",
+        "Conspiración de silencio."
+      ],
+      "correct": 0,
+      "keyRule": "Dilema ético = situación en la que entran en conflicto distintos valores o deberes éticos y existen varias opciones de actuación incompatibles entre sí.",
+      "justification": "Un dilema ético surge cuando en la práctica asistencial entran en conflicto diferentes valores morales o principios bioéticos y las opciones de actuación disponibles obligan a elegir priorizando unos valores frente a otros.",
+      "distractors": [
+        "B se refiere a la colisión entre deberes profesionales e intereses personales o económicos.",
+        "C es una valoración subjetiva sobre algo.",
+        "D es la ocultación de información sobre diagnóstico/pronóstico al paciente por parte de familiares o profesionales."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 13)",
+      "correctiveAction": "Distinguir dilema ético de conflicto de intereses y conspiración de silencio."
+    },
+    {
+      "id": 14,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con lo previsto en la Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo, ¿cuál es el plazo máximo para interrumpir el embarazo de forma libre?:",
+      "options": [
+        "Hasta la semana 8 de gestación.",
+        "Hasta la semana 12 de gestación.",
+        "Hasta la semana 14 de gestación.",
+        "Hasta la semana 24 de gestación."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 14 LO 2/2010: interrupción voluntaria del embarazo a petición de la mujer dentro de las primeras 14 semanas de gestación.",
+      "justification": "El artículo 14 de la Ley Orgánica 2/2010 establece que podrá interrumpirse el embarazo dentro de las primeras 14 semanas de gestación a petición de la mujer embarazada.",
+      "distractors": [
+        "A, B y D no corresponden al límite legal para la interrupción voluntaria del embarazo a petición libre de la mujer (22 semanas es el límite para causas médicas por grave riesgo materno o anomalías fetales graves)."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 14) / SIMULACRO 1 resuelto.pdf (P27)",
+      "correctiveAction": "Memorizar los plazos de la LO 2/2010: hasta 14 semanas a petición de la mujer; hasta 22 semanas por causas médicas."
+    },
+    {
+      "id": 15,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "Según la Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo, ¿a partir de qué edad pueden las mujeres interrumpir voluntariamente su embarazo sin necesidad del consentimiento de sus representantes legales?:",
+      "options": [
+        "14 años.",
+        "16 años.",
+        "18 años.",
+        "21 años."
+      ],
+      "correct": 1,
+      "keyRule": "LO 2/2010 (tras reforma LO 1/2023): las mujeres a partir de los 16 años pueden interrumpir voluntariamente su embarazo sin consentimiento de representantes legales.",
+      "justification": "Tras la reforma introducida por la Ley Orgánica 1/2023, de 28 de febrero, la Ley Orgánica 2/2010 establece que las mujeres podrán interrumpir voluntariamente su embarazo a partir de los 16 años sin necesidad del consentimiento ni conocimiento de sus representantes legales.",
+      "distractors": [
+        "A (14 años) requiere el consentimiento de sus representantes legales.",
+        "C (18 años) era la edad exigida antes de la reforma de la LO 1/2023 (tras la reforma de 2015).",
+        "D no existe como mayoría de edad sanitaria en España."
+      ],
+      "source": "Test bioética.pdf (Pág. 2, Preg. 15) / SIMULACRO 3 resuelto.pdf (P38)",
+      "correctiveAction": "Recordar la autonomía plena a partir de los 16 años para la IVE tras la LO 1/2023."
+    },
+    {
+      "id": 16,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "¿Cuál de los siguientes NO es un supuesto legal de interrupción del embarazo según la Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo?:",
+      "options": [
+        "Por petición de la mujer dentro de las primeras 14 semanas.",
+        "Por grave riesgo para la vida o salud de la embarazada antes de las 22 semanas.",
+        "Por riesgo de anomalías en el feto y así conste en un dictamen emitido con anterioridad a la intervención por un médico especialista distinto al que la practique o dirija.",
+        "Por anomalías fetales incompatibles con la vida."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 15.b LO 2/2010: interrupción por causas médicas hasta 22 semanas cuando exista riesgo de *graves* anomalías en el feto y dictamen previo de *dos* médicos especialistas distintos.",
+      "justification": "El artículo 15.b) de la LO 2/2010 exige que no se superen las 22 semanas de gestación, que exista riesgo de *graves* anomalías en el feto y que conste en un dictamen emitido con anterioridad por *dos* médicos especialistas distintos del que practique o dirija la intervención (la opción 3 omite la gravedad, el límite de 22 semanas y exige solo un médico especialista, por lo que es incorrecta).",
+      "distractors": [
+        "A (art. 14), B (art. 15.a) y D (art. 15.c) sí son supuestos legales contemplados en la LO 2/2010."
+      ],
+      "source": "Test bioética.pdf (Pág. 3, Preg. 16)",
+      "correctiveAction": "Repasar el art. 15 de la LO 2/2010: grave riesgo materno (1 médico especialista, ≤ 22 sem), graves anomalías fetales (2 médicos especialistas, ≤ 22 sem) y anomalías incompatibles con la vida o enfermedad extremadamente grave e incurable (sin límite, comité clínico)."
+    },
+    {
+      "id": 17,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "La Ley Orgánica 2/2010, de 3 de marzo, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo incluye una serie de medidas para garantizar la prestación de la interrupción voluntaria del embarazo por los servicios de salud. De las siguientes, ¿cuál es una de esas medidas?:",
+      "options": [
+        "Se garantizará a todas las mujeres igual acceso a la prestación con independencia del lugar donde residan.",
+        "La prestación sanitaria de la interrupción voluntaria del embarazo se realizará en centros de la red sanitaria pública o en centros privados autorizados.",
+        "Los profesionales sanitarios directamente implicados en la interrupción voluntaria del embarazo no podrán ejercer el derecho a la objeción de conciencia salvo por razones de fuerza mayor.",
+        "Si, excepcionalmente, la administración pública sanitaria no pudiera facilitar en tiempo la prestación, las autoridades sanitarias reconocerán a la mujer embarazada el derecho a acudir al centro autorizado que la pueda facilitar más próximo a su lugar de residencia, con el compromiso escrito de asumir directamente el abono de la prestación."
+      ],
+      "correct": 0,
+      "keyRule": "Art. 19 LO 2/2010: los servicios públicos garantizarán el acceso igualitario a la IVE con independencia del lugar de residencia, realizándose prioritariamente en la red pública.",
+      "justification": "Según el artículo 19 de la LO 2/2010 (modificado por la LO 1/2023), las comunidades autónomas y servicios públicos garantizarán a todas las mujeres igual acceso a la prestación con independencia del lugar donde residan, promoviendo su realización en centros de la red sanitaria pública.",
+      "distractors": [
+        "B y D reflejan redacciones previas o alteradas respecto a la prioridad de la red pública y el reintegro/acceso sin compromiso de abono por parte de la mujer.",
+        "C es falsa porque los profesionales sanitarios directamente implicados sí tienen reconocido el derecho a la objeción de conciencia."
+      ],
+      "source": "Test bioética.pdf (Pág. 3, Preg. 17)",
+      "correctiveAction": "Repasar las medidas de garantía de acceso territorial y realización en la red pública de la LO 2/2010 (art. 19)."
+    },
+    {
+      "id": 18,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Difícil",
+      "question": "Señale la respuesta incorrecta respecto a la información vinculada a la interrupción voluntaria del embarazo que se debe proporcionar a la mujer embaraza:",
+      "options": [
+        "Todas las mujeres que manifiesten su intención de someterse a una interrupción voluntaria del embarazo deben recibir información del personal sanitario sobre los distintos métodos de interrupción del embarazo, quirúrgico y farmacológico.",
+        "Todas las mujeres que manifiesten su intención de someterse a una interrupción voluntaria del embarazo deben recibir información sobre las condiciones para la interrupción previstas en la normativa, los centros públicos y acreditados a los que se podrán dirigir y los trámites para acceder a la prestación, así como las condiciones para su cobertura por el servicio público de salud correspondiente.",
+        "En el supuesto de interrupción del embarazo por riesgo de graves anomalías en el feto, será requisito para acceder a la prestación del servicio, que se informe a la mujer sobre los derechos, prestaciones y ayudas públicas existentes relativas al apoyo a la autonomía de las personas con alguna discapacidad, así como la red de organizaciones sociales de asistencia social a estas personas.",
+        "En el caso de procederse a la interrupción voluntaria del embarazo después de las catorce semanas de gestación por causas médicas, deberá facilitarse toda la información sobre los distintos procedimientos posibles para permitir que la mujer escoja la opción más adecuada para su caso."
+      ],
+      "correct": 2,
+      "keyRule": "LO 1/2023 (reforma de la LO 2/2010): suprimió la obligatoriedad previa de entregar información sobre ayudas y prestaciones como requisito obligatorio para acceder a la IVE.",
+      "justification": "Según la plantilla oficial del test, es incorrecta la opción 3 (tras la reforma operada por la LO 1/2023 sobre la LO 2/2010, se eliminó la exigencia de información obligatoria y plazos de reflexión como requisitos previos condicionantes para acceder a la prestación; dicha información sobre ayudas solo se entrega si la mujer la solicita expresamente).",
+      "distractors": [
+        "A, B y D recogen deberes informativos vigentes sobre métodos (farmacológico/quirúrgico), condiciones/centros/trámites y procedimientos en supuestos médicos."
+      ],
+      "source": "Test bioética.pdf (Pág. 3, Preg. 18)",
+      "correctiveAction": "Recordar los cambios de la LO 1/2023 en materia de información vinculada a la IVE (eliminación del sobre obligatorio y del plazo de reflexión de 3 días)."
+    },
+    {
+      "id": 19,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "La excesiva prolongación de la existencia o \"encarnizamiento terapéutico\", se denomina también:",
+      "options": [
+        "Distanasia.",
+        "Paratanasia.",
+        "Eutanasia.",
+        "Ortotanasia."
+      ],
+      "correct": 0,
+      "keyRule": "Distanasia = obstinación o encarnizamiento terapéutico (prolongación artificial e innecesaria de la agonía).",
+      "justification": "La distanasia (encarnizamiento u obstinación terapéutica) consiste en la aplicación o mantenimiento de medidas desproporcionadas o fútiles que prolongan artificialmente la existencia y la agonía de un paciente sin posibilidad de curación.",
+      "distractors": [
+        "B (Paratanasia) hace referencia a medidas orientadas a evitar el sufrimiento o la muerte en condiciones indignas en determinados contextos.",
+        "C (Eutanasia) implica la provocación intencionada de la muerte para evitar sufrimiento.",
+        "D (Ortotanasia) es el respeto a la muerte natural a su debido tiempo, con alivio del sufrimiento y sin prolongación ni acortamiento artificial."
+      ],
+      "source": "Test bioética.pdf (Pág. 3, Preg. 19)",
+      "correctiveAction": "Diferenciar distanasia (encarnizamiento), ortotanasia (muerte digna/natural) y eutanasia."
+    },
+    {
+      "id": 20,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "Señale la respuesta correcta en relación con la adecuación del esfuerzo terapéutico (AET):",
+      "options": [
+        "Equivale a \"limitar el esfuerzo terapéutico\", motivo por el que muchos profesionales prefieren esta última denominación.",
+        "Debe tomarse en consideración cuando se identifique que los tratamientos aplicados no ofrecen beneficios al estado del paciente.",
+        "En el momento de aplicar la AET la toma de decisiones debe fundamentarse en exclusiva en los principios científicos y éticos que orientan la práctica médica.",
+        "Su aplicación se limita a los momentos de agonía del paciente."
+      ],
+      "correct": 1,
+      "keyRule": "Adecuación del Esfuerzo Terapéutico (AET) = retirar o no iniciar medidas diagnósticas o terapéuticas fútiles que no aportan beneficio clínico al paciente.",
+      "justification": "La adecuación del esfuerzo terapéutico (AET) consiste en ajustar los tratamientos a la situación clínica real del paciente cuando se identifica que las medidas aplicadas o propuestas resultan fútiles o no ofrecen beneficios al estado del paciente, priorizando su bienestar y confort.",
+      "distractors": [
+        "A es falsa porque actualmente se prefiere 'adecuación' frente a 'limitación', ya que no se limita el cuidado sino que se adecúa a las necesidades del paciente.",
+        "C es falsa porque deben integrarse también los valores, deseos y voluntad del paciente/familia.",
+        "D es falsa porque la AET puede aplicarse en cualquier fase de una enfermedad grave o irreversible, no solo en la agonía."
+      ],
+      "source": "Test bioética.pdf (Pág. 3, Preg. 20)",
+      "correctiveAction": "Repasar el concepto de AET frente al término clásico de LET y sus criterios de aplicación."
+    },
+    {
+      "id": 21,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con lo expresado en la Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia, para poder recibir la prestación de ayuda para morir será necesario que la persona haya formulado dos solicitudes de manera voluntaria y por escrito, o por otro medio que permita dejar constancia, y que no sea el resultado de ninguna presión externa, dejando una separación entre ambas de al menos:",
+      "options": [
+        "48 horas.",
+        "1 semana.",
+        "15 días.",
+        "1 mes."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 5.1.c LO 3/2021: entre las dos solicitudes de prestación de ayuda para morir debe mediar una separación de al menos 15 días naturales.",
+      "justification": "El artículo 5.1.c) de la Ley Orgánica 3/2021, de regulación de la eutanasia, exige formular dos solicitudes de manera voluntaria y por escrito (o medio que deje constancia), dejando una separación de al menos 15 días naturales entre ambas (salvo que el médico considere inminente la pérdida de capacidad, en cuyo caso puede aceptar un periodo menor).",
+      "distractors": [
+        "A, B y D no corresponden al plazo general de 15 días naturales fijado en la Ley Orgánica 3/2021."
+      ],
+      "source": "Test bioética.pdf (Pág. 3, Preg. 21)",
+      "correctiveAction": "Memorizar los plazos clave de la LO 3/2021: 15 días entre las dos solicitudes y > 12 meses de empadronamiento si no hay nacionalidad o residencia legal."
+    },
+    {
+      "id": 22,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "Indique la respuesta correcta en relación con el deber ético de velar para que en el proceso final de la vida se respete la dignidad de la persona:",
+      "options": [
+        "En caso de que el paciente haya realizado un documento de instrucciones previas, este debe primar excepto cuando se proporcionen tratamientos que alarguen la vida.",
+        "Los cuidados al final de la vida adecúan las acciones al objetivo de aliviar el sufrimiento y conseguir máxima confortabilidad, representando el máximo exponente del principio de autonomía.",
+        "La persona en el proceso de final de vida tiene derecho a recibir información y no existe posibilidad de rechazo a la misma.",
+        "El deseo de rechazo a la retirada de un tratamiento solo se podrá realizar si coincide con el criterio clínico."
+      ],
+      "correct": 1,
+      "keyRule": "Cuidados al final de la vida = adecuación de acciones para aliviar el sufrimiento y lograr el máximo confort respetando la autonomía y dignidad de la persona.",
+      "justification": "Los cuidados al final de la vida orientan las intervenciones hacia el alivio del sufrimiento y el máximo confort posible, respetando los valores, preferencias y decisiones del paciente como expresión de su autonomía y dignidad.",
+      "distractors": [
+        "A es falsa porque las instrucciones previas priman precisamente para expresar los deseos sobre cuidados y tratamientos (incluido el rechazo a medidas de soporte vital).",
+        "C es falsa porque el paciente tiene derecho a no ser informado.",
+        "D es falsa porque el rechazo o la solicitud de retirada de un tratamiento es un derecho autónomo del paciente capaz, aunque no coincida con el criterio clínico."
+      ],
+      "source": "Test bioética.pdf (Pág. 3, Preg. 22)",
+      "correctiveAction": "Repasar los derechos de la persona al final de la vida (autonomía, instrucciones previas, alivio del sufrimiento y renuncia a información/tratamiento)."
+    },
+    {
+      "id": 23,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Qué se entiende por \"sedación paliativa\" en el contexto de los cuidados paliativos?:",
+      "options": [
+        "La administración de fármacos para causar la muerte del paciente.",
+        "La administración de fármacos para reducir la consciencia del paciente con el objetivo de aliviar síntomas refractarios.",
+        "La retirada de medidas de soporte vital.",
+        "La administración de fármacos para prolongar la vida del paciente."
+      ],
+      "correct": 1,
+      "keyRule": "Sedación paliativa = administración deliberada de fármacos para disminuir el nivel de consciencia del paciente en fase terminal y aliviar síntomas refractarios.",
+      "justification": "La sedación paliativa consiste en la administración deliberada de fármacos, en las dosis y combinaciones requeridas, para reducir la consciencia de un paciente con enfermedad avanzada o terminal con el fin de aliviar adecuadamente uno o más síntomas refractarios, contando con su consentimiento o el de su representante.",
+      "distractors": [
+        "A define la eutanasia.",
+        "C corresponde a la adecuación/retirada de medidas de soporte vital, no a la sedación.",
+        "D no es la finalidad de la sedación paliativa."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 23) / SIMULACRO 2 resuelto.pdf (P77)",
+      "correctiveAction": "Distinguir claramente sedación paliativa (alivio de síntomas refractarios reduciendo consciencia) de eutanasia (causar la muerte)."
+    },
+    {
+      "id": 24,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de los siguientes NO es un requisito para recibir la prestación de ayuda para morir según la Ley Orgánica 3/2021, de 24 de marzo, de regulación de la eutanasia?:",
+      "options": [
+        "Ser mayor de edad y capaz y consciente en el momento de la solicitud.",
+        "Tener la nacionalidad española o residencia legal en España.",
+        "Si no se tiene la nacionalidad española o residencia legal en España disponer de un certificado de empadronamiento que acredite un tiempo de permanencia en territorio español superior a 24 meses.",
+        "Sufrir una enfermedad grave e incurable o un padecimiento grave, crónico e imposibilitante."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 5.1.a LO 3/2021: nacionalidad española, residencia legal o certificado de empadronamiento que acredite permanencia en España superior a 12 meses (no 24).",
+      "justification": "El artículo 5.1.a) de la Ley Orgánica 3/2021 exige tener nacionalidad española, residencia legal en España o certificado de empadronamiento que acredite un tiempo de permanencia en territorio español superior a 12 meses, por lo que exigir más de 24 meses es falso.",
+      "distractors": [
+        "A, B y D son requisitos literales recogidos en el artículo 5.1 de la Ley Orgánica 3/2021."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 24) / SIMULACRO 1 resuelto.pdf (P89)",
+      "correctiveAction": "Recordar los requisitos exactos del art. 5.1 de la LO 3/2021 (permanencia > 12 meses, no 24)."
+    },
+    {
+      "id": 25,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Cuál es la \"regla del donante muerto\" en el ámbito de los trasplantes de órganos?:",
+      "options": [
+        "Un donante de órgano vital debe estar diagnosticado de muerte antes de que el órgano sea extraído.",
+        "Una persona fallecida debe haber expresado en vida su voluntad de donar.",
+        "Aunque una persona fallecida hubiera expresado en vida su voluntad de donar es obligatorio conseguir el consentimiento de sus familiares.",
+        "Si la causa de la muerte es accidental entonces podrá llevarse a cabo la extracción de órganos u otras piezas anatómicas, aunque la persona hubiese realizado un testamento vital contrario a dicho proceder."
+      ],
+      "correct": 0,
+      "keyRule": "Regla del donante muerto (Dead Donor Rule) = el donante de órganos vitales debe ser diagnosticado de muerte (encefálica o circulatoria) antes de la extracción del órgano.",
+      "justification": "La regla del donante muerto es el principio ético y legal fundamental en trasplantes de órganos procedentes de donante fallecido, según el cual ninguna persona puede morir a causa de la extracción de sus órganos, por lo que el diagnóstico de muerte debe preceder siempre a la extracción.",
+      "distractors": [
+        "B y C son falsas porque en España rige el consentimiento presunto (salvo oposición expresa en vida), y la regla del donante muerto se refiere al momento del diagnóstico de muerte.",
+        "D es falsa porque la oposición expresa en vida (p. ej., en testamento vital) impide la extracción aunque la muerte sea accidental."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 25)",
+      "correctiveAction": "Asociar 'regla del donante muerto' con el diagnóstico obligatorio de muerte previo a la extracción de órganos vitales."
+    },
+    {
+      "id": 26,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "Según la Ley 30/1979, de 27 de octubre, sobre extracción y trasplante de órganos, en el caso de un potencial donante fallecido, ¿quién debe certificar su muerte cuando la comprobación se base en la existencia de datos de irreversibilidad de lesiones cerebrales?:",
+      "options": [
+        "Un único médico especialista.",
+        "Dos médicos, uno de ellos neurólogo.",
+        "Tres médicos, entre los que deberán figurar un neurólogo o neurocirujano y el Jefe del servicio de la unidad médica correspondiente, o su sustituto.",
+        "El equipo de trasplantes al completo."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 5.1 Ley 30/1979 (y RD 1723/2012): certificado de muerte encefálica firmado por 3 médicos (incluyendo un neurólogo o neurocirujano y el jefe de servicio de la unidad o su sustituto), ajenos al equipo extractor/trasplantador.",
+      "justification": "El artículo 5.1 de la Ley 30/1979, sobre extracción y trasplante de órganos, establece que la defunción por lesiones cerebrales irreversibles debe ser certificada por tres médicos, entre los que figurarán un neurólogo o neurocirujano y el Jefe del Servicio de la unidad médica correspondiente o su sustituto (y ninguno de ellos podrá formar parte del equipo que proceda a la extracción o trasplante).",
+      "distractors": [
+        "A y B indican un número insuficiente de médicos.",
+        "D es falsa porque los médicos que certifican la muerte deben ser independientes del equipo de extracción y trasplante."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 26)",
+      "correctiveAction": "Memorizar el requisito de los 3 médicos certificadores en la Ley 30/1979 (neurólogo/neurocirujano + jefe de servicio o sustituto + tercer médico)."
+    },
+    {
+      "id": 27,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "¿En qué año adoptó por primera vez el Consejo Internacional de Enfermeras (CIE) un código internacional de ética para enfermeras?:",
+      "options": [
+        "1953.",
+        "1964.",
+        "1979.",
+        "1989."
+      ],
+      "correct": 0,
+      "keyRule": "Primer Código Internacional de Ética para Enfermeras del CIE = 1953 (Sao Paulo, Brasil).",
+      "justification": "El Consejo Internacional de Enfermeras (CIE) adoptó por primera vez un Código Internacional de Ética para Enfermeras en el año 1953 (revisado posteriormente en diversas ocasiones, como 1973, 2000, 2012 y 2021).",
+      "distractors": [
+        "B (1964) corresponde a la Declaración de Helsinki.",
+        "C (1979) corresponde a la publicación de Principles of Biomedical Ethics de Beauchamp y Childress.",
+        "D (1989) corresponde a la aprobación del primer Código Deontológico de la Enfermería Española (Resolución 32/1989)."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 27)",
+      "correctiveAction": "Diferenciar 1953 (primer código ético del CIE) de 1989 (Código Deontológico de la Enfermería Española)."
+    },
+    {
+      "id": 28,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "En relación con la aplicación de medidas de contención física en una persona hospitalizada con agitación psicomotriz, señale la opción correcta conforme al Código Deontológico de la Enfermería Española:",
+      "options": [
+        "Pueden aplicarse de forma preventiva ante cualquier riesgo potencial.",
+        "Deben utilizarse como primera medida para evitar complicaciones.",
+        "Constituyen una limitación de la autonomía, por lo que deben aplicarse como último recurso tras valorar alternativas.",
+        "Su aplicación no requiere comunicación a la persona o familia."
+      ],
+      "correct": 2,
+      "keyRule": "Contención física = medida excepcional que limita la autonomía; solo debe aplicarse como último recurso tras agotar medidas alternativas, con prescripción, registro e información.",
+      "justification": "Conforme a los principios éticos y al Código Deontológico de la Enfermería Española, las sujeciones o contenciones físicas restringen la libertad y autonomía de la persona, por lo que nunca deben usarse de forma rutinaria o preventiva, sino únicamente como último recurso tras valorar y agotar otras alternativas menos restrictivas.",
+      "distractors": [
+        "A y B contradicen el carácter excepcional y de último recurso de la contención.",
+        "D es falsa porque requiere información y comunicación adecuada al paciente y/o familia, además de registro clínico."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 28)",
+      "correctiveAction": "Recordar que la contención física es siempre el último recurso tras agotar alternativas."
+    },
+    {
+      "id": 29,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "De acuerdo con el Código Deontológico de la Enfermería Española, si una persona rechaza el procedimiento de cuidados indicado, entonces la enfermera debe:",
+      "options": [
+        "Imponer el tratamiento si es beneficioso para la salud.",
+        "Respetar la decisión de la persona sin que ello afecte a la calidad de la atención.",
+        "Solicitar autorización judicial de forma inmediata.",
+        "Delegar la decisión exclusivamente en la familia."
+      ],
+      "correct": 1,
+      "keyRule": "Rechazo a cuidados/tratamiento por paciente capaz = respetar su decisión autónoma garantizando la continuidad y calidad del resto de los cuidados.",
+      "justification": "El Código Deontológico de la Enfermería Española (y la Ley 41/2002) obliga a respetar la libertad y las decisiones del paciente respecto a la aceptación o rechazo de procedimientos, asegurando en todo momento que dicha negativa no suponga merma ni discriminación en la calidad de la atención y cuidados prestados.",
+      "distractors": [
+        "A vulnera el principio de autonomía.",
+        "C y D no proceden en un paciente capaz que ejerce válidamente su derecho al rechazo."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 29)",
+      "correctiveAction": "Asociar el rechazo de un procedimiento por el paciente con el deber de respeto y mantenimiento de la calidad asistencial."
+    },
+    {
+      "id": 30,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "En el marco de la planificación compartida de la atención (PCA), la enfermera participa en la toma de decisiones clínicas teniendo en cuenta:",
+      "options": [
+        "Únicamente la situación clínica actual.",
+        "La autonomía relacional, la historia de vida y el entorno de la persona.",
+        "Exclusivamente los protocolos clínicos.",
+        "Solo la opinión del equipo médico."
+      ],
+      "correct": 1,
+      "keyRule": "Planificación Compartida de la Atención (PCA) = proceso deliberativo centrado en la persona que integra su historia de vida, valores, autonomía relacional y entorno.",
+      "justification": "La planificación compartida de la atención (PCA) es un proceso comunicativo y deliberativo continuo entre la persona, su entorno/familia y el equipo asistencial que tiene en cuenta su autonomía relacional, sus valores, su historia de vida y su contexto para alinear los cuidados futuros con sus preferencias.",
+      "distractors": [
+        "A, C y D reducen la toma de decisiones a un enfoque exclusivamente biomédico o unilateral, incompatible con la PCA."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 30)",
+      "correctiveAction": "Comprender la PCA como un proceso deliberativo integral que incorpora valores, historia de vida y entorno."
+    },
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "En situaciones de especial vulnerabilidad, la ética del cuidado implica que la enfermera:",
+      "options": [
+        "Priorice la eficiencia sobre la relación interpersonal.",
+        "Actúe exclusivamente siguiendo protocolos técnicos.",
+        "Delegue la atención emocional en otros profesionales.",
+        "Incorpore compasión y compromiso para proteger las capacidades humanas."
+      ],
+      "correct": 3,
+      "keyRule": "Ética del cuidado en vulnerabilidad = incorporar compasión, empatía y compromiso ético para proteger la dignidad y capacidades de la persona.",
+      "justification": "La ética del cuidado en enfermería sitúa la relación de ayuda en el centro de la práctica, exigiendo ante personas en situación de especial vulnerabilidad incorporar compasión, sensibilidad y compromiso profesional para proteger su dignidad y capacidades humanas.",
+      "distractors": [
+        "A, B y C despersonalizan el cuidado enfermero al relegar la dimensión relacional y emocional."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 31)",
+      "correctiveAction": "Vincular la ética del cuidado enfermero con la compasión, el compromiso y la protección de la vulnerabilidad."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "Ante la aparición de un conflicto ético en la práctica asistencial, la enfermera debe:",
+      "options": [
+        "Evitar intervenir para no generar conflictos.",
+        "Aplicar únicamente su criterio personal.",
+        "Identificar los valores implicados y buscar alternativas, pudiendo consultar al Comité de Ética Asistencial.",
+        "Trasladar siempre la decisión al médico responsable."
+      ],
+      "correct": 2,
+      "keyRule": "Abordaje de conflicto ético = deliberación moral (identificar valores en conflicto y cursos de acción alternativos) con apoyo del Comité de Ética Asistencial si es preciso.",
+      "justification": "Ante un conflicto ético asistencial, el método deliberativo exige identificar los hechos y los valores morales implicados, explorar cursos de acción alternativos que lesionen lo menos posible los valores en juego y, en casos complejos, solicitar asesoramiento al Comité de Ética Asistencial.",
+      "distractors": [
+        "A supone inhibición ante la responsabilidad ética.",
+        "B ignora la deliberación interdisciplinar y los valores del paciente.",
+        "D elude la responsabilidad ética propia de la profesión enfermera."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 32)",
+      "correctiveAction": "Recordar los pasos de la deliberación ética y la función consultiva del Comité de Ética Asistencial."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "Si una persona manifiesta su deseo de no recibir información sobre su estado de salud, la enfermera debe:",
+      "options": [
+        "Informar igualmente por obligación profesional.",
+        "Informar solo a la familia.",
+        "Respetar su decisión y registrarlo en la historia clínica.",
+        "Solicitar autorización judicial."
+      ],
+      "correct": 2,
+      "keyRule": "Art. 4.1 y 9.1 Ley 41/2002: si el paciente manifiesta expresamente su deseo de no ser informado, se respetará su voluntad dejando constancia documental en la historia clínica.",
+      "justification": "Tanto la Ley 41/2002 de Autonomía del Paciente (art. 4.1 y 9.1) como el Código Deontológico establecen que cuando el paciente manifieste expresamente su deseo de no ser informado debe respetarse su voluntad, haciendo constar su renuncia documentalmente en la historia clínica (sin perjuicio del consentimiento previo para intervenciones).",
+      "distractors": [
+        "A vulnera la voluntad expresa del paciente.",
+        "B no procede informar a la familia sin autorización del paciente.",
+        "D es innecesario salvo supuestos excepcionales de incapacidad o riesgo grave para terceros/salud pública."
+      ],
+      "source": "Test bioética.pdf (Pág. 4, Preg. 33) / SIMULACRO 4 resuelto.pdf (P19)",
+      "correctiveAction": "Recordar la obligación de respetar la renuncia a la información y documentarla en la historia clínica."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "Respecto a la objeción de conciencia, señale la opción CORRECTA:",
+      "options": [
+        "Puede ejercerse de forma colectiva.",
+        "Permite rechazar a la persona atendida.",
+        "Debe ser individual, motivada y no aplicable en situaciones de urgencia vital.",
+        "No requiere comunicación previa."
+      ],
+      "correct": 2,
+      "keyRule": "Objeción de conciencia sanitaria = derecho de carácter estrictamente individual, motivado, comunicado previamente y que nunca exime de atender una urgencia vital.",
+      "justification": "La objeción de conciencia es un derecho estrictamente individual (no institucional ni colectivo) que debe ejercerse de forma motivada y comunicada con antelación para garantizar la continuidad asistencial, sin que pueda invocarse nunca para desatender una situación de urgencia vital ni para discriminar o rechazar a la persona.",
+      "distractors": [
+        "A es falsa porque no existe la objeción de conciencia colectiva o institucional.",
+        "B es falsa porque se objeta una actuación/procedimiento concreto, nunca a la persona.",
+        "D es falsa porque requiere comunicación previa y por escrito según la normativa aplicable."
+      ],
+      "source": "Test bioética.pdf (Pág. 5, Preg. 34)",
+      "correctiveAction": "Memorizar los rasgos de la objeción de conciencia: individual, motivada, comunicada previamente y excluida en urgencia vital."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "Las Instrucciones previas son:",
+      "options": [
+        "Una autorización verbal otorgada por el paciente para actuaciones sanitarias futuras.",
+        "Una manifestación anticipada de voluntad hecha por escrito por una persona mayor de edad, capaz y libre.",
+        "Un documento obligatorio para toda persona ingresada en centros sanitarios.",
+        "Una declaración realizada exclusivamente ante notario sobre donación de órganos."
+      ],
+      "correct": 1,
+      "keyRule": "Art. 11 Ley 41/2002: las instrucciones previas son la manifestación anticipada de voluntad realizada por escrito por una persona mayor de edad, capaz y libre.",
+      "justification": "El artículo 11 de la Ley 41/2002 define el documento de instrucciones previas como aquel mediante el cual una persona mayor de edad, capaz y libre, manifiesta anticipadamente su voluntad por escrito sobre los cuidados y tratamientos de su salud (o el destino de su cuerpo/órganos) para cuando no pueda expresarla personalmente.",
+      "distractors": [
+        "A es falsa porque deben formalizarse por escrito, no verbalmente.",
+        "C es falsa porque son voluntarias, nunca obligatorias.",
+        "D es falsa porque pueden otorgarse también ante tres testigos o ante funcionario/empleado público del registro, y abarcan cuidados y tratamientos además de la donación."
+      ],
+      "source": "Test bioética.pdf (Pág. 5, Preg. 35)",
+      "correctiveAction": "Repasar los requisitos de las instrucciones previas (mayor de edad, capaz, libre y por escrito)."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "Cuando las Instrucciones previas se formalicen ante tres testigos, la normativa en Castilla y León exige que:",
+      "options": [
+        "Los tres carezcan de parentesco con la persona otorgante.",
+        "Al menos dos no tengan parentesco hasta segundo grado, relación análoga al matrimonio ni vínculo laboral, patrimonial, de servicio u obligacional.",
+        "Uno de ellos sea necesariamente profesional sanitario.",
+        "Todos sean familiares directos de la persona otorgante."
+      ],
+      "correct": 1,
+      "keyRule": "Instrucciones previas ante 3 testigos (CyL, Decreto 30/2007): mayores de edad con plena capacidad, y al menos 2 de ellos sin parentesco hasta 2.º grado ni relación patrimonial/laboral/de servicio.",
+      "justification": "La normativa reguladora de las instrucciones previas en Castilla y León (Ley 8/2003 y Decreto 30/2007) exige que cuando el documento se formalice ante tres testigos mayores de edad y con plena capacidad de obrar, al menos dos de ellos no tengan relación de parentesco hasta segundo grado, relación análoga al matrimonio ni vínculo laboral, patrimonial, de servicio u obligacional con el otorgante.",
+      "distractors": [
+        "A es falsa porque la incompatibilidad afecta a al menos dos de los tres testigos, no necesariamente a los tres.",
+        "C y D son falsas respecto a las exigencias legales de los testigos."
+      ],
+      "source": "Test bioética.pdf (Pág. 5, Preg. 36)",
+      "correctiveAction": "Memorizar la regla de los testigos en instrucciones previas de CyL: 3 testigos, al menos 2 sin parentesco hasta 2.º grado ni vínculo laboral/patrimonial."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "Cuando se pretenda modificar el contenido de un documento de Instrucciones previas formalizado con anterioridad:",
+      "options": [
+        "Se podrán modificar únicamente las cláusulas afectadas.",
+        "Bastará con una anotación verbal en la historia clínica.",
+        "La modificación parcial será válida si la firma un representante.",
+        "Será necesario realizar una sustitución completa mediante un nuevo documento."
+      ],
+      "correct": 3,
+      "keyRule": "Modificación de instrucciones previas (CyL): requiere la sustitución completa mediante el otorgamiento de un nuevo documento que revoca y sustituye al anterior.",
+      "justification": "Conforme a la normativa de instrucciones previas en Castilla y León (Decreto 30/2007), la modificación o sustitución del contenido de un documento de instrucciones previas previamente formalizado exige otorgar un nuevo documento completo que sustituya al anterior, no siendo válidas las enmiendas parciales ni anotaciones verbales.",
+      "distractors": [
+        "A, B y C son incorrectas porque no se admiten modificaciones parciales, verbales ni firmadas únicamente por el representante."
+      ],
+      "source": "Test bioética.pdf (Pág. 5, Preg. 37)",
+      "correctiveAction": "Recordar que modificar instrucciones previas exige otorgar un nuevo documento completo que sustituya al anterior."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "¿Cuál de las siguientes personas NO puede ser designada representante de la persona que otorga el documento de instrucciones previas?:",
+      "options": [
+        "Una persona mayor de edad no incapacitada para ello.",
+        "Un familiar sin vínculo laboral con la persona otorgante.",
+        "El personal sanitario que deba aplicar las instrucciones previas.",
+        "Una persona vinculada afectivamente a la persona otorgante."
+      ],
+      "correct": 2,
+      "keyRule": "Incompatibilidad para ser representante en instrucciones previas = el personal sanitario que deba aplicarlas (además de notario, testigos o personal del registro según normativa).",
+      "justification": "La normativa de instrucciones previas excluye expresamente la designación como representante del personal sanitario que deba aplicar las instrucciones previas, con el fin de evitar conflictos de intereses y garantizar la independencia en la interpretación de la voluntad del otorgante.",
+      "distractors": [
+        "A, B y D sí pueden ser designadas representantes siempre que sean mayores de edad y capaces."
+      ],
+      "source": "Test bioética.pdf (Pág. 5, Preg. 38)",
+      "correctiveAction": "Memorizar quién no puede ser representante en el documento de instrucciones previas (especialmente el personal sanitario que deba aplicarlas)."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Fácil",
+      "question": "La inscripción de las instrucciones previas en el Registro de Castilla y León tiene carácter:",
+      "options": [
+        "Voluntario y declarativo.",
+        "Obligatorio y necesario.",
+        "Automático y preceptivo.",
+        "Preceptivo para la validez del documento."
+      ],
+      "correct": 0,
+      "keyRule": "Registro de Instrucciones Previas de Castilla y León = inscripción voluntaria y con carácter meramente declarativo (no constitutivo de su validez).",
+      "justification": "Según el Decreto 30/2007 por el que se regula el documento de instrucciones previas en el ámbito sanitario y se crea el Registro de Instrucciones Previas de Castilla y León, la inscripción en dicho registro tiene carácter voluntario y declarativo (el documento es válido desde su otorgamiento formal, aunque no esté inscrito).",
+      "distractors": [
+        "B, C y D son falsas porque la inscripción no es obligatoria ni requisito constitutivo para la validez jurídica del documento."
+      ],
+      "source": "Test bioética.pdf (Pág. 5, Preg. 39)",
+      "correctiveAction": "Asociar el Registro de Instrucciones Previas de CyL con los adjetivos 'voluntario y declarativo'."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 29,
+      "topicName": "29. Bioética",
+      "difficulty": "Media",
+      "question": "La Comisión de Bioética de Castilla y León debe reunirse en sesión ordinaria al menos:",
+      "options": [
+        "Dos veces al año.",
+        "Tres veces al año.",
+        "Cuatro veces al año.",
+        "Una vez al mes."
+      ],
+      "correct": 0,
+      "keyRule": "Comisión de Bioética de Castilla y León (Decreto 108/2002): sesión ordinaria al menos dos veces al año.",
+      "justification": "La Comisión de Bioética de Castilla y León se reunirá en sesión ordinaria al menos dos veces al año (semestralmente), pudiendo celebrar además sesiones extraordinarias cuando sea convocada por la Presidencia o a solicitud de sus miembros según su reglamento.",
+      "distractors": [
+        "B, C y D no corresponden a la periodicidad mínima ordinaria establecida para la Comisión de Bioética de Castilla y León."
+      ],
+      "source": "Test bioética.pdf (Pág. 5, Preg. 40)",
+      "correctiveAction": "Memorizar la periodicidad mínima de reunión ordinaria de la Comisión de Bioética de CyL: al menos dos veces al año."
+    }
+  ]
+}
