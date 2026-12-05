@@ -1,0 +1,729 @@
+{
+  "metadata": {
+    "source": "Test traumatología.pdf (Preguntas disponibles 31 a 60)",
+    "simulacro": 99,
+    "simulacroName": "Banco por temas",
+    "totalQuestionsInFile": 30
+  },
+  "questions": [
+    {
+      "id": 31,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Para indicar un estudio radiológico en caso de un esguince de tobillo, tanto en niños como en adultos, se emplean:",
+      "options": [
+        "Las reglas de Ottawa.",
+        "Cuestionario Womac.",
+        "Algoritmo FRAX.",
+        "Escala T-score."
+      ],
+      "correct": 0,
+      "keyRule": "Indicación de radiografía en esguince de tobillo = Reglas de Ottawa.",
+      "justification": "Las reglas de Ottawa (Ottawa Ankle Rules) establecen los criterios clínicos de dolor en zonas óseas específicas o incapacidad para cargar peso que indican la realización de estudio radiológico tras un esguince de tobillo en adultos y población pediátrica.",
+      "distractors": [
+        "B valora dolor, rigidez y función en artrosis.",
+        "C calcula el riesgo de fractura osteoporótica a 10 años.",
+        "D expresa la densidad mineral ósea frente al adulto joven sano."
+      ],
+      "source": "Test traumatología.pdf (P31)",
+      "correctiveAction": "Asociar las reglas de Ottawa con la indicación radiológica en esguince de tobillo."
+    },
+    {
+      "id": 32,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "La deformidad conocida como \"genu recurvatum\" se caracteriza por:",
+      "options": [
+        "Flexión de rodilla dolorosa.",
+        "Hiperextensión de rodilla más allá de los 180º.",
+        "Desviación lateral de la rodilla en el planto frontal.",
+        "Presencia unilateral de rodilla en varo."
+      ],
+      "correct": 1,
+      "keyRule": "Genu recurvatum = hiperextensión de la rodilla > 180º.",
+      "justification": "Según el temario de Patología Osteoarticular, el genu recurvatum se define como la hiperextensión de la rodilla más allá de los 180º (típica o fisiológica en niños de 3 a 5 años).",
+      "distractors": [
+        "A corresponde a genu flexo o limitación de extensión.",
+        "C y D corresponden a alteraciones en el plano frontal (varo/valgo), no a hiperextensión sagital."
+      ],
+      "source": "Test traumatología.pdf (P32)",
+      "correctiveAction": "Repasar las deformidades de la rodilla: genu varo, genu valgo, genu recurvatum y genu flexo."
+    },
+    {
+      "id": 33,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "La deformidad conocida como pie Bot no incluye:",
+      "options": [
+        "Pie en flexión plantar.",
+        "Desviación del talón hacia la zona medial.",
+        "Aducción del antepie.",
+        "Arco plantar rebajado."
+      ],
+      "correct": 3,
+      "keyRule": "Pie zambo o pie Bot = Equino (flexión plantar) + Varo (talón medial) + Aducción del antepié + Cavo (arco plantar AUMENTADO).",
+      "justification": "El pie zambo (equino-varo infantil o pie Bot) combina cuatro deformidades: equino (flexión plantar), varo (desviación del talón hacia la zona medial/interna), aducción del antepié y cavo (arco plantar aumentado), por lo que no cursa con arco plantar rebajado.",
+      "distractors": [
+        "A, B y C son tres de las cuatro deformidades características que definen el pie Bot."
+      ],
+      "source": "Test traumatología.pdf (P33)",
+      "correctiveAction": "Memorizar los cuatro componentes del pie zambo: equino, varo, aducción y cavo."
+    },
+    {
+      "id": 34,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "El diagnóstico de escoliosis mediante el cálculo de Cobb precisa una angulación superior a:",
+      "options": [
+        "10 grados.",
+        "30 grados.",
+        "45 grados.",
+        "20 grados."
+      ],
+      "correct": 0,
+      "keyRule": "Diagnóstico de escoliosis por ángulo de Cobb > 10º (corsé: 25–45º; cirugía: > 45º).",
+      "justification": "Para el diagnóstico radiológico de escoliosis mediante la medición del ángulo de Cobb en radiografía anteroposterior se requiere una angulación superior a 10 grados.",
+      "distractors": [
+        "B y D están dentro del rango de seguimiento/corsé (25–45º).",
+        "C (> 45º) es el umbral habitual de indicación quirúrgica."
+      ],
+      "source": "Test traumatología.pdf (P34)",
+      "correctiveAction": "Diferenciar los umbrales del ángulo de Cobb: > 10º diagnóstico, 25–45º corsé y > 45º cirugía."
+    },
+    {
+      "id": 35,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media",
+      "question": "Señale de cuál de las siguientes células óseas es estimulada en su actividad por parte de la parathormona:",
+      "options": [
+        "Preosteoblastos.",
+        "Osteocitos.",
+        "Osteoclastos.",
+        "Células indiferenciadas."
+      ],
+      "correct": 2,
+      "keyRule": "PTH (parathormona) → estimula la resorción ósea por los osteoclastos (hormona hipercalcemiante).",
+      "justification": "La parathormona (PTH) es una hormona hipercalcemiante que estimula la actividad resortiva de los osteoclastos, aumentando la liberación de calcio y fósforo desde el hueso hacia la sangre.",
+      "distractors": [
+        "A, B y D corresponden a células osteoprogenitoras, formadoras o maduras no efectoras directas de la resorción ósea osteoclástica."
+      ],
+      "source": "Test traumatología.pdf (P35)",
+      "correctiveAction": "Repasar las cuatro estirpes celulares del tejido óseo y su regulación por la PTH."
+    },
+    {
+      "id": 36,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de las siguientes estructuras no se identifica en la radiografía del hueso largo de un niño sano:",
+      "options": [
+        "Fisis.",
+        "Metáfisis.",
+        "Osteofitos.",
+        "Epífisis."
+      ],
+      "correct": 2,
+      "keyRule": "Hueso largo infantil sano = epífisis, fisis (cartílago de crecimiento), metáfisis y diáfisis (NUNCA osteofitos).",
+      "justification": "En la radiografía del hueso largo de un niño sano se identifican las epífisis, la fisis o cartílago de crecimiento (banda radiotransparente entre epífisis y metáfisis), la metáfisis y la diáfisis. Los osteofitos son excrecencias óseas degenerativas patológicas.",
+      "distractors": [
+        "A, B y D son estructuras anatómicas normales del hueso largo en crecimiento."
+      ],
+      "source": "Test traumatología.pdf (P36)",
+      "correctiveAction": "Distinguir las regiones anatómicas del hueso largo infantil (epífisis, fisis, metáfisis y diáfisis)."
+    },
+    {
+      "id": 37,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media",
+      "question": "La marcha con dos muletas más recomendada cuando existe debilidad extrema y generalizada a nivel muscular en ambos miembros inferiores será:",
+      "options": [
+        "Marcha simultánea pendular.",
+        "Marcha simultánea en 2 tiempos.",
+        "Marcha de 4 tiempos.",
+        "Marcha de 3 tiempos."
+      ],
+      "correct": 2,
+      "keyRule": "Debilidad en ambas extremidades inferiores → Marcha alternante de 4 tiempos (máxima estabilidad).",
+      "justification": "Según el temario de educación en marcha con muletas, la marcha alternante en 4 tiempos (avanza una muleta → pierna contraria → otra muleta → otra pierna) es la indicada cuando existe debilidad en ambas extremidades inferiores, al mantener siempre tres puntos de apoyo.",
+      "distractors": [
+        "A requiere gran fuerza en brazos y equilibrio (no siempre aconsejada).",
+        "B está recomendada principalmente en posoperatorio de artroplastias en edad avanzada.",
+        "D se realiza con una sola muleta o bastón (o secuencia con una pierna lesionada)."
+      ],
+      "source": "Test traumatología.pdf (P37)",
+      "correctiveAction": "Repasar las indicaciones de las marchas en 2, 3 y 4 tiempos y marcha pendular."
+    },
+    {
+      "id": 38,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale la respuesta correcta sobre las características del hueso infantil:",
+      "options": [
+        "Hueso con mayor contenido mineral que el del adulto.",
+        "Periostio más grueso y resistente que el del adulto.",
+        "Presencia de fisis en todos los huesos.",
+        "Menor ritmo de aposicion-reabsorción ósea que los adultos."
+      ],
+      "correct": 1,
+      "keyRule": "Hueso infantil: más poroso, menor contenido mineral, periostio más grueso/resistente y mayor ritmo de aposición-reabsorción.",
+      "justification": "El hueso infantil posee un periostio más grueso, resistente y con mayor capacidad osteogénica que el del adulto, lo que limita el desplazamiento de fragmentos y acelera la formación del callo reparativo.",
+      "distractors": [
+        "A es falsa porque tiene menor contenido mineral y mayor contenido hídrico.",
+        "C es falsa porque la fisis es característica de los huesos largos.",
+        "D es falsa porque su ritmo de aposición-reabsorción ósea es mayor que en el adulto."
+      ],
+      "source": "Test traumatología.pdf (P38)",
+      "correctiveAction": "Repasar las diferencias biomecánicas del hueso infantil frente al hueso adulto."
+    },
+    {
+      "id": 39,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de las siguientes deformidades se detecta fundamentalmente en un plano frontal:",
+      "options": [
+        "Cifosis.",
+        "Lordosis.",
+        "Escoliosis.",
+        "Todas las anteriores."
+      ],
+      "correct": 2,
+      "keyRule": "Escoliosis = desviación en el plano frontal; cifosis y lordosis = plano sagital.",
+      "justification": "La escoliosis es una deformidad tridimensional que se detecta fundamentalmente como una curvatura lateral de la columna vertebral en el plano frontal (medida mediante ángulo de Cobb en radiografía anteroposterior).",
+      "distractors": [
+        "A y B son curvaturas fisiológicas o patológicas en el plano sagital (anteroposterior).",
+        "D es falsa porque cifosis y lordosis no son deformidades del plano frontal."
+      ],
+      "source": "Test traumatología.pdf (P39)",
+      "correctiveAction": "Diferenciar los planos anatómicos de las deformidades del raquis (frontal vs sagital)."
+    },
+    {
+      "id": 40,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "La escoliosis juvenil se diagnostica en el siguiente tramo de edad:",
+      "options": [
+        "Desde el nacimiento hasta los 3 años.",
+        "Desde los 3 a los 10 años.",
+        "Desde los 10 a los 14 años.",
+        "Desde los 14 años hasta el final de la adolescencia."
+      ],
+      "correct": 1,
+      "keyRule": "Escoliosis por edad: Infantil (0–3 años), Juvenil (3–10 años), Adolescente (> 10 años).",
+      "justification": "En la clasificación de la escoliosis idiopática según la edad al diagnóstico: la infantil abarca del nacimiento a los 3 años; la juvenil comprende desde los 3 a los 10 años; y la del adolescente desde los 10 años hasta la madurez esquelética.",
+      "distractors": [
+        "A corresponde a la escoliosis infantil.",
+        "C y D corresponden al tramo de la escoliosis del adolescente."
+      ],
+      "source": "Test traumatología.pdf (P40)",
+      "correctiveAction": "Memorizar los tres tramos de edad de la escoliosis idiopática: 0–3, 3–10 y > 10 años."
+    },
+    {
+      "id": 41,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "La primera maniobra a realizar en la exploración de una posible displasia evolutiva de cadera en el recién nacido es:",
+      "options": [
+        "Ortolani.",
+        "Barlow.",
+        "Galeazzi.",
+        "Es indiferente el orden."
+      ],
+      "correct": 0,
+      "keyRule": "Cribado neonatal de DEC: 1.º Ortolani (cadera luxada → reduce); 2.º Barlow (cadera luxable → luxa).",
+      "justification": "El cribado clínico neonatal de la displasia evolutiva de cadera comienza siempre realizando primero la maniobra de Ortolani (para comprobar si existe una cadera previamente luxada que se reduce con un 'cloc' de entrada) y después la maniobra de Barlow (para valorar si una cadera reducida es luxable).",
+      "distractors": [
+        "B se realiza en segundo lugar tras comprobar que la cadera está reducida.",
+        "C es un signo indirecto que se busca posteriormente (2–12 meses).",
+        "D es falsa porque el orden es secuencial."
+      ],
+      "source": "Test traumatología.pdf (P41)",
+      "correctiveAction": "Recordar la secuencia Ortolani → Barlow en los primeros 7 días de vida."
+    },
+    {
+      "id": 42,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "La fractura producida por la suma de microfracturas por microtraumatismos repetidos, se conoce como:",
+      "options": [
+        "Fractura por fatiga.",
+        "Fractura traumática.",
+        "Fractura patológica.",
+        "Fractura indirecta."
+      ],
+      "correct": 0,
+      "keyRule": "Fractura por fatiga o estrés = microtraumatismos repetidos sobre hueso sano sin reposo.",
+      "justification": "Las fracturas por fatiga o estrés se producen en un hueso sano sometido a pequeños traumatismos de forma repetida, generando microfracturas trabeculares que no logran repararse por falta de reposo (típicas de deportistas).",
+      "distractors": [
+        "B resulta de una fuerza extrínseca aguda superior a la resistencia del hueso.",
+        "C ocurre en huesos previamente debilitados por enfermedad con fuerza mínima.",
+        "D se refiere al mecanismo de transmisión de la fuerza a distancia."
+      ],
+      "source": "Test traumatología.pdf (P42)",
+      "correctiveAction": "Diferenciar fracturas traumáticas, patológicas y por fatiga o estrés."
+    },
+    {
+      "id": 43,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de las siguientes fracturas no es típica en niños de corta edad:",
+      "options": [
+        "Fractura greenstick.",
+        "Fractura en rodete.",
+        "Fractura \"caña de bambú\".",
+        "Fractura conminuta."
+      ],
+      "correct": 3,
+      "keyRule": "Fracturas típicas infantiles: tallo verde (greenstick), rodete/torus ('caña de bambú') e incurvación plástica (NO conminuta).",
+      "justification": "Debido a la mayor porosidad, elasticidad y grosor del periostio del hueso infantil, son típicas las fracturas incompletas como la de tallo verde (greenstick) y la de rodete, torus o 'caña de bambú'. La fractura conminuta (múltiples fragmentos) no es típica en niños pequeños.",
+      "distractors": [
+        "A, B y C son formas características de fractura pediátrica (B y C son sinónimos)."
+      ],
+      "source": "Test traumatología.pdf (P43)",
+      "correctiveAction": "Repasar los tipos de fracturas pediátricas más frecuentes."
+    },
+    {
+      "id": 44,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media",
+      "question": "Según la clasificación de Gustilo y Anderson, una fractura abierta de 5 cm de longitud sin daño evidente de partes blandas, se clasifica como:",
+      "options": [
+        "Tipo I.",
+        "Tipo II.",
+        "Tipo III.",
+        "Tipo 0."
+      ],
+      "correct": 1,
+      "keyRule": "Gustilo y Anderson: Tipo I (< 1 cm), Tipo II (1–10 cm), Tipo III (> 10 cm).",
+      "justification": "En la clasificación de Gustilo y Anderson de las fracturas abiertas, el Tipo II corresponde a heridas entre 1 y 10 cm con grado de contaminación moderado y daño moderado de partes blandas, por lo que una herida de 5 cm se encuadra en el Tipo II.",
+      "distractors": [
+        "A corresponde a heridas menores de 1 cm y limpias.",
+        "C corresponde a heridas mayores de 10 cm con lesión severa.",
+        "D no existe en la clasificación de Gustilo y Anderson."
+      ],
+      "source": "Test traumatología.pdf (P44)",
+      "correctiveAction": "Memorizar los cortes de tamaño de la clasificación de Gustilo y Anderson (< 1 cm, 1–10 cm, > 10 cm)."
+    },
+    {
+      "id": 45,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale qué músculo se considera antagonista del bíceps femoral:",
+      "options": [
+        "Gastrocnemio.",
+        "Cuádriceps.",
+        "Recto interno.",
+        "Pata de ganso."
+      ],
+      "correct": 1,
+      "keyRule": "Bíceps femoral (flexor de rodilla) ↔ Cuádriceps (extensor de rodilla) son antagonistas.",
+      "justification": "El bíceps femoral forma parte de los músculos isquiotibiales y realiza la flexión de la rodilla (y extensión de cadera), por lo que su músculo antagonista principal en la articulación de la rodilla es el cuádriceps femoral (extensor de la rodilla).",
+      "distractors": [
+        "A, C y D colaboran en la flexión de rodilla o aducción, no son antagonistas extensores principales."
+      ],
+      "source": "Test traumatología.pdf (P45)",
+      "correctiveAction": "Repasar las parejas musculares agonistas y antagonistas de extremidades."
+    },
+    {
+      "id": 46,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Indique cuál sería la mayor sospecha ante la aparición repentina de dolor torácico y dificultad respiratoria en un paciente de 15 años que hace 48 horas sufrió una fractura de fémur, y se encuentra con tracción esquelética en espera de intervención quirúrgica en la planta de hospitalización donde usted trabaja:",
+      "options": [
+        "Síndrome compartimental.",
+        "Distrofia simpático-refleja.",
+        "Shock hipovolémico.",
+        "Embolia grasa."
+      ],
+      "correct": 3,
+      "keyRule": "Fractura de hueso largo (fémur) + disnea/dolor torácico súbito a las 24–72 h = Embolia grasa.",
+      "justification": "La embolia grasa es típica de fracturas de huesos largos (como el fémur) no estabilizadas definitivamente; se produce por paso de glóbulos de grasa intramedular a la circulación, manifestándose de forma súbita con dificultad respiratoria, dolor torácico, sintomatología neurológica y petequias conjuntivales, axilares o torácicas.",
+      "distractors": [
+        "A cursa con dolor desproporcionado local, tensión compartimental e hipoestesias en el miembro.",
+        "B aparece semanas o meses después con cambios vasomotores y tróficos locales.",
+        "C es inmediato al traumatismo por sangrado activo."
+      ],
+      "source": "Test traumatología.pdf (P46)",
+      "correctiveAction": "Asociar fractura de fémur + clínica respiratoria aguda a las 48 h con embolia grasa."
+    },
+    {
+      "id": 47,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale en cuál de las siguientes fracturas existe riesgo importante para el desarrollo de osteonecrosis como consecuencia de una deficiente vascularización:",
+      "options": [
+        "Fractura de meseta tibial.",
+        "Fractura de Colles.",
+        "Fractura de cabeza femoral.",
+        "Fractura de cúbito."
+      ],
+      "correct": 2,
+      "keyRule": "Localización más frecuente de osteonecrosis = cabeza femoral (vascularización precaria).",
+      "justification": "La osteonecrosis (muerte del tejido óseo por cese del aporte sanguíneo) afecta con mayor frecuencia a la cabeza femoral, seguida de la cabeza humeral, el fémur distal, el astrágalo y el escafoides carpiano, debido a su vascularización precaria.",
+      "distractors": [
+        "A, B y D presentan mejor vascularización metafiso-epifisaria o diafisaria y mucho menor riesgo de necrosis avascular."
+      ],
+      "source": "Test traumatología.pdf (P47)",
+      "correctiveAction": "Memorizar los huesos con vascularización precaria y alto riesgo de osteonecrosis: cabeza femoral, cabeza humeral, escafoides carpiano y astrágalo."
+    },
+    {
+      "id": 48,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media",
+      "question": "Señale el nombre de la clasificación más utilizada en caso de osteomielitis ósea tras fractura abierta:",
+      "options": [
+        "Tscherne.",
+        "Gustilo y Anderson.",
+        "Cierny y Mader.",
+        "Wagner-Meggit."
+      ],
+      "correct": 2,
+      "keyRule": "Clasificación más utilizada en osteomielitis = Cierny y Mader (Tipos I–IV).",
+      "justification": "La clasificación de Cierny y Mader es la más empleada para la osteomielitis ósea; se basa en la localización anatómica de la infección (medular, superficial, localizada o difusa) y el estado fisiológico del huésped.",
+      "distractors": [
+        "A clasifica las lesiones de partes blandas en fracturas cerradas.",
+        "B clasifica las fracturas abiertas según tamaño de herida y daño tisular.",
+        "D clasifica las úlceras del pie diabético."
+      ],
+      "source": "Test traumatología.pdf (P48)",
+      "correctiveAction": "Diferenciar Gustilo y Anderson (fracturas abiertas) de Cierny y Mader (osteomielitis)."
+    },
+    {
+      "id": 49,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media",
+      "question": "Ramiro es un paciente de 16 años que sufrió una fractura de tibia y peroné derechos hace 1 mes, y que acude a Urgencias refiriendo dolor, inflamación y cambios en la piel del pie derecho. Señale cuál es la complicación de la fractura que con más probabilidad se diagnosticará:",
+      "options": [
+        "Distrofia simpático refleja.",
+        "Síndrome compartimental.",
+        "Pseudoartrosis.",
+        "Osteonecrosis maleolar."
+      ],
+      "correct": 0,
+      "keyRule": "Dolor + cambios vasomotores/tróficos (inflamación, cambios cutáneos) entre 3 semanas y 6 meses tras lesión = Distrofia simpático refleja (Sudeck).",
+      "justification": "El síndrome de dolor regional complejo (distrofia simpático refleja o de Sudeck) suele aparecer entre 3 semanas y 6 meses tras el traumatismo inicial y cursa con dolor, cambios vasomotores y alteraciones tróficas cutáneas (inflamación, enrojecimiento, cambios de temperatura y descamación).",
+      "distractors": [
+        "B es una complicación aguda urgente inmediata tras la fractura o inmovilización.",
+        "C se diagnostica tras 6–8 meses por fracaso definitivo de la consolidación.",
+        "D no justifica los cambios tróficos e inflamatorios cutáneos agudos descritos al mes."
+      ],
+      "source": "Test traumatología.pdf (P49)",
+      "correctiveAction": "Identificar el perfil temporal (3 semanas–6 meses) y clínico de la distrofia simpático refleja."
+    },
+    {
+      "id": 50,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media",
+      "question": "La clínica habitual del síndrome compartimental tras fractura de hueso largo en miembros superiores o inferiores, no incluye:",
+      "options": [
+        "Dolor desproporcionado.",
+        "Dolor al estiramiento pasivo de la musculatura que atraviesa el compartimento.",
+        "Ausencia de pulsos distales al foco de fractura.",
+        "Hipoestesias."
+      ],
+      "correct": 2,
+      "keyRule": "Síndrome compartimental: dolor desproporcionado, dolor al estiramiento pasivo, hipoestesias y PULSOS DISTALES PRESENTES.",
+      "justification": "En la clínica habitual del síndrome compartimental existe dolor desproporcionado que no cede al retirar la férula/escayola, dolor al estiramiento pasivo muscular, tensión compartimental, hipoestesias y debilidad muscular, manteniendo inicialmente los pulsos distales presentes (su ausencia es tardía o indica lesión arterial directa).",
+      "distractors": [
+        "A, B y D son signos clínicos característicos y precoces del síndrome compartimental."
+      ],
+      "source": "Test traumatología.pdf (P50)",
+      "correctiveAction": "Recordar que en el síndrome compartimental los pulsos distales suelen estar presentes."
+    },
+    {
+      "id": 51,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "La fibrosis, retracción y adherencias que puede provocar en los músculos, un síndrome compartimental tras fractura de hueso largo se conoce como:",
+      "options": [
+        "Contractura de Volkmann.",
+        "Contractura de Trousseau.",
+        "Distrofia de Sudeck.",
+        "Fasciotomía."
+      ],
+      "correct": 0,
+      "keyRule": "Secuela isquémica/fibrótica del síndrome compartimental no tratado = Contractura isquémica de Volkmann.",
+      "justification": "El retraso en el tratamiento urgente (fasciotomía) del síndrome compartimental provoca necrosis muscular isquémica seguida de fibrosis, retracción y adherencias, secuela conocida como contractura isquémica de Volkmann.",
+      "distractors": [
+        "B es un signo de hipocalcemia (espasmo carpopedal al insuflar el manguito).",
+        "C es el síndrome de dolor regional complejo.",
+        "D es el procedimiento quirúrgico de urgencia para descomprimir el compartimento."
+      ],
+      "source": "Test traumatología.pdf (P51)",
+      "correctiveAction": "Diferenciar la fasciotomía (tratamiento) de la contractura de Volkmann (secuela)."
+    },
+    {
+      "id": 52,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "La incapacidad para la consolidación ósea tras una fractura por fracaso de la osteogénesis, es una complicación infrecuente en niños tras una fractura, que se conoce con el nombre de:",
+      "options": [
+        "Osteogénesis imperfecta.",
+        "Hueso de cristal.",
+        "Pseudoartrosis.",
+        "Consolidación atrófica."
+      ],
+      "correct": 2,
+      "keyRule": "Fracaso definitivo de la osteogénesis y consolidación (6–8 meses) = Pseudoartrosis.",
+      "justification": "La pseudoartrosis se define exactamente como la incapacidad completa de la consolidación ósea por fracaso definitivo de la osteogénesis, formándose una cavidad con membrana pseudosinovial y líquido tras 6–8 meses desde la fractura; es muy rara en niños por su gran capacidad de regeneración.",
+      "distractors": [
+        "A y B son sinónimos de una enfermedad genética del colágeno tipo I.",
+        "D alude a una variante de ausencia de consolidación por mala vascularización, no a la definición genérica del cuadro."
+      ],
+      "source": "Test traumatología.pdf (P52)",
+      "correctiveAction": "Distinguir retardo de consolidación (3–6 meses) de pseudoartrosis (> 6–8 meses)."
+    },
+    {
+      "id": 53,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál es la temperatura adecuada del agua en la que sumergiremos las vendas de escayola a la hora de elaborar una férula de 14 capas superpuestas:",
+      "options": [
+        "28-30 ºC.",
+        "20-22 ºC.",
+        "36-38 ºC.",
+        "10-15 ºC."
+      ],
+      "correct": 0,
+      "keyRule": "Temperatura del agua para vendas de escayola/yeso = agua tibia a 28–30 ºC.",
+      "justification": "Las vendas de yeso deben sumergirse en agua tibia a 28–30 ºC para evitar quemaduras térmicas en la piel del paciente, ya que la reacción de hidratación del yeso es exotérmica (genera calor).",
+      "distractors": [
+        "B y D enlentecen excesivamente el fraguado.",
+        "C aumenta el riesgo de quemadura cutánea al sumarse al calor de fraguado."
+      ],
+      "source": "Test traumatología.pdf (P53)",
+      "correctiveAction": "Memorizar los parámetros del yeso: agua 28–30 ºC, fraguado inicial 10–15 min y secado total 24–72 h."
+    },
+    {
+      "id": 54,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media",
+      "question": "Dentro de los principios que rigen el uso adecuado de tracciones en pacientes inmovilizados por fractura ósea, no se incluye:",
+      "options": [
+        "Realineación corporal frecuente o según necesidad.",
+        "Contratracción.",
+        "Discontinuidad mínima en caso de necesidad por aseo o cambio postural.",
+        "Apoyo de paciente en la cama."
+      ],
+      "correct": 2,
+      "keyRule": "Las 3 'C' de las tracciones: Contratracción, Continuidad (NO se retira para aseo ni cambio de ropa) y alineación Corporal.",
+      "justification": "Las 3 'C' de las tracciones exigen continuidad absoluta, es decir, el sistema de tracción no se debe retirar ni interrumpir para el aseo o el cambio de ropa/postura; por ello es falsa la opción que plantea una discontinuidad mínima.",
+      "distractors": [
+        "A, B y D forman parte de los principios correctos de alineación corporal y contratracción."
+      ],
+      "source": "Test traumatología.pdf (P54)",
+      "correctiveAction": "Recordar las 3 'C' de las tracciones: Contratracción, Continuidad y alineación Corporal."
+    },
+    {
+      "id": 55,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de las siguientes recomendaciones no es adecuada para paciente con un sistema de osteotaxis:",
+      "options": [
+        "Realización de ejercicios de contracción muscular isométrica.",
+        "Valoración neurovascular distal frecuente.",
+        "Cura de los clavos con antisépticos, evitando la povidona siempre que sea posible.",
+        "Traccionar del sistema para ayudar en la movilización del paciente."
+      ],
+      "correct": 3,
+      "keyRule": "Osteotaxis (fijador externo): valorar estado neurovascular, ejercicios isométricos y cuidar clavos; NUNCA traccionar del fijador para movilizar.",
+      "justification": "En un paciente portador de fijación externa u osteotaxis está contraindicado traccionar o tirar de las barras o clavos del sistema para movilizarlo, ya que puede aflojar los anclajes, provocar dolor o perder la reducción de la fractura.",
+      "distractors": [
+        "A, B y C son cuidados recomendados en el manejo de los fijadores externos."
+      ],
+      "source": "Test traumatología.pdf (P55)",
+      "correctiveAction": "Repasar los cuidados de enfermería en la fijación externa (osteotaxis)."
+    },
+    {
+      "id": 56,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de los siguientes vendajes se considera útil para la inmovilización total del hombro:",
+      "options": [
+        "Vendaje en 8 de guarismo.",
+        "Vendaje espiral invertido.",
+        "Vendaje Delpeche.",
+        "Vendaje recurrente."
+      ],
+      "correct": 2,
+      "keyRule": "Inmovilización total del hombro = Vendaje de Velpeau o Delpeche.",
+      "justification": "Según el temario de vendajes, el vendaje de inmovilización total para cubrir el hombro se conoce como vendaje de Velpeau o Delpeche (actualmente en desuso frente a cabestrillos o vendaje de Desault-Payrd).",
+      "distractors": [
+        "A se usa en fractura de clavícula o articulaciones (rodilla/codo).",
+        "B se usa en extremidades de diámetro variable.",
+        "D se usa para cubrir muñones, dedos o cabeza (capelina)."
+      ],
+      "source": "Test traumatología.pdf (P56)",
+      "correctiveAction": "Asociar los nombres propios de vendajes: Velpeau/Delpeche para hombro y capelina/recurrente para muñón o cabeza."
+    },
+    {
+      "id": 57,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media",
+      "question": "Señale la posición inadecuada para la inmovilización con vendaje de un miembro superior:",
+      "options": [
+        "Brazo adosado (aducción) al cuerpo.",
+        "Codo en flexión de 90º.",
+        "Muñeca en ángulo de 0º respecto al antebrazo.",
+        "Articulaciones metacarpofalángicas de la mano a 50-60º."
+      ],
+      "correct": 2,
+      "keyRule": "Posición funcional de inmovilización de la muñeca = ligera extensión de 30º (posición de coger un vaso), NO 0º.",
+      "justification": "La posición funcional correcta para inmovilizar la muñeca es una ligera extensión de 30º (como la posición que adopta la mano al coger un vaso), por lo que inmovilizarla en ángulo de 0º resulta inadecuado.",
+      "distractors": [
+        "A, B y D coinciden exactamente con las posiciones funcionales recomendadas para hombro, codo y articulaciones metacarpofalángicas."
+      ],
+      "source": "Test traumatología.pdf (P57)",
+      "correctiveAction": "Memorizar los ángulos funcionales de inmovilización: codo 90º, muñeca 30º extensión, MCF 50–60º, IF 30º, rodilla 15–20º y tobillo 90º."
+    },
+    {
+      "id": 58,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Media",
+      "question": "Señale cuál de las siguientes condiciones no contraindica el uso de un vendaje funcional realizado con material adhesivo inelástico:",
+      "options": [
+        "Edema importante en la zona lesionada.",
+        "Hipoestesia en la zona lesionada.",
+        "Alergia al material adhesivo.",
+        "Periodo inmediato a la retirada de un yeso."
+      ],
+      "correct": 3,
+      "keyRule": "Contraindicaciones del vendaje funcional adhesivo: edema importante, hipoestesia/compromiso neurovascular y alergia al adhesivo.",
+      "justification": "El periodo inmediato tras la retirada de un yeso no contraindica el vendaje funcional (que de hecho puede emplearse para estabilizar selectivamente en la fase de recuperación); en cambio, el edema importante, la hipoestesia y la alergia al adhesivo sí lo contraindican.",
+      "distractors": [
+        "A, B y C son contraindicaciones formales del vendaje funcional con material adhesivo inelástico."
+      ],
+      "source": "Test traumatología.pdf (P58)",
+      "correctiveAction": "Repasar indicaciones y contraindicaciones del vendaje funcional."
+    },
+    {
+      "id": 59,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Señale cuál de las siguientes estructuras óseas se puede considerar un hueso sesamoideo por su situación y por su función de palanca articular:",
+      "options": [
+        "Hioides.",
+        "Patela.",
+        "Olécranon.",
+        "Apófisis mastoides."
+      ],
+      "correct": 1,
+      "keyRule": "Huesos sesamoideos clásicos = patela (rótula) y pisiforme.",
+      "justification": "Los huesos sesamoideos son huesos cortos insertados en el espesor de tendones que actúan como poleas o palancas articulares; el ejemplo por excelencia en el organismo humano es la patela o rótula (junto con el pisiforme).",
+      "distractors": [
+        "A es un hueso impar suspendido en el cuello sin articulación ósea directa.",
+        "C es una apófisis del cúbito y D una porción del hueso temporal."
+      ],
+      "source": "Test traumatología.pdf (P59)",
+      "correctiveAction": "Asociar patela (rótula) y pisiforme como huesos sesamoideos."
+    },
+    {
+      "id": 60,
+      "simulacro": 99,
+      "simulacroName": "Banco por temas",
+      "topic": 19,
+      "topicName": "19. Traumatología",
+      "difficulty": "Fácil",
+      "question": "Dentro de las partes de las que se compone el bastón canadiense para pacientes con limitación en la movilidad, no se incluye:",
+      "options": [
+        "Almohadilla axilar.",
+        "Contera.",
+        "Caña.",
+        "Empuñadura."
+      ],
+      "correct": 0,
+      "keyRule": "Bastón canadiense/inglés = empuñadura, caña, contera y abrazadera antebraquial (SIN almohadilla axilar).",
+      "justification": "El bastón inglés o canadiense consta de empuñadura, caña (tubo), contera de goma y abrazadera antebraquial (5 cm bajo el codo). La almohadilla axilar pertenece exclusivamente a la muleta clásica axilar.",
+      "distractors": [
+        "B, C y D son partes integrantes del bastón canadiense."
+      ],
+      "source": "Test traumatología.pdf (P60)",
+      "correctiveAction": "Diferenciar los componentes del bastón canadiense frente a la muleta axilar."
+    }
+  ]
+}
